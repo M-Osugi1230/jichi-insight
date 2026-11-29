@@ -1,0 +1,68 @@
+[
+ {
+  "id": "jp-local-360007-fiscal-2026-total-revenue",
+  "municipality_id": "jp-local-360007",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "amount_yen": 535758000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "県財政課『令和8年度当初予算（案）の概要（計数編）』の一般会計予算総額表の印字値（前年度当初516,040,000千円、対前年度比103.8%）。同資料は議決後の「令和8年度当初予算等の概要」ページ（2026-03-11公表）からリンクされる。款別内訳表（歳入）の15項目の合計とも一致する（検算済み）。令和8年2月定例会で知事提出議案77件が原案どおり可決され（県議会だより第129号）、新ホール整備事業費の削除を求める修正動議は否決されたため、当初予算は原案可決と確定できる。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokushima-pref-budget-2026-overview",
+   "tokushima-pref-assembly-2026-feb-session-newsletter"
+  ]
+ },
+ {
+  "id": "jp-local-360007-fiscal-2026-local-tax",
+  "municipality_id": "jp-local-360007",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "amount_yen": 88500000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同計数編の一般会計款別内訳表（歳入）の県税の印字値（歳入構成比16.5%、前年度当初87,000,000千円、対前年度比101.7%）。款別15項目はいずれも千円単位で印字され、その合計が歳入合計535,758,000千円と一致するため（検算済み）、県税の値も千円単位の確定値として収録する。当初予算は原案可決のため、提案時の値が成立値である。予算説明書の項別内訳との最終突合は今後の照合課題として証拠パケットに残す。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokushima-pref-budget-2026-overview",
+   "tokushima-pref-assembly-2026-feb-session-newsletter"
+  ]
+ },
+ {
+  "id": "jp-local-360007-fiscal-2026-total-expenditure",
+  "municipality_id": "jp-local-360007",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "amount_yen": 535758000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同計数編の一般会計予算総額表の印字値で、歳入総額と同額である。議決は令和8年2月定例会で原案可決（修正動議は否決）。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokushima-pref-budget-2026-overview",
+   "tokushima-pref-assembly-2026-feb-session-newsletter"
+  ]
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "id": "evidence-tokushima-prefecture-2026-initial-budget-total-revenue",
+  "subject_id": "jp-local-360007-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳入総額は535,758,000千円。",
+    "location_note": "県財政課『令和8年度当初予算（案）の概要（計数編）』の一般会計予算総額表および款別内訳表（歳入）。",
+    "source_ids": [
+     "tokushima-pref-budget-2026-overview",
+     "tokushima-pref-assembly-2026-feb-session-newsletter"
+    ],
+    "decision": "accepted",
+    "review_note": "計数編は議決後の概要ページからリンクされる公表資料であり、款別15項目の合計が印字された歳入合計と一致した。議決結果（原案可決）は県議会だより第129号で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-tokushima-prefecture-2026-initial-budget-local-tax",
+  "subject_id": "jp-local-360007-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の県税は88,500,000千円。",
+    "location_note": "同計数編の一般会計款別内訳表（歳入）の県税欄。",
+    "source_ids": [
+     "tokushima-pref-budget-2026-overview",
+     "tokushima-pref-assembly-2026-feb-session-newsletter"
+    ],
+    "decision": "accepted",
+    "review_note": "款別表は千円単位で印字され、15項目の合計が歳入合計と一致するため、県税の値も千円単位の確定値と判断した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-tokushima-prefecture-2026-initial-budget-total-expenditure",
+  "subject_id": "jp-local-360007-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳出総額は535,758,000千円で、歳入総額と同額。",
+    "location_note": "同計数編の一般会計予算総額表。",
+    "source_ids": [
+     "tokushima-pref-budget-2026-overview",
+     "tokushima-pref-assembly-2026-feb-session-newsletter"
+    ],
+    "decision": "accepted",
+    "review_note": "歳入総額と同額であることを同表で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ }
+]
