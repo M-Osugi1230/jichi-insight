@@ -1,0 +1,1931 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策1「魅力ある仕事をつくり、若者の定着につなげる」の項目「若者の所得向上の推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「若者の所得向上の推進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "製造業・農林水産業等の高付加価値型経営への転換支援、事業戦略の策定・実行支援、デジタル化による生産性の向上、第一次産業の法人化の推進等を通じて、若者の所得向上を図る取組（政策1の基本的方向「魅力のある仕事をつくる」の（1））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは10件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-income-growth",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-income-growth",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策1「魅力ある仕事をつくり、若者の定着につなげる」の項目「女性活躍の環境づくりの推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「女性活躍の環境づくりの推進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "女性の経済的基盤の確立、活躍の場の拡大、キャリア形成支援、多様な人材が活躍できる職場環境の整備等により、若年女性の所得と県内企業における女性の管理職割合の向上を図る取組（政策1の基本的方向「魅力のある仕事をつくる」の（2））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは7件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-women-empowerment",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-women-empowerment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策1「魅力ある仕事をつくり、若者の定着につなげる」の項目「多様な人材が定着・活躍しやすい労働環境の整備」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「多様な人材が定着・活躍しやすい労働環境の整備」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "ワークライフバランスの推進と働き方改革の推進により、多様な人材が定着・活躍しやすい労働環境の整備を図る取組（政策1の基本的方向「魅力のある仕事をつくる」の（3））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは1件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-work-environment",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-work-environment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策1「魅力ある仕事をつくり、若者の定着につなげる」の項目「若年層の雇用の受け皿となる企業誘致」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「若年層の雇用の受け皿となる企業誘致」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "事務系企業・IT企業・コンテンツ産業、製造業、観光関連産業、第一次産業、中山間地域に働く場を創出する企業等の誘致により、若年層の雇用の受け皿を増やす取組（政策1の基本的方向「魅力のある仕事をつくる」の（4））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは2件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-business-attraction",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-business-attraction",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策1「魅力ある仕事をつくり、若者の定着につなげる」の項目「起業や新事業展開の促進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「起業や新事業展開の促進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "起業関心層の拡充と県内全域での起業の促進、県内企業の新事業展開への支援、県外スタートアップ企業の呼び込みにより、起業や新事業展開を促進する取組（政策1の基本的方向「魅力のある仕事をつくる」の（5））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは2件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-startups-new-business",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-startups-new-business",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策1「魅力ある仕事をつくり、若者の定着につなげる」の項目「県内就職の促進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「県内就職の促進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "大学生等の県内就職の促進、転職に伴う県外転出の抑制、地域への理解と愛着を育むキャリア教育の推進により、若者の県内就職と定着を図る取組（政策1の基本的方向「新しい人の流れをつくる」の（1））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは6件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-local-employment",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-local-employment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策1「魅力ある仕事をつくり、若者の定着につなげる」の項目「移住の促進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「移住の促進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "関係人口の拡大とデジタルマーケティングの強化、きめ細かな相談体制のさらなる充実、中山間地域の仕事と住まいの確保に向けた取組の強化、転職対策の強化により、県外からの移住を促進する取組（政策1の基本的方向「新しい人の流れをつくる」の（2））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは3件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-migration-promotion",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-migration-promotion",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策1「魅力ある仕事をつくり、若者の定着につなげる」の項目「外国人材の活躍推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「外国人材の活躍推進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "有望地域からの受入促進と、外国人材が「暮らしやすい」「働きやすい」「学びやすい」環境づくりによる定着促進を図る取組（政策1の基本的方向「新しい人の流れをつくる」の（3））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは1件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-foreign-talent",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-foreign-talent",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策2「結婚の希望をかなえる」の項目「出会いの機会の創出・結婚支援の推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「出会いの機会の創出・結婚支援の推進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "出会いの機会の創出、結婚支援の推進、ライフデザイン支援の推進により、出会いや結婚を後押しする取組（政策2の基本的方向「出会いや結婚を後押しする」の（1）（2）。令和8年度版では両項目に共通のKPI表が1表のみ公表されているため、一体の登録単位とした）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは1件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-marriage-support",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。",
+      "政策2の（1）出会いの機会の創出と（2）結婚支援の推進は、令和8年度版で共通のKPI表1表のみが公表されるため一体の単位として登録した。将来の版で項目別のKPI表が公表された場合は、登録単位の分割を検討する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-marriage-support",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策3「こどもを生み、育てたい希望をかなえる」の項目「理想の出生数をかなえる施策の推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「理想の出生数をかなえる施策の推進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "「共働き・共育て」の取り組みによる出産・育児・家事の負担軽減、子育てへの経済的支援の拡充、妊娠・出産等の希望をかなえる施策の推進により、理想の出生数をかなえる取組（政策3の基本的方向「妊娠・出産・子育ての希望をかなえる」の（1））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは3件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-birth-support",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-birth-support",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策3「こどもを生み、育てたい希望をかなえる」の項目「住民参加型の子育てしやすい地域づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「住民参加型の子育てしやすい地域づくり」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "安心して子育てできる体制づくりの推進と、住民参加型の子育て支援の推進により、子育てしやすい地域づくりを進める取組（政策3の基本的方向「妊娠・出産・子育ての希望をかなえる」の（2））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは1件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-community-childcare",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-community-childcare",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策実現に向けた条件整備1「固定的な性別役割分担意識の解消」の項目「「共働き・共育て」の県民運動と意識改革の推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「「共働き・共育て」の県民運動と意識改革の推進」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "男性の育児休業取得促進を原動力に、行政・企業等のトップによる「共働き・共育て」の推進、県による率先した取り組み、職場の意識改革の推進を通じて、固定的な性別役割分担意識の解消を図る取組（条件整備1）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは2件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-dual-income-parenting",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-dual-income-parenting",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策実現に向けた条件整備2「中山間地域の持続的な発展」の項目「若者を増やす」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「若者を増やす」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "移住の促進、県内就職の促進、地域みらい留学等による県外からの県立高等学校への入学者確保、地域おこし協力隊の確保・支援、県のマッチング事業等により、中山間地域に若者を増やす取組（中山間地域再興ビジョンの柱1）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは5件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-chusankan-youth",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-chusankan-youth",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策実現に向けた条件整備2「中山間地域の持続的な発展」の項目「くらしを支える」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「くらしを支える」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "地域交通の維持・確保、医療・介護の体制整備、高知型地域共生社会の推進、福祉・介護サービスの充実支援等により、中山間地域の生活環境づくりを支える取組（中山間地域再興ビジョンの柱2）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは6件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-chusankan-living",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-chusankan-living",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策実現に向けた条件整備2「中山間地域の持続的な発展」の項目「活力を生む」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「活力を生む」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "集落活動センターの推進、関係人口と集落活動をつなげる仕組みづくり、地域の伝統的な祭りや民俗芸能の維持・継承・活用により、集落の活性化を図る取組（中山間地域再興ビジョンの柱3）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは3件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-chusankan-vitality",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-chusankan-vitality",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策実現に向けた条件整備2「中山間地域の持続的な発展」の項目「しごとを生み出す」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「しごとを生み出す」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "農林水産業の振興、地域産業の振興、起業や事業承継の促進、企業立地の推進により、中山間地域に魅力ある仕事を創出する取組（中山間地域再興ビジョンの柱4）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは8件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-chusankan-jobs",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。",
+      "「創業支援等事業計画に基づく起業・創業件数」は政策1の（5）起業や新事業展開の促進のKPI表にも異なる値で掲載されており、両表の対象範囲の切り分けが原典に明示されていない。範囲が公式に確認できた場合は両登録を見直す。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-chusankan-jobs",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策実現に向けた条件整備3「デジタル実装の土台づくり」の項目「情報通信インフラの整備」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「情報通信インフラの整備」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "光ファイバ等の整備の推進と衛星通信サービスの導入促進により、デジタル実装を下支えする情報通信インフラを整備する取組（条件整備3の基本的方向「デジタル実装を下支えする取り組みの推進」の（1））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは1件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-digital-infrastructure",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-digital-infrastructure",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "高知県元気な未来創造戦略＜令和8年度版＞全体像の当該項目のページ、および段階1の plan_review（段階0の OQ-6 を受けた登録単位の確定）。",
+        "review_note": "戦略自身がKPI（出発点・現状値・令和9年目標値）を設定・公表する単位であり、県の進行管理もこの単位で行われる。3政策そのものは粗すぎるため登録単位としない（段階0 OQ-6）。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "登録単位は高知県元気な未来創造戦略＜令和8年度版＞の項目とし、本件は政策実現に向けた条件整備3「デジタル実装の土台づくり」の項目「デジタル人材の育成・確保」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "全体像の当該項目の見出し。",
+        "review_note": "要約・言い換えをせず原典の表記を用いた。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "公式名称は「デジタル人材の育成・確保」。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "選定カタログ data/catalog/kochi_prefecture_priority_project_selection.json",
+        "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "母集団は令和8年度版のKPI表公表単位18項目。本項目を含む全18項目を戦略の掲載順に登録した（選定による抽出なし）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "全体像の当該項目の基本的方向・具体的な事業の記載。",
+        "review_note": "計画の記載に基づく要約であり、県の評価や当方の解釈は加えていない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知デジタルカレッジを中心に、中小企業全般・第一次産業・建設業・女性など各産業分野におけるデジタル人材の育成・確保を進める取組（条件整備3の基本的方向「デジタル実装を下支えする取り組みの推進」の（2））。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "全体像および本文の公表範囲（項目単位の担当部局の記載なし）。",
+        "review_note": "戦略の公表資料は項目単位の担当部局を明示していないため、担当部局は登録しない（null）。戦略の所管は総合企画部元気な未来創造課であるが、項目単位の対応は公表されていないため接続していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "全体像・本文は本項目の担当部局を明示していないため、responsible_department は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "全体像の公表範囲（項目単位の金額の記載なし）。",
+        "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を項目へ按分・推測して接続することはしない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "高知県元気な未来創造戦略＜令和8年度版＞は、項目単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、項目との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "全体像の公表範囲（項目単位の評価ラベルの記載なし）。",
+        "review_note": "県は項目ごとに令和7年度の成果と課題を文章で公表するが、項目単位の評価ラベル（段階評価）は公表していないため、公式評価は登録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "項目単位の公式評価は公表されていないため、official_evaluation は null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "全体像の当該項目の「KPIの状況」表。",
+        "review_note": "表に公表された指標の全件を、出発点・現状値・令和9年目標値の公表どおりに登録した。具体的な事業欄の事業単位の目標値・実績は本表のKPIではないため登録していない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview"
+        ],
+        "statement": "本項目のKPIは4件。いずれも全体像（令和8年度版）の当該項目の「KPIの状況」表に公表されたもので、出発点・現状値・令和9年目標値を公表どおりに登録した。県は指標ごとの達成度評価を公表していないため、全件の assessment を not_assessable とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "プロジェクトのレビュー委任（2026-11-15）。",
+        "review_note": "レビュー・昇格判断は所有者が Muse へ委任したものであり、所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "kochi-pref-strategy-2026-overview",
+          "kochi-pref-plan-kpi-2026"
+        ],
+        "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-390003-project-2025-digital-talent",
+    "open_questions": [
+      "項目単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+      "戦略の次年度版（令和9年度版）でKPIの値や項目体系が更新された場合に、本登録の更新要否を判断する。あわせて、県が指標ごとの達成度評価を公表した場合は、assessment への換算規則を明文化した上で別途判断する。",
+      "段階3（知事公約）の登録後に、本項目と公約の公式対応が確認できたものは related_promise_ids へ接続する。",
+      "「高知デジタルカレッジにおける人材育成者数」は出発点が年間値、現状値・目標値が累計値と口径が異なって公表されている。県が口径を統一して再公表した場合は本登録を更新する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-390003-project-2025-digital-talent",
+    "subject_type": "project"
+  }
+]
