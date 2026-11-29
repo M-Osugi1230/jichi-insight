@@ -1,0 +1,106 @@
+[
+ {
+  "as_of": "2026-11-29",
+  "assembly_id": "jp-local-380008-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-380008-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿を選挙区別・会派別に県議会公式サイトで公開。定数47名に対し現員45名。選挙区別名簿の定数と掲載人数の差から、欠員は松山市・上浮穴郡選挙区（定数16・現員15）に1名、西条市選挙区（定数4・現員3）に1名と算定した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別議員名簿（令和8年7月10日現在）に8グループの構成を掲載（自由民主党30名・愛媛維新の会4名・公明党3名・リベラル愛媛2名・日本共産党1名・ネットワーク市民の窓1名・国民民主党1名・無所属3名）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "委員会名簿（令和8年9月24日現在）で、常任委員会6（総務企画・環境保健福祉・農林水産・経済企業・建設・観光スポーツ文教警察）・議会運営委員会・特別委員会5（地方創生・産業振興対策・防災減災・エネルギー対策・人口減少・少子高齢化対策・DX推進対策・決算）の構成を公開。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに知事提出議案・議員提出議案の一覧（件名・提出年月日・付託委員会・議決年月日・議決結果）と請願の結果を公開。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "県議会自身による会派別態度表の別途公表は確認できなかった。会派別の賛否は、公式の議員別賛否の状況から集計できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "「議員別賛否の状況」PDFで議員個人別の賛否（○＝賛成、×＝反対、━＝議長、欠席・退場・除斥の別）と賛成・反対・退場・除斥の数を掲載。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は議員個人へ月額33万円を交付し、収支報告書を議員別PDFで公開。令和7年度分は47名分と議員別支出状況一覧を公開。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等貼付用紙も議員別に県議会公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "海外派遣結果報告書を県議会公式サイトで公開（直近は令和8年度台湾派遣と令和7年度米国カリフォルニア州派遣）。費用は報告書に掲載されていない。",
+    "source_url": null
+   },
+   {
+    "availability": "not_found",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "会議録は冊子刊行のみで、県議会公式サイトでは公表されておらず、会議録検索システムも存在しない（サイト内検索でも確認できず）。このため第397回定例会の賛否表の性質は会議録と突合できず、method は unknown とした。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "県議会公式サイトに議会中継の案内があり、本会議の映像配信が行われている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は委員会の審査を経て本会議で表決され、結果が公表される。陳情は原則として供覧のみだが、「請願に準ずる陳情」は請願と同様に扱われる。第397回定例会では請願4件（受理番号35〜38）がいずれも不採択となった。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "ehime-pref-assembly-top",
+   "ehime-pref-assembly-roster-factions",
+   "ehime-pref-assembly-roster-districts",
+   "ehime-pref-assembly-committees",
+   "ehime-pref-assembly-session-397",
+   "ehime-pref-assembly-2026-sep-vote-results",
+   "ehime-pref-assembly-activity-expenses",
+   "ehime-pref-assembly-trips-index",
+   "ehime-pref-assembly-petition-system"
+  ]
+ }
+]
