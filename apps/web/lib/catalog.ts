@@ -72,6 +72,7 @@ export type MunicipalityKey =
   | "aomori-city"
   | "iwate-prefecture"
   | "morioka-city"
+  | "takamatsu-city"
   | "yamagata-prefecture"
   | "akita-prefecture"
   | "fukushima-city"
@@ -388,6 +389,12 @@ export const municipalityMeta: Record<
   "morioka-city": {
     name: "盛岡市", type: "中核市",
     summary: "盛岡市総合計画（2025〜2034年度）、2026年度当初予算、2022〜2024年度の普通会計決算に加え、内舘 茂市長の現任期を公式出典で確認します。公約原文は未登録です。自治体別ページは準備中です。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
+  "takamatsu-city": {
+    name: "高松市", type: "中核市",
+    summary: "第7次高松市総合計画、2026年度当初予算、2022〜2024年度の普通会計決算に加え、大西 秀人市長の現任期を公式出典で確認します。公約原文は未登録です。自治体別ページは準備中です。",
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },

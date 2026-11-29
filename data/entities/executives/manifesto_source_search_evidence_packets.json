@@ -2112,6 +2112,50 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-manifesto-source-search-takamatsu-city-2023",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-takamatsu-city-2023",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市選挙管理委員会の結果調の索引ページには令和5年市長選の結果調のみが掲載され、選挙公報への導線はない。結果調には選挙公報の配布に関する調と掲載順序に関する調が含まれ、公報が発行・配布された事実は公式記録で確認できる。市長の所信表明・定例会見の記録は任期情報のみで、公約原文は含まない。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-results",
+          "takamatsu-city-mayor-term-start-statement",
+          "takamatsu-city-mayor-term-end-statement"
+        ],
+        "location_note": "市選管の選挙結果調ページと市公式サイトの市長発言記録（いずれも公式公表）。",
+        "decision": "accepted",
+        "review_note": "公式資料側に公約原文の掲載がないこと、および公報の発行事実そのものは結果調で確認できることを記録する。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "政治山に高松市長選挙の選挙公報とされる複写が存在し、実在と内容（全2ページ、選管の枠文と候補者2名の候補者欄、投票案内）を確認したが、公式URLのWayback Machine保存は公報ページ・複写URLのいずれについても見つからず、ダイジェスト照合による原典性の担保が取れないため、原典としては採用しない。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-bulletin-copy"
+        ],
+        "location_note": "政治山の公報複写PDF（SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）と、Wayback Machineの保存照会結果に基づく。",
+        "decision": "accepted",
+        "review_note": "複写の存在自体は証拠として記録するが、検証基準の原典性担保のいずれにも該当しないため located とはしない。段階3で再判断する。"
+      },
+      {
+        "field": "result_status",
+        "statement": "検証可能な原典を特定できなかったため、result_status を no_stable_primary_source_found とし、公約レコードは作成しない。候補者の政策要約や就任後の所信表明は選挙公報の代替として採用しない。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-results"
+        ],
+        "location_note": "探索記録 manifesto-source-search-takamatsu-city-2023 の review_note に判断の詳細を記載。",
+        "decision": "accepted",
+        "review_note": "不存在の断定はしない（nonexistence_claim は false。公報の発行・配布の事実は結果調で確認済み）。段階3で再判断する。"
+      }
+    ],
+    "open_questions": [
+      "国立国会図書館WARPの高松市公式サイト2023年収集分に選挙公報が含まれていないかの個別確認は、本探索では特定に至らなかった（WARPの収集対象であることは確認済み）。段階3で再確認する。",
+      "紙の選挙公報の現物確認（選挙管理委員会の保管分・図書館所蔵の現物）はオフライン経路が必要で、本探索の範囲外として残る。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-manifesto-source-search-aomori-pref-2023",
     "subject_type": "manifesto_source_search",
     "subject_id": "manifesto-source-search-aomori-pref-2023",

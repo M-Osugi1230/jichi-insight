@@ -21,12 +21,40 @@
       "id": "takamatsu-budget-2026",
       "indexed_at": "2026-11-17",
       "municipality_key": "takamatsu-city",
-      "notes": "一般会計当初予算192,800,000千円（千円精度）のEvidence。市公式『令和8年度高松市一般会計予算』議案（議案第2号、令和8年3月2日提出）の第1条で歳入歳出予算の総額を確認し、市公式『令和8年度当初予算の概要』の当初予算総括表でも同額を確認した。議決結果は市議会公式『議案等審議結果一覧（会派別・議員別）』（令和8年第2回定例会）の議決結果等欄の文言どおり「可決」である。議決日2026年3月23日は市議会公式の会議録の議事日程（第8号）から特定したもので、本会議における議決宣言文言の会議録による最終確認は未実施である。千円単位の公表値のまま記録し、円単位を合成しない。補正後予算・執行・決算とは分離する。",
+      "notes": "一般会計当初予算192,800,000千円（千円精度）のEvidence。市公式『令和8年度高松市一般会計予算』議案（議案第2号、令和8年3月2日提出）の第1条で歳入歳出予算の総額を確認し、市公式『令和8年度当初予算の概要』の当初予算総括表でも同額を確認した。議決結果は市議会公式『議案等審議結果一覧（会派別・議員別）』（令和8年第2回定例会）の議決結果等欄の文言どおり「可決」である。議決日2026年3月23日の本会議会議録（第8号）で、議長が「議案第2号は、原案のとおり可決されました」と宣言したこと（起立多数）を2026-11-29に直接確認した（段階1＝Issue #1112、典拠は takamatsu-budget-2026-minutes）。千円単位の公表値のまま記録し、円単位を合成しない。補正後予算・執行・決算とは分離する。",
       "organization": "高松市",
       "review_status": "reviewed",
       "source_kind": "document",
       "title": "令和8年度予算編成",
       "url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/zaisei/katei/r8/2026yosanhensei.html"
+    },
+    {
+      "availability": "published",
+      "category": "budget",
+      "confidence": "high",
+      "id": "takamatsu-budget-2026-overview",
+      "indexed_at": "2026-11-29",
+      "municipality_key": "takamatsu-city",
+      "notes": "市が公表する『令和8年度当初予算の概要』。一般会計歳入予算款別表に市税70,024,825千円（構成比36.3%）が印字され、款別23項目の合計が一般会計歳入総額192,800,000千円と一致することを2026-11-29にPDF実物で検算した。市税レコード（jp-local-372013-fiscal-2026-local-tax）の金額の典拠（段階1＝Issue #1112で追加）。",
+      "organization": "高松市",
+      "review_status": "reviewed",
+      "source_kind": "document",
+      "title": "令和8年度当初予算の概要",
+      "url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/zaisei/katei/r8/2026yosanhensei.files/R08_01gaiyou.pdf"
+    },
+    {
+      "availability": "published",
+      "category": "council",
+      "confidence": "high",
+      "id": "takamatsu-budget-2026-minutes",
+      "indexed_at": "2026-11-29",
+      "municipality_key": "takamatsu-city",
+      "notes": "高松市議会会議録検索システムの令和8年第2回（3月）定例会・令和8年3月23日本会議（08号）の会議録。議案第2号（令和8年度高松市一般会計予算）の採決で、議長が「議案第2号は、原案のとおり可決されました」と宣言したこと（起立多数）を2026-11-29に会議録本文で直接確認した。FY2026当初予算の議決が原案可決であることの典拠（段階1＝Issue #1112で追加）。会議録本文は同システムの公式API経由で取得した。",
+      "organization": "高松市議会",
+      "review_status": "reviewed",
+      "source_kind": "landing_page",
+      "title": "令和8年第2回高松市議会定例会 本会議会議録（令和8年3月23日）",
+      "url": "https://ssp.kaigiroku.net/tenant/takamatsu/SpMinuteView.html?power_user=false&tenant_id=561&council_id=2412&schedule_id=9&view_years=2026"
     },
     {
       "availability": "published",
@@ -128,6 +156,6 @@
     }
   ],
   "scope": "phase15-core-capital-review",
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-11-29",
   "version": "0.1.0"
 }
