@@ -2337,16 +2337,18 @@ def validate_shikoku_clusters_export() -> list[str]:
                 failures.append("Takamatsu: amendment count must be one")
             if "修正可決" not in assembly_text:
                 failures.append("Takamatsu: amendment status not explained")
-        if slug == "ehime-prefecture":
-            if len(votes) != 30 or any(
+        if slug == "ehime-prefecture" and (
+            len(votes) != 30
+            or any(
                 vote["member_vote_availability"] != "published" for vote in votes
-            ):
-                failures.append("Ehime: unexpected member vote coverage")
-        if slug == "matsuyama-city":
-            if len(votes) != 23 or any(
-                len(vote["member_votes"]) != 40 for vote in votes
-            ):
-                failures.append("Matsuyama: 40-member vote coverage mismatch")
+            )
+        ):
+            failures.append("Ehime: unexpected member vote coverage")
+        if slug == "matsuyama-city" and (
+            len(votes) != 23
+            or any(len(vote["member_votes"]) != 40 for vote in votes)
+        ):
+            failures.append("Matsuyama: 40-member vote coverage mismatch")
 
     assembly_index = EXPORT_ROOT / "assemblies" / "index.html"
     if assembly_index.is_file():
