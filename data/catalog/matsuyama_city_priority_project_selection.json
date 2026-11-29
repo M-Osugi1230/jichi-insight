@@ -1,0 +1,496 @@
+{
+  "as_of": "2026-11-29",
+  "issue": 1122,
+  "municipality_id": "jp-local-382019",
+  "plan_title": "第7次松山市総合計画前期基本計画",
+  "population": {
+    "basis": "第7次松山市総合計画（基本構想: 令和7年度～令和16年度、前期基本計画: 令和7年度～令和11年度、実施計画: 3年・ローリング方式）の体系を母集団とする。計画は将来都市像「人、まち、仕事がつながる交流拠点『SETOUCHIまつやま』」の下に3つのまちづくりの方向性と11の政策（政策分野）を置き、各政策の下に合計32の施策を置く。政策ごとに政策指標（市民の実感指標・客観指標）を、施策ごとに主な取組と成果（アウトカム）指標を設定する。",
+    "description": "登録単位は施策とした。理由は次のとおり。第一に、段階0棚卸しと段階1の plan_review が本計画の登録単位の候補を施策（32件）とし、plan_review は「11の政策分野の下の32施策とその個別進捗」を昇格対象として枠組みを保持していた。第二に、前期基本計画の最終本編は施策ごとにねらい・主な取組・成果指標（基準値・目標値）を完結した単位で定めており、計画の公式の体系単位と一致する。第三に、市の進行管理は政策指標・成果指標による点検を枠組みとするが、施策単位の総合評価（評定）は公表されておらず、政策単位では粒度が粗い。政策指標（政策ごとの市民の実感指標・客観指標）は政策レベルの指標であり、配下の施策へ帰属させることはできないため、本登録のKPIには含めず、その存在と内訳は各証拠パケットに記録した。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。なお、repo の既存カタログ matsuyama_current_policy_structure.json は基本構想（素案）・前期基本計画（案）段階の資料に基づく部分があったため、本登録は最終本編の直接確認に基づいて行った。",
+    "item_count": 32,
+    "unit": "measure"
+  },
+  "schema_version": "0.1.0",
+  "selection_rule": "母集団（32施策）の全件を、計画本編の掲載順（政策番号・施策番号順）に選定する。金額の大小では選ばない。",
+  "selections": [
+    {
+      "department": null,
+      "measure": "施策011",
+      "official_title": "結婚・出産を望む人への支援",
+      "pillar": "こどもを輝く未来へつなぐ",
+      "policy": "政策01",
+      "project_id": "jp-local-382019-project-2025-marriage-childbirth-support",
+      "selection_basis": "掲載順1番目: 政策01「こどもを輝く未来へつなぐ」【こども・教育】の施策011「結婚・出産を望む人への支援」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-marriage-childbirth-support",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策012",
+      "official_title": "切れ目のない子育て支援",
+      "pillar": "こどもを輝く未来へつなぐ",
+      "policy": "政策01",
+      "project_id": "jp-local-382019-project-2025-seamless-childcare-support",
+      "selection_basis": "掲載順2番目: 政策01「こどもを輝く未来へつなぐ」【こども・教育】の施策012「切れ目のない子育て支援」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-seamless-childcare-support",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策013",
+      "official_title": "学校教育の推進",
+      "pillar": "こどもを輝く未来へつなぐ",
+      "policy": "政策01",
+      "project_id": "jp-local-382019-project-2025-school-education",
+      "selection_basis": "掲載順3番目: 政策01「こどもを輝く未来へつなぐ」【こども・教育】の施策013「学校教育の推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-school-education",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策014",
+      "official_title": "こどもが主役のまちづくりの推進",
+      "pillar": "こどもを輝く未来へつなぐ",
+      "policy": "政策01",
+      "project_id": "jp-local-382019-project-2025-children-lead-city",
+      "selection_basis": "掲載順4番目: 政策01「こどもを輝く未来へつなぐ」【こども・教育】の施策014「こどもが主役のまちづくりの推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-children-lead-city",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策021",
+      "official_title": "持続可能な社会保障制度の運営",
+      "pillar": "人と人の支えあいをつなぐ",
+      "policy": "政策02",
+      "project_id": "jp-local-382019-project-2025-social-security-operation",
+      "selection_basis": "掲載順5番目: 政策02「人と人の支えあいをつなぐ」【福祉】の施策021「持続可能な社会保障制度の運営」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-social-security-operation",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策022",
+      "official_title": "高齢者福祉の充実",
+      "pillar": "人と人の支えあいをつなぐ",
+      "policy": "政策02",
+      "project_id": "jp-local-382019-project-2025-elderly-welfare",
+      "selection_basis": "掲載順6番目: 政策02「人と人の支えあいをつなぐ」【福祉】の施策022「高齢者福祉の充実」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-elderly-welfare",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策023",
+      "official_title": "障がい者福祉の充実",
+      "pillar": "人と人の支えあいをつなぐ",
+      "policy": "政策02",
+      "project_id": "jp-local-382019-project-2025-disability-welfare",
+      "selection_basis": "掲載順7番目: 政策02「人と人の支えあいをつなぐ」【福祉】の施策023「障がい者福祉の充実」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-disability-welfare",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策024",
+      "official_title": "地域福祉の促進",
+      "pillar": "人と人の支えあいをつなぐ",
+      "policy": "政策02",
+      "project_id": "jp-local-382019-project-2025-community-welfare",
+      "selection_basis": "掲載順8番目: 政策02「人と人の支えあいをつなぐ」【福祉】の施策024「地域福祉の促進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-community-welfare",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策031",
+      "official_title": "健康づくりの推進",
+      "pillar": "健康をつなぐ",
+      "policy": "政策03",
+      "project_id": "jp-local-382019-project-2025-health-promotion",
+      "selection_basis": "掲載順9番目: 政策03「健康をつなぐ」【健康・医療】の施策031「健康づくりの推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-health-promotion",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策032",
+      "official_title": "医療・保健・衛生体制の整備",
+      "pillar": "健康をつなぐ",
+      "policy": "政策03",
+      "project_id": "jp-local-382019-project-2025-medical-health-system",
+      "selection_basis": "掲載順10番目: 政策03「健康をつなぐ」【健康・医療】の施策032「医療・保健・衛生体制の整備」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-medical-health-system",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策041",
+      "official_title": "多様な価値観が認められるまちづくりの推進",
+      "pillar": "自分らしさと誇りをつなぐ",
+      "policy": "政策04",
+      "project_id": "jp-local-382019-project-2025-diverse-values",
+      "selection_basis": "掲載順11番目: 政策04「自分らしさと誇りをつなぐ」【共生社会・コミュニティ】の施策041「多様な価値観が認められるまちづくりの推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-diverse-values",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策042",
+      "official_title": "愛着と誇りが高まる地域づくりの推進",
+      "pillar": "自分らしさと誇りをつなぐ",
+      "policy": "政策04",
+      "project_id": "jp-local-382019-project-2025-attachment-pride",
+      "selection_basis": "掲載順12番目: 政策04「自分らしさと誇りをつなぐ」【共生社会・コミュニティ】の施策042「愛着と誇りが高まる地域づくりの推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-attachment-pride",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策043",
+      "official_title": "地域活動・市民活動の活性化",
+      "pillar": "自分らしさと誇りをつなぐ",
+      "policy": "政策04",
+      "project_id": "jp-local-382019-project-2025-community-activities",
+      "selection_basis": "掲載順13番目: 政策04「自分らしさと誇りをつなぐ」【共生社会・コミュニティ】の施策043「地域活動・市民活動の活性化」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-community-activities",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策044",
+      "official_title": "生涯学習、生涯スポーツ・文化芸術活動の推進",
+      "pillar": "自分らしさと誇りをつなぐ",
+      "policy": "政策04",
+      "project_id": "jp-local-382019-project-2025-lifelong-learning-sports-culture",
+      "selection_basis": "掲載順14番目: 政策04「自分らしさと誇りをつなぐ」【共生社会・コミュニティ】の施策044「生涯学習、生涯スポーツ・文化芸術活動の推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-lifelong-learning-sports-culture",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策051",
+      "official_title": "人と仕事を呼び込む情報発信",
+      "pillar": "ワクワクを全国・世界へつなぐ",
+      "policy": "政策05",
+      "project_id": "jp-local-382019-project-2025-information-outreach",
+      "selection_basis": "掲載順15番目: 政策05「ワクワクを全国・世界へつなぐ」【都市の魅力】の施策051「人と仕事を呼び込む情報発信」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-information-outreach",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策052",
+      "official_title": "人を引き付けるまちの魅力向上",
+      "pillar": "ワクワクを全国・世界へつなぐ",
+      "policy": "政策05",
+      "project_id": "jp-local-382019-project-2025-city-appeal",
+      "selection_basis": "掲載順16番目: 政策05「ワクワクを全国・世界へつなぐ」【都市の魅力】の施策052「人を引き付けるまちの魅力向上」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-city-appeal",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策061",
+      "official_title": "地域経済を支える人づくりの推進",
+      "pillar": "人と仕事と暮らしをつなぐ",
+      "policy": "政策06",
+      "project_id": "jp-local-382019-project-2025-human-resources-economy",
+      "selection_basis": "掲載順17番目: 政策06「人と仕事と暮らしをつなぐ」【経済・産業】の施策061「地域経済を支える人づくりの推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-human-resources-economy",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策062",
+      "official_title": "地域産業の振興",
+      "pillar": "人と仕事と暮らしをつなぐ",
+      "policy": "政策06",
+      "project_id": "jp-local-382019-project-2025-regional-industry",
+      "selection_basis": "掲載順18番目: 政策06「人と仕事と暮らしをつなぐ」【経済・産業】の施策062「地域産業の振興」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-regional-industry",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策063",
+      "official_title": "産業を支える基盤づくりの推進",
+      "pillar": "人と仕事と暮らしをつなぐ",
+      "policy": "政策06",
+      "project_id": "jp-local-382019-project-2025-industry-infrastructure",
+      "selection_basis": "掲載順19番目: 政策06「人と仕事と暮らしをつなぐ」【経済・産業】の施策063「産業を支える基盤づくりの推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-industry-infrastructure",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策071",
+      "official_title": "良好な移動環境の整備",
+      "pillar": "まちとまちをつなぐ",
+      "policy": "政策07",
+      "project_id": "jp-local-382019-project-2025-mobility-environment",
+      "selection_basis": "掲載順20番目: 政策07「まちとまちをつなぐ」【交通】の施策071「良好な移動環境の整備」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-mobility-environment",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策072",
+      "official_title": "交通基盤の整備",
+      "pillar": "まちとまちをつなぐ",
+      "policy": "政策07",
+      "project_id": "jp-local-382019-project-2025-transport-infrastructure",
+      "selection_basis": "掲載順21番目: 政策07「まちとまちをつなぐ」【交通】の施策072「交通基盤の整備」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-transport-infrastructure",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策081",
+      "official_title": "にぎわいのある都市空間の形成",
+      "pillar": "にぎわいと住みやすいまちをつなぐ",
+      "policy": "政策08",
+      "project_id": "jp-local-382019-project-2025-urban-space-vitality",
+      "selection_basis": "掲載順22番目: 政策08「にぎわいと住みやすいまちをつなぐ」【都市空間】の施策081「にぎわいのある都市空間の形成」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-urban-space-vitality",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策082",
+      "official_title": "安全な都市基盤の整備",
+      "pillar": "にぎわいと住みやすいまちをつなぐ",
+      "policy": "政策08",
+      "project_id": "jp-local-382019-project-2025-safe-urban-infrastructure",
+      "selection_basis": "掲載順23番目: 政策08「にぎわいと住みやすいまちをつなぐ」【都市空間】の施策082「安全な都市基盤の整備」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-safe-urban-infrastructure",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策091",
+      "official_title": "脱炭素・循環型まちづくりの推進",
+      "pillar": "豊かな自然と暮らしをつなぐ",
+      "policy": "政策09",
+      "project_id": "jp-local-382019-project-2025-decarbonization-circular",
+      "selection_basis": "掲載順24番目: 政策09「豊かな自然と暮らしをつなぐ」【環境】の施策091「脱炭素・循環型まちづくりの推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-decarbonization-circular",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策092",
+      "official_title": "自然と共生するまちづくりの推進",
+      "pillar": "豊かな自然と暮らしをつなぐ",
+      "policy": "政策09",
+      "project_id": "jp-local-382019-project-2025-coexist-with-nature",
+      "selection_basis": "掲載順25番目: 政策09「豊かな自然と暮らしをつなぐ」【環境】の施策092「自然と共生するまちづくりの推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-coexist-with-nature",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策101",
+      "official_title": "地域の防災力向上",
+      "pillar": "安全と安心をつなぐ",
+      "policy": "政策10",
+      "project_id": "jp-local-382019-project-2025-disaster-resilience",
+      "selection_basis": "掲載順26番目: 政策10「安全と安心をつなぐ」【安全・安心】の施策101「地域の防災力向上」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-disaster-resilience",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策102",
+      "official_title": "消防・救急・救助体制の整備",
+      "pillar": "安全と安心をつなぐ",
+      "policy": "政策10",
+      "project_id": "jp-local-382019-project-2025-fire-emergency-rescue",
+      "selection_basis": "掲載順27番目: 政策10「安全と安心をつなぐ」【安全・安心】の施策102「消防・救急・救助体制の整備」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-fire-emergency-rescue",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策103",
+      "official_title": "防犯・交通安全・消費者保護の推進",
+      "pillar": "安全と安心をつなぐ",
+      "policy": "政策10",
+      "project_id": "jp-local-382019-project-2025-crime-traffic-consumer-safety",
+      "selection_basis": "掲載順28番目: 政策10「安全と安心をつなぐ」【安全・安心】の施策103「防犯・交通安全・消費者保護の推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-crime-traffic-consumer-safety",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策111",
+      "official_title": "連携の強化・促進",
+      "pillar": "つなぐを支える",
+      "policy": "政策11",
+      "project_id": "jp-local-382019-project-2025-collaboration-promotion",
+      "selection_basis": "掲載順29番目: 政策11「つなぐを支える」【連携】の施策111「連携の強化・促進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-collaboration-promotion",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策112",
+      "official_title": "持続可能な行財政運営の推進",
+      "pillar": "つなぐを支える",
+      "policy": "政策11",
+      "project_id": "jp-local-382019-project-2025-sustainable-administration",
+      "selection_basis": "掲載順30番目: 政策11「つなぐを支える」【連携】の施策112「持続可能な行財政運営の推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-sustainable-administration",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策113",
+      "official_title": "DX の推進",
+      "pillar": "つなぐを支える",
+      "policy": "政策11",
+      "project_id": "jp-local-382019-project-2025-dx-promotion",
+      "selection_basis": "掲載順31番目: 政策11「つなぐを支える」【連携】の施策113「DX の推進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-dx-promotion",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    },
+    {
+      "department": null,
+      "measure": "施策114",
+      "official_title": "市民参画と広報・広聴の促進",
+      "pillar": "つなぐを支える",
+      "policy": "政策11",
+      "project_id": "jp-local-382019-project-2025-citizen-participation-public-relations",
+      "selection_basis": "掲載順32番目: 政策11「つなぐを支える」【連携】の施策114「市民参画と広報・広聴の促進」を選定した。母集団は第7次松山市総合計画前期基本計画の32施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-382019-project-series-citizen-participation-public-relations",
+      "source_ids": [
+        "matsuyama-city-seventh-plan-page",
+        "matsuyama-city-seventh-plan-basic-plan",
+        "matsuyama-city-seventh-plan-indicator-list"
+      ]
+    }
+  ]
+}
