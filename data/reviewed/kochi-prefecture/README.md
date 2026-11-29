@@ -85,3 +85,33 @@ alone; nothing was replaced.
   in this package were made by Muse under the repository
   owner's delegation of 2026-11-15; they are not recorded
   as the owner's own review.
+
+## Stage 2 (Issue #1160): priority projects and KPIs
+
+- Registration unit: the 18 items for which the FY2026
+  edition of the Genki na Mirai Sozo Senryaku overview
+  （全体像） publishes a KPI table (baseline, current value,
+  FY2027 target). This resolves stage 0 open question OQ-6:
+  the strategy's three policies alone are too coarse, and
+  the registered edition is fixed to the FY2026 edition
+  (decided 2026-03-31). Policy 2's two items （出会いの機会
+  の創出・結婚支援の推進） share a single KPI table and are
+  registered as one combined unit.
+- KPIs: 66 indicators, transcribed verbatim from the items'
+  KPI tables (identical tables appear in section 5 of the
+  strategy's main text). Indicators marked 【再掲】 and one
+  indicator printed in two items' tables are also registered
+  on the re-listed side with a -relisted ID. Values printed
+  as dashes stay unpublished (null); the young women's
+  salary-rank KPI has a qualitative target and stays
+  value-less on the target side. The strategy-wide goal,
+  per-policy numerical targets, business-level targets, and
+  the 4S Project's narrative progress are not registered as
+  project KPIs.
+- No per-item amounts, responsible departments, or rating
+  labels are published, so budget amounts,
+  responsible_department, and official_evaluation stay null
+  with the reasons recorded. The prefecture publishes
+  narrative FY2025 results per item but no per-indicator
+  achievement rating, so every KPI assessment is
+  not_assessable.

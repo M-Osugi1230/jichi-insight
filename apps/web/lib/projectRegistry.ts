@@ -8,6 +8,11 @@ import ehimePrefSelection from "../../../data/catalog/ehime_prefecture_priority_
 import ehimePrefProjects from "../../../data/reviewed/ehime-prefecture/projects.json";
 import ehimePrefKpis from "../../../data/reviewed/ehime-prefecture/project_kpis.json";
 import ehimePrefEvidence from "../../../data/reviewed/ehime-prefecture/project_evidence_packets.json";
+import kochiPrefProjectSources from "../../../data/catalog/kochi_prefecture_project_sources.json";
+import kochiPrefSelection from "../../../data/catalog/kochi_prefecture_priority_project_selection.json";
+import kochiPrefProjects from "../../../data/reviewed/kochi-prefecture/projects.json";
+import kochiPrefKpis from "../../../data/reviewed/kochi-prefecture/project_kpis.json";
+import kochiPrefEvidence from "../../../data/reviewed/kochi-prefecture/project_evidence_packets.json";
 import aomoriPrefProjectSources from "../../../data/catalog/aomori_prefecture_project_sources.json";
 import aomoriPrefSelection from "../../../data/catalog/aomori_prefecture_priority_project_selection.json";
 import aomoriPrefProjects from "../../../data/reviewed/aomori-prefecture/projects.json";
@@ -252,7 +257,7 @@ import { fukuokaPrefectureProjectData } from "./fukuokaPrefectureProjects";
 import { kitakyushuProjectData, type ProjectRecord, type KpiRecord } from "./kitakyushuProjects";
 import type { EvidencePacket } from "./finance";
 
-export type ProjectArea = "fukuoka-prefecture" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city" | "niigata-city" | "okayama-city" | "niigata-prefecture" | "kumamoto-prefecture" | "okayama-prefecture" | "kumamoto-city" | "fukushima-city" | "yamagata-prefecture" | "akita-city" | "yamagata-city" | "akita-prefecture" | "fukushima-prefecture" | "aomori-city" | "aomori-prefecture" | "iwate-prefecture" | "morioka-city" | "kagawa-prefecture" | "ehime-prefecture" | "takamatsu-city" | "matsuyama-city" | "kochi-city";
+export type ProjectArea = "fukuoka-prefecture" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city" | "niigata-city" | "okayama-city" | "niigata-prefecture" | "kumamoto-prefecture" | "okayama-prefecture" | "kumamoto-city" | "fukushima-city" | "yamagata-prefecture" | "akita-city" | "yamagata-city" | "akita-prefecture" | "fukushima-prefecture" | "aomori-city" | "aomori-prefecture" | "iwate-prefecture" | "morioka-city" | "kagawa-prefecture" | "ehime-prefecture" | "takamatsu-city" | "matsuyama-city" | "kochi-city" | "kochi-prefecture";
 type Selection = { updated_at?: string; population?: { description?: string; label?: string }; selection_rule?: { description?: string } | string; rule?: { description?: string } | string; };
 type SetOfProjects = { name: string; projects: ProjectRecord[]; kpis: KpiRecord[]; evidencePackets: EvidencePacket[]; selection: Selection };
 export const projectRegistry: Record<ProjectArea, SetOfProjects> = {
@@ -308,6 +313,7 @@ export const projectRegistry: Record<ProjectArea, SetOfProjects> = {
   "aomori-prefecture": { name: "青森県", projects: aomoriPrefProjects as ProjectRecord[], kpis: aomoriPrefKpis as KpiRecord[], evidencePackets: aomoriPrefEvidence as EvidencePacket[], selection: aomoriPrefSelection },
   "ehime-prefecture": { name: "愛媛県", projects: ehimePrefProjects as ProjectRecord[], kpis: ehimePrefKpis as KpiRecord[], evidencePackets: ehimePrefEvidence as EvidencePacket[], selection: ehimePrefSelection },
   "takamatsu-city": { name: "高松市", projects: takamatsuCityProjects as ProjectRecord[], kpis: takamatsuCityKpis as KpiRecord[], evidencePackets: takamatsuCityEvidence as EvidencePacket[], selection: takamatsuCitySelection },
+  "kochi-prefecture": { name: "高知県", projects: kochiPrefProjects as ProjectRecord[], kpis: kochiPrefKpis as KpiRecord[], evidencePackets: kochiPrefEvidence as EvidencePacket[], selection: kochiPrefSelection },
 };
 export function isProjectArea(key: string): key is ProjectArea { return Object.prototype.hasOwnProperty.call(projectRegistry,key); }
 export const projectSourceCatalog: SourceRecord[] = [...sourceCatalog,
@@ -362,4 +368,5 @@ export const projectSourceCatalog: SourceRecord[] = [...sourceCatalog,
   ...(ehimePrefProjectSources.records as SourceRecord[]),
   ...(kagawaPrefProjectSources.records as SourceRecord[]),
   ...(aomoriCityProjectSources.records as SourceRecord[]),
+  ...(kochiPrefProjectSources.records as SourceRecord[]),
   ...(takamatsuCityProjectSources.records as SourceRecord[])];

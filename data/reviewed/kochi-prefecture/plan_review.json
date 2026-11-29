@@ -1,9 +1,9 @@
 {
   "id": "phase24-kochi-plan-review",
   "name_ja": "高知県",
-  "next_action": "Decide the stage-2 registration unit after inspecting the published forms of both the Genki na Mirai Sozo Senryaku (annual editions) and the 5th Kochi Industrial Promotion Plan, per stage 0 open question OQ-6 (the strategy's three policies are too coarse as a unit on their own, and the strategy is revised annually, so the registered edition must be fixed); register the governor's promises in stage 3 from the official 2023 election bulletin, which survives on the election commission's candidate information page; add the assembly layer in stage 4, where the FY2025 settlement (23 report items plus 2 related items) stands unapproved (continuing review) and member-level votes are published; keep supplementary budgets, execution and settlement as separate states.",
+  "next_action": "Stage 2 registered the strategy's measures and KPIs (Issue #1160): the registration unit was fixed as the 18 units for which the FY2026 edition's overview publishes a KPI table (baseline, current value, FY2027 target) under the three policies and the three enabling conditions; register the governor's promises in stage 3 from the official 2023 election bulletin, which survives on the election commission's candidate information page; add the assembly layer in stage 4, where the FY2025 settlement (23 report items plus 2 related items) stands unapproved (continuing review) and member-level votes are published; keep supplementary budgets, execution and settlement as separate states.",
   "official_code": "390003",
-  "quality_boundary": "Kochi Prefecture has no traditional ordinance-based comprehensive plan; its top-level guideline is the Kochi Prefecture Genki na Mirai Sozo Senryaku (高知県元気な未来創造戦略), the prefecture's master plan for countering population decline, decided on 2024-03-28 as a full revision of the former Kochi Prefecture Machi-Hito-Shigoto Sosei Comprehensive Strategy, covering FY2024-FY2027 and revised in annual editions (the FY2026 edition is published). A Phase 9 reviewed record for the same strategy's KPIs exists separately (data/reviewed/phase9/39.json, plan title 高知県元気な未来創造戦略＜令和8年度版＞, period 2024-2027) and agrees on the plan identity and period. The 5th Kochi Prefecture Industrial Promotion Plan (FY2024-FY2027) is the core sector plan promoted together with the strategy. The stage-2 registration unit is deliberately NOT fixed at this stage (stage 0 OQ-6). Kochi Prefecture had no reviewed deep-dive package in this repository before this stage (the Kochi City package exists separately). This review rests on the prefecture's and the MIC's own published documents alone.",
+  "quality_boundary": "Kochi Prefecture has no traditional ordinance-based comprehensive plan; its top-level guideline is the Kochi Prefecture Genki na Mirai Sozo Senryaku (高知県元気な未来創造戦略), the prefecture's master plan for countering population decline, decided on 2024-03-28 as a full revision of the former Kochi Prefecture Machi-Hito-Shigoto Sosei Comprehensive Strategy, covering FY2024-FY2027 and revised in annual editions (the FY2026 edition is published). A Phase 9 reviewed record for the same strategy's KPIs exists separately (data/reviewed/phase9/39.json, plan title 高知県元気な未来創造戦略＜令和8年度版＞, period 2024-2027) and agrees on the plan identity and period. The 5th Kochi Prefecture Industrial Promotion Plan (FY2024-FY2027) is the core sector plan promoted together with the strategy. The stage-2 registration unit was fixed in stage 2 (Issue #1160), resolving stage 0 OQ-6: the registered edition is the FY2026 edition (decided 2026-03-31), and the unit is the 18 items for which that edition's overview （全体像） publishes a KPI table (baseline, current value, FY2027 target) — eight items under Policy 1, one combined unit for Policy 2 (its two items share a single KPI table), two items under Policy 3, one item under enabling condition 1, four pillars under enabling condition 2 (the Chusankan Regional Revival Vision), and two items under enabling condition 3. The strategy-wide goal and the per-policy numerical targets are documented in this review, not registered as project KPIs. The 4S Project (adaptation track) publishes narrative progress for its priority projects but no KPI/target table in the FY2026 edition, so it is not registered at this stage. The 5th Industrial Promotion Plan's indicators overlap with Policy 1's KPI tables (commerce/industry and primary-industry indicators), so it is not registered separately. Kochi Prefecture had no reviewed deep-dive package in this repository before this stage (the Kochi City package exists separately). This review rests on the prefecture's and the MIC's own published documents alone.",
   "records": [
     {
       "decision": "accepted",
@@ -21,9 +21,9 @@
       "evidence_location": "高知県公式サイト「高知県元気な未来創造戦略の策定について」および県政だより特集",
       "evidence_role": "policy_structure",
       "id": "kochi-plan-policy-structure",
-      "review_note": "政策数と条件整備の項目は県公式の公表で数えた。政策が3件と粗いため、段階2の登録単位は本レビューでは確定しない（段階0の OQ-6）。",
+      "review_note": "政策数と条件整備の項目は県公式の公表で数えた。段階2（Issue #1160）では、令和8年度版の全体像がKPI表を公表する単位を登録単位として確定した（政策1の8項目、政策2の合体単位1、政策3の2項目、条件整備1の1項目、条件整備2の4柱、条件整備3の2項目の計18単位）。",
       "source_url": "https://www.pref.kochi.lg.jp/doc/2024040400130/",
-      "statement": "戦略の体系は、政策1「魅力ある仕事をつくり、若者の定着につなげる」・政策2「結婚の希望をかなえる」・政策3「こどもを生み、育てたい希望をかなえる」の3政策と、政策実現に向けた条件整備3項目（固定的な性別役割分担意識の解消／中山間地域の持続的な発展／デジタル実装の土台づくり）からなる。",
+      "statement": "戦略の体系は、政策1「魅力ある仕事をつくり、若者の定着につなげる」・政策2「結婚の希望をかなえる」・政策3「こどもを生み、育てたい希望をかなえる」の3政策と、政策実現に向けた条件整備3項目（固定的な性別役割分担意識の解消／中山間地域の持続的な発展／デジタル実装の土台づくり）からなる。段階2の登録単位は、令和8年度版の全体像が項目ごとに「KPIの状況」表（出発点・現状値・令和9年目標値）を公表する単位とし、政策1の基本的方向の（1）〜（5）・（1）〜（3）、政策3の（1）（2）、条件整備2（中山間地域再興ビジョン）の柱1〜4、条件整備3の（1）（2）など計18単位を登録した。政策2の（1）出会いの機会の創出と（2）結婚支援の推進は共通のKPI表1表のみが公表されるため一体の単位とした。",
       "title": "戦略の体系（3政策と条件整備3項目）",
       "value": "3政策／条件整備3項目"
     },
@@ -32,9 +32,9 @@
       "evidence_location": "高知県公式サイト「高知県元気な未来創造戦略＜令和8年度版＞」ページ",
       "evidence_role": "implementation_layer",
       "id": "kochi-plan-implementation-layer",
-      "review_note": "年次版の公表は県公式ページで確認した。段階2では登録対象の版（令和8年度版）を取り違えないよう固定する。",
+      "review_note": "年次版の公表は県公式ページで確認した。段階2では登録対象の版を令和8年度版（令和8年3月31日決定）に固定した。第5期産業振興計画の指標は政策1のKPI表（商工業・農林水産業の指標）と重なるため、独立の登録は行っていない。",
       "source_url": "https://www.pref.kochi.lg.jp/doc/2026033100171/",
-      "statement": "戦略は年次でバージョンアップが行われ、令和8年度版が公表されている。中核の分野別計画として第5期高知県産業振興計画（令和6年度〜令和9年度）があり、「目指すべき3つの高知県像」の下で元気な未来創造戦略と一体で推進される。",
+      "statement": "戦略は年次でバージョンアップが行われ、令和8年度版（令和8年3月31日決定）が公表されている。段階2の登録はこの令和8年度版に固定した。中核の分野別計画として第5期高知県産業振興計画（令和6年度〜令和9年度）があり、「目指すべき3つの高知県像」の下で元気な未来創造戦略と一体で推進される。同計画の指標群は戦略・政策1のKPI表に商工業・第一次産業の指標として含まれており、二重登録を避けるため産業振興計画単独の登録は行っていない。",
       "title": "実施面（年次バージョンアップと第5期産業振興計画）",
       "value": "年次版（令和8年度版を公表済み）／第5期高知県産業振興計画（2024年度〜2027年度）"
     },
@@ -43,9 +43,9 @@
       "evidence_location": "高知県公式サイト「高知県元気な未来創造戦略＜令和8年度版＞ KPI・数値目標」",
       "evidence_role": "progress_governance",
       "id": "kochi-plan-progress-governance",
-      "review_note": "KPI の公表単位と年次報告の形式の詳細は段階2で実物確認し、登録単位の確定に用いる。",
+      "review_note": "段階2（Issue #1160）で全体像・本文の実物を確認した。KPIは項目ごとの「KPIの状況」表（出発点・現状値・令和9年目標値）として公表され、本文第5章の各項目ページの表と同一である。県は指標ごとの達成度評価を公表していないため、段階2の全KPIの assessment は not_assessable とした。",
       "source_url": "https://www.pref.kochi.lg.jp/doc/2026033100171/",
-      "statement": "進行管理は、戦略の KPI・数値目標（令和8年度版で公表）により行われる。Phase 9 の reviewed 記録は同戦略の目標文270件を収録しており、計画の同一性と期間が本レビューと一致する。",
+      "statement": "進行管理は、戦略の KPI・数値目標（令和8年度版で公表）により行われる。KPIの公表形式は、全体像（および本文第5章）の項目ごとの「KPIの状況」表であり、出発点・現状値・令和9年目標値が示される。段階2ではこの表の指標66件を全件登録した。県は項目ごとに令和7年度の成果と課題を文章で公表するが、指標ごとの達成度評価（記号・段階評価）は公表していない。Phase 9 の reviewed 記録は同戦略の目標文270件を収録しており、計画の同一性と期間が本レビューと一致する。",
       "title": "KPI・数値目標による進行管理",
       "value": "戦略のKPI・数値目標（令和8年度版）"
     }
