@@ -60,6 +60,7 @@ export async function generateMetadata({
   const tohokuCityNames: Record<string, string> = {
     "morioka-city": "盛岡市", "aomori-city": "青森市",
     "takamatsu-city": "高松市", "matsuyama-city": "松山市",
+    "tokushima-city": "徳島市", "kochi-city": "高知市",
     "fukushima-city": "福島市", "yamagata-city": "山形市", "akita-city": "秋田市",
   };
   if (slug in tohokuCityNames) {
@@ -305,6 +306,12 @@ export default async function Phase15CityPage({
   }
   if (slug === "matsuyama-city") {
     return <TohokuMunicipalityReview slug="matsuyama-city" />;
+  }
+  if (slug === "tokushima-city") {
+    return <TohokuMunicipalityReview slug="tokushima-city" />;
+  }
+  if (slug === "kochi-city") {
+    return <TohokuMunicipalityReview slug="kochi-city" />;
   }
   const city = loadPhase15City(slug);
   if (!city) {

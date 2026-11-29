@@ -18,6 +18,21 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "tokushima-prefecture":
+    "令和7年度決算は令和8年9月定例会の対象ではなく、11月定例会で審議されます。" +
+    " 会議録が未公表のため登録済み表決の方法は未確定（unknown）です。",
+  "tokushima-city":
+    "令和7年度決算14件は閉会中の継続審査中（pending）です。" +
+    " 会議録の収録が対象会期分まで進んでいないため表決方法は未確定（unknown）です。",
+  "kochi-prefecture":
+    "令和7年度決算25件は継続審査中（pending）です。" +
+    " 議員個人別賛否は議決された24件分のみ登録します。" +
+    " 議長は賛否表で「議」と印字され、表決数には含めていません。",
+  "kochi-city":
+    "令和7年度決算3件は認定済みです。" +
+    " 議員個人別賛否は賛否が割れた9件分のみ公表されています。" +
+    " 会議録が未公表のため表決方法は未確定（unknown）です。",
+
   "kagawa-prefecture":
     "令和7年度決算4議案は継続審査中（pending）です。" +
     " 会派別・議員個人別の賛否は非公表（not_published）であり推測しません。",
