@@ -179,7 +179,14 @@ def test_plan_review_records() -> None:
     assert review["official_code"] == "360007"
     assert review["review_status"] == "reviewed"
     roles = {r["evidence_role"] for r in review["records"]}
-    assert roles == {"current_plan_identity", "policy_structure"}
+    # Stage 2 (Issue #1158) added the implementation-layer and
+    # progress-governance records.
+    assert roles == {
+        "current_plan_identity",
+        "policy_structure",
+        "implementation_layer",
+        "progress_governance",
+    }
     joined = " ".join(r["statement"] for r in review["records"])
     assert "徳島新未来創生総合計画" in joined
     assert "戦略17" in joined
