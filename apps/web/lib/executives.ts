@@ -123,6 +123,7 @@ const municipalityIdToKey = {
   "jp-local-020001": "aomori-prefecture",
   "jp-local-380008": "ehime-prefecture",
   "jp-local-390003": "kochi-prefecture",
+  "jp-local-392014": "kochi-city",
   "jp-local-022012": "aomori-city",
   "jp-local-382019": "matsuyama-city",
   "jp-local-030007": "iwate-prefecture",

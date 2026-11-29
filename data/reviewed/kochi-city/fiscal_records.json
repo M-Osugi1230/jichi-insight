@@ -61,5 +61,26 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 47265000000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-392014-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "市税",
+    "municipality_id": "jp-local-392014",
+    "note": "高知市の令和8年度一般会計当初予算の市税47,265,000千円。市財政課『令和8年度当初予算・3月議会提出議案の概要』の款別歳入表で市税47,265,000千円（前年度47,108,000千円、157,000千円増・0.3%増）を直接確認し、予算書（議案 市第4号）の第1表の市税47,265,000千円とも一致する（段階0で確認）。歳入合計168,400,000千円は一般会計当初予算総額と一致する。議案 市第4号『令和8年度高知市一般会計予算』の議決結果は市議会公式『令和8年第512回定例会 議決結果』で「可決（多数）」と直接確認済みであり（一般会計総額のレコードに記録）、財政課の令和8年度予算ページも2026年3月26日に原案どおり可決された旨を公表している。公表精度は千円単位であり、その精度のまま記録し円単位を合成していない。市税の内訳（市民税・固定資産税等）の合計は予算書第1表の全項目で別途検算する（証拠パケットの open_questions）。補正予算や決算とは別stateで扱う。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "kochi-budget-2026"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]
