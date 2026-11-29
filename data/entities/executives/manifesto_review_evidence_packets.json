@@ -1752,5 +1752,57 @@
       "主題ブロックを見出し文＋細目の一体で登録する境界判断は先例に倣ったものであり、資料上の項目境界の解釈が変われば見直す。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-takamatsu-city-2023-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-372013-2023",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "大西ひでと候補欄は選挙公報1ページ目下段に掲載され、グレーの帯に大見出し「夢と誇りが持てる 世界都市・高松を目指して！」、その下に「3つの指向」と「7つの政策」が配置され、左下に略歴欄がある。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ）の1ページ目。",
+        "decision": "accepted",
+        "review_note": "2026-11-29に原典ファイル（公式URLのWayback Machine保存分）を取得し、描画画像で候補者欄の構成を確認した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "「7つの政策」の各見出し（副題を含む）が政策の表明として完結するため、7見出しをそれぞれ1レコードへ分割した。大見出し、「3つの指向」（姿勢の表明）、各見出しの導入句（修辞的な導入）、略歴欄（経歴の提示）は公約として分割しなかった。候補者欄に箇条書きの形で実績を提示した項目はなく、実績の切り分けによる除外は0件である。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-bulletin"
+        ],
+        "location_note": "候補者欄の「7つの政策」7見出しとその他の構成要素。",
+        "decision": "accepted",
+        "review_note": "見出し単位の登録は岡山市長・千葉市長等の先例に倣った境界判断であり、open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は高松市選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは選挙期間中、市公式サイトの統一地方選挙ページ内の案内ページ「高松市議会議員選挙及び高松市長選挙 候補者情報（選挙公報）」（2023年4月16日更新）の添付ファイル（市公式URL）として掲載されていたが、現行の市公式URLは案内ページ・PDFとも404である。段階3（2026年11月29日）の再確認では、Wayback Machine の CDX 記録を市公式ドメインの選挙セクション（kurashi/shinotorikumi/senkyo/ 配下275件）および統一地方選挙ページ（touitsu_takamatsu/ 配下）について完全列挙し、公式URLの2023年4月19日の保存（HTTP 200、application/pdf、CDXダイジェスト 75O46HDZ2HOY63KJVT2BWJZYEHDXKIVG）を取得したところ、1,553,504バイト・全2ページで、段階1に記録した政治山の複写とバイト単位で完全一致した（SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）。案内ページの保存（2023年4月19日）には「高松市長選挙 選挙公報はこちらから（PDF：1,517KB）」と明示され、容量（1,517KB＝1,553,504バイト）も一致する。公報の掲載候補者2名（なんばひろし・大西ひでと）は市公式の開票結果の候補者構成と一致する。公報は全文が画像でテキスト層はないため、登録文はPDFの描画画像（200dpi・400dpi）の目視転記を正とし、複数解像度で照合した。原典性が公式URLの保存記録で担保できたため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ、SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）。",
+        "decision": "accepted",
+        "review_note": "公式保存の特定とダイジェスト照合の経緯は出典レコードと探索記録に保持した。"
+      },
+      {
+        "field": "promise_records_created",
+        "statement": "7見出しから7件の公約レコード（jp-local-372013-executive-2023-05-02-promise-001 から jp-local-372013-executive-2023-05-02-promise-007）を作成し、登録済みの政策17件のうち11件へ双方向に接続した（事業接続の確信度は low / inferred を上限とする）。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-bulletin"
+        ],
+        "location_note": "公約レコード7件と各公約の証拠パケット。",
+        "decision": "accepted",
+        "review_note": "接続先のない政策見出しの要素（スマートシティ・DX、観光・景観）は、対応する登録済み政策がない旨を各公約の証拠パケットに明記した。"
+      }
+    ],
+    "open_questions": [
+      "「7つの政策」の見出し単位の登録は境界判断であり、候補者の詳細な政策資料が確認できれば項目の内訳と照合する。",
+      "「3つの指向」を公約化しなかった判断は境界判断であり、詳細資料が確認できれば再検討する。"
+    ],
+    "review_status": "reviewed"
   }
 ]

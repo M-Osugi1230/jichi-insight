@@ -2207,11 +2207,12 @@
     "claims": [
       {
         "field": "checked_source_ids",
-        "statement": "市選挙管理委員会の結果調の索引ページには令和5年市長選の結果調のみが掲載され、選挙公報への導線はない。結果調には選挙公報の配布に関する調と掲載順序に関する調が含まれ、公報が発行・配布された事実は公式記録で確認できる。市長の所信表明・定例会見の記録は任期情報のみで、公約原文は含まない。",
+        "statement": "市選挙管理委員会の結果調の索引ページには令和5年市長選の結果調のみが掲載され、選挙公報への導線はない。結果調には選挙公報の配布に関する調と掲載順序に関する調が含まれ、公報が発行・配布された事実は公式記録で確認できる。市長の所信表明・定例会見の記録は任期情報のみで、公約原文は含まない。段階3では、市公式サイトの統一地方選挙ページ内の案内ページ「高松市議会議員選挙及び高松市長選挙 候補者情報（選挙公報）」が選挙期間中に公報PDFを掲載していたことを、同ページの Wayback Machine 保存（2023年4月19日）で確認した。",
         "source_ids": [
           "takamatsu-city-mayor-election-2023-results",
           "takamatsu-city-mayor-term-start-statement",
-          "takamatsu-city-mayor-term-end-statement"
+          "takamatsu-city-mayor-term-end-statement",
+          "takamatsu-city-mayor-election-2023-bulletin"
         ],
         "location_note": "市選管の選挙結果調ページと市公式サイトの市長発言記録（いずれも公式公表）。",
         "decision": "accepted",
@@ -2219,27 +2220,28 @@
       },
       {
         "field": "manifesto_source_ids_found",
-        "statement": "政治山に高松市長選挙の選挙公報とされる複写が存在し、実在と内容（全2ページ、選管の枠文と候補者2名の候補者欄、投票案内）を確認したが、公式URLのWayback Machine保存は公報ページ・複写URLのいずれについても見つからず、ダイジェスト照合による原典性の担保が取れないため、原典としては採用しない。",
+        "statement": "政治山に高松市長選挙の選挙公報とされる複写が存在し、実在と内容（全2ページ、選管の枠文と候補者2名の候補者欄、投票案内）を確認した。段階1では公式URLのWayback Machine保存が見つからず、ダイジェスト照合による原典性の担保が取れなかったが、段階3で CDX 記録を完全列挙し、市公式URL（統一地方選挙ページ内の案内ページの添付ファイル）の2023年4月19日の保存（HTTP 200、application/pdf、CDXダイジェスト 75O46HDZ2HOY63KJVT2BWJZYEHDXKIVG）を特定・取得したところ、取得ファイルは本複写とバイト単位で完全一致した（1,553,504バイト、SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）。案内ページの保存にも「高松市長選挙 選挙公報はこちらから（PDF：1,517KB）」の明示があり容量も一致する。よって検証基準の原典性担保 (2) および (3) を満たし、公式URLの保存分を原典として登録した。",
         "source_ids": [
-          "takamatsu-city-mayor-election-2023-bulletin-copy"
+          "takamatsu-city-mayor-election-2023-bulletin-copy",
+          "takamatsu-city-mayor-election-2023-bulletin"
         ],
-        "location_note": "政治山の公報複写PDF（SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）と、Wayback Machineの保存照会結果に基づく。",
+        "location_note": "政治山の公報複写PDF（SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）と、市公式URLの Wayback Machine 保存（2023年4月19日取得）の照合結果に基づく。",
         "decision": "accepted",
-        "review_note": "複写の存在自体は証拠として記録するが、検証基準の原典性担保のいずれにも該当しないため located とはしない。段階3で再判断する。"
+        "review_note": "段階1では located としなかったが、段階3の完全列挙で公式URLの保存記録が特定でき、ダイジェスト一致が確認できたため原典として採用する。"
       },
       {
         "field": "result_status",
-        "statement": "検証可能な原典を特定できなかったため、result_status を no_stable_primary_source_found とし、公約レコードは作成しない。候補者の政策要約や就任後の所信表明は選挙公報の代替として採用しない。",
+        "statement": "段階3の再確認で検証可能な原典（市公式URLの Wayback Machine 保存コピー）を確保できたため、result_status を source_registered とし、大西ひでと候補欄の「7つの政策」7項目の公約レコードを作成した。候補者の政策要約や就任後の所信表明は選挙公報の代替として採用していない。",
         "source_ids": [
           "takamatsu-city-mayor-election-2023-results"
         ],
         "location_note": "探索記録 manifesto-source-search-takamatsu-city-2023 の review_note に判断の詳細を記載。",
         "decision": "accepted",
-        "review_note": "不存在の断定はしない（nonexistence_claim は false。公報の発行・配布の事実は結果調で確認済み）。段階3で再判断する。"
+        "review_note": "不存在の断定はしない（nonexistence_claim は false。公報の発行・配布の事実は結果調で確認済み）。段階3の再判断により確定した。"
       }
     ],
     "open_questions": [
-      "国立国会図書館WARPの高松市公式サイト2023年収集分に選挙公報が含まれていないかの個別確認は、本探索では特定に至らなかった（WARPの収集対象であることは確認済み）。段階3で再確認する。",
+      "国立国会図書館WARPの2023年収集分については、段階3で公報PDF・案内ページのURL検索（いずれも0件）と市公式サイトの収集日（2023年3月8日＝告示前、2023年12月2日＝選挙ページ撤去後）を確認し、公報を含む収集はないと判断した。",
       "紙の選挙公報の現物確認（選挙管理委員会の保管分・図書館所蔵の現物）はオフライン経路が必要で、本探索の範囲外として残る。"
     ],
     "review_status": "reviewed"

@@ -41,8 +41,8 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 246
-    assert len({record["id"] for record in catalog["records"]}) == 246
+    assert len(catalog["records"]) == 247
+    assert len({record["id"] for record in catalog["records"]}) == 247
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
@@ -720,16 +720,19 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     assert by_municipality["jp-local-382019"]["manifesto_source_ids"] == [
         "matsuyama-city-mayor-election-2026-bulletin",
     ]
-    # Takamatsu City registers no manifesto source either: the
-    # 2023 bulletin was issued and distributed (documented in the
-    # city election commission's own results record), but it is
-    # not extant on the commission's current official page and no
-    # Wayback capture of an official URL was found; a copy on a
-    # private election site exists but its provenance cannot be
-    # verified against an official capture, so it is not adopted
-    # as a primary source (see the source search record; the
-    # question is revisited at stage 3).
-    assert by_municipality["jp-local-372013"]["manifesto_source_ids"] == []
+    # Takamatsu City registers the 2023 bulletin: the bulletin was
+    # issued and distributed (documented in the city election
+    # commission's own results record) but is not extant on the
+    # commission's current official page. At stage 3 a full CDX
+    # enumeration of the city's election section located the
+    # Wayback capture of the official bulletin URL taken on
+    # 2023-04-19 during the election period, and the retrieved
+    # file proved byte-identical to the copy on a private election
+    # site recorded at stage 1, so the archived capture of the
+    # official URL is registered as the primary source.
+    assert by_municipality["jp-local-372013"]["manifesto_source_ids"] == [
+        "takamatsu-city-mayor-election-2023-bulletin",
+    ]
 
 
 def test_every_executive_has_evidence_and_known_sources() -> None:
