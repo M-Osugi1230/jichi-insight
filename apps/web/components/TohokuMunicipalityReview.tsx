@@ -18,6 +18,21 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "kagawa-prefecture":
+    "令和7年度決算4議案は継続審査中（pending）です。" +
+    " 会派別・議員個人別の賛否は非公表（not_published）であり推測しません。",
+  "takamatsu-city":
+    "令和7年度決算3議案は継続審査中（pending）です。" +
+    " 会派別賛否と無所属議員3名の個人別賛否のみ公表されています。" +
+    " 議員提出議案第7号の修正可決は原案可決とは区別します。",
+  "ehime-prefecture":
+    "令和7年度決算4議案は継続審査中（pending）です。" +
+    " 議員個人別賛否は登録された30議案分のみ表示します。",
+  "matsuyama-city":
+    "令和7年度決算2議案は継続審査中（pending）です。" +
+    " 議員個人別表決は議長を除く40人分で、議長を欠席とみなしません。" +
+    " 会派別集計は公式公表値ではなく議員別表決からの集計です。",
+
   "iwate-prefecture":
     "令和7年度岩手県一般会計歳入歳出決算は継続審査中（pending）です。" +
     " 認定済みとして扱いません。",

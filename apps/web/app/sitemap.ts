@@ -1,3 +1,7 @@
+import kagawaPrefectureMunicipality from "../../../data/reviewed/kagawa-prefecture/municipality.json";
+import takamatsuCityMunicipality from "../../../data/reviewed/takamatsu-city/municipality.json";
+import ehimePrefectureMunicipality from "../../../data/reviewed/ehime-prefecture/municipality.json";
+import matsuyamaCityMunicipality from "../../../data/reviewed/matsuyama-city/municipality.json";
 import iwatePrefectureMunicipality from "../../../data/reviewed/iwate-prefecture/municipality.json";
 import moriokaCityMunicipality from "../../../data/reviewed/morioka-city/municipality.json";
 import aomoriPrefectureMunicipality from "../../../data/reviewed/aomori-prefecture/municipality.json";
@@ -110,6 +114,8 @@ const staticRoutes = [
   "/municipalities/akita-city",
   "/municipalities/iwate-prefecture",
   "/municipalities/aomori-prefecture",
+  "/municipalities/kagawa-prefecture",
+  "/municipalities/ehime-prefecture",
   "/municipalities/hiroshima-prefecture",
   "/municipalities/hiroshima-city",
   "/municipalities/shizuoka-prefecture",
@@ -173,6 +179,10 @@ lastModifiedByRoute.set("/municipalities/iwate-prefecture", iwatePrefectureMunic
 lastModifiedByRoute.set("/municipalities/morioka-city", moriokaCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-prefecture", aomoriPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-city", aomoriCityMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/kagawa-prefecture", kagawaPrefectureMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/takamatsu-city", takamatsuCityMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/ehime-prefecture", ehimePrefectureMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/matsuyama-city", matsuyamaCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/hiroshima-prefecture", hiroshimaPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/hiroshima-city", hiroshimaCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/shizuoka-prefecture", shizuokaPrefectureMunicipality.last_verified_at);

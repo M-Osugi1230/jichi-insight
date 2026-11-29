@@ -116,7 +116,11 @@ export default async function AssemblyDetailPage({params}:PageProps){
       {slug==="iwate-prefecture" ? <p className={styles.attention}>岩手県議会の令和7年度一般会計決算は継続審査中（pending）です。認定済みとして扱いません。会派・議員別賛否や表決方法についても登録資料の範囲を超えて推測しません。</p> : null}
       {slug==="aomori-prefecture" ? <p className={styles.attention}>青森県議会の決算等7議案は継続審査中（pending）であり、認定済みとは表示しません。</p> : null}
       {slug==="aomori-city" ? <p className={styles.attention}>青森市議会の登録済み表決は採決方法が未確定（unknown）です。議決結果から起立・記名投票などの採決方法を推測しません。</p> : null}
-      <p><Link href="/assemblies">47議会の一覧に戻る</Link></p>
+      {slug==="kagawa-prefecture" ? <p className={styles.attention}>香川県議会は会派別・議員個人別の賛否を公表していません（not_published）。議案31件を登録し、令和7年度決算4議案は継続審査中（pending）です。決算認定や賛否を推測しません。</p> : null}
+      {slug==="takamatsu-city" ? <p className={styles.attention}>高松市議会の賛否は5会派の会派別公表と無所属議員3名の個人名列です。会派所属議員の個人票は推測しません。議員提出議案第7号は修正可決（approved_with_amendment）で、原案可決とは区別します。令和7年度決算3議案は継続審査中（pending）です。</p> : null}
+      {slug==="ehime-prefecture" ? <p className={styles.attention}>愛媛県議会は議員個人別賛否を30議案分登録しています。会派別集計は個人票に基づく集計であり、県議会が別途公表した会派態度表ではありません。令和7年度決算4議案は継続審査中（pending）です。</p> : null}
+      {slug==="matsuyama-city" ? <p className={styles.attention}>松山市議会の議員別表決は議長を除く40人分です。議長の不参加は欠席を意味しません。会派別賛否集計は公式に別途公表されていないため議員別表決からの集計と区別します。令和7年度決算2議案は継続審査中（pending）です。</p> : null}
+      <p><Link href="/assemblies">51議会の一覧に戻る</Link></p>
       <nav aria-label="ページ内のセクション">
         <a href="#basic">基本情報</a> ／ <a href="#proposals">会期と議案</a> ／ <a href="#votes">表決</a> ／ <a href="#expenses">政務活動費</a> ／ <a href="#trips">視察</a> ／ <a href="#disclosure">情報公開</a>
       </nav>
