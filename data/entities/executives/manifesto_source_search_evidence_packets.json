@@ -2268,9 +2268,9 @@
         "source_ids": [
           "kagawa-pref-governor-term-list"
         ],
-        "location_note": "県公式サイト（選挙管理委員会の専用セクション自体が確認できない）と一般ウェブ検索の確認結果に基づく。",
+        "location_note": "県選挙管理委員会の公式サイトと一般ウェブ検索の確認結果に基づく。",
         "decision": "accepted",
-        "review_note": "県公式サイト内に選挙管理委員会の専用セクションが確認できず、公報への導線はなかった。"
+        "review_note": "段階1時点では県公式サイト内に選挙管理委員会の専用セクションを確認できなかったが、段階3の本格探索で pref.kagawa.lg.jp/senkyoi/ に選管公式サイトが現存することを確認した（本パケットの段階3 claim を参照）。同サイトにも公報への導線はない。"
       },
       {
         "field": "result_status",
@@ -2280,12 +2280,26 @@
         ],
         "location_note": "探索記録 manifesto-source-search-kagawa-pref-2026 の review_note に判断の詳細を記載。",
         "decision": "accepted",
-        "review_note": "不存在の断定はしない（nonexistence_claim は false）。公報の本格探索は段階3で行う。"
+        "review_note": "不存在の断定はしない（nonexistence_claim は false）。段階3の本格探索（Issue #1127）でも結論は変わらず、確定記録とした。"
+      },
+      {
+        "field": "result_status",
+        "statement": "段階3の本格探索（2026-11-29）では、(1) 県選管公式サイトの令和8年知事選挙特設ディレクトリ chiji2026 が説明会・啓発の3ページのみで候補者情報・選挙公報のページを持たないこと、(2) Wayback Machine の CDX 完全列挙でも同ディレクトリの保存は選挙期間前の3ページのみで公報の保存記録がないこと、(3) 総務省の結果調は公表済みだが公報を収録しないこと、(4) NDLサーチの「香川県知事選挙の記録」は結果の記録で公報の転載が確認できず令和8年分の版の詳細も確定できなかったこと、を確認した。政治山・選挙ドットコムでも本選挙の公報複写を特定できず、ダイジェスト照合の経路も成立しない。国立国会図書館 WARP は検索インターフェースが403を返し列挙できなかった。",
+        "source_ids": [
+          "kagawa-pref-governor-election-2026-official-section",
+          "kagawa-pref-governor-election-2026-wayback-cdx",
+          "kagawa-pref-governor-election-2026-mic-results",
+          "ndl-search-kagawa-election-records"
+        ],
+        "location_note": "各出典の notes に確認内容を記録（いずれも2026-11-29取得）。",
+        "decision": "accepted",
+        "review_note": "検証基準の原典性担保 (1) 現行公式ページへの現存、(2) 公式URLの保存記録、(3) ダイジェスト照合が可能な複写、のいずれも満たせないことを段階3で確定した。"
       }
     ],
     "open_questions": [
-      "選挙公報の公式原典（県選管の現行公式ページ掲載分）は確認できていない（段階0棚卸しOQ-6）。段階3で再探索する。",
-      "紙の選挙公報の現物確認（選挙管理委員会の保管分・図書館所蔵の現物）はオフライン経路が必要で、本探索の範囲外として残る。"
+      "紙の選挙公報の現物確認（選挙管理委員会の保管分・図書館所蔵の現物）はオフライン経路が必要で、本探索の範囲外として残る。『香川県知事選挙の記録』令和8年版が刊行され公報を転載していれば、現物確認のうえ再判定する。",
+      "国立国会図書館 WARP の pref.kagawa.lg.jp/senkyoi/ 収集状況は、検索インターフェースが403を返したため列挙できなかった。WARP に選挙期間中の公式ページ保存が確認できれば再判定する。",
+      "段階1の得票検算（OQ-3）は、総務省の結果調が公表済みのため実施可能になった。Issue #706 で追跡する。"
     ],
     "review_status": "reviewed"
   },

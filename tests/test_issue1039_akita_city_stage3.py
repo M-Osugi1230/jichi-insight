@@ -249,7 +249,7 @@ def test_bulletin_source_and_term_connection() -> None:
     # The bulletin source was already registered at stage 1; stage 3
     # only extends its notes, so the catalog size and version stand.
     assert catalog["version"] == "0.72.0"
-    assert len(catalog["records"]) == 247
+    assert len(catalog["records"]) == 251
     source = next(
         record for record in catalog["records"] if record["id"] == BULLETIN_ID
     )

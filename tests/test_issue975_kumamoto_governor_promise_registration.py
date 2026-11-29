@@ -80,10 +80,10 @@ def test_gazette_source_is_registered() -> None:
     # over the stage-2 baseline (0.55.0 / 165) and this gazette
     # record adds one more.
     assert catalog["version"] == "0.72.0"
-    assert len(catalog["records"]) == 247
-    assert len({record["id"] for record in catalog["records"]}) == 247
-    assert len(catalog["records"]) == 247
-    assert len({record["id"] for record in catalog["records"]}) == 247
+    assert len(catalog["records"]) == 251
+    assert len({record["id"] for record in catalog["records"]}) == 251
+    assert len(catalog["records"]) == 251
+    assert len({record["id"] for record in catalog["records"]}) == 251
 
     gazette = next(r for r in catalog["records"] if r["id"] == GAZETTE_ID)
     assert gazette["municipality_key"] == "kumamoto-prefecture"
