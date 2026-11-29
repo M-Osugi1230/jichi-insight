@@ -76,7 +76,8 @@ export type MunicipalityKey =
   | "akita-prefecture"
   | "fukushima-city"
   | "akita-city"
-  | "yamagata-city";
+  | "yamagata-city"
+  | "matsuyama-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -394,6 +395,12 @@ export const municipalityMeta: Record<
   "aomori-city": {
     name: "青森市", type: "中核市",
     summary: "青森市総合計画（基本構想2024〜2033年度・前期基本計画2024〜2028年度）、2026年度当初予算、2022〜2024年度の普通会計決算に加え、西 秀記市長の現任期を公式出典で確認します。公約原文は未登録です。自治体別ページは準備中です。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
+  "matsuyama-city": {
+    name: "松山市", type: "中核市",
+    summary: "第7次松山市総合計画（基本構想2025〜2034年度・前期基本計画2025〜2029年度）、2026年度当初予算、2022〜2024年度の普通会計決算に加え、中野 泰誠市長の現任期を公式出典で確認します。選挙公報の所在は確認済みで、公約原文の登録は今後の段階で行います。自治体別ページは準備中です。",
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
