@@ -1,0 +1,104 @@
+[
+ {
+  "as_of": "2026-11-29",
+  "assembly_id": "jp-local-372013-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-372013-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "会派別名簿により議員38人全員の氏名と所属会派が公表されている。定数40人に対し現員38人（欠員2人）。議長は橋本浩之、副議長は杉本勝利。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/about/giin/kaiha.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "自由民主党清新会17人、市民フォーラム21 7人、公明党議員会5人、自由民主党議員会4人、日本共産党議員団2人、無所属3人の計38人（令和8年5月19日更新の会派別名簿）。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/about/giin/kaiha.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "委員会別名簿により、常任委員会4・議会運営委員会・特別委員会4（総合交通対策、卸売市場再整備、観光エリア・附属医療施設整備、決算審査）の委員長・副委員長・委員が公表されている。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/about/giin/iinkai.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "会期ごとに議案・議決結果のページが設けられ、議案番号・件名・提出日・議決結果の一覧と賛否状況PDFが掲載される。令和8年第5回定例会は全41件。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/kaigi/gian_giketsu/g_giji_up20.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "賛否状況PDFにより、会派ごとの賛否が公表されている。会派所属議員は会派欄にまたがる1つの印で示される。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/kaigi/gian_giketsu/g_giji_up20.files/sanpi0809.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "無所属議員3人（香川洋二・太田安由美・五条陽子）のみ個人別の賛否が公表されている。会派所属議員の個人別の賛否は公表資料からは読み取れない。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/kaigi/gian_giketsu/g_giji_up20.files/sanpi0809.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "議員個人単位で収支報告書が公表され、議員別収支状況一覧表で交付金額・支出金額・返還額も公表されている。会派共通経費の収支報告書4件も併せて公開されているが、収入額・残額の公表値はない。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/about/g_soumu_up2026145310.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_receipts",
+    "note": "各議員の収支報告書PDFには領収書等の証拠書類の写しが含まれており、オンラインで閲覧できる。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/about/g_soumu_up2026145310.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "令和7年度は会派視察6件の実施報告と報告書PDFが公表されている。報告書に費用の金額の印字はない。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/about/R7sisatsu.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（Discuss Net Premium）で本会議会議録が公表されている。令和8年11月29日時点で収録されている最新は令和8年第4回定例会（6月）までで、第5回定例会（9月）分は未収録。",
+    "source_url": "https://ssp.kaigiroku.net/tenant/takamatsu/"
+   },
+   {
+    "availability": "unknown",
+    "granularity": null,
+    "item": "session_broadcast",
+    "note": "本登録で用いた一次資料では、本会議中継・録画配信の有無を確認できなかった。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "petition_results",
+    "note": "請願・陳情は件名・受理日・議決結果が会期ページに掲載され、賛否状況も賛否表に含まれる。令和8年第5回定例会では請願1件（採択）・陳情1件（不採択）が議決された。",
+    "source_url": "https://www.city.takamatsu.kagawa.jp/kurashi/shigikai/kaigi/gian_giketsu/g_giji_up20.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "takamatsu-city-assembly-session-2026-09",
+   "takamatsu-city-assembly-vote-table-2026-09",
+   "takamatsu-city-assembly-faction-roster",
+   "takamatsu-city-assembly-committee-roster",
+   "takamatsu-city-assembly-seimu-2025-reports",
+   "takamatsu-city-assembly-inspections-fy2025",
+   "takamatsu-city-assembly-minutes-system"
+  ]
+ }
+]
