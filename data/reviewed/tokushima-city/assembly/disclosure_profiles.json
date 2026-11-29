@@ -1,0 +1,104 @@
+[
+ {
+  "as_of": "2026-11-29",
+  "assembly_id": "jp-local-362018-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-362018-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（2026年11月17日更新）に現員30人（議長・副議長を含む）の氏名等を掲載。議長 佐々木昌也・副議長 春田洋は2026年3月24日就任。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/giin_meibo/member.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "とくしま市議会だより第193号（2026年10月30日発行）に令和8年第3回定例会時点の11会派の構成（人数・氏名）を掲載。市公式「会派役員名簿」（2026年10月19日更新）では本田泰広が無所属に移り新政会が掲載されておらず、会期後の変更とみられるため、本登録は会期時点の構成とした。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/gikai_koho/sigikaidayori/kouho.files/193.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "「委員会の構成」（2026年11月4日更新）に常任委員会4（総務・文教厚生・産業交通・建設）、議会運営委員会及び特別委員会の委員長・副委員長・委員の氏名を掲載。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/giin_meibo/unei.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに議決結果一覧（PDF）で議案等の件名・議決結果・議決日を公表。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/oshirase/giketsukekka.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否集計は公表されていない。議員別表から算出は可能だが、市の公表値ではないため登録は議員別賛否からの集計として区別する。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/oshirase/giketsukekka.files/giketsukekka.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議決結果一覧に議員ごとの記号（○賛成・×反対・欠欠席・退退席・除除斥・／議長のため議決権なし）を掲載。令和8年第3回定例会の議決34件全てに記号がある。議長は全件「／」。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/oshirase/giketsukekka.files/giketsukekka.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度分は議員個人別の収支報告書及び支出一覧を交付対象期間別（前期・後期）のPDFでWeb公開。交付は議員個人へ期間ごとに63万円（4月1日〜12月31日）・21万円（1月1日〜3月31日）。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/seimu_gityokosaihi/seimukatsudohi/07seimu.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "member",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等は収支報告書に添付して議長へ提出される（徳島市議会政務活動費の交付に関する条例第8条）が、市のWebサイトでは公開されていない。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/seimu_gityokosaihi/seimukatsudohi/index.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "自議会の視察報告書の公表状況は確認できなかった。市議会ページの「行政視察のご案内」は他議会からの視察受入れの案内である。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（VOICES）で本会議の会議録を公開。令和8年第3回定例会分は登録時点（2026年11月29日）では未登録（収録は第2回定例会・2026年6月分まで）のため、賛否表の性質の突合は未了。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/kensaku.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "「議会の動画配信」ページから本会議の映像配信を提供。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/assembly_animation/index.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "令和8年第3回定例会では請願・陳情の議決はなく、公表形式は確認できなかった。",
+    "source_url": "https://www.city.tokushima.tokushima.jp/shigikai/oshirase/giketsukekka.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "tokushima-city-assembly-members",
+   "tokushima-city-assembly-dayori-193",
+   "tokushima-city-assembly-committees",
+   "tokushima-city-assembly-vote-table-2026-3",
+   "tokushima-city-assembly-seimu-index",
+   "tokushima-city-assembly-seimu-system",
+   "tokushima-city-assembly-minutes-guide"
+  ]
+ }
+]
