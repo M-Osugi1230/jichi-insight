@@ -1,0 +1,254 @@
+{
+  "as_of": "2026-11-29",
+  "issue": 1120,
+  "municipality_id": "jp-local-372013",
+  "plan_title": "第7次高松市総合計画",
+  "population": {
+    "basis": "第7次高松市総合計画（基本構想「たかまつ未来ビジョン」令和6年度～令和13年度・実施計画「高松まちづくりプラン」）の政策体系に設定された政策全17件（まちづくりの目標1～6に各3・3・3・3・3・2件）を母集団とする。各政策の下位には施策が計43件設定されている。",
+    "description": "登録単位は政策とした。理由は次のとおり。第一に、政策は基本構想の体系の柱であり、実施計画の事業整理（当初予算の概要の施策体系別事業一覧など）も政策番号で貫通している。第二に、成果指標は施策単位で設定・公表されるため、政策を単位とし、各政策のKPIに配下の施策の成果指標をすべて収録する形が公式資料の構造と一致する。第三に、まちづくりの目標（6件）は政策の上位の分類であり、施策（43件）は政策の下位の単位であるため、本段階の登録単位とはしなかった（施策名は各KPIのdefinitionに記録した）。登録対象の版は第2期高松まちづくりプラン（令和8年度～令和10年度、令和8年3月策定）とし、第1期プラン（令和6年度～令和8年度）の指標とは版を分離し、版をまたぐ対応付けは行っていない。重要目標達成指標（KGI）は基本構想が設定した計画全体の数値目標であり、政策単位の指標ではないため政策のKPIには登録していない。KGIの公表値は次のとおりである（当初値＝令和6年度、目標値は令和10年度・令和13年度）: 出生数 2,596人／3,600人／3,500人、1年間の転入と転出の差（社会増） 732人／1,000人／1,000人、新設事業所数 510事業所／820事業所／1,000事業所、本市の主な観光施設等利用者数 5,734千人／5,550千人／5,610千人、シビックプライドを有する市民の割合 78.3％／90.0％／90.0％。市は政策単位の総合評価と指標ごとの達成度評定を公表していないため、official_evaluationは欠損明示（null）とし、各KPIのassessmentはnot_assessableとした。",
+    "item_count": 17,
+    "unit": "policy"
+  },
+  "schema_version": "0.1.0",
+  "selection_rule": "政策は母集団の全件（17件）を、基本構想・実施計画の政策体系の掲載順（まちづくりの目標1から目標6、各目標内は政策番号順）に選定する。金額の大小では選ばない。",
+  "selections": [
+    {
+      "department": null,
+      "official_title": "子どもが健やかに生まれ育つ社会の形成",
+      "pillar": "誰もが自分らしく健やかに暮らせるまち",
+      "policy": "政策11",
+      "project_id": "jp-local-372013-project-2026-childbirth-childrearing",
+      "selection_basis": "掲載順1番目: まちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」の政策11「子どもが健やかに生まれ育つ社会の形成」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-childbirth-childrearing",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "支え合う福祉社会の形成",
+      "pillar": "誰もが自分らしく健やかに暮らせるまち",
+      "policy": "政策12",
+      "project_id": "jp-local-372013-project-2026-welfare-society",
+      "selection_basis": "掲載順2番目: まちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」の政策12「支え合う福祉社会の形成」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-welfare-society",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "心身ともに健康に暮らせる社会の実現",
+      "pillar": "誰もが自分らしく健やかに暮らせるまち",
+      "policy": "政策13",
+      "project_id": "jp-local-372013-project-2026-health-society",
+      "selection_basis": "掲載順3番目: まちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」の政策13「心身ともに健康に暮らせる社会の実現」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-health-society",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "個性を伸ばし、一人ひとりが輝く教育の充実",
+      "pillar": "人を育み、多様な生き方が尊重されるまち",
+      "policy": "政策21",
+      "project_id": "jp-local-372013-project-2026-education",
+      "selection_basis": "掲載順4番目: まちづくりの目標2「人を育み、多様な生き方が尊重されるまち」の政策21「個性を伸ばし、一人ひとりが輝く教育の充実」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-education",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "生涯にわたり学べる社会の実現",
+      "pillar": "人を育み、多様な生き方が尊重されるまち",
+      "policy": "政策22",
+      "project_id": "jp-local-372013-project-2026-lifelong-learning",
+      "selection_basis": "掲載順5番目: まちづくりの目標2「人を育み、多様な生き方が尊重されるまち」の政策22「生涯にわたり学べる社会の実現」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-lifelong-learning",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "多様性を尊重する社会の確立",
+      "pillar": "人を育み、多様な生き方が尊重されるまち",
+      "policy": "政策23",
+      "project_id": "jp-local-372013-project-2026-diversity-society",
+      "selection_basis": "掲載順6番目: まちづくりの目標2「人を育み、多様な生き方が尊重されるまち」の政策23「多様性を尊重する社会の確立」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-diversity-society",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "人と活力であふれる産業の振興",
+      "pillar": "魅力ある資源をいかし、都市の活力を創造するまち",
+      "policy": "政策31",
+      "project_id": "jp-local-372013-project-2026-industry-promotion",
+      "selection_basis": "掲載順7番目: まちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」の政策31「人と活力であふれる産業の振興」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-industry-promotion",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "地域活力の創造",
+      "pillar": "魅力ある資源をいかし、都市の活力を創造するまち",
+      "policy": "政策32",
+      "project_id": "jp-local-372013-project-2026-regional-vitality",
+      "selection_basis": "掲載順8番目: まちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」の政策32「地域活力の創造」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-regional-vitality",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "文化芸術・スポーツの振興",
+      "pillar": "魅力ある資源をいかし、都市の活力を創造するまち",
+      "policy": "政策33",
+      "project_id": "jp-local-372013-project-2026-culture-sports",
+      "selection_basis": "掲載順9番目: まちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」の政策33「文化芸術・スポーツの振興」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-culture-sports",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "災害・パンデミックに強い社会の形成",
+      "pillar": "安全・安心に暮らせるまち",
+      "policy": "政策41",
+      "project_id": "jp-local-372013-project-2026-disaster-resilience",
+      "selection_basis": "掲載順10番目: まちづくりの目標4「安全・安心に暮らせるまち」の政策41「災害・パンデミックに強い社会の形成」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-disaster-resilience",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "安全・安心が守られる社会環境の充実",
+      "pillar": "安全・安心に暮らせるまち",
+      "policy": "政策42",
+      "project_id": "jp-local-372013-project-2026-safe-secure-environment",
+      "selection_basis": "掲載順11番目: まちづくりの目標4「安全・安心に暮らせるまち」の政策42「安全・安心が守られる社会環境の充実」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-safe-secure-environment",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "暮らしを支える生活環境の向上",
+      "pillar": "安全・安心に暮らせるまち",
+      "policy": "政策43",
+      "project_id": "jp-local-372013-project-2026-living-environment",
+      "selection_basis": "掲載順12番目: まちづくりの目標4「安全・安心に暮らせるまち」の政策43「暮らしを支える生活環境の向上」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-living-environment",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "機能性の高い都市空間の形成",
+      "pillar": "都市機能と自然が調和し、快適さと利便性を兼ね備えたまち",
+      "policy": "政策51",
+      "project_id": "jp-local-372013-project-2026-urban-space",
+      "selection_basis": "掲載順13番目: まちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」の政策51「機能性の高い都市空間の形成」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-urban-space",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "交流・連携を支える都市交通の充実",
+      "pillar": "都市機能と自然が調和し、快適さと利便性を兼ね備えたまち",
+      "policy": "政策52",
+      "project_id": "jp-local-372013-project-2026-urban-transport",
+      "selection_basis": "掲載順14番目: まちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」の政策52「交流・連携を支える都市交通の充実」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-urban-transport",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "環境と共生する脱炭素社会の実現",
+      "pillar": "都市機能と自然が調和し、快適さと利便性を兼ね備えたまち",
+      "policy": "政策53",
+      "project_id": "jp-local-372013-project-2026-decarbonized-society",
+      "selection_basis": "掲載順15番目: まちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」の政策53「環境と共生する脱炭素社会の実現」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-decarbonized-society",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "地域社会を支える連携・協働の推進",
+      "pillar": "さまざまな主体がつながり、ともに力を発揮できるまち",
+      "policy": "政策61",
+      "project_id": "jp-local-372013-project-2026-collaboration-community",
+      "selection_basis": "掲載順16番目: まちづくりの目標6「さまざまな主体がつながり、ともに力を発揮できるまち」の政策61「地域社会を支える連携・協働の推進」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-collaboration-community",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    },
+    {
+      "department": null,
+      "official_title": "自立的で推進力のある行財政運営の確立",
+      "pillar": "さまざまな主体がつながり、ともに力を発揮できるまち",
+      "policy": "政策62",
+      "project_id": "jp-local-372013-project-2026-administrative-fiscal-management",
+      "selection_basis": "掲載順17番目: まちづくりの目標6「さまざまな主体がつながり、ともに力を発揮できるまち」の政策62「自立的で推進力のある行財政運営の確立」を選定した。母集団は政策の全17件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-372013-project-series-administrative-fiscal-management",
+      "source_ids": [
+        "takamatsu-city-7th-plan-page",
+        "takamatsu-city-machizukuri-plan-page",
+        "takamatsu-city-machizukuri-plan-period2"
+      ]
+    }
+  ]
+}
