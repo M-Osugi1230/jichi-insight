@@ -1,0 +1,2076 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策11「子どもが健やかに生まれ育つ社会の形成」はまちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」に属し、配下の施策は施策111「子育て支援の充実」・施策112「子どもの成長への支援」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「子どもが健やかに生まれ育つ社会の形成」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「子どもが健やかに生まれ育つ社会の形成」は、まちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「子どもが健やかに生まれ育つ社会の形成」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策111「子育て支援の充実」・施策112「子どもの成長への支援」）の成果指標4件（産後2か月までの産婦・乳児に対する相談を支援した割合（相談支援率）、保育施設等の待機児童数、1歳6か月児健康診査を受診した割合（受診率）、身近に子育ての相談ができるところがあると感じている市民の割合）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-childbirth-childrearing",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-childbirth-childrearing",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策12「支え合う福祉社会の形成」はまちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」に属し、配下の施策は施策121「地域共生社会の構築」・施策122「高齢者福祉の充実」・施策123「障がい者福祉の充実」・施策124「生活におけるセーフティネットの確保」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「支え合う福祉社会の形成」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「支え合う福祉社会の形成」は、まちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「支え合う福祉社会の形成」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策121「地域共生社会の構築」・施策122「高齢者福祉の充実」・施策123「障がい者福祉の充実」・施策124「生活におけるセーフティネットの確保」）の成果指標8件（アウトリーチにより地域で課題を抱える人に対応した人数、共助の体制が構築されている地域の割合、介護・支援を必要としていない高齢者の割合（自立高齢者率）、認知症サポーター養成講座受講者数（累計）、障がい福祉サービス等を活用した人の割合、障害者福祉施設から一般就労への移行人数、国民健康保険の被保険者1人当たりの保険給付費、就労支援をした生活困窮者のうち、就労につながった人、収入が増加した人の割合）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-welfare-society",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-welfare-society",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策13「心身ともに健康に暮らせる社会の実現」はまちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」に属し、配下の施策は施策131「健康づくりの推進」・施策132「医療体制の充実」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「心身ともに健康に暮らせる社会の実現」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「心身ともに健康に暮らせる社会の実現」は、まちづくりの目標1「誰もが自分らしく健やかに暮らせるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「心身ともに健康に暮らせる社会の実現」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策131「健康づくりの推進」・施策132「医療体制の充実」）の成果指標4件（運動習慣がある市民の割合、自分が健康だと感じている市民の割合（主観的健康観の維持向上率）、立入検査を行った医療施設のうち、違反が認められた施設の割合、地域医療機関からみんなの病院へ紹介された患者の割合（紹介率））である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-health-society",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-health-society",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策21「個性を伸ばし、一人ひとりが輝く教育の充実」はまちづくりの目標2「人を育み、多様な生き方が尊重されるまち」に属し、配下の施策は施策211「学校教育の充実」・施策212「学びを支援する教育環境の充実」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「個性を伸ばし、一人ひとりが輝く教育の充実」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「個性を伸ばし、一人ひとりが輝く教育の充実」は、まちづくりの目標2「人を育み、多様な生き方が尊重されるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「個性を伸ばし、一人ひとりが輝く教育の充実」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策211「学校教育の充実」・施策212「学びを支援する教育環境の充実」）の成果指標4件（学校に行くのが楽しいと思う子どもの割合、児童が体育の授業以外で運動する時間（1日当たり）、ICTを活用して授業を行っている教員の割合、大規模災害等を想定した避難訓練を行っている学校の割合）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-education",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-education",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策22「生涯にわたり学べる社会の実現」はまちづくりの目標2「人を育み、多様な生き方が尊重されるまち」に属し、配下の施策は施策221「家庭・地域の教育力の向上」・施策222「生涯学習の推進」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「生涯にわたり学べる社会の実現」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「生涯にわたり学べる社会の実現」は、まちづくりの目標2「人を育み、多様な生き方が尊重されるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「生涯にわたり学べる社会の実現」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策221「家庭・地域の教育力の向上」・施策222「生涯学習の推進」）の成果指標4件（学校・家庭・地域が連携・協働している小学校の割合、市民活動団体と健全育成団体が連携できた地域数（累計）、生涯学習センターとコミュニティセンターの講座の参加者数、市民１人当たりの図書館資料の貸出数）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-lifelong-learning",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-lifelong-learning",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策23「多様性を尊重する社会の確立」はまちづくりの目標2「人を育み、多様な生き方が尊重されるまち」に属し、配下の施策は施策231「人権尊重・平和意識の普及・高揚」・施策232「誰もが活躍できる環境の形成」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「多様性を尊重する社会の確立」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「多様性を尊重する社会の確立」は、まちづくりの目標2「人を育み、多様な生き方が尊重されるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「多様性を尊重する社会の確立」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策231「人権尊重・平和意識の普及・高揚」・施策232「誰もが活躍できる環境の形成」）の成果指標4件（人権啓発イベント参加者の人権問題の理解度、平和意識啓発イベント参加者の平和意識の向上度、女性の社会進出が進んだと思う市民の割合、多文化共生が重要と考える市民の割合）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-diversity-society",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-diversity-society",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策31「人と活力であふれる産業の振興」はまちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」に属し、配下の施策は施策311「商工業の振興」・施策312「農林水産業の振興」・施策313「就業環境の充実」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「人と活力であふれる産業の振興」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「人と活力であふれる産業の振興」は、まちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「人と活力であふれる産業の振興」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策311「商工業の振興」・施策312「農林水産業の振興」・施策313「就業環境の充実」）の成果指標6件（経営状況が安定している事業者の数（法人市民税法人税割の対象法人数）、法人市民税額（法人税割のみ）、市内の農業産出額、地元の食材を意識して購入している市民の割合、正社員の求人数のうち充足された求人の割合（正社員の充足率）、国が実施する各種制度の認定企業数）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-industry-promotion",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-industry-promotion",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策32「地域活力の創造」はまちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」に属し、配下の施策は施策321「高松ブランドの向上」・施策322「観光振興と交流の推進」・施策323「定住人口の拡大」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「地域活力の創造」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「地域活力の創造」は、まちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「地域活力の創造」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策321「高松ブランドの向上」・施策322「観光振興と交流の推進」・施策323「定住人口の拡大」）の成果指標6件（地域ブランド調査における「魅力度」ランキング、交流拠点施設「高松盆栽の郷」における売上高、主要観光地の来訪者数、ＭＩＣＥの開催件数、２０～３９歳の県外への転出超過数、居住３年未満で５０歳未満の市民の定住意向）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-regional-vitality",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-regional-vitality",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策33「文化芸術・スポーツの振興」はまちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」に属し、配下の施策は施策331「文化芸術の創造と継承」・施策332「スポーツの振興」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「文化芸術・スポーツの振興」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「文化芸術・スポーツの振興」は、まちづくりの目標3「魅力ある資源をいかし、都市の活力を創造するまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「文化芸術・スポーツの振興」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策331「文化芸術の創造と継承」・施策332「スポーツの振興」）の成果指標4件（文化芸術イベントの参加者数、文化財施設の入場者数、市有スポーツ施設の利用者数、市民参加型スポーツイベントの参加者数）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-culture-sports",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-culture-sports",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策41「災害・パンデミックに強い社会の形成」はまちづくりの目標4「安全・安心に暮らせるまち」に属し、配下の施策は施策411「防災・減災対策の充実」・施策412「健康危機への対応力の強化」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「災害・パンデミックに強い社会の形成」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「災害・パンデミックに強い社会の形成」は、まちづくりの目標4「安全・安心に暮らせるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「災害・パンデミックに強い社会の形成」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策411「防災・減災対策の充実」・施策412「健康危機への対応力の強化」）の成果指標4件（地域において防災訓練を実施した割合（実施率）、地域コミュニティ継続計画を策定している割合（策定率）、新興感染症等に対応するための訓練の実施回数、予防接種を受けた人の割合（予防接種率）（第２期麻しん風しん混合ワクチン））である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-disaster-resilience",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-disaster-resilience",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策42「安全・安心が守られる社会環境の充実」はまちづくりの目標4「安全・安心に暮らせるまち」に属し、配下の施策は施策421「消防・救急体制の充実」・施策422「安全・安心な暮らしの確保」・施策423「生活衛生の向上」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「安全・安心が守られる社会環境の充実」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「安全・安心が守られる社会環境の充実」は、まちづくりの目標4「安全・安心に暮らせるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「安全・安心が守られる社会環境の充実」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策421「消防・救急体制の充実」・施策422「安全・安心な暮らしの確保」・施策423「生活衛生の向上」）の成果指標6件（人口１万人当たりの出火件数（出火率）、救急講習の受講者数、人口１０万人当たりの交通事故による死者数、刑法犯認知件数、人口１０万人当たりの食中毒患者数の全国平均との比較、犬・猫の殺処分数）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-safe-secure-environment",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-safe-secure-environment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策43「暮らしを支える生活環境の向上」はまちづくりの目標4「安全・安心に暮らせるまち」に属し、配下の施策は施策431「居住環境の充実」・施策432「道路・橋りょうの整備」・施策433「景観形成の推進」・施策434「汚水対策の推進」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「暮らしを支える生活環境の向上」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「暮らしを支える生活環境の向上」は、まちづくりの目標4「安全・安心に暮らせるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「暮らしを支える生活環境の向上」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策431「居住環境の充実」・施策432「道路・橋りょうの整備」・施策433「景観形成の推進」・施策434「汚水対策の推進」）の成果指標8件（配慮を要する人のためのセーフティネット住宅登録戸数、マッチングにつながった空き家等の数（累計）、修繕等が必要な橋りょうのうち、対応が完了した橋りょうの割合、幅員４ｍ以上に市道を整備した割合（市道整備率）、景観に影響を及ぼす建築物や開発行為等の件数、公園・緑地の質の向上を図った件数（累計）、生活排水処理施設が利用できる市民の割合、改築・更新した下水道管きょの総延長距離）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-living-environment",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-living-environment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策51「機能性の高い都市空間の形成」はまちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」に属し、配下の施策は施策511「コンパクトシティの推進」・施策512「中心市街地の活性化」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「機能性の高い都市空間の形成」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「機能性の高い都市空間の形成」は、まちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「機能性の高い都市空間の形成」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策511「コンパクトシティの推進」・施策512「中心市街地の活性化」）の成果指標4件（居住誘導区域内の人口密度、機能集積を目的としたまちづくり制度の活用件数、中央商店街における歩行者通行量（全日）、中央商店街における空き店舗の割合（空き店舗率））である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-urban-space",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-urban-space",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策52「交流・連携を支える都市交通の充実」はまちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」に属し、配下の施策は施策521「地域交通ネットワークの充実」・施策522「広域交通ネットワークの充実」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「交流・連携を支える都市交通の充実」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「交流・連携を支える都市交通の充実」は、まちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「交流・連携を支える都市交通の充実」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策521「地域交通ネットワークの充実」・施策522「広域交通ネットワークの充実」）の成果指標4件（市内公共交通機関（電車、バス）を利用している割合（利用率）、鉄道駅周辺の自転車等駐車場の整備済箇所数(累計)、高松空港の利用者数、高松港コンテナターミナル取扱量）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-urban-transport",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-urban-transport",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策53「環境と共生する脱炭素社会の実現」はまちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」に属し、配下の施策は施策531「ゼロカーボンシティの実現」・施策532「循環型社会の形成」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「環境と共生する脱炭素社会の実現」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「環境と共生する脱炭素社会の実現」は、まちづくりの目標5「都市機能と自然が調和し、快適さと利便性を兼ね備えたまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「環境と共生する脱炭素社会の実現」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策531「ゼロカーボンシティの実現」・施策532「循環型社会の形成」）の成果指標4件（本市域の温室効果ガス排出量、市内における太陽光発電システムの発電総容量、１人１日当たりのごみ排出量、リユースに努めている市民の割合）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-decarbonized-society",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-decarbonized-society",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策61「地域社会を支える連携・協働の推進」はまちづくりの目標6「さまざまな主体がつながり、ともに力を発揮できるまち」に属し、配下の施策は施策611「地域コミュニティの自立・活性化」・施策612「参画・協働の推進」・施策613「離島の振興」・施策614「連携の推進」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「地域社会を支える連携・協働の推進」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「地域社会を支える連携・協働の推進」は、まちづくりの目標6「さまざまな主体がつながり、ともに力を発揮できるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「地域社会を支える連携・協働の推進」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策611「地域コミュニティの自立・活性化」・施策612「参画・協働の推進」・施策613「離島の振興」・施策614「連携の推進」）の成果指標8件（法人化したコミュニティ協議会の数、自治会に加入している割合（自治会加入率）、たかまつホッとＬＩＮＥの登録者数、市と市民活動団体等との協働取組数、定住人口（女木島、男木島）、定期航路輸送者数（女木島、男木島、大島）、多様な主体と連携・協力している取組数、瀬戸・高松広域連携中枢都市圏ビジョン成果指標の達成している割合（達成率））である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-collaboration-community",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-collaboration-community",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の位置付け・体系図）、第4章（体系別事業一覧）、段階0棚卸し・段階1 plan_review",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録の単位は、第7次高松市総合計画の「政策」とした。基本構想「たかまつ未来ビジョン」が6つのまちづくりの目標の下に政策17・施策43を体系化し、実施計画「高松まちづくりプラン」も同じ体系で施策の方針・体系別事業一覧を編成している。政策62「自立的で推進力のある行財政運営の確立」はまちづくりの目標6「さまざまな主体がつながり、ともに力を発揮できるまち」に属し、配下の施策は施策621「スマートシティの推進」・施策622「行財政運営の基盤強化」である。成果指標は施策単位で設定されるため、本政策のKPIには配下の施策の成果指標をすべて収録した。登録対象は第2期プラン（令和8年度～令和10年度、令和8年3月策定）の版とし、第1期プラン（令和6年度～令和8年度）の指標との版をまたぐ対応付けは行っていない。基本構想の5つの数値目標である重要目標達成指標（KGI）は計画全体（都市像レベル）の指標であり政策単位ではないため、本政策のKPIには含めていない（KGIの値は選定記録に記録した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "第2期高松まちづくりプラン第4章（体系別事業一覧）の政策見出し",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策の公式名称は「自立的で推進力のある行財政運営の確立」であり、第2期プランの表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "第2期高松まちづくりプラン第1章の体系図・第4章",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「自立的で推進力のある行財政運営の確立」は、まちづくりの目標6「さまざまな主体がつながり、ともに力を発揮できるまち」に属する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "第2期高松まちづくりプラン第2章の各施策【目指す姿】",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策「自立的で推進力のある行財政運営の確立」の目的は、配下の施策の【目指す姿】で構成した。プランは政策単位の目的文を置かず、施策単位に【目指す姿】を定めるため、政策のpurposeは配下の全施策の【目指す姿】を施策名とともに連結した公式文で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の担当課表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "第2期プランは主な取組事業ごとに担当課を印字するが、政策単位の担当部局は公表していない。このため responsible_department は null とし、事業単位の担当課を政策の担当部局として登録することはしなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "第2期高松まちづくりプラン第1章（計画の進行管理）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "市は計画の進行管理をPDCAサイクルとOODAループ、高松市総合計画推進会議や市民満足度調査等によって行うとしているが、政策単位の総合評価（評定）は公表していない。このため official_evaluation は null とし、欠損明示とした。指標ごとの達成度評定も公表されていないため、各KPIのassessmentはnot_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "第2期高松まちづくりプラン第2章（主な取組事業の事業費表示）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "政策単位の金額は公表されていない。第2期プランは主な取組事業の事業費（3年間の総事業費・概算）を事業単位で印字するのみであり、政策単位の合計は公表されていない。事業金額の合算による政策金額は公表されている形ではないため、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "第2期高松まちづくりプラン第2章の施策別【成果指標】表・附属資料「施策成果指標一覧表」",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本政策のKPIは、配下の施策（施策621「スマートシティの推進」・施策622「行財政運営の基盤強化」）の成果指標4件（デジタル活用により解決した地域課題の件数、たかまつデジタル市役所での申請増加件数、行財政改革計画のうち、80％以上達成している事業の割合（達成度）、高松市に誇りと愛着を持って仕事をしている職員の割合）である。各指標の現況値・目標値（令和10年度）・目指す方向は、第2章の施策別【成果指標】表と附属資料の一覧表の双方で一致することを確認して転記した。実績値は計画期間開始前のため公表されておらず、actualは未登録とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "所有者の2026-11-15の委任（Phase 15レビュー委任）",
+        "review_note": null,
+        "source_ids": [
+          "takamatsu-city-7th-plan-page",
+          "takamatsu-city-machizukuri-plan-page",
+          "takamatsu-city-machizukuri-plan-period2"
+        ],
+        "statement": "本登録のレビューは、2026-11-15 の所有者から Muse への委任に基づく Muse の委任レビューであり、所有者本人のレビューとしては記録しない。"
+      }
+    ],
+    "id": "evidence-jp-local-372013-project-2026-administrative-fiscal-management",
+    "open_questions": [
+      "金額は未登録である。政策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "第3期高松まちづくりプラン（令和10年度～令和12年度）の策定時に施策・指標の体系が変更される場合は、公式対応表の公表を待って判断する。第1期プランの指標との版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。なお、令和5年市長選の選挙公報は段階1の探索で所在を特定できておらず、公約が登録されない場合は接続は行われない。",
+      "重要目標達成指標（KGI）は計画全体の指標であり政策単位ではないため政策のKPIには含めていない。KGIの実績値が公式資料で公表された場合は、登録方法を別途判断する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-372013-project-2026-administrative-fiscal-management",
+    "subject_type": "project"
+  }
+]
