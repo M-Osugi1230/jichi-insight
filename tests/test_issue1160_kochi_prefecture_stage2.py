@@ -76,6 +76,20 @@ EXPECTED_KPI_COUNTS = {
     PREFIX + "digital-talent": 4,
 }
 
+TERM_ID = "jp-local-390003-executive-2023-12-07"
+# Stage 3 (Issue #1168) linked the governor's bulletin promises;
+# the exact links are pinned in the stage-3 test, here the
+# reverse side only checks the linked projects by id.
+EXPECTED_RELATED_PROMISES = {
+    PREFIX + "income-growth": [TERM_ID + "-promise-002"],
+    PREFIX + "startups-new-business": [TERM_ID + "-promise-002"],
+    PREFIX + "women-empowerment": [TERM_ID + "-promise-003"],
+    PREFIX + "chusankan-youth": [TERM_ID + "-promise-003"],
+    PREFIX + "marriage-support": [TERM_ID + "-promise-003"],
+    PREFIX + "birth-support": [TERM_ID + "-promise-003"],
+    PREFIX + "community-childcare": [TERM_ID + "-promise-003"],
+}
+
 
 def _load(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -96,8 +110,10 @@ def test_projects_validate_against_schema() -> None:
         assert project["municipality_id"] == MID
         assert project["fiscal_year"] == 2025
         assert project["review_status"] == "reviewed"
-        # Promises are registered in stage 3; nothing is linked yet.
-        assert project["related_promise_ids"] == []
+        # Stage 3 (Issue #1168) linked the governor's promises.
+        assert project["related_promise_ids"] == EXPECTED_RELATED_PROMISES.get(
+            project["id"], []
+        )
         # The strategy publishes no per-item responsible department,
         # target population, or rating label.
         assert project["responsible_department"] is None
