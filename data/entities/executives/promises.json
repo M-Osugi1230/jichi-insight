@@ -15630,5 +15630,225 @@
     "sources": [
       "iwate-pref-governor-election-2023-bulletin"
     ]
+  },
+  {
+    "id": "jp-local-380008-executive-2026-12-01-promise-001",
+    "municipality_id": "jp-local-380008",
+    "executive_term_id": "jp-local-380008-executive-2026-12-01",
+    "original_text": "防災・減災対策の更なる強化",
+    "plain_summary": "防災・減災対策をさらに強化すると表明している。",
+    "source_location": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」①",
+    "statement_type": "directional_commitment",
+    "policy_area": "safety_and_disaster_prevention",
+    "baseline": null,
+    "target": null,
+    "deadline": null,
+    "funding_statement": null,
+    "progress_state": "not_started",
+    "assessability": "partially_assessable",
+    "controllability": "medium",
+    "related_project_ids": [
+      "jp-local-380008-project-2025-disaster-resilient-town"
+    ],
+    "change_explanation": null,
+    "extraction_note": "「政策の三本柱」の番号付き項目①を1レコードとした（青森県知事の番号付きの柱を1レコードとする先例に倣った）。数値目標・期限・財源の明示はないため directional_commitment とした。段階2で登録した総合計画の施策のうち主題が対応するものへ接続した（推定接続、low / inferred 上限）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-governor-election-2026-bulletin"
+    ]
+  },
+  {
+    "id": "jp-local-380008-executive-2026-12-01-promise-002",
+    "municipality_id": "jp-local-380008",
+    "executive_term_id": "jp-local-380008-executive-2026-12-01",
+    "original_text": "人口減少対策",
+    "plain_summary": "人口減少対策に取り組むと表明している。",
+    "source_location": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」②",
+    "statement_type": "directional_commitment",
+    "policy_area": "health_welfare_and_community",
+    "baseline": null,
+    "target": null,
+    "deadline": null,
+    "funding_statement": null,
+    "progress_state": "not_started",
+    "assessability": "partially_assessable",
+    "controllability": "medium",
+    "related_project_ids": [
+      "jp-local-380008-project-2025-ehime-fan-migration",
+      "jp-local-380008-project-2025-seamless-childcare-support"
+    ],
+    "change_explanation": null,
+    "extraction_note": "「政策の三本柱」の番号付き項目②を1レコードとした。数値目標・期限・財源の明示はないため directional_commitment とした。段階2で登録した総合計画の施策のうち、移住促進と子育て支援という人口減少対策の中心主題に対応するものへ接続した（推定接続、low / inferred 上限）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-governor-election-2026-bulletin"
+    ]
+  },
+  {
+    "id": "jp-local-380008-executive-2026-12-01-promise-003",
+    "municipality_id": "jp-local-380008",
+    "executive_term_id": "jp-local-380008-executive-2026-12-01",
+    "original_text": "DX／AXの推進による経済の活性化",
+    "plain_summary": "DX／AXの推進により経済を活性化すると表明している。",
+    "source_location": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」③",
+    "statement_type": "directional_commitment",
+    "policy_area": "industry_and_economy",
+    "baseline": null,
+    "target": null,
+    "deadline": null,
+    "funding_statement": null,
+    "progress_state": "not_started",
+    "assessability": "partially_assessable",
+    "controllability": "medium",
+    "related_project_ids": [
+      "jp-local-380008-project-2025-new-technology-rd",
+      "jp-local-380008-project-2025-manufacturing-services-growth"
+    ],
+    "change_explanation": null,
+    "extraction_note": "「政策の三本柱」の番号付き項目③を1レコードとした。数値目標・期限・財源の明示はないため directional_commitment とした。段階2で登録した総合計画の施策のうち主題が対応するものへ接続した（推定接続、low / inferred 上限）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-governor-election-2026-bulletin"
+    ]
+  },
+  {
+    "id": "jp-local-380008-executive-2026-12-01-promise-004",
+    "municipality_id": "jp-local-380008",
+    "executive_term_id": "jp-local-380008-executive-2026-12-01",
+    "original_text": "二つの視点\n官民共創\n若者・女性の視点の重視",
+    "plain_summary": "政策の三本柱を支える視点として、官民共創と、若者・女性の視点の重視を掲げている。",
+    "source_location": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「二つの視点」（政策の三本柱とそれを支える二つの視点）",
+    "statement_type": "vision",
+    "policy_area": "fiscal_administrative_reform",
+    "baseline": null,
+    "target": null,
+    "deadline": null,
+    "funding_statement": null,
+    "progress_state": "not_assessable",
+    "assessability": "not_assessable",
+    "controllability": "not_assessable",
+    "related_project_ids": [],
+    "change_explanation": null,
+    "extraction_note": "「政策の三本柱とそれを支える二つの視点」として三本柱と一体で提示された視点の表明であり、熊本市長の原則文の先例に倣い1レコードとして登録した。個別施策ではなく県政運営の視点の表明であるため statement_type は vision、assessability は not_assessable とし、特定の登録系列には対応付けなかったため事業接続は行っていない。vision 類型の先例に倣い、進捗・制御可能性も not_assessable とした。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-governor-election-2026-bulletin"
+    ]
+  },
+  {
+    "id": "jp-local-380008-executive-2026-12-01-promise-005",
+    "municipality_id": "jp-local-380008",
+    "executive_term_id": "jp-local-380008-executive-2026-12-01",
+    "original_text": "地方の時代に対する挑戦\n政策立案型組織への転換\n地方分権の実現・基礎自治体重視\n働きがいと働きやすさを両立した組織づくり",
+    "plain_summary": "県組織を政策立案型へ転換し、地方分権の実現と基礎自治体の重視、働きがいと働きやすさを両立した組織づくりを進めると表明している。",
+    "source_location": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「地方の時代に対する挑戦」とその細目",
+    "statement_type": "directional_commitment",
+    "policy_area": "fiscal_administrative_reform",
+    "baseline": null,
+    "target": null,
+    "deadline": null,
+    "funding_statement": null,
+    "progress_state": "not_started",
+    "assessability": "partially_assessable",
+    "controllability": "medium",
+    "related_project_ids": [
+      "jp-local-380008-project-2025-administrative-reform"
+    ],
+    "change_explanation": null,
+    "extraction_note": "黒帯見出しのブロック「地方の時代に対する挑戦」について、見出し文と細目を一体で転記した（岩手県知事の主題ブロック単位の先例に倣った）。細目は短い句の列挙であり、資料上に文単位の境界がないため細分しなかった。数値目標・期限・財源の明示はないため directional_commitment とした。事業接続は推定接続（low / inferred 上限）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-governor-election-2026-bulletin"
+    ]
+  },
+  {
+    "id": "jp-local-380008-executive-2026-12-01-promise-006",
+    "municipality_id": "jp-local-380008",
+    "executive_term_id": "jp-local-380008-executive-2026-12-01",
+    "original_text": "政策課題への挑戦\n愛媛の未来に愛顔（えがお）を（人口減少対策）\n雇用・経済に愛顔（えがお）を\nお年寄りや障がい者に愛顔（えがお）を\n子供たちに愛顔（えがお）を\n観光に愛顔（えがお）を",
+    "plain_summary": "人口減少対策をはじめ、雇用・経済、高齢者・障がい者、子ども、観光の各分野に取り組むと表明している。",
+    "source_location": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「政策課題への挑戦」とその細目",
+    "statement_type": "directional_commitment",
+    "policy_area": "health_welfare_and_community",
+    "baseline": null,
+    "target": null,
+    "deadline": null,
+    "funding_statement": null,
+    "progress_state": "not_started",
+    "assessability": "partially_assessable",
+    "controllability": "medium",
+    "related_project_ids": [
+      "jp-local-380008-project-2025-ehime-fan-migration",
+      "jp-local-380008-project-2025-elderly-secure-living",
+      "jp-local-380008-project-2025-disability-secure-living",
+      "jp-local-380008-project-2025-inbound-tourism"
+    ],
+    "change_explanation": null,
+    "extraction_note": "黒帯見出しのブロック「政策課題への挑戦」について、見出し文と細目を一体で転記した（岩手県知事の主題ブロック単位の先例に倣った）。「愛顔」は見出しでも括弧書きで読みが示されている語であり、細目ではルビで「えがお」と付されているため、転記文では見出しの表記に合わせて括弧書きで読みを併記した。事業接続は細目の主題に直接対応する施策に限った（雇用・経済と子供たちは三本柱②③の接続で主題が重なるため本ブロックでは接続していない）。推定接続、low / inferred 上限。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-governor-election-2026-bulletin"
+    ]
+  },
+  {
+    "id": "jp-local-380008-executive-2026-12-01-promise-007",
+    "municipality_id": "jp-local-380008",
+    "executive_term_id": "jp-local-380008-executive-2026-12-01",
+    "original_text": "長期課題への挑戦\n地域の安全・安心に愛顔（えがお）を\n地球に愛顔（えがお）を\n3つのミッシングリンクの早期解消と道路ネットワークの更なる強化\n鉄道輸送の高速化\n四国遍路の世界遺産登録\n肱川の治水対策\n愛媛のプロモーション戦略",
+    "plain_summary": "地域の安全・安心や環境、道路・鉄道などの交通基盤、四国遍路の世界遺産登録、肱川の治水対策、愛媛のプロモーション戦略といった長期課題に取り組むと表明している。",
+    "source_location": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「長期課題への挑戦」とその細目",
+    "statement_type": "directional_commitment",
+    "policy_area": "transport_infrastructure",
+    "baseline": null,
+    "target": null,
+    "deadline": null,
+    "funding_statement": null,
+    "progress_state": "not_started",
+    "assessability": "partially_assessable",
+    "controllability": "medium",
+    "related_project_ids": [
+      "jp-local-380008-project-2025-regional-transport",
+      "jp-local-380008-project-2025-disaster-resilient-town"
+    ],
+    "change_explanation": null,
+    "extraction_note": "黒帯見出しのブロック「長期課題への挑戦」について、見出し文と細目を一体で転記した（岩手県知事の主題ブロック単位の先例に倣った）。「愛顔」のルビの扱いは政策課題ブロックと同様とした。数値目標・期限・財源の明示はないため directional_commitment とした。事業接続は推定接続（low / inferred 上限）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-governor-election-2026-bulletin"
+    ]
+  },
+  {
+    "id": "jp-local-380008-executive-2026-12-01-promise-008",
+    "municipality_id": "jp-local-380008",
+    "executive_term_id": "jp-local-380008-executive-2026-12-01",
+    "original_text": "大型イベントの計画的実施\n2027年-Velo-city2027Ehime\n2028年-愛顔えひめの文化祭2028 アートベンチャーエヒメ\n2029年-第37回日・韓・中ジュニア交流競技会\n2029年-瀬戸内しまのわ2029（仮称）",
+    "plain_summary": "2027年のVelo-city2027Ehime、2028年の愛顔えひめの文化祭2028、2029年の日・韓・中ジュニア交流競技会と瀬戸内しまのわ2029（仮称）を計画的に実施すると表明している。",
+    "source_location": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「大型イベントの計画的実施」とその細目",
+    "statement_type": "directional_commitment",
+    "policy_area": "urban_development_and_tourism",
+    "baseline": null,
+    "target": null,
+    "deadline": null,
+    "funding_statement": null,
+    "progress_state": "not_started",
+    "assessability": "partially_assessable",
+    "controllability": "medium",
+    "related_project_ids": [
+      "jp-local-380008-project-2025-sports-culture-arts"
+    ],
+    "change_explanation": null,
+    "extraction_note": "黒帯見出しのブロック「大型イベントの計画的実施」について、見出し文と細目を一体で転記した（岩手県知事の主題ブロック単位の先例に倣った）。「アートベンチャーエヒメ」は2028年の文化祭の細目に小さく併記された名称であり、同一項目の一部として続けて転記した。各細目の年次は予定行事の開催年への言及であり、本項目の期限ではないため deadline には記録していない（青森県知事の先例）。事業接続は推定接続（low / inferred 上限）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-governor-election-2026-bulletin"
+    ]
   }
 ]
