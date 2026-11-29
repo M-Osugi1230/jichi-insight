@@ -1,0 +1,68 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term_and_seats",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tokushima-pref-assembly-roster-factions",
+          "tokushima-pref-assembly-roster-districts"
+        ],
+        "statement": "徳島県議会の定数は38名、現員は36名である。会派別議員紹介に「定数38名」と印字され、会派別人数の合計（17+5+4+3+2+1+1+1+1+1=36）が現員と一致する。任期は2023年4月30日から2027年4月29日（統一地方選挙の任期）として構成した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tokushima-pref-assembly-roster-factions"
+        ],
+        "statement": "会派別議員紹介の印字どおり、徳島県議会自由民主党17名・新しい県政を創る会5名・自由民主党県民会議4名・グローカルplus3名・真政会2名・公明党徳島県議団1名・日本共産党1名・護民官1名・元気とくしま1名・日本維新の会1名の計36名を登録した。表決態度表の列順とも一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tokushima-pref-assembly-committees"
+        ],
+        "statement": "委員会の構成ページのとおり、常任委員会4（総務・経済・文教厚生・県土整備）、特別委員会4（まちづくり・魅力向上対策、防災・環境対策、地域活性化対策、こども未来・安心対策）、議会運営委員会の計9委員会を登録した。"
+      }
+    ],
+    "id": "evidence-jp-local-360007-assembly-2023",
+    "open_questions": [
+      "令和8年9月定例会の本会議会議録が会議録検索システムに収録された後、表決態度一覧の性質（起立採決の記録か等）を突合し、各 vote の method を確定する（Issue #706 で追跡）。",
+      "令和7年度決算は令和8年11月定例会で扱われており、その結論（認定の有無）を公式公表後に更新サイクルで登録する（Issue #706 で追跡）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-360007-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session_dates",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tokushima-pref-assembly-session-overview",
+          "tokushima-pref-assembly-2026-sep-proposals",
+          "tokushima-pref-assembly-2026-sep-vote-table-page"
+        ],
+        "statement": "令和8年9月定例会は2026年9月11日に開会し、10月7日に閉会した。提出議案ページ（知事提出議案は9月11日提出）と表決態度ページ（9月11日採決分・10月7日採決分）で確認した。議案等30件（議案第1号から第27号、議員提出議案第1号・第2号、請願第22号）が審議された。令和7年度決算は本会期の対象ではなく、11月定例会で扱われる。"
+      }
+    ],
+    "id": "evidence-jp-local-360007-assembly-2023-session-2026-09",
+    "open_questions": [
+      "令和7年度決算の認定結果は11月定例会の閉会後に Issue #706 の更新サイクルで確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-360007-assembly-2023-session-2026-09",
+    "subject_type": "session"
+  }
+]
