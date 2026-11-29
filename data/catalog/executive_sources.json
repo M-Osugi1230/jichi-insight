@@ -3446,6 +3446,62 @@
       "review_status": "reviewed",
       "confidence": "high",
       "notes": "県選挙管理委員会の公式一覧。段階1の2026-11-29の確認時点では2026年6月17日更新版で、松山市長の任期満了日として令和8年11月27日（2026年11月27日）が明記されている。これは前任者・野志克仁の任期満了日であり、中野泰誠市長の任期がその翌日（2026年11月28日）に開始したことの根拠となる。中野市長の任期満了日（2030年11月27日）は公職選挙法第259条の任期4年の算定によるもので、本一覧の更新後に中野市長分の明記を照合する（未了）。"
+    },
+    {
+      "id": "kagawa-pref-governor-election-2026-official-section",
+      "municipality_key": "kagawa-prefecture",
+      "organization": "香川県選挙管理委員会",
+      "category": "election",
+      "title": "令和8年香川県知事選挙の選挙管理委員会公式ページ群（chiji2026）",
+      "url": "https://www.pref.kagawa.lg.jp/senkyoi/chiji2026/tijirissetsu.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "段階3（Issue #1127）の本格探索で2026-11-29に確認。県選挙管理委員会の公式サイト（pref.kagawa.lg.jp/senkyoi/）内の令和8年知事選挙の特設ディレクトリ「chiji2026」は、立候補予定者説明会・県議会議員補欠選挙説明会・啓発動画コンテスト結果の3ページのみで構成され、候補者情報・選挙公報のページは存在しない（他の選挙で候補者情報に用いられる kouhosya_zyohou.html のURLは404）。現行公式ページに選挙公報は掲載されていない。"
+    },
+    {
+      "id": "kagawa-pref-governor-election-2026-wayback-cdx",
+      "municipality_key": "kagawa-prefecture",
+      "organization": "Internet Archive",
+      "category": "election",
+      "title": "Wayback Machine CDX索引（pref.kagawa.lg.jp/senkyoi/chiji2026 配下の全保存記録）",
+      "url": "https://web.archive.org/cdx/search/cdx?url=pref.kagawa.lg.jp/senkyoi/chiji2026*&output=text&fl=timestamp,original,statuscode,mimetype,digest&limit=1000",
+      "source_kind": "search_system",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "段階3（Issue #1127）の本格探索で2026-11-29に完全列挙した。chiji2026 配下で保存されているのは上記3ページのみで、保存日はいずれも選挙期間前（2026年4月9日・7月20日）であり、候補者情報・選挙公報のページや公報PDFの保存記録は存在しない。/senkyoi/ 配下全体の2026年6月〜11月の保存記録もあわせて列挙し、知事選挙の候補者情報ページの保存がないことを確認した。"
+    },
+    {
+      "id": "kagawa-pref-governor-election-2026-mic-results",
+      "municipality_key": "kagawa-prefecture",
+      "organization": "総務省",
+      "category": "election",
+      "title": "都道府県知事選挙結果調（総務省）— 令和8年8月30日執行 香川県知事選挙を含む",
+      "url": "https://www.soumu.go.jp/senkyo/senkyo_s/data/chiji/index.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "段階3（Issue #1127）の本格探索で2026-11-29に確認。総務省が令和8年8月30日執行香川県知事選挙の結果調（PDF）を公表している。結果調は開票結果の集計資料であり、選挙公報は収録されない。段階1で未了だった全候補の得票検算（OQ-3）は本結果調で実施可能になったため、別途 Issue #706 で追跡する。"
+    },
+    {
+      "id": "ndl-search-kagawa-election-records",
+      "municipality_key": "kagawa-prefecture",
+      "organization": "国立国会図書館",
+      "category": "election",
+      "title": "NDLサーチ「香川県知事選挙の記録」（香川県選挙管理委員会編）の書誌検索結果",
+      "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E9%A6%99%E5%B7%9D%E7%9C%8C%20%E9%81%B8%E6%8C%99%E3%81%AE%E8%A8%98%E9%8C%B2&cnt=20",
+      "source_kind": "search_system",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "medium",
+      "notes": "段階3（Issue #1127）の本格探索で2026-11-29に確認。NDLサーチには県選挙管理委員会編「香川県知事選挙の記録」等の書誌記録が存在するが、同記録は選挙結果の記録であり、選挙公報の転載は確認できていない。令和8年（2026年）執行分の版の書誌詳細は、NDLサーチAPIのレート制限（429）のため本探索では確定できなかった。香川県立図書館のOPACは対話セッションが必要で、テキスト経路では所蔵を確認できなかった。紙資料の現物確認はオフライン経路として残る。"
     }
   ]
 }

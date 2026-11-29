@@ -290,7 +290,7 @@ def test_bulletin_source_and_term_connection() -> None:
     # The bulletin source was registered at stage 1; stage 3 adds no
     # catalog record, so the version and count are unchanged.
     assert catalog["version"] == "0.71.0"
-    assert len(catalog["records"]) == 246
+    assert len(catalog["records"]) == 250
     source = next(
         record for record in catalog["records"] if record["id"] == BULLETIN_ID
     )

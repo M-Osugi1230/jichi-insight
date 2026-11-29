@@ -59,8 +59,8 @@ def promise_id(index: int) -> str:
 def test_bulletin_source_registered_from_single_wayback_capture() -> None:
     catalog = load_json(ROOT / "data" / "catalog" / "executive_sources.json")
     assert catalog["version"] == "0.71.0"
-    assert len(catalog["records"]) == 246
-    assert len(catalog["records"]) == 246
+    assert len(catalog["records"]) == 250
+    assert len(catalog["records"]) == 250
     by_id = {record["id"]: record for record in catalog["records"]}
     bulletin = by_id[BULLETIN_ID]
     assert bulletin["municipality_key"] == "kumamoto-city"
