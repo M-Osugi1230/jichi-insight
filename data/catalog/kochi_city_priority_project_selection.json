@@ -1,0 +1,766 @@
+{
+ "as_of": "2026-11-29",
+ "issue": 1161,
+ "municipality_id": "jp-local-392014",
+ "plan_title": "2011高知市総合計画後期基本計画",
+ "population": {
+  "basis": "2011高知市総合計画（基本構想: 2011年度～2030年度、基本計画: 前期2011年度～2020年度・後期2021年度～2030年度、実施計画: 概ね3年）の体系を母集団とする。基本構想は将来の都市像「森・里・海と人の環 自由と創造の共生都市 高知」の下に施策の大綱である6つの環を掲げ、後期基本計画はその下に14の政策と54の施策を置き、施策ごとに目的と成果指標（直近値・中間目標値（令和7年度）・最終目標値（令和12年度））を設定する。",
+  "description": "登録単位は施策とした。理由は次のとおり。第一に、段階0棚卸しと段階1の plan_review が本計画の登録単位の候補を後期基本計画の施策とし、plan_review は「14の政策の下の54の施策」を昇格対象として枠組みを保持していた。第二に、後期基本計画本編は施策ごとに目的・現状・課題・成果指標を完結した単位で定めており、計画の公式の体系単位と一致する。第三に、番号付き施策54件のうち4件（施策18・45・50・51）は他の政策の下への再掲であり内容が同一のため、登録単位は再掲を除く50施策とした。再掲の存在と対応は各証拠パケットに記録した。政策レベルの指標は本計画には設定されておらず、横断的施策（推進戦略「維新・創生 高知市」・維新・創生8大エンジン）と施策との対応付けは行っていない。なお市は現行計画を令和8年度末で廃止し次期計画「高知市未来ビジョン（仮称）」へ移行する方針を公式公表しているが、本登録は現行計画の登録であり、名目上の計画期間（令和12年度まで）と移行時期を混同していない。",
+  "item_count": 50,
+  "unit": "measure"
+ },
+ "schema_version": "0.1.0",
+ "selection_rule": "母集団（50施策）の全件を、計画本編の掲載順（施策番号順）に選定する。金額の大小では選ばない。",
+ "selections": [
+  {
+   "department": null,
+   "measure": "施策1",
+   "official_title": "豊かな自然を育む緑と水辺の保全",
+   "pillar": "共生の環",
+   "policy": "政策1",
+   "project_id": "jp-local-392014-project-2021-nature-conservation",
+   "selection_basis": "掲載順1番目: 共生の環の政策1「豊かな自然に親しみ、自然と共生するまち」の施策1「豊かな自然を育む緑と水辺の保全」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-nature-conservation",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策2",
+   "official_title": "豊かな自然とのふれあい",
+   "pillar": "共生の環",
+   "policy": "政策1",
+   "project_id": "jp-local-392014-project-2021-nature-engagement",
+   "selection_basis": "掲載順2番目: 共生の環の政策1「豊かな自然に親しみ、自然と共生するまち」の施策2「豊かな自然とのふれあい」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-nature-engagement",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策3",
+   "official_title": "地球にやさしい環境汚染の防止",
+   "pillar": "共生の環",
+   "policy": "政策1",
+   "project_id": "jp-local-392014-project-2021-pollution-prevention",
+   "selection_basis": "掲載順3番目: 共生の環の政策1「豊かな自然に親しみ、自然と共生するまち」の施策3「地球にやさしい環境汚染の防止」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-pollution-prevention",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策4",
+   "official_title": "地域文化の継承と発展",
+   "pillar": "共生の環",
+   "policy": "政策2",
+   "project_id": "jp-local-392014-project-2021-regional-culture",
+   "selection_basis": "掲載順4番目: 共生の環の政策2「地域文化に愛着を持ち、継承されるまち」の施策4「地域文化の継承と発展」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-regional-culture",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策5",
+   "official_title": "循環型社会の形成の推進",
+   "pillar": "共生の環",
+   "policy": "政策3",
+   "project_id": "jp-local-392014-project-2021-recycling-society",
+   "selection_basis": "掲載順5番目: 共生の環の政策3「環境負荷を低減し、新エネルギーを活用した地球にやさしいまち」の施策5「循環型社会の形成の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-recycling-society",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策6",
+   "official_title": "廃棄物の適正処理による環境負荷の低減",
+   "pillar": "共生の環",
+   "policy": "政策3",
+   "project_id": "jp-local-392014-project-2021-waste-treatment",
+   "selection_basis": "掲載順6番目: 共生の環の政策3「環境負荷を低減し、新エネルギーを活用した地球にやさしいまち」の施策6「廃棄物の適正処理による環境負荷の低減」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-waste-treatment",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策7",
+   "official_title": "低炭素社会の推進",
+   "pillar": "共生の環",
+   "policy": "政策3",
+   "project_id": "jp-local-392014-project-2021-low-carbon-society",
+   "selection_basis": "掲載順7番目: 共生の環の政策3「環境負荷を低減し、新エネルギーを活用した地球にやさしいまち」の施策7「低炭素社会の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-low-carbon-society",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策8",
+   "official_title": "平和理念の普及と人権尊重の社会づくり",
+   "pillar": "共生の環",
+   "policy": "政策4",
+   "project_id": "jp-local-392014-project-2021-peace-human-rights",
+   "selection_basis": "掲載順8番目: 共生の環の政策4「平和と人権が尊重され、男女が共に輝けるまち」の施策8「平和理念の普及と人権尊重の社会づくり」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-peace-human-rights",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策9",
+   "official_title": "男女が共に活躍できる社会づくり",
+   "pillar": "共生の環",
+   "policy": "政策4",
+   "project_id": "jp-local-392014-project-2021-gender-equality",
+   "selection_basis": "掲載順9番目: 共生の環の政策4「平和と人権が尊重され、男女が共に輝けるまち」の施策9「男女が共に活躍できる社会づくり」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-gender-equality",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策10",
+   "official_title": "地域の絆を強める地域コミュニティの活性化",
+   "pillar": "共生の環",
+   "policy": "政策5",
+   "project_id": "jp-local-392014-project-2021-community-activation",
+   "selection_basis": "掲載順10番目: 共生の環の政策5「多様な主体が連携し、市民と行政が協働するまち」の施策10「地域の絆を強める地域コミュニティの活性化」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-community-activation",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策11",
+   "official_title": "地域防災力の向上（命をつなぐ対策の推進）",
+   "pillar": "共生の環",
+   "policy": "政策5",
+   "project_id": "jp-local-392014-project-2021-community-disaster-resilience",
+   "selection_basis": "掲載順11番目: 共生の環の政策5「多様な主体が連携し、市民と行政が協働するまち」の施策11「地域防災力の向上（命をつなぐ対策の推進）」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-community-disaster-resilience",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策12",
+   "official_title": "地域住民の支え合いによる地域福祉の推進",
+   "pillar": "共生の環",
+   "policy": "政策5",
+   "project_id": "jp-local-392014-project-2021-community-welfare",
+   "selection_basis": "掲載順12番目: 共生の環の政策5「多様な主体が連携し、市民と行政が協働するまち」の施策12「地域住民の支え合いによる地域福祉の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-community-welfare",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策13",
+   "official_title": "ＮＰＯ・ボランティア活動の推進",
+   "pillar": "共生の環",
+   "policy": "政策5",
+   "project_id": "jp-local-392014-project-2021-npo-volunteer",
+   "selection_basis": "掲載順13番目: 共生の環の政策5「多様な主体が連携し、市民と行政が協働するまち」の施策13「ＮＰＯ・ボランティア活動の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-npo-volunteer",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策14",
+   "official_title": "生きがいづくりと介護予防の推進",
+   "pillar": "安心の環",
+   "policy": "政策6",
+   "project_id": "jp-local-392014-project-2021-ikigai-care-prevention",
+   "selection_basis": "掲載順14番目: 安心の環の政策6「住み慣れた地域で、自分らしく暮らせるまち」の施策14「生きがいづくりと介護予防の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-ikigai-care-prevention",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策15",
+   "official_title": "高齢者の地域生活支援",
+   "pillar": "安心の環",
+   "policy": "政策6",
+   "project_id": "jp-local-392014-project-2021-elderly-life-support",
+   "selection_basis": "掲載順15番目: 安心の環の政策6「住み慣れた地域で、自分らしく暮らせるまち」の施策15「高齢者の地域生活支援」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-elderly-life-support",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策16",
+   "official_title": "障がいのある人への支援",
+   "pillar": "安心の環",
+   "policy": "政策6",
+   "project_id": "jp-local-392014-project-2021-disability-support",
+   "selection_basis": "掲載順16番目: 安心の環の政策6「住み慣れた地域で、自分らしく暮らせるまち」の施策16「障がいのある人への支援」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-disability-support",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策17",
+   "official_title": "障がいのある人の社会参加の促進",
+   "pillar": "安心の環",
+   "policy": "政策6",
+   "project_id": "jp-local-392014-project-2021-disability-participation",
+   "selection_basis": "掲載順17番目: 安心の環の政策6「住み慣れた地域で、自分らしく暮らせるまち」の施策17「障がいのある人の社会参加の促進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-disability-participation",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策19",
+   "official_title": "生活困窮者の自立支援",
+   "pillar": "安心の環",
+   "policy": "政策6",
+   "project_id": "jp-local-392014-project-2021-livelihood-support",
+   "selection_basis": "掲載順19番目: 安心の環の政策6「住み慣れた地域で、自分らしく暮らせるまち」の施策19「生活困窮者の自立支援」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-livelihood-support",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策20",
+   "official_title": "地域医療体制と健康危機管理体制の確立",
+   "pillar": "安心の環",
+   "policy": "政策7",
+   "project_id": "jp-local-392014-project-2021-medical-crisis-system",
+   "selection_basis": "掲載順20番目: 安心の環の政策7「健康で安心して暮らせるまち」の施策20「地域医療体制と健康危機管理体制の確立」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-medical-crisis-system",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策21",
+   "official_title": "衛生的な生活環境づくりと動物愛護の推進",
+   "pillar": "安心の環",
+   "policy": "政策7",
+   "project_id": "jp-local-392014-project-2021-hygiene-animal-welfare",
+   "selection_basis": "掲載順21番目: 安心の環の政策7「健康で安心して暮らせるまち」の施策21「衛生的な生活環境づくりと動物愛護の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-hygiene-animal-welfare",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策22",
+   "official_title": "生涯を通じた心身の健康づくり支援",
+   "pillar": "安心の環",
+   "policy": "政策7",
+   "project_id": "jp-local-392014-project-2021-lifelong-health",
+   "selection_basis": "掲載順22番目: 安心の環の政策7「健康で安心して暮らせるまち」の施策22「生涯を通じた心身の健康づくり支援」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-lifelong-health",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策23",
+   "official_title": "子ども・子育て支援の充実",
+   "pillar": "育みの環",
+   "policy": "政策8",
+   "project_id": "jp-local-392014-project-2021-childcare-support",
+   "selection_basis": "掲載順23番目: 育みの環の政策8「子どもの安心・成長・自立を支えるまち」の施策23「子ども・子育て支援の充実」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-childcare-support",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策24",
+   "official_title": "心と体の健やかな成長への支援",
+   "pillar": "育みの環",
+   "policy": "政策8",
+   "project_id": "jp-local-392014-project-2021-child-growth-support",
+   "selection_basis": "掲載順24番目: 育みの環の政策8「子どもの安心・成長・自立を支えるまち」の施策24「心と体の健やかな成長への支援」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-child-growth-support",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策25",
+   "official_title": "生きる力を育む学校教育の充実",
+   "pillar": "育みの環",
+   "policy": "政策8",
+   "project_id": "jp-local-392014-project-2021-school-education",
+   "selection_basis": "掲載順25番目: 育みの環の政策8「子どもの安心・成長・自立を支えるまち」の施策25「生きる力を育む学校教育の充実」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-school-education",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策26",
+   "official_title": "安全で安心な教育環境の整備",
+   "pillar": "育みの環",
+   "policy": "政策8",
+   "project_id": "jp-local-392014-project-2021-education-environment",
+   "selection_basis": "掲載順26番目: 育みの環の政策8「子どもの安心・成長・自立を支えるまち」の施策26「安全で安心な教育環境の整備」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-education-environment",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策27",
+   "official_title": "青少年の健全な心と体の育成",
+   "pillar": "育みの環",
+   "policy": "政策8",
+   "project_id": "jp-local-392014-project-2021-youth-development",
+   "selection_basis": "掲載順27番目: 育みの環の政策8「子どもの安心・成長・自立を支えるまち」の施策27「青少年の健全な心と体の育成」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-youth-development",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策28",
+   "official_title": "高等学校教育の充実",
+   "pillar": "育みの環",
+   "policy": "政策8",
+   "project_id": "jp-local-392014-project-2021-high-school-education",
+   "selection_basis": "掲載順28番目: 育みの環の政策8「子どもの安心・成長・自立を支えるまち」の施策28「高等学校教育の充実」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-high-school-education",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策29",
+   "official_title": "学びが広がる生涯学習の推進",
+   "pillar": "育みの環",
+   "policy": "政策9",
+   "project_id": "jp-local-392014-project-2021-lifelong-learning",
+   "selection_basis": "掲載順29番目: 育みの環の政策9「いきいきと学び楽しみ、活躍できるまち」の施策29「学びが広がる生涯学習の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-lifelong-learning",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策30",
+   "official_title": "ライフステージに応じた生涯スポーツの推進",
+   "pillar": "育みの環",
+   "policy": "政策9",
+   "project_id": "jp-local-392014-project-2021-lifelong-sports",
+   "selection_basis": "掲載順30番目: 育みの環の政策9「いきいきと学び楽しみ、活躍できるまち」の施策30「ライフステージに応じた生涯スポーツの推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-lifelong-sports",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策31",
+   "official_title": "多様で魅力的な芸術・文化活動の推進",
+   "pillar": "育みの環",
+   "policy": "政策9",
+   "project_id": "jp-local-392014-project-2021-arts-culture",
+   "selection_basis": "掲載順31番目: 育みの環の政策9「いきいきと学び楽しみ、活躍できるまち」の施策31「多様で魅力的な芸術・文化活動の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-arts-culture",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策32",
+   "official_title": "先人から受け継いだ歴史文化・文化財保護の推進",
+   "pillar": "育みの環",
+   "policy": "政策9",
+   "project_id": "jp-local-392014-project-2021-cultural-heritage",
+   "selection_basis": "掲載順32番目: 育みの環の政策9「いきいきと学び楽しみ、活躍できるまち」の施策32「先人から受け継いだ歴史文化・文化財保護の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-cultural-heritage",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策33",
+   "official_title": "大地の恵みを活かした農業の振興",
+   "pillar": "地産の環",
+   "policy": "政策10",
+   "project_id": "jp-local-392014-project-2021-agriculture",
+   "selection_basis": "掲載順33番目: 地産の環の政策10「地域の豊かな資源を活かし、活力ある産業が発展するまち」の施策33「大地の恵みを活かした農業の振興」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-agriculture",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策34",
+   "official_title": "山・川・海の恵みを活かした林業・漁業の振興",
+   "pillar": "地産の環",
+   "policy": "政策10",
+   "project_id": "jp-local-392014-project-2021-forestry-fisheries",
+   "selection_basis": "掲載順34番目: 地産の環の政策10「地域の豊かな資源を活かし、活力ある産業が発展するまち」の施策34「山・川・海の恵みを活かした林業・漁業の振興」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-forestry-fisheries",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策35",
+   "official_title": "地場企業の強みを活かした産業の振興",
+   "pillar": "地産の環",
+   "policy": "政策10",
+   "project_id": "jp-local-392014-project-2021-local-industry",
+   "selection_basis": "掲載順35番目: 地産の環の政策10「地域の豊かな資源を活かし、活力ある産業が発展するまち」の施策35「地場企業の強みを活かした産業の振興」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-local-industry",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策36",
+   "official_title": "観光魅力創造・まごころ観光の推進",
+   "pillar": "地産の環",
+   "policy": "政策11",
+   "project_id": "jp-local-392014-project-2021-tourism",
+   "selection_basis": "掲載順36番目: 地産の環の政策11「にぎわいが創出され、いきいきと働けるまち」の施策36「観光魅力創造・まごころ観光の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-tourism",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策37",
+   "official_title": "魅力あふれる商業の振興",
+   "pillar": "地産の環",
+   "policy": "政策11",
+   "project_id": "jp-local-392014-project-2021-commerce",
+   "selection_basis": "掲載順37番目: 地産の環の政策11「にぎわいが創出され、いきいきと働けるまち」の施策37「魅力あふれる商業の振興」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-commerce",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策38",
+   "official_title": "新たな事業の創出と企業誘致",
+   "pillar": "地産の環",
+   "policy": "政策11",
+   "project_id": "jp-local-392014-project-2021-business-creation-investment",
+   "selection_basis": "掲載順38番目: 地産の環の政策11「にぎわいが創出され、いきいきと働けるまち」の施策38「新たな事業の創出と企業誘致」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-business-creation-investment",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策39",
+   "official_title": "いきいきと働ける環境づくり",
+   "pillar": "地産の環",
+   "policy": "政策11",
+   "project_id": "jp-local-392014-project-2021-work-environment",
+   "selection_basis": "掲載順39番目: 地産の環の政策11「にぎわいが創出され、いきいきと働けるまち」の施策39「いきいきと働ける環境づくり」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-work-environment",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策40",
+   "official_title": "地域特性を活かした、バランスの取れた都市の形成",
+   "pillar": "まちの環",
+   "policy": "政策12",
+   "project_id": "jp-local-392014-project-2021-balanced-urban-form",
+   "selection_basis": "掲載順40番目: まちの環の政策12「便利で快適に暮らせるまち」の施策40「地域特性を活かした、バランスの取れた都市の形成」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-balanced-urban-form",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策41",
+   "official_title": "安全で円滑な交通体系の整備",
+   "pillar": "まちの環",
+   "policy": "政策12",
+   "project_id": "jp-local-392014-project-2021-transport-system",
+   "selection_basis": "掲載順41番目: まちの環の政策12「便利で快適に暮らせるまち」の施策41「安全で円滑な交通体系の整備」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-transport-system",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策42",
+   "official_title": "魅力あふれる都市美・水と緑の整備",
+   "pillar": "まちの環",
+   "policy": "政策12",
+   "project_id": "jp-local-392014-project-2021-urban-beauty-greenery",
+   "selection_basis": "掲載順42番目: まちの環の政策12「便利で快適に暮らせるまち」の施策42「魅力あふれる都市美・水と緑の整備」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-urban-beauty-greenery",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策43",
+   "official_title": "安全で安定した水道水の供給",
+   "pillar": "まちの環",
+   "policy": "政策12",
+   "project_id": "jp-local-392014-project-2021-water-supply",
+   "selection_basis": "掲載順43番目: まちの環の政策12「便利で快適に暮らせるまち」の施策43「安全で安定した水道水の供給」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-water-supply",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策44",
+   "official_title": "命を守る対策の推進",
+   "pillar": "まちの環",
+   "policy": "政策13",
+   "project_id": "jp-local-392014-project-2021-life-protection-measures",
+   "selection_basis": "掲載順44番目: まちの環の政策13「災害に強く、安全に暮らせるまち」の施策44「命を守る対策の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-life-protection-measures",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策46",
+   "official_title": "消防・救急・医療体制の強化",
+   "pillar": "まちの環",
+   "policy": "政策13",
+   "project_id": "jp-local-392014-project-2021-fire-emergency-medical",
+   "selection_basis": "掲載順46番目: まちの環の政策13「災害に強く、安全に暮らせるまち」の施策46「消防・救急・医療体制の強化」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-fire-emergency-medical",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策47",
+   "official_title": "災害からの迅速な復旧",
+   "pillar": "まちの環",
+   "policy": "政策13",
+   "project_id": "jp-local-392014-project-2021-disaster-recovery",
+   "selection_basis": "掲載順47番目: まちの環の政策13「災害に強く、安全に暮らせるまち」の施策47「災害からの迅速な復旧」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-disaster-recovery",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策48",
+   "official_title": "復旧・復興体制の強化",
+   "pillar": "まちの環",
+   "policy": "政策13",
+   "project_id": "jp-local-392014-project-2021-recovery-system",
+   "selection_basis": "掲載順48番目: まちの環の政策13「災害に強く、安全に暮らせるまち」の施策48「復旧・復興体制の強化」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-recovery-system",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策49",
+   "official_title": "多様な交流・連携の推進",
+   "pillar": "自立の環",
+   "policy": "政策14",
+   "project_id": "jp-local-392014-project-2021-exchange-collaboration",
+   "selection_basis": "掲載順49番目: 自立の環の政策14「多様な交流や、新たな人の流れが生まれ、自立したまち」の施策49「多様な交流・連携の推進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-exchange-collaboration",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策52",
+   "official_title": "新しい人の流れを生み出す移住・定住の促進",
+   "pillar": "自立の環",
+   "policy": "政策14",
+   "project_id": "jp-local-392014-project-2021-migration-settlement",
+   "selection_basis": "掲載順52番目: 自立の環の政策14「多様な交流や、新たな人の流れが生まれ、自立したまち」の施策52「新しい人の流れを生み出す移住・定住の促進」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-migration-settlement",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策53",
+   "official_title": "市民から信頼される行政改革・財政の健全化",
+   "pillar": "自立の環",
+   "policy": "政策14",
+   "project_id": "jp-local-392014-project-2021-administrative-reform-finance",
+   "selection_basis": "掲載順53番目: 自立の環の政策14「多様な交流や、新たな人の流れが生まれ、自立したまち」の施策53「市民から信頼される行政改革・財政の健全化」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-administrative-reform-finance",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  },
+  {
+   "department": null,
+   "measure": "施策54",
+   "official_title": "持続可能な公共施設の提供",
+   "pillar": "自立の環",
+   "policy": "政策14",
+   "project_id": "jp-local-392014-project-2021-public-facilities",
+   "selection_basis": "掲載順54番目: 自立の環の政策14「多様な交流や、新たな人の流れが生まれ、自立したまち」の施策54「持続可能な公共施設の提供」を選定した。母集団は2011高知市総合計画後期基本計画の施策54件（うち再掲4件を除く50件）の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+   "series_id": "jp-local-392014-project-series-public-facilities",
+   "source_ids": [
+    "kochi-city-latter-plan-page",
+    "kochi-city-latter-plan-full",
+    "kochi-city-latter-plan-summary"
+   ]
+  }
+ ]
+}
