@@ -41,21 +41,23 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 229
-    assert len({record["id"] for record in catalog["records"]}) == 229
+    assert len(catalog["records"]) == 237
+    assert len({record["id"] for record in catalog["records"]}) == 237
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 48
+    assert len(terms) == 50
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-032018",
-        "jp-local-372013",
         "jp-local-022012",
+        "jp-local-382019",
         "jp-local-020001",
         "jp-local-030007",
+        "jp-local-370002",
+        "jp-local-372013",
         "jp-local-062014",
         "jp-local-400009",
         "jp-local-401307",
@@ -185,17 +187,16 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
     # (2026-02-08) stated in the election commission's 2025-05-16
     # press release, and the two values agree.
     expected_term_ends = {
-        # Takamatsu City's end (2027-05-01) is stated directly
-        # by the mayor himself in the official record of his
-        # 2026-09-30 regular press conference ("my term runs
-        # until May 1 next year"); its start (2023-05-02) is
-        # likewise stated directly by the mayor in his official
-        # policy speech of 2023-05-30, and the two values agree
-        # with the four-year cycle. Cross-checking the end
-        # against the Kagawa Prefectural Election Commission's
-        # term-expiry list is still outstanding and is recorded
-        # as an open question in the evidence packet.
-        "jp-local-372013": "2027-05-01",
+        # Matsuyama City's end (2030-11-27) is the statutory
+        # four-year calculation from its start (2026-11-28); the
+        # start follows the day after the previous mayor's expiry
+        # (2026-11-27), which the Ehime Prefectural Election
+        # Commission's official term-expiry list states directly
+        # (2026-06-17 edition). The list had not yet been updated
+        # to the new mayor at registration time, so the end is a
+        # calculated value pending cross-check against the updated
+        # list (see the evidence packet's open questions).
+        "jp-local-382019": "2030-11-27",
         # Aomori City's end (2027-06-03) is stated directly in
         # the Aomori Prefectural Election Commission's official
         # term-expiry list (2026-11-25 edition: 青森市 R9.6.3);
@@ -412,6 +413,27 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # term, and follows the Article 259 proviso chain from
         # the previous term's expiry (2023-09-10) printed in the
         # same profile.
+        # Kagawa Prefecture's end (2030-09-04) is stated directly in
+        # the federation of prefectural election commissions'
+        # governor list; its start (2026-09-05) is constructed from
+        # that printed expiry and the previous term's start
+        # (2022-09-05, supported by the prefecture's inauguration
+        # greeting published that day) under the Article 259
+        # proviso chain, because no prefectural document printing
+        # the start date itself could be found; the construction
+        # and limit are recorded in the evidence packet.
+        "jp-local-370002": "2030-09-04",
+        # Takamatsu City's end (2027-05-01) is stated directly
+        # by the mayor himself in the official record of his
+        # 2026-09-30 regular press conference ("my term runs
+        # until May 1 next year"); its start (2023-05-02) is
+        # likewise stated directly by the mayor in his official
+        # policy speech of 2023-05-30, and the two values agree
+        # with the four-year cycle. Cross-checking the end
+        # against the Kagawa Prefectural Election Commission's
+        # term-expiry list is still outstanding and is recorded
+        # as an open question in the evidence packet.
+        "jp-local-372013": "2027-05-01",
         "jp-local-030007": "2027-09-10",
         # Morioka City's end (2027-09-01) is stated directly in the
         # Iwate Prefectural Election Commission's official
@@ -498,10 +520,12 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-070009": "2026-11-12",
         "jp-local-020001": "2023-06-29",
         "jp-local-022012": "2023-06-04",
+        "jp-local-382019": "2026-11-28",
         "jp-local-072010": "2025-12-08",
         "jp-local-030007": "2023-09-11",
-        "jp-local-032018": "2023-09-02",
+        "jp-local-370002": "2026-09-05",
         "jp-local-372013": "2023-05-02",
+        "jp-local-032018": "2023-09-02",
     }
     for term in terms:
         assert term["term_start"] == expected_term_starts[term["municipality_id"]]
@@ -670,6 +694,23 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     # it is not adopted as a primary source (see the source search
     # record; the question is revisited at stage 3).
     assert by_municipality["jp-local-032018"]["manifesto_source_ids"] == []
+    # Aomori City registers no manifesto source either: the 2023
+    # bulletin issuance ordinance exists, but the bulletin itself
+    # could not be located on the current official pages, in the
+    # prefectural election record or in the archived captures
+    # checked at stage 1 (see the source search record; the full
+    # search is stage 3).
+    assert by_municipality["jp-local-022012"]["manifesto_source_ids"] == []
+    # Matsuyama City registers the 2026 bulletin: it was published
+    # on the city election commission's official page during the
+    # election (confirmed at stage 0) and removed after the
+    # election, but the Wayback Machine capture of the official
+    # URL was retrieved and visually confirmed, so the bulletin is
+    # connected to the mayor's term at stage 1 (the Sendai City
+    # archived-copy precedent).
+    assert by_municipality["jp-local-382019"]["manifesto_source_ids"] == [
+        "matsuyama-city-mayor-election-2026-bulletin",
+    ]
     # Takamatsu City registers no manifesto source either: the
     # 2023 bulletin was issued and distributed (documented in the
     # city election commission's own results record), but it is
@@ -680,13 +721,6 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     # as a primary source (see the source search record; the
     # question is revisited at stage 3).
     assert by_municipality["jp-local-372013"]["manifesto_source_ids"] == []
-    # Aomori City registers no manifesto source either: the 2023
-    # bulletin issuance ordinance exists, but the bulletin itself
-    # could not be located on the current official pages, in the
-    # prefectural election record or in the archived captures
-    # checked at stage 1 (see the source search record; the full
-    # search is stage 3).
-    assert by_municipality["jp-local-022012"]["manifesto_source_ids"] == []
 
 
 def test_every_executive_has_evidence_and_known_sources() -> None:

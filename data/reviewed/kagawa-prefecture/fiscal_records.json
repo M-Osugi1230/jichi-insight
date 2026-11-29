@@ -1,0 +1,67 @@
+[
+  {
+    "id": "jp-local-370002-fiscal-2026-total-revenue",
+    "municipality_id": "jp-local-370002",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "total_revenue",
+    "metric_label": "一般会計歳入総額",
+    "amount_yen": 522199000000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "県『財政事情（第157回、令和8年5月）』「令和8年度当初予算の概要」の印字値。一般会計歳入予算の内訳（第1表）の合計とも一致する。香川県議会の令和8年2月定例会議決一覧では、議案第1号「令和8年度香川県一般会計予算議案」は2026年3月16日に「原案可決」と記録されている。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "kagawa-pref-budget-2026-fiscal-report",
+      "kagawa-pref-assembly-2026-feb-session-results"
+    ]
+  },
+  {
+    "id": "jp-local-370002-fiscal-2026-local-tax",
+    "municipality_id": "jp-local-370002",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "local_tax",
+    "metric_label": "一般会計県税",
+    "amount_yen": 141421012000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "同財政事情の第1表「一般会計歳入予算の内訳」の県税の印字値（前年度当初133,729,011千円、増減7,692,001千円と整合）。県税の内訳表でも、普通税141,417,012千円と目的税（狩猟税）4,000千円の合計が141,421,012千円と一致する。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "kagawa-pref-budget-2026-fiscal-report"
+    ]
+  },
+  {
+    "id": "jp-local-370002-fiscal-2026-total-expenditure",
+    "municipality_id": "jp-local-370002",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "total_expenditure",
+    "metric_label": "一般会計歳出総額",
+    "amount_yen": 522199000000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "同財政事情の第3表「一般会計歳出予算の目的別内訳」の合計の印字値で、歳入総額と同額である。議決は議案第1号として2026年3月16日に「原案可決」。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "kagawa-pref-budget-2026-fiscal-report",
+      "kagawa-pref-assembly-2026-feb-session-results"
+    ]
+  }
+]
