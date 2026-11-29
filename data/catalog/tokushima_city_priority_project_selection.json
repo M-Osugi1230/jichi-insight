@@ -1,0 +1,512 @@
+{
+  "as_of": "2026-11-29",
+  "issue": 1159,
+  "municipality_id": "jp-local-362018",
+  "plan_title": "徳島市総合計画2025基本計画",
+  "population": {
+    "basis": "徳島市総合計画2025（基本構想: 2025年度から概ね10年後を展望、基本計画: 前期2025年度～2029年度・後期2030年度～2034年度、アクションプラン: 毎年度見直し・現行は令和8年度版）の体系を母集団とする。計画は将来像『おどる街 つながる笑顔 水都とくしま』と3つの基本理念の下に6つの政策を置き、各政策の下に合計31の施策を置く。前期基本計画は政策レベルの総合的な成果指標9件を設定し、施策ごとに目指す姿・展開方針・KPI（当初値・目標値）を設定する。",
+    "description": "登録単位は施策とした。理由は次のとおり。第一に、段階0棚卸しと段階1の plan_review が本計画の登録単位の候補を6政策の下の施策とし、plan_review は施策と成果指標の昇格を次アクションとして枠組みを保持していた。第二に、基本計画の最終本編は施策ごとに目指す姿・展開方針・KPI（当初値・目標値）を完結した単位で定めており、計画の公式の体系単位と一致する。第三に、市の進行管理は令和8年度評価委員会の施策評価シートが施策単位でKPIの実績値・進捗状況と施策の評価（A～D）を公表しており、公式評価の公表単位とも一致する。総合的な成果指標9件は政策レベルの指標であり、配下の施策へ帰属させることはできないため、本登録のKPIには含めず、その進捗は plan_review に記録した。アクションプラン（令和8年度版）の事業は事業単位の実施計画であり、施策単位の登録対象とはしない。前計画（徳島市総合計画2021）の施策との対応付けは、公式対応表がないため行っていない。",
+    "item_count": 31,
+    "unit": "measure"
+  },
+  "schema_version": "0.1.0",
+  "selection_rule": "母集団（31施策）の全件を、計画本編の掲載順（政策番号・施策番号順）に選定する。金額の大小では選ばない。",
+  "selections": [
+    {
+      "department": "都市整備室、都市建設政策課、地域交通課、道路建設課",
+      "measure": "施策01",
+      "official_title": "コンパクトで機能的なまちづくり",
+      "pillar": "政策1 魅力あふれる都市空間の創造",
+      "policy": "政策1",
+      "project_id": "jp-local-362018-project-2025-compact-city-development",
+      "selection_basis": "掲載順1番目: 政策1 魅力あふれる都市空間の創造の施策01「コンパクトで機能的なまちづくり」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-compact-city-development",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "公園緑地課、都市建設政策課",
+      "measure": "施策02",
+      "official_title": "多機能な都市空間の創出",
+      "pillar": "政策1 魅力あふれる都市空間の創造",
+      "policy": "政策1",
+      "project_id": "jp-local-362018-project-2025-multifunctional-urban-space",
+      "selection_basis": "掲載順2番目: 政策1 魅力あふれる都市空間の創造の施策02「多機能な都市空間の創出」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-multifunctional-urban-space",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "環境保全課",
+      "measure": "施策03",
+      "official_title": "環境の保全と向上",
+      "pillar": "政策1 魅力あふれる都市空間の創造",
+      "policy": "政策1",
+      "project_id": "jp-local-362018-project-2025-environment-conservation",
+      "selection_basis": "掲載順3番目: 政策1 魅力あふれる都市空間の創造の施策03「環境の保全と向上」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-environment-conservation",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "環境政策課、環境施設整備室",
+      "measure": "施策04",
+      "official_title": "循環型社会・廃棄物処理の推進",
+      "pillar": "政策1 魅力あふれる都市空間の創造",
+      "policy": "政策1",
+      "project_id": "jp-local-362018-project-2025-recycling-waste",
+      "selection_basis": "掲載順4番目: 政策1 魅力あふれる都市空間の創造の施策04「循環型社会・廃棄物処理の推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-recycling-waste",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "環境保全課、上下水道局",
+      "measure": "施策05",
+      "official_title": "汚水対策の推進",
+      "pillar": "政策1 魅力あふれる都市空間の創造",
+      "policy": "政策1",
+      "project_id": "jp-local-362018-project-2025-sewage-measures",
+      "selection_basis": "掲載順5番目: 政策1 魅力あふれる都市空間の創造の施策05「汚水対策の推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-sewage-measures",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "農林水産課、耕地課",
+      "measure": "施策06",
+      "official_title": "農林水産業の振興",
+      "pillar": "政策2 持続可能な徳島経済の創出",
+      "policy": "政策2",
+      "project_id": "jp-local-362018-project-2025-agriculture-forestry-fisheries",
+      "selection_basis": "掲載順6番目: 政策2 持続可能な徳島経済の創出の施策06「農林水産業の振興」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-agriculture-forestry-fisheries",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "経済政策課",
+      "measure": "施策07",
+      "official_title": "商工業等の振興",
+      "pillar": "政策2 持続可能な徳島経済の創出",
+      "policy": "政策2",
+      "project_id": "jp-local-362018-project-2025-commerce-industry",
+      "selection_basis": "掲載順7番目: 政策2 持続可能な徳島経済の創出の施策07「商工業等の振興」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-commerce-industry",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "経済政策課",
+      "measure": "施策08",
+      "official_title": "働く環境づくりの推進",
+      "pillar": "政策2 持続可能な徳島経済の創出",
+      "policy": "政策2",
+      "project_id": "jp-local-362018-project-2025-work-environment",
+      "selection_basis": "掲載順8番目: 政策2 持続可能な徳島経済の創出の施策08「働く環境づくりの推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-work-environment",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "にぎわい交流課、とくしま動物園",
+      "measure": "施策09",
+      "official_title": "観光・交流の促進",
+      "pillar": "政策2 持続可能な徳島経済の創出",
+      "policy": "政策2",
+      "project_id": "jp-local-362018-project-2025-tourism-exchange",
+      "selection_basis": "掲載順9番目: 政策2 持続可能な徳島経済の創出の施策09「観光・交流の促進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-tourism-exchange",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "企画政策課",
+      "measure": "施策10",
+      "official_title": "全国との多様なつながりの拡大",
+      "pillar": "政策2 持続可能な徳島経済の創出",
+      "policy": "政策2",
+      "project_id": "jp-local-362018-project-2025-national-connections",
+      "selection_basis": "掲載順10番目: 政策2 持続可能な徳島経済の創出の施策10「全国との多様なつながりの拡大」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-national-connections",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "危機管理課、防災対策課",
+      "measure": "施策11",
+      "official_title": "防災・減災対策の推進",
+      "pillar": "政策3 安全安心な生活環境の整備",
+      "policy": "政策3",
+      "project_id": "jp-local-362018-project-2025-disaster-prevention",
+      "selection_basis": "掲載順11番目: 政策3 安全安心な生活環境の整備の施策11「防災・減災対策の推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-disaster-prevention",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "消防局警防課、消防局予防課、消防局総務課",
+      "measure": "施策12",
+      "official_title": "消防・救急体制の充実",
+      "pillar": "政策3 安全安心な生活環境の整備",
+      "policy": "政策3",
+      "project_id": "jp-local-362018-project-2025-fire-emergency",
+      "selection_basis": "掲載順12番目: 政策3 安全安心な生活環境の整備の施策12「消防・救急体制の充実」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-fire-emergency",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "市民生活相談課",
+      "measure": "施策13",
+      "official_title": "生活安全の推進",
+      "pillar": "政策3 安全安心な生活環境の整備",
+      "policy": "政策3",
+      "project_id": "jp-local-362018-project-2025-life-safety",
+      "selection_basis": "掲載順13番目: 政策3 安全安心な生活環境の整備の施策13「生活安全の推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-life-safety",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "道路維持課、道路建設課",
+      "measure": "施策14",
+      "official_title": "生活道路の整備",
+      "pillar": "政策3 安全安心な生活環境の整備",
+      "policy": "政策3",
+      "project_id": "jp-local-362018-project-2025-local-roads",
+      "selection_basis": "掲載順14番目: 政策3 安全安心な生活環境の整備の施策14「生活道路の整備」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-local-roads",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "上下水道局",
+      "measure": "施策15",
+      "official_title": "上水道の整備",
+      "pillar": "政策3 安全安心な生活環境の整備",
+      "policy": "政策3",
+      "project_id": "jp-local-362018-project-2025-water-supply",
+      "selection_basis": "掲載順15番目: 政策3 安全安心な生活環境の整備の施策15「上水道の整備」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-water-supply",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "河川水路課、上下水道局",
+      "measure": "施策16",
+      "official_title": "雨水対策の推進",
+      "pillar": "政策3 安全安心な生活環境の整備",
+      "policy": "政策3",
+      "project_id": "jp-local-362018-project-2025-rainwater-measures",
+      "selection_basis": "掲載順16番目: 政策3 安全安心な生活環境の整備の施策16「雨水対策の推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-rainwater-measures",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "建築指導課、住宅課",
+      "measure": "施策17",
+      "official_title": "住環境の整備",
+      "pillar": "政策3 安全安心な生活環境の整備",
+      "policy": "政策3",
+      "project_id": "jp-local-362018-project-2025-housing-environment",
+      "selection_basis": "掲載順17番目: 政策3 安全安心な生活環境の整備の施策17「住環境の整備」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-housing-environment",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "子ども健康課、健康長寿課、市民病院",
+      "measure": "施策18",
+      "official_title": "健康づくりの推進",
+      "pillar": "政策4 生涯健やかな暮らしの実現",
+      "policy": "政策4",
+      "project_id": "jp-local-362018-project-2025-health-promotion",
+      "selection_basis": "掲載順18番目: 政策4 生涯健やかな暮らしの実現の施策18「健康づくりの推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-health-promotion",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "生活福祉第一・第二課、保険年金課",
+      "measure": "施策19",
+      "official_title": "社会保障の充実",
+      "pillar": "政策4 生涯健やかな暮らしの実現",
+      "policy": "政策4",
+      "project_id": "jp-local-362018-project-2025-social-security",
+      "selection_basis": "掲載順19番目: 政策4 生涯健やかな暮らしの実現の施策19「社会保障の充実」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-social-security",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "健康福祉政策課",
+      "measure": "施策20",
+      "official_title": "地域福祉の充実",
+      "pillar": "政策4 生涯健やかな暮らしの実現",
+      "policy": "政策4",
+      "project_id": "jp-local-362018-project-2025-community-welfare",
+      "selection_basis": "掲載順20番目: 政策4 生涯健やかな暮らしの実現の施策20「地域福祉の充実」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-community-welfare",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "健康長寿課、高齢介護課",
+      "measure": "施策21",
+      "official_title": "高齢者福祉の充実",
+      "pillar": "政策4 生涯健やかな暮らしの実現",
+      "policy": "政策4",
+      "project_id": "jp-local-362018-project-2025-elderly-welfare",
+      "selection_basis": "掲載順21番目: 政策4 生涯健やかな暮らしの実現の施策21「高齢者福祉の充実」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-elderly-welfare",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "障害福祉課",
+      "measure": "施策22",
+      "official_title": "障害者福祉の充実",
+      "pillar": "政策4 生涯健やかな暮らしの実現",
+      "policy": "政策4",
+      "project_id": "jp-local-362018-project-2025-disability-welfare",
+      "selection_basis": "掲載順22番目: 政策4 生涯健やかな暮らしの実現の施策22「障害者福祉の充実」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-disability-welfare",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "子ども政策課、子育て支援課、こども家庭センター",
+      "measure": "施策23",
+      "official_title": "子ども・子育て支援の充実",
+      "pillar": "政策5 こどもまんなか社会の推進",
+      "policy": "政策5",
+      "project_id": "jp-local-362018-project-2025-child-rearing-support",
+      "selection_basis": "掲載順23番目: 政策5 こどもまんなか社会の推進の施策23「子ども・子育て支援の充実」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-child-rearing-support",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "学校教育課、体育保健給食課、学校教育課・子ども保育課、教育研究所",
+      "measure": "施策24",
+      "official_title": "「生きる力」を育む学校教育の推進",
+      "pillar": "政策5 こどもまんなか社会の推進",
+      "policy": "政策5",
+      "project_id": "jp-local-362018-project-2025-school-education-vitality",
+      "selection_basis": "掲載順24番目: 政策5 こどもまんなか社会の推進の施策24「「生きる力」を育む学校教育の推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-school-education-vitality",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "教育委員会総務課、学校教育課",
+      "measure": "施策25",
+      "official_title": "信頼される教育環境の実現",
+      "pillar": "政策5 こどもまんなか社会の推進",
+      "policy": "政策5",
+      "project_id": "jp-local-362018-project-2025-trusted-education-environment",
+      "selection_basis": "掲載順25番目: 政策5 こどもまんなか社会の推進の施策25「信頼される教育環境の実現」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-trusted-education-environment",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "社会教育課、青少年育成補導センター、教育研究所",
+      "measure": "施策26",
+      "official_title": "心豊かでたくましい青少年の育成",
+      "pillar": "政策5 こどもまんなか社会の推進",
+      "policy": "政策5",
+      "project_id": "jp-local-362018-project-2025-youth-development",
+      "selection_basis": "掲載順26番目: 政策5 こどもまんなか社会の推進の施策26「心豊かでたくましい青少年の育成」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-youth-development",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "人権推進課、学校教育課、教育研究所、社会教育課、総務課",
+      "measure": "施策27",
+      "official_title": "人権尊重・多文化共生社会の実現",
+      "pillar": "政策6 誰もが活躍できる場の提供",
+      "policy": "政策6",
+      "project_id": "jp-local-362018-project-2025-human-rights-multicultural",
+      "selection_basis": "掲載順27番目: 政策6 誰もが活躍できる場の提供の施策27「人権尊重・多文化共生社会の実現」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-human-rights-multicultural",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "男女共同参画センター",
+      "measure": "施策28",
+      "official_title": "男女共同参画社会の実現",
+      "pillar": "政策6 誰もが活躍できる場の提供",
+      "policy": "政策6",
+      "project_id": "jp-local-362018-project-2025-gender-equality",
+      "selection_basis": "掲載順28番目: 政策6 誰もが活躍できる場の提供の施策28「男女共同参画社会の実現」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-gender-equality",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "文化スポーツ振興課",
+      "measure": "施策29",
+      "official_title": "文化芸術・スポーツの振興",
+      "pillar": "政策6 誰もが活躍できる場の提供",
+      "policy": "政策6",
+      "project_id": "jp-local-362018-project-2025-culture-sports",
+      "selection_basis": "掲載順29番目: 政策6 誰もが活躍できる場の提供の施策29「文化芸術・スポーツの振興」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-culture-sports",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "社会教育課",
+      "measure": "施策30",
+      "official_title": "生涯を通じた学びと文化財の継承",
+      "pillar": "政策6 誰もが活躍できる場の提供",
+      "policy": "政策6",
+      "project_id": "jp-local-362018-project-2025-lifelong-learning-cultural-properties",
+      "selection_basis": "掲載順30番目: 政策6 誰もが活躍できる場の提供の施策30「生涯を通じた学びと文化財の継承」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-lifelong-learning-cultural-properties",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    },
+    {
+      "department": "市民協働課",
+      "measure": "施策31",
+      "official_title": "地域自治・協働の推進",
+      "pillar": "政策6 誰もが活躍できる場の提供",
+      "policy": "政策6",
+      "project_id": "jp-local-362018-project-2025-community-autonomy-collaboration",
+      "selection_basis": "掲載順31番目: 政策6 誰もが活躍できる場の提供の施策31「地域自治・協働の推進」を選定した。母集団は徳島市総合計画2025基本計画の31施策の全件であり、本登録では全件を選定した。金額の大小では選んでいない。",
+      "series_id": "jp-local-362018-project-series-community-autonomy-collaboration",
+      "source_ids": [
+        "tokushima-city-sougoukeikaku2025-page",
+        "tokushima-city-sougoukeikaku2025-plan",
+        "tokushima-city-sougoukeikaku2025-eval-r8-page",
+        "tokushima-city-sougoukeikaku2025-evalsheet-r8"
+      ]
+    }
+  ]
+}
