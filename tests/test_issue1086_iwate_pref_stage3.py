@@ -342,7 +342,7 @@ def test_search_and_review_records() -> None:
     assert "ダイジェストによる原典との同一性照合は行えていない" in search["review_note"]
 
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 43
+    assert len(reviews) == 44
     review = next(record for record in reviews if record["id"] == REVIEW_ID)
     assert review["executive_term_id"] == TERM_ID
     assert review["source_id"] == BULLETIN_ID
@@ -372,7 +372,7 @@ def test_search_and_review_records() -> None:
             "data/entities/executives/manifesto_review_evidence_packets.json"
         )
     }
-    assert len(review_packets) == 43
+    assert len(review_packets) == 44
     review_packet = review_packets[REVIEW_ID]
     assert review_packet["id"] == "evidence-iwate-pref-2023-manifesto-review"
     assert review_packet["subject_type"] == "manifesto_review"

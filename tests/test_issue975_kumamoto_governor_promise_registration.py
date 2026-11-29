@@ -166,7 +166,7 @@ def test_no_promises_or_review_are_created_for_the_term() -> None:
     assert all(p["executive_term_id"] != TERM_ID for p in promises)
 
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 43
+    assert len(reviews) == 44
     assert all(r["executive_term_id"] != TERM_ID for r in reviews)
 
     terms = load_json("data/entities/executives/executive_terms.json")
