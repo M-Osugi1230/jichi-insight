@@ -24895,5 +24895,925 @@
       "「マニフェスト＋39」の39政策の全項目は公報に掲載されておらず（ダイジェストのみ）、詳細は候補者の公式サイトで公表する旨が記載されている。その安定した所在が確認できれば、登録済みの公約文と照合する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-001",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-001",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高騰対策」の柱「そだてる」の本文2文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高騰対策」の柱「そだてる」の本文",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「切れ目のない子育て支援」（jp-local-382019-project-2025-seamless-childcare-support）へ接続した。給食費の無償化は子育て世帯の費用負担の軽減として同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「学校教育の推進」（jp-local-382019-project-2025-school-education）へ接続した。中学校給食と通学支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「良好な移動環境の整備」（jp-local-382019-project-2025-mobility-environment）へ接続した。シルバーパス・通院パスと交通空白地域の解消は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-002",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-002",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高騰対策」の柱「まもる」の本文2文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高騰対策」の柱「まもる」の本文",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「切れ目のない子育て支援」（jp-local-382019-project-2025-seamless-childcare-support）へ接続した。子育て・ひとり親世帯への支援と保育事業者への支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「高齢者福祉の充実」（jp-local-382019-project-2025-elderly-welfare）へ接続した。高齢者世帯への買い物支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「医療・保健・衛生体制の整備」（jp-local-382019-project-2025-medical-health-system）へ接続した。医療・介護事業者への支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-003",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-003",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高騰対策」の柱「かせぐ」の本文2文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高騰対策」の柱「かせぐ」の本文",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域経済を支える人づくりの推進」（jp-local-382019-project-2025-human-resources-economy）へ接続した。雇用を守り賃上げを後押しする取組は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域産業の振興」（jp-local-382019-project-2025-regional-industry）へ接続した。中小企業の設備投資・デジタル化・販路拡大への支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-004",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-004",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「暮らしと所得につなぐ 重点3政策」の重点政策1の見出し文と説明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「暮らしと所得につなぐ 重点3政策」の重点政策1の見出しと説明文",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「人を引き付けるまちの魅力向上」（jp-local-382019-project-2025-city-appeal）へ接続した。道後への回遊とにぎわいづくりは同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域産業の振興」（jp-local-382019-project-2025-regional-industry）へ接続した。商店街と地域経済の活性化は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「にぎわいのある都市空間の形成」（jp-local-382019-project-2025-urban-space-vitality）へ接続した。堀之内公園を起点とするにぎわいづくりは同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-005",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-005",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「暮らしと所得につなぐ 重点3政策」の重点政策2の見出し文と説明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「暮らしと所得につなぐ 重点3政策」の重点政策2の見出しと説明文",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「交通基盤の整備」（jp-local-382019-project-2025-transport-infrastructure）へ接続した。JR松山駅は同施策が対象とする交通拠点に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「にぎわいのある都市空間の形成」（jp-local-382019-project-2025-urban-space-vitality）へ接続した。駅周辺を人が集う場所とする取組は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-006",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-006",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「暮らしと所得につなぐ 重点3政策」の重点政策3の見出し文と説明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「暮らしと所得につなぐ 重点3政策」の重点政策3の見出しと説明文",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「良好な移動環境の整備」（jp-local-382019-project-2025-mobility-environment）へ接続した。交通空白の解消と免許返納後の移動の支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「交通基盤の整備」（jp-local-382019-project-2025-transport-infrastructure）へ接続した。渋滞交差点の改善と道路の改善は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-007",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-007",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高対策を広げる 8つの政策テーマ」のテーマ1「子育て・学び」のテーマ名と表明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高対策を広げる 8つの政策テーマ」のテーマ1「子育て・学び」",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「切れ目のない子育て支援」（jp-local-382019-project-2025-seamless-childcare-support）へ接続した。子育ては同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「学校教育の推進」（jp-local-382019-project-2025-school-education）へ接続した。学びへの支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。",
+      "公報は「64分野／100の約束」の枠組みを示すが、100の約束の項目そのものは公報に掲載されていない。詳細が候補者・市長の公式発信等で安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-008",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-008",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高対策を広げる 8つの政策テーマ」のテーマ2「若者・挑戦」のテーマ名と表明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高対策を広げる 8つの政策テーマ」のテーマ2「若者・挑戦」",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域経済を支える人づくりの推進」（jp-local-382019-project-2025-human-resources-economy）へ接続した。若者の挑戦を支える人づくりは同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。",
+      "公報は「64分野／100の約束」の枠組みを示すが、100の約束の項目そのものは公報に掲載されていない。詳細が候補者・市長の公式発信等で安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-009",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-009",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高対策を広げる 8つの政策テーマ」のテーマ3「防災・安全」のテーマ名と表明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高対策を広げる 8つの政策テーマ」のテーマ3「防災・安全」",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域の防災力向上」（jp-local-382019-project-2025-disaster-resilience）へ接続した。防災は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「消防・救急・救助体制の整備」（jp-local-382019-project-2025-fire-emergency-rescue）へ接続した。命を守る体制は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。",
+      "公報は「64分野／100の約束」の枠組みを示すが、100の約束の項目そのものは公報に掲載されていない。詳細が候補者・市長の公式発信等で安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-010",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-010",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高対策を広げる 8つの政策テーマ」のテーマ4「医療・看護・福祉・介護」のテーマ名と表明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高対策を広げる 8つの政策テーマ」のテーマ4「医療・看護・福祉・介護」",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「高齢者福祉の充実」（jp-local-382019-project-2025-elderly-welfare）へ接続した。介護は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域福祉の促進」（jp-local-382019-project-2025-community-welfare）へ接続した。福祉は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「医療・保健・衛生体制の整備」（jp-local-382019-project-2025-medical-health-system）へ接続した。医療・看護は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。",
+      "公報は「64分野／100の約束」の枠組みを示すが、100の約束の項目そのものは公報に掲載されていない。詳細が候補者・市長の公式発信等で安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-011",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-011",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高対策を広げる 8つの政策テーマ」のテーマ5「移動・暮らし」のテーマ名と表明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高対策を広げる 8つの政策テーマ」のテーマ5「移動・暮らし」",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「良好な移動環境の整備」（jp-local-382019-project-2025-mobility-environment）へ接続した。通院・買い物のための移動は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「DX の推進」（jp-local-382019-project-2025-dx-promotion）へ接続した。手続きの負担の軽減は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。",
+      "公報は「64分野／100の約束」の枠組みを示すが、100の約束の項目そのものは公報に掲載されていない。詳細が候補者・市長の公式発信等で安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-012",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-012",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高対策を広げる 8つの政策テーマ」のテーマ6「仕事・所得」のテーマ名と表明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高対策を広げる 8つの政策テーマ」のテーマ6「仕事・所得」",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域経済を支える人づくりの推進」（jp-local-382019-project-2025-human-resources-economy）へ接続した。働く人への支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域産業の振興」（jp-local-382019-project-2025-regional-industry）へ接続した。所得の向上は地域産業の振興と対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。",
+      "公報は「64分野／100の約束」の枠組みを示すが、100の約束の項目そのものは公報に掲載されていない。詳細が候補者・市長の公式発信等で安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-013",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-013",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高対策を広げる 8つの政策テーマ」のテーマ7「商売・産業」のテーマ名と表明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高対策を広げる 8つの政策テーマ」のテーマ7「商売・産業」",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域経済を支える人づくりの推進」（jp-local-382019-project-2025-human-resources-economy）へ接続した。次の担い手の育成は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「地域産業の振興」（jp-local-382019-project-2025-regional-industry）へ接続した。地元の商いへの支援は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。",
+      "公報は「64分野／100の約束」の枠組みを示すが、100の約束の項目そのものは公報に掲載されていない。詳細が候補者・市長の公式発信等で安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsuyama-city-2026-promise-014",
+    "subject_type": "promise",
+    "subject_id": "jp-local-382019-executive-2026-11-28-promise-014",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中野たいせい候補欄から、「物価高対策を広げる 8つの政策テーマ」のテーマ8「観光・交流」のテーマ名と表明文をそのまま転記した。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中野たいせい候補欄の「物価高対策を広げる 8つの政策テーマ」のテーマ8「観光・交流」",
+        "decision": "accepted",
+        "review_note": "公報の候補者欄は画像形式のため、PDFの描画画像（150dpi・300dpi）で照合した。版面の改行は文の区切りとしてのみ扱い、字間・装飾は転記文に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松山市選挙管理委員会が発行した公式選挙公報そのものである。選挙期間中は市選管の現行公式ページ「候補者情報・選挙公報」から公開され、段階0棚卸しで現存を直接確認したが、段階1の確認時点（2026年11月29日）では同ページからリンクが外れ、公報PDFの現行URLは404となっていた。段階3では Wayback Machine の公式URL保存分（2026年11月12日取得、HTTP 200）を改めて取得し（4,526,645バイト）、段階1で出典カタログに登録した取得ファイルのSHA-256（d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）と一致することを確認した。保存分は全2ページで、1ページ目に田中エリナ・木下ごう両候補の欄、2ページ目に中野たいせい候補欄が掲載されており、全候補欄の保存を確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（150dpi・300dpi）の目視転記を正とし、複数解像度で照合した。公式URLの保存コピーによる担保は docs/VERIFICATION_CRITERIA.md の段階3基準（2）に該当し、この来歴のため confidence は high とした。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "公報の表頭（松山市選挙管理委員会の発行表示）と、段階1の探索記録 manifesto-source-search-matsuyama-city-2026 および出典カタログの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。市選管の公式ページに公報が再掲載された場合は、公式原典と保存分の照合を行う。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「人と仕事を呼び込む情報発信」（jp-local-382019-project-2025-information-outreach）へ接続した。観光の魅力の発信は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した第7次松山市総合計画前期基本計画の施策のうち、主題が対応する施策「人を引き付けるまちの魅力向上」（jp-local-382019-project-2025-city-appeal）へ接続した。観光・交流は同施策の範囲に対応する。市が公表した公約と施策の公式な対応表に基づく接続ではない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "第7次松山市総合計画前期基本計画（2025–2029）に基づく登録済み施策レコード。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "中野泰誠市長の任期は2026年11月28日に開始したばかりであり、登録時点（2026年11月29日）で本公約の実施状況を示す市の公表資料は確認できないため、progress_state は not_started とした。達成度の判定は行っていない。",
+        "source_ids": [
+          "matsuyama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "任期レコード jp-local-382019-executive-2026-11-28（任期開始日2026年11月28日）。",
+        "decision": "accepted",
+        "review_note": "市の公表資料で実施状況が確認できた段階で更新する。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、市が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "市選挙管理委員会が選挙公報を公式ページに再掲載した場合は、Wayback Machine 保存分と内容を照合する。",
+      "進捗は、市の公表資料（予算・実施計画・市長記者会見等）で実施状況が確認できた段階で更新する。",
+      "公報は「64分野／100の約束」の枠組みを示すが、100の約束の項目そのものは公報に掲載されていない。詳細が候補者・市長の公式発信等で安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
   }
 ]

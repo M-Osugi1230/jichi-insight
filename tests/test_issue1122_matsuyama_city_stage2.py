@@ -147,6 +147,65 @@ EXPECTED_POLICY_AREAS = [
     "governance",
 ]
 
+# Bidirectional promise links added at stage 3 (Issue #1130): the
+# mayor's 14 bulletin blocks linked to the measures whose themes
+# correspond (inferred correspondence, capped at low / inferred).
+_TERM = "jp-local-382019-executive-2026-11-28"
+_P = "jp-local-382019-project-2025-{}"
+EXPECTED_PROMISE_LINKS = {
+    _P.format("seamless-childcare-support"): [
+        f"{_TERM}-promise-001",
+        f"{_TERM}-promise-002",
+        f"{_TERM}-promise-007",
+    ],
+    _P.format("school-education"): [
+        f"{_TERM}-promise-001",
+        f"{_TERM}-promise-007",
+    ],
+    _P.format("elderly-welfare"): [
+        f"{_TERM}-promise-002",
+        f"{_TERM}-promise-010",
+    ],
+    _P.format("community-welfare"): [f"{_TERM}-promise-010"],
+    _P.format("medical-health-system"): [
+        f"{_TERM}-promise-002",
+        f"{_TERM}-promise-010",
+    ],
+    _P.format("information-outreach"): [f"{_TERM}-promise-014"],
+    _P.format("city-appeal"): [
+        f"{_TERM}-promise-004",
+        f"{_TERM}-promise-014",
+    ],
+    _P.format("human-resources-economy"): [
+        f"{_TERM}-promise-003",
+        f"{_TERM}-promise-008",
+        f"{_TERM}-promise-012",
+        f"{_TERM}-promise-013",
+    ],
+    _P.format("regional-industry"): [
+        f"{_TERM}-promise-003",
+        f"{_TERM}-promise-004",
+        f"{_TERM}-promise-012",
+        f"{_TERM}-promise-013",
+    ],
+    _P.format("mobility-environment"): [
+        f"{_TERM}-promise-001",
+        f"{_TERM}-promise-006",
+        f"{_TERM}-promise-011",
+    ],
+    _P.format("transport-infrastructure"): [
+        f"{_TERM}-promise-005",
+        f"{_TERM}-promise-006",
+    ],
+    _P.format("urban-space-vitality"): [
+        f"{_TERM}-promise-004",
+        f"{_TERM}-promise-005",
+    ],
+    _P.format("disaster-resilience"): [f"{_TERM}-promise-009"],
+    _P.format("fire-emergency-rescue"): [f"{_TERM}-promise-009"],
+    _P.format("dx-promotion"): [f"{_TERM}-promise-011"],
+}
+
 # Outcome indicators per measure in the plan's indicator list
 # (資料編「指標一覧」): 103 in total.
 EXPECTED_KPI_COUNTS = [
@@ -220,9 +279,14 @@ def test_selected_projects_match_records() -> None:
         assert record["municipality_id"] == MID
         assert record["fiscal_year"] == 2025
         assert record["review_status"] == "reviewed"
-        # Stage 3 has not run for Matsuyama City yet, so no promise
-        # links are registered.
-        assert record["related_promise_ids"] == []
+        # Stage 3 (Issue #1130) registered the mayor's 14 promises
+        # and linked them to the measures by inferred thematic
+        # correspondence; the exact links are pinned in
+        # test_issue1130_matsuyama_stage3.py.  Measures without a
+        # corresponding promise block stay empty.
+        assert record["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            item["project_id"], []
+        )
         assert "target_population" in record
     areas = [projects[pid]["policy_area"] for pid in EXPECTED_IDS]
     assert areas == EXPECTED_POLICY_AREAS
