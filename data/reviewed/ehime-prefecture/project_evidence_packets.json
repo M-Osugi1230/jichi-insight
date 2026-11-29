@@ -1,0 +1,3998 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策1「人を惹きつける住み続けたい愛媛づくり」の施策1である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「愛媛ファンづくりと移住促進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "地域と都市部との継続した交流により関係人口を増やし、移住者の増加を目指す施策。UIターンの推進や、愛媛ファンの創出による地域の活性化に取り組む（計画第5章の施策1の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「総務部、企画振興部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-ehime-fan-migration",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-ehime-fan-migration",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策1「人を惹きつける住み続けたい愛媛づくり」の施策2である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「魅力ある地域の基盤づくりと地域への定着の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "地域への愛着と誇りを持って地域に自ら関わるシビックプライドを醸成し、県民の地域への定住意向を高めることを目指す施策。個性ある地域づくりの推進や、シビックプライドの醸成と定住意欲の向上支援に取り組む（計画第5章の施策2の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「企画振興部、観光スポーツ文化部、県民環境部、保健福祉部、教育委員会」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは3件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-community-attachment",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-community-attachment",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策1「人を惹きつける住み続けたい愛媛づくり」の施策3である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「若者が活躍できる環境の整備」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "県内の企業や事業所で働きやすく魅力ある職場づくりが進み、若者が県内に就職・定着し活躍できる環境の整備を目指す施策。若者の地元定着の支援や、県内就職への意識醸成に取り組む（計画第5章の施策3の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「総務部、企画振興部、経済労働部、教育委員会」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは3件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-youth-career-environment",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-youth-career-environment",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策1「人を惹きつける住み続けたい愛媛づくり」の施策4である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「性別に関わりなく活躍できる雇用環境の整備」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "性別に関わりなく個性と能力を発揮でき、仕事と家庭の両立ができる雇用環境の整備を目指す施策。仕事と家庭の両立支援・女性活躍の推進に取り組む（計画第5章の施策4の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「保健福祉部、経済労働部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-gender-free-employment",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-gender-free-employment",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策1「人を惹きつける住み続けたい愛媛づくり」の施策5である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「結婚から妊娠、出産、子育てに至るまでの切れ目のない支援の充実」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "結婚から妊娠、出産、子育てに至るまでの切れ目のない支援の充実を目指す施策。政策1の政策KGIである出生数の維持・増加に向け、出会い・結婚支援から妊娠・出産、子育て支援までを一体的に進める（計画第5章の施策5と政策1の体系に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「保健福祉部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは3件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-seamless-childcare-support",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-seamless-childcare-support",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策2「誰もが健康で豊かな生活を送ることができる愛媛づくり」の施策6である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「生涯を通じた健康づくりの推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "生涯にわたって身近にスポーツに親しむことができる環境を整え、心身の健全な発達と健康の保持・増進、健康寿命の延伸を目指す施策。生涯スポーツの推進や障がい者に対するスポーツの振興、健康診断の受診促進に取り組む（計画第5章の施策6の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「保健福祉部、観光スポーツ文化部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-lifelong-health",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-lifelong-health",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策2「誰もが健康で豊かな生活を送ることができる愛媛づくり」の施策7である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「シニアが活躍できる社会の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "高齢者が仕事や地域の活動に参加できる環境を整え、高齢者が一層活躍できる社会を目指す施策。高齢者の就業支援や生きがいづくりに取り組む（計画第5章の施策7の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「保健福祉部、経済労働部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-senior-participation",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-senior-participation",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策2「誰もが健康で豊かな生活を送ることができる愛媛づくり」の施策8である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「障がいのある人が活躍できる社会の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "障がいのある人が施設ではなく地域で生活できるようになり、民間企業等で雇用され自立した生活を営める社会を目指す施策。障がい者の就労支援や、民間企業への障がい者雇用に向けた理解促進に取り組む（計画第5章の施策8の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「総務部、保健福祉部、経済労働部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-disability-participation",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-disability-participation",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策2「誰もが健康で豊かな生活を送ることができる愛媛づくり」の施策9である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「スポーツや文化芸術などの充実」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "文化・芸術・スポーツ活動等を充実させ、仕事以外の活躍の場を整えることを目指す施策。競技力の向上及びジュニアアスリートの発掘・育成・強化や、文化芸術活動の推進に取り組む（計画第5章の施策9の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「観光スポーツ文化部、教育委員会」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-sports-culture-arts",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-sports-culture-arts",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」の施策10である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「子どもたちの可能性を伸ばす多様な教育の提供」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "一人ひとりの能力や適性に応じた学びを提供し、予測が難しい時代をたくましく生き抜く力を得られるよう教育内容の充実を目指す施策（計画第5章の施策10の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「総務部、教育委員会」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは6件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-diverse-education",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-diverse-education",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」の施策11である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「安全・安心な教育環境の整備・充実」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "魅力的な学校施設、設備、衛生環境の整備を目指す施策。学校施設・設備の充実や、学校での安全教育の推進に取り組む（計画第5章の施策11の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「教育委員会」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-safe-school-environment",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-safe-school-environment",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」の施策12である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「特別支援教育の充実」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "障がいのある子どもたちが安心して学び、その能力を十分に発揮できる教育の推進を目指す施策。特別支援教育に携わる人材の充実や、特別支援教育に係る環境の充実に取り組む（計画第5章の施策12の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「教育委員会」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-special-needs-education",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-special-needs-education",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」の施策13である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「全ての子どもたちの学びの保障」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "いじめや不登校の未然防止や早期解決に取り組むほか、不登校児童生徒の多様な教育機会を確保するなど、全ての子どもたちが安心して学べる環境の整備を目指す施策（計画第5章の施策13の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「教育委員会」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-learning-guarantee",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-learning-guarantee",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」の施策14である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「教職員の資質・能力の向上と学校組織の活性化」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "教職員が子どもたちに向き合う時間を増やし、質の高い教育が提供されることを目指す施策。教員の業務負担の軽減や教職員の資質向上に取り組む（計画第5章の施策14の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-1-3"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「教育委員会」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは3件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-teacher-capacity",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-teacher-capacity",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策4「地域の稼ぐ力と県民所得の向上」の施策15である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「新技術の研究・開発の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "県内産業の競争力と収益性の向上を目指す施策。知的創造性の高い新技術の創出や農林水産新技術の開発・普及に取り組み、質の高い知的財産の創造と権利の保護を進める（計画第5章の施策15の2040年の将来像と課題の記載に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「企画振興部、経済労働部、農林水産部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-new-technology-rd",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-new-technology-rd",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策4「地域の稼ぐ力と県民所得の向上」の施策16である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「製造業・サービス産業の成長促進と新企業の誘致」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "県内企業の稼ぐ力と産業構造の強化を目指す施策。製造業・サービス産業の成長促進と新企業の誘致に取り組む（計画第5章の施策16の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「経済労働部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-manufacturing-services-growth",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-manufacturing-services-growth",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策4「地域の稼ぐ力と県民所得の向上」の施策17である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「農林水産業の生産振興」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "意欲あふれる多様な人材に支えられた“儲かる”農林水産業の確立を目指す施策。農業・林業・漁業の産出額や主要品目の生産量等の拡大に取り組む（計画第5章の施策17の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「農林水産部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは10件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-agriculture-forestry-fisheries",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-agriculture-forestry-fisheries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策4「地域の稼ぐ力と県民所得の向上」の施策18である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「県産品の販売力強化」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "信頼と愛着のもてる「愛媛ブランド」の確立により、国内外で選ばれる産地になることを目指す施策。県営業本部による県産品の販路拡大に取り組む（計画第5章の施策18の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「経済労働部、農林水産部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-prefectural-products-sales",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-prefectural-products-sales",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策5「交流人口拡大による国内外からの活力の取り込み」の施策19である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「インバウンド誘客による国外からの活力の取り込み」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "空港等の利便性の向上や効果的な情報発信・魅力的なコンテンツの提供により、国外からの誘客を図ることを目指す施策（計画第5章の施策19の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「観光スポーツ文化部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-inbound-tourism",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-inbound-tourism",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策5「交流人口拡大による国内外からの活力の取り込み」の施策20である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「本県ならではの魅力ある観光まちづくりの推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "住民主体のまちづくりと魅力的なコンテンツの開発により他地域との差別化を図り、国内観光客が多数訪れる地域を目指す施策（計画第5章の施策20の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-4-5"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「観光スポーツ文化部、土木部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-tourism-town-development",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-tourism-town-development",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策6「誰もが安心して暮らせる社会づくり」の施策21である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「高齢者が安心して暮らせる社会の実現」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "高齢者が住み慣れた地域で安心して生活できる共生社会の実現を目指す施策。介護サービス提供体制の充実及び質の向上や、介護人材の確保等に取り組む（計画第5章の施策21の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「保健福祉部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-elderly-secure-living",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-elderly-secure-living",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策6「誰もが安心して暮らせる社会づくり」の施策22である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「障がい者が安心して暮らせる社会の実現」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "障がい者が住み慣れた地域で安心して生活できる福祉環境の整備を目指す施策。障害福祉サービス事業所の充実など、個々のニーズに応じた支援に取り組む（計画第5章の施策22の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「保健福祉部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-disability-secure-living",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-disability-secure-living",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策6「誰もが安心して暮らせる社会づくり」の施策23である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「様々な困難を抱えている人を地域ぐるみで支える社会の実現」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "様々な困難を抱えている人を地域ぐるみで支援する社会を目指す施策。人権を尊重する社会づくりや、ドメスティック・バイオレンス（DV）、性暴力等への対応、自殺対策に取り組む（計画第5章の施策23の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部、保健福祉部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-community-support-inclusion",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-community-support-inclusion",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策6「誰もが安心して暮らせる社会づくり」の施策24である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「児童虐待防止と社会的養育の充実」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "保護を必要とする児童が安心して保護、支援される福祉環境の整備を目指す施策。児童虐待の防止や里親委託の推進に取り組む（計画第5章の施策24の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「保健福祉部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは3件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-child-abuse-prevention",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-child-abuse-prevention",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策7「地域の都市機能の維持・最適化」の施策25である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「暮らしを支える地域交通の維持と基盤整備」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "どの地域に住む人でも不自由なく移動できるような交通体系を確保し、新たな人の流れや地域間交流の促進のための基盤や安全な移動・生活空間を整備することを目指す施策。公共交通の維持、高速道路や都市基盤、拠点形成を支援する道路の整備に取り組む（計画第5章の施策25の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「企画振興部、土木部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは7件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-regional-transport",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-regional-transport",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策7「地域の都市機能の維持・最適化」の施策26である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「公共施設の適正なマネジメント」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "公共施設が効率的かつ事故なく管理され、県民が安心して暮らせる環境を整えることを目指す施策。インフラ施設の適正なマネジメントや県有財産の適正な管理の推進に取り組む（計画第5章の施策26の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「総務部、土木部、警察本部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-public-facility-management",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-public-facility-management",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策7「地域の都市機能の維持・最適化」の施策27である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「住民の暮らしを便利にするスマート行政の実現（DX）」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "行政にアクセスしやすい環境を整え、効率的なスマート行政の実現を目指す施策。DXの推進による県民の利便性・付加価値の向上と、職員の業務効率化・生産性向上に取り組む（計画第5章の施策27の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「総務部、企画振興部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは3件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-smart-administration-dx",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-smart-administration-dx",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策7「地域の都市機能の維持・最適化」の施策28である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「県民の暮らしを支える行財政改革」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "行財政改革を徹底し、他の自治体等と連携を深め、県の課題に対応できる体制を整えることを目指す施策。愛媛県行政改革大綱（新ステージ）の目標設定項目の達成に取り組む（計画第5章の施策28の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「総務部、企画振興部、出納局、議会事務局、人事委員会、監査事務局、労働委員会、警察本部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-administrative-reform",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-administrative-reform",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」の施策29である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「大規模災害に備えたまちづくり」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "大規模災害等が発生しても被害を最小限に止めることのできる地域を目指す施策。河川・津波・高潮・土砂災害の予防や、防災・減災のための危機管理体制の強化に取り組み、地震被害想定における想定死者数の削減を進める（計画第5章の施策29の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部、保健福祉部、経済労働部、農林水産部、土木部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-disaster-resilient-town",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-disaster-resilient-town",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」の施策30である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「医療体制の整備」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "誰もが良質な医療を不安なく受けられる体制を整えることを目指す施策。平時の医療体制の確保や救急医療体制の確保に取り組み、医師・看護職員・薬剤師の確保を進める（計画第5章の施策30の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部、保健福祉部、公営企業管理局」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは3件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-medical-care-system",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-medical-care-system",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」の施策31である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「新興感染症への備え」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "新興感染症が発生しても対応できる医療提供体制を整えることを目指す施策。患者対応が可能な医療機関（外来・入院）の割合の向上に取り組む（計画第5章の施策31の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「保健福祉部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは2件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-emerging-infectious-diseases",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-emerging-infectious-diseases",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」の施策32である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「犯罪に強い安全な社会の確保」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "犯罪被害に遭う人が少ない社会を目指す施策。犯罪の起きにくい社会づくりや犯罪抑止への取組みにより、刑法犯認知件数の削減を進める（計画第5章の施策32の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部、保健福祉部、警察本部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-crime-safe-society",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-crime-safe-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」の施策33である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「交通安全対策の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "交通事故による犠牲者の少ない社会を目指す施策。交通事故抑止のための取組みや道路における安全の確保により、交通事故死者数の削減を進める（計画第5章の施策33の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部、土木部、警察本部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-traffic-safety",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-traffic-safety",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」の施策34である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「公衆衛生の向上と消費者の安全確保」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "公衆衛生の向上を図るとともに、不安のない消費生活が送れる社会を目指す施策。食中毒の予防や消費者の安全確保に取り組む（計画第5章の施策34の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部、保健福祉部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは3件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-public-health-consumer-safety",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-public-health-consumer-safety",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策9「環境を守り自然と共生する社会の実現」の施策35である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「地球温暖化対策への取組み」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "地球温暖化防止に対する意識を高め、温室効果ガス排出量が減少している社会を目指す施策。公共インフラの脱炭素に向けた率先的な行動の実施や、民間における再生可能エネルギーの利活用促進に取り組む（計画第5章の施策35の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部、土木部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-climate-action",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-climate-action",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策9「環境を守り自然と共生する社会の実現」の施策36である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「循環型社会の構築と良好な生活環境の保全」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "3R及び廃棄物の適正処理により廃棄物の最終処分量を減少させ、良好な生活環境を確保することを目指す施策。一般廃棄物の排出抑制、産業廃棄物の適正処理、大気・水質の環境基準の達成に取り組む（計画第5章の施策36の2040年の将来像に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは4件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-circular-society",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-circular-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第5章の政策・施策体系（体系図）、KGIレポート（令和8年8月時点）の施策KGI表、および段階1の plan_review。",
+    "review_note": "計画自身の施策単位であり、県の進行管理（年次KGIレポート）も施策KGIを軸に公表される。段階1の plan_review で登録単位として確定済み。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "登録単位は愛媛県総合計画～未来につなぐ えひめチャレンジプラン～の施策とし、本件は政策9「環境を守り自然と共生する社会の実現」の施策37である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第5章の施策見出し、およびKGIレポートの施策KGI表の見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "公式名称は「自然との共生」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/ehime_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-structure",
+     "ehime-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の37施策。本施策を含む全37施策を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第5章の当該施策の「2040年の将来像」と「施策の方向性と主な県の取組み」。",
+    "review_note": "計画の将来像と方向性に基づく要約であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "豊かな自然環境や多様な生態系が継承されている社会を目指す施策。豊かな自然環境の保全や生物多様性の保全に取り組み、自然環境エリアの割合の拡大を進める（計画第5章の施策37の2040年の将来像と施策の方向性に基づく要約）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画第5章の当該施策の見出しに付された「担当部局」の記載。",
+    "review_note": "計画が施策ごとに担当部局を明示しているため、その表記どおりに登録した。",
+    "source_ids": [
+     "ehime-pref-plan-chapter5-policies-6-9"
+    ],
+    "statement": "計画第5章は本施策の担当部局を「県民環境部、農林水産部」と明示している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画第5章およびKGIレポートの公表範囲（施策単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を施策へ按分・推測していない。",
+    "source_ids": [
+     "ehime-pref-plan-page",
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "愛媛県総合計画およびKGIレポートは、施策単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、施策との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "KGIレポートの施策KGI表（進捗の記号は施策KGIごとに付される）。",
+    "review_note": "施策単位の評定ラベルは公表されていない。施策KGIごとの進捗記号も assessment へ換算していない（各KPIの definition に明記）。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "県はKGIレポートで施策KGIごとに進捗の記号（↗↘→－）を公表しているが、施策単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "KGIレポート（令和8年8月時点）の当該施策の施策KGI表。",
+    "review_note": "基準値・現状値・目標値は公表どおりに転記し、全ページを目視で照合した。参考指標・再掲指標も公表単位のまま登録した。",
+    "source_ids": [
+     "ehime-pref-kgi-report-2026"
+    ],
+    "statement": "本施策のKPIは1件。いずれもKGIレポート（令和8年8月時点）の施策KGI表に本施策の施策KGI（参考指標・重要事業成果指標を含む）として公表されたもので、基準値・現状値・目標値を公表どおりに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "ehime-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-project-2025-nature-coexistence",
+  "open_questions": [
+   "施策単位の金額（予算額・決算額）が今後公表された場合は、公式の対応表の有無を確認した上で接続する。",
+   "KGIレポートの次年度版で施策KGIの値が更新された場合に、本登録のKPIを更新する。あわせて、県の進捗記号（↗↘→－）を assessment へ換算するかどうかは、換算規則を明文化した上で別途判断する。",
+   "次期総合計画（令和9年度始期）が公表された場合は、版の切替えを確認した上で本 series の扱いを判断する。",
+   "段階3（知事公約）の登録後に、本施策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-project-2025-nature-coexistence",
+  "subject_type": "project"
+ }
+]
