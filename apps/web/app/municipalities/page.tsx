@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "36", area: "徳島県・徳島市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "徳島新未来創生総合計画と徳島市総合計画2025。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["徳島県", "徳島市", "計画・財政・議会"],
+    href: "/municipalities/tokushima-prefecture", action: "徳島クラスターを見る",
+  },
+  {
+    code: "39", area: "高知県・高知市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "高知県元気な未来創造戦略と2011高知市総合計画。",
+    text: "予算と決算、重点事業、首長の公約・任期、議員別表決を原資料に沿って確認します。",
+    facts: ["高知県", "高知市", "計画・財政・議会"],
+    href: "/municipalities/kochi-prefecture", action: "高知クラスターを見る",
+  },
+  {
     code: "37", area: "香川県・高松市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "「人生100年時代のフロンティア県・香川」実現計画と高松市総合計画。",
@@ -286,6 +302,8 @@ export default function MunicipalitiesPage() {
               計画の枠組みと予算・決算を市ページで公開しています。接続できない範囲は判定不能のまま明示します。
             </p>
           </div>
+          <p><Link href="/municipalities/tokushima-city">徳島市の政策・財政・市長公約・議会を見る</Link></p>
+          <p><Link href="/municipalities/kochi-city">高知市の政策・財政・市長公約・議会を見る</Link></p>
           <p><Link href="/municipalities/takamatsu-city">高松市の政策・財政・市長公約・議会を見る</Link></p>
           <p><Link href="/municipalities/matsuyama-city">松山市の政策・財政・市長公約・議会を見る</Link></p>
           <p><Link href="/municipalities/morioka-city">盛岡市の計画・予算・決算・市長公約・議会を見る</Link></p>

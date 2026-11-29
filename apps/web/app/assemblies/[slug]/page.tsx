@@ -120,7 +120,11 @@ export default async function AssemblyDetailPage({params}:PageProps){
       {slug==="takamatsu-city" ? <p className={styles.attention}>高松市議会の賛否は5会派の会派別公表と無所属議員3名の個人名列です。会派所属議員の個人票は推測しません。議員提出議案第7号は修正可決（approved_with_amendment）で、原案可決とは区別します。令和7年度決算3議案は継続審査中（pending）です。</p> : null}
       {slug==="ehime-prefecture" ? <p className={styles.attention}>愛媛県議会は議員個人別賛否を30議案分登録しています。会派別集計は個人票に基づく集計であり、県議会が別途公表した会派態度表ではありません。令和7年度決算4議案は継続審査中（pending）です。</p> : null}
       {slug==="matsuyama-city" ? <p className={styles.attention}>松山市議会の議員別表決は議長を除く40人分です。議長の不参加は欠席を意味しません。会派別賛否集計は公式に別途公表されていないため議員別表決からの集計と区別します。令和7年度決算2議案は継続審査中（pending）です。</p> : null}
-      <p><Link href="/assemblies">51議会の一覧に戻る</Link></p>
+      {slug==="tokushima-prefecture" ? <p className={styles.attention}>徳島県議会は議員個人別の表決態度を公式に公表しています。議案30件を登録し、表決方法は会議録未公表のため未確定（unknown）です。令和7年度決算は令和8年9月定例会の対象ではなく、認定の有無を推測しません。</p> : null}
+      {slug==="tokushima-city" ? <p className={styles.attention}>徳島市議会の賛否は公式の議決結果一覧の議員別記号を議決34件分登録しています（議長を除く29人分）。令和7年度決算14件は継続審査中（pending）です。表決方法は未確定（unknown）です。</p> : null}
+      {slug==="kochi-prefecture" ? <p className={styles.attention}>高知県議会は議員別賛否を議決24件分登録しています。議長は賛否表で「議」と印字され表決数に含めていません。令和7年度決算25件は継続審査中（pending）です。表決方法は未確定（unknown）です。</p> : null}
+      {slug==="kochi-city" ? <p className={styles.attention}>高知市議会の議員別賛否は賛否が割れた9件分のみ公表されています。令和7年度決算3件は認定済みです。表決方法は会議録未公表のため未確定（unknown）です。</p> : null}
+      <p><Link href="/assemblies">55議会の一覧に戻る</Link></p>
       <nav aria-label="ページ内のセクション">
         <a href="#basic">基本情報</a> ／ <a href="#proposals">会期と議案</a> ／ <a href="#votes">表決</a> ／ <a href="#expenses">政務活動費</a> ／ <a href="#trips">視察</a> ／ <a href="#disclosure">情報公開</a>
       </nav>

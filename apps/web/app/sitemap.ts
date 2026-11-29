@@ -1,3 +1,7 @@
+import tokushimaPrefectureMunicipality from "../../../data/reviewed/tokushima-prefecture/municipality.json";
+import tokushimaCityMunicipality from "../../../data/reviewed/tokushima-city/municipality.json";
+import kochiPrefectureMunicipality from "../../../data/reviewed/kochi-prefecture/municipality.json";
+import kochiCityMunicipality from "../../../data/reviewed/kochi-city/municipality.json";
 import kagawaPrefectureMunicipality from "../../../data/reviewed/kagawa-prefecture/municipality.json";
 import takamatsuCityMunicipality from "../../../data/reviewed/takamatsu-city/municipality.json";
 import ehimePrefectureMunicipality from "../../../data/reviewed/ehime-prefecture/municipality.json";
@@ -116,6 +120,8 @@ const staticRoutes = [
   "/municipalities/aomori-prefecture",
   "/municipalities/kagawa-prefecture",
   "/municipalities/ehime-prefecture",
+  "/municipalities/tokushima-prefecture",
+  "/municipalities/kochi-prefecture",
   "/municipalities/hiroshima-prefecture",
   "/municipalities/hiroshima-city",
   "/municipalities/shizuoka-prefecture",
@@ -179,6 +185,10 @@ lastModifiedByRoute.set("/municipalities/iwate-prefecture", iwatePrefectureMunic
 lastModifiedByRoute.set("/municipalities/morioka-city", moriokaCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-prefecture", aomoriPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-city", aomoriCityMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/tokushima-prefecture", tokushimaPrefectureMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/tokushima-city", tokushimaCityMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/kochi-prefecture", kochiPrefectureMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/kochi-city", kochiCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/kagawa-prefecture", kagawaPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/takamatsu-city", takamatsuCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/ehime-prefecture", ehimePrefectureMunicipality.last_verified_at);

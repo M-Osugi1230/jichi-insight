@@ -97,6 +97,8 @@ export function municipalityDiscoveryAvailability(officialCode: string) {
     "aomori-prefecture", "aomori-city",
     "kagawa-prefecture", "takamatsu-city",
     "ehime-prefecture", "matsuyama-city",
+    "tokushima-prefecture", "tokushima-city",
+    "kochi-prefecture", "kochi-city",
   ];
   for (const slug of tohokuSlugs) {
     const { municipality, records } = tohokuFinance[slug];
