@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 262
-    assert len({record["id"] for record in catalog["records"]}) == 262
+    assert len(catalog["records"]) == 264
+    assert len({record["id"] for record in catalog["records"]}) == 264
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 53
+    assert len(terms) == 54
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-032018",
         "jp-local-022012",
@@ -61,6 +61,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-380008",
         "jp-local-390003",
         "jp-local-362018",
+        "jp-local-392014",
         "jp-local-062014",
         "jp-local-400009",
         "jp-local-401307",
@@ -456,6 +457,10 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # the Tokushima Prefectural Election Commission's official
         # term-expiry list (as of 2026-01-01).
         "jp-local-362018": "2028-04-17",
+        # Kochi City's end (2027-11-29) is stated directly in
+        # the city election commission's official term-expiry
+        # list.
+        "jp-local-392014": "2027-11-29",
         "jp-local-030007": "2027-09-10",
         # Morioka City's end (2027-09-01) is stated directly in the
         # Iwate Prefectural Election Commission's official
@@ -550,6 +555,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-380008": "2022-12-01",
         "jp-local-390003": "2023-12-07",
         "jp-local-362018": "2024-04-18",
+        "jp-local-392014": "2023-11-30",
         "jp-local-032018": "2023-09-02",
     }
     for term in terms:
@@ -757,6 +763,12 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     # at stage 1; the original-source determination is deferred
     # to stage 3.
     assert by_municipality["jp-local-362018"]["manifesto_source_ids"] == []
+    # Kochi City: the 2023 bulletin could not be located on the
+    # city's current official pages at the stage-1 initial
+    # search (the city publishes no election record of its own
+    # for the 2023 mayoral election), so no source is connected
+    # yet; the full search is stage 3.
+    assert by_municipality["jp-local-392014"]["manifesto_source_ids"] == []
 
 
 def test_every_executive_has_evidence_and_known_sources() -> None:

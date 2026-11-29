@@ -289,8 +289,8 @@ def test_bulletin_source_and_term_connection() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     # The bulletin source was registered at stage 1; stage 3 adds no
     # catalog record, so the version and count are unchanged.
-    assert catalog["version"] == "0.74.0"
-    assert len(catalog["records"]) == 262
+    assert catalog["version"] == "0.75.0"
+    assert len(catalog["records"]) == 264
     source = next(
         record for record in catalog["records"] if record["id"] == BULLETIN_ID
     )
@@ -319,7 +319,7 @@ def test_search_and_review_records() -> None:
     searches = load_json(
         "data/entities/executives/manifesto_source_searches.json"
     )
-    assert len(searches) == 53
+    assert len(searches) == 54
     search = next(record for record in searches if record["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM_ID
     assert search["result_status"] == "source_registered"

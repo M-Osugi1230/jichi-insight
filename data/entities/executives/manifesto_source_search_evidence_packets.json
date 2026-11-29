@@ -2398,6 +2398,49 @@
       {
         "decision": "accepted",
         "field": "checked_source_ids",
+        "location_note": "県選管『選挙の記録』の高知市長選挙の部と市選管の任期満了日ページ（いずれも2026-11-29取得）。",
+        "review_note": "確認した出典は checked_source_ids に列挙した。",
+        "source_ids": [
+          "kochi-pref-election-record-2023",
+          "kochi-city-mayor-term-expiry-list"
+        ],
+        "statement": "高知市選挙管理委員会の選挙関連ページ（任期満了日のページを含む）と県選管『選挙の記録』の高知市長選挙の部を確認し、選挙公報への導線の有無を確認した。あわせて市サイト内検索と一般のWeb検索で公式の選挙公報URLの特定を試みた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "manifesto_source_ids_found",
+        "location_note": "市公式サイトの選挙関連ページ群（選挙の記録ページは2018年更新のまま）。",
+        "review_note": "現行公式ページ上に公報の掲載・導線は確認できなかった。",
+        "source_ids": [
+          "kochi-pref-election-record-2023"
+        ],
+        "statement": "現行公式ページ上に選挙公報そのものの掲載・導線は確認できなかったため、manifesto_source_ids_found は空である。高知市長選挙の「選挙の記録」自体が市公式サイトに未掲載であり、県選管の記録にも公報は収録されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "result_status",
+        "location_note": "探索記録 manifesto-source-search-kochi-city-2023 の review_note に判断の詳細を記載。",
+        "review_note": "不存在の断定はしない（nonexistence_claim は false）。本段階は初期探索であり、段階3の本格探索で判定を確定する。",
+        "source_ids": [
+          "kochi-pref-election-record-2023"
+        ],
+        "statement": "段階1の初期探索では安定した一次資料（公式の選挙公報）を特定できなかったため、result_status を no_stable_primary_source_found とした。公約レコードは現時点では作成しない。段階3の本格探索（Wayback Machine の公式URL保存の CDX 列挙を含む）で再判定する。"
+      }
+    ],
+    "id": "evidence-manifesto-source-search-kochi-city-2023",
+    "open_questions": [
+      "Wayback Machine 等における市公式の選挙公報ページ・公報PDFの保存の有無は未確認であり、段階3で確認する。",
+      "選挙公報の発行・配布の実績（部数等）を記録する市選管・県選管の公式資料の有無は未確認であり、段階3で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "manifesto-source-search-kochi-city-2023",
+    "subject_type": "manifesto_source_search"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "checked_source_ids",
         "location_note": "市選管の選挙結果ページと結果調索引（いずれも2026-11-29取得）。",
         "review_note": "確認した出典は checked_source_ids に列挙した。",
         "source_ids": [

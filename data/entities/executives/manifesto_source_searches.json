@@ -1597,6 +1597,32 @@
   },
   {
     "checked_source_ids": [
+      "kochi-pref-election-record-2023",
+      "kochi-city-mayor-term-expiry-list"
+    ],
+    "confidence": "medium",
+    "executive_term_id": "jp-local-392014-executive-2023-11-30",
+    "id": "manifesto-source-search-kochi-city-2023",
+    "manifesto_source_ids_found": [],
+    "next_actions": [
+      "段階3で、市公式サイトの選挙公報・候補者情報ページの再探索と、Wayback Machine の公式URL保存の確認（CDX列挙を含む）を行う",
+      "段階3で、県選管の候補者情報ページや選挙の記録に公報への導線がないか再確認する",
+      "原典を特定できれば桑名龍吾候補欄から公約レコードを作成し、特定できなければ本格探索の結果として確定記録する"
+    ],
+    "nonexistence_claim": false,
+    "result_status": "no_stable_primary_source_found",
+    "review_note": "段階1（2026-11-29）の初期探索。高知市公式サイトでは市長選挙の「選挙の記録」自体が掲載されておらず（市の選挙関連ページは2018年更新の記録ページが最後）、選挙公報のPDFや候補者情報ページへの導線は確認できなかった。市サイト内検索と一般のWeb検索でも、公式の選挙公報URLは特定できなかった。県選管『選挙の記録』は候補者別得票数を掲載するが選挙公報は収録していない。これは選挙公報が存在しないという主張ではない（nonexistence_claim は false。公報は発行・配布されたはずだが、その確認自体も本段階ではできていない）。段階3で本格探索（現行ページの再探索、Wayback Machine の公式URL保存の CDX 列挙、県選管側の導線の再確認）を行い、判定を確定する。confidence は初期探索であることを反映して medium とした。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づき Muse が実施した委任レビューであり、所有者本人のレビューではない。",
+    "review_status": "reviewed",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "searched_at": "2026-11-29"
+  },
+  {
+    "checked_source_ids": [
       "tokushima-city-mayor-election-2024-results",
       "tokushima-city-mayor-election-2024-record"
     ],

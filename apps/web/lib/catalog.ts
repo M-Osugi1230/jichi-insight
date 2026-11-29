@@ -74,6 +74,7 @@ export type MunicipalityKey =
   | "aomori-prefecture"
   | "ehime-prefecture"
   | "kochi-prefecture"
+  | "kochi-city"
   | "aomori-city"
   | "iwate-prefecture"
   | "kagawa-prefecture"
@@ -219,6 +220,12 @@ export const municipalityMeta: Record<
     summary: "高知県元気な未来創造戦略（2024年度開始）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算と濵田省司知事の現任期を確認します。",
     status: "財政データ公開", href: "/municipalities/kochi-prefecture",
     fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "kochi-city": {
+    name: "高知市", type: "中核市",
+    summary: "2011高知市総合計画（基本構想2011〜2030年度・後期基本計画2021〜2030年度）、2026年度当初予算、2022〜2024年度の普通会計決算に加え、桑名 龍吾市長の現任期を公式出典で確認します。選挙公報の所在は初期探索で特定できず、本格探索は今後の段階で行います。自治体別ページは準備中です。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
   "yamagata-prefecture": {
     name: "山形県", type: "都道府県",
