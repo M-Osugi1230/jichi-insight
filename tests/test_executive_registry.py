@@ -63,7 +63,6 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-362018",
         "jp-local-392014",
         "jp-local-360007",
-        "jp-local-360007",
         "jp-local-062014",
         "jp-local-400009",
         "jp-local-401307",
@@ -467,10 +466,6 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # directly in the federation of prefectural election
         # commissions' governor list.
         "jp-local-360007": "2027-05-17",
-        # Tokushima Prefecture's end (2027-05-17) is stated
-        # directly in the federation of prefectural election
-        # commissions' governor list.
-        "jp-local-360007": "2027-05-17",
         "jp-local-030007": "2027-09-10",
         # Morioka City's end (2027-09-01) is stated directly in the
         # Iwate Prefectural Election Commission's official
@@ -566,7 +561,6 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-390003": "2023-12-07",
         "jp-local-362018": "2024-04-18",
         "jp-local-392014": "2023-11-30",
-        "jp-local-360007": "2023-05-18",
         "jp-local-360007": "2023-05-18",
         "jp-local-032018": "2023-09-02",
     }
@@ -781,12 +775,6 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     # for the 2023 mayoral election), so no source is connected
     # yet; the full search is stage 3.
     assert by_municipality["jp-local-392014"]["manifesto_source_ids"] == []
-    # Tokushima Prefecture: the official bulletin survives on
-    # the prefectural election commission's current official
-    # results page and is registered with its SHA-256 digest.
-    assert by_municipality["jp-local-360007"]["manifesto_source_ids"] == [
-        "tokushima-pref-governor-election-2023-bulletin"
-    ]
     # Tokushima Prefecture: the official bulletin survives on
     # the prefectural election commission's current official
     # results page and is registered with its SHA-256 digest.
