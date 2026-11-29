@@ -1,0 +1,83 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "takamatsu-city-assembly-faction-roster",
+     "takamatsu-city-assembly-chair-greeting"
+    ],
+    "statement": "現任期は2023年5月2日から2027年5月1日まで。議員は2023年の統一地方選挙で選出された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "takamatsu-city-assembly-faction-roster"
+    ],
+    "statement": "議員定数は40人。会派別名簿に掲載された現員は38人で、欠員2人。会派別内訳（17+7+5+4+2+3）の合計38人と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "takamatsu-city-assembly-faction-roster"
+    ],
+    "statement": "会派構成は自由民主党清新会17人、市民フォーラム21 7人、公明党議員会5人、自由民主党議員会4人、日本共産党議員団2人、無所属3人（令和8年5月19日更新の会派別名簿）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "takamatsu-city-assembly-committee-roster"
+    ],
+    "statement": "委員会は総務・教育民生・経済環境・建設消防の4常任委員会、議会運営委員会、総合交通対策・卸売市場再整備・観光エリア・附属医療施設整備・決算審査の4特別委員会の計9つ（令和8年9月16日更新の委員会別名簿）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "chair",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "takamatsu-city-assembly-chair-greeting",
+     "takamatsu-city-assembly-faction-roster"
+    ],
+    "statement": "議長は橋本浩之（第105代、自由民主党清新会）、副議長は杉本勝利。"
+   },
+   {
+    "decision": "accepted",
+    "field": "political_activity_expense_disclosure",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "takamatsu-city-assembly-seimu-system",
+     "takamatsu-city-assembly-seimu-2025-reports",
+     "takamatsu-city-assembly-seimu-2025-faction-seishinkai",
+     "takamatsu-city-assembly-seimu-2025-faction-shimin-forum",
+     "takamatsu-city-assembly-seimu-2025-faction-komeito",
+     "takamatsu-city-assembly-seimu-2025-faction-jimin-ginkai"
+    ],
+    "statement": "政務活動費は議員個人への交付（月額10万円）が公式公開単位であり、議員38人分の収支報告書と議員別収支状況一覧表が公開されている。同じ公開ページで会派共通経費の収支報告書4件（自由民主党清新会・市民フォーラム21・公明党議員会・自由民主党議員会）も公開されているが、収入額・残額の公表値がないため、政務活動費レコードには含めず公開事実のみを記録した。"
+   }
+  ],
+  "id": "evidence-jp-local-372013-assembly-2023",
+  "open_questions": [
+   "令和8年第5回定例会の会議録は2026年11月29日時点で会議録検索システムに未収録（最新は第4回定例会）。公表後に賛否表の性質（表決方法）を会議録と突合し、votes の method（現在は全件 unknown）を確定すること。あわせて、賛否表の議決結果欄の右に現れる無見出しの「議長」列の意味（9月分では議案第122号・第123号、議案第133号、諮問第8号・第9号、議員提出議案第9号・第10号、請願第2号、陳情第6号の行に印字）も確認すること。令和8年6月・3月定例会の会議録とは突合したが、起立採決・簡易採決・委員会付託のいずれの区分とも一致せず、意味を確定できなかったため登録データには反映していない。",
+   "認定第1〜3号（令和7年度決算）は継続審査中。令和6年度決算が12月定例会で認定された経緯から、令和8年12月定例会で結論が見込まれる。結論の公表後に outcome と decided_at を更新すること。",
+   "議員提出議案第7〜12号の提出日は、会期ページ・賛否表・意見書案のいずれにも印字がなく、9月分の運営日程表も会議録システムに未収録のため確認できなかった。収録後に確認すること。",
+   "本会議中継・録画配信の有無は本登録で用いた一次資料では確認できなかった（disclosure_profiles の session_broadcast は unknown）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-372013-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
