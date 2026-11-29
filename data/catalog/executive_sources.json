@@ -1,5 +1,5 @@
 {
-  "version": "0.73.0",
+  "version": "0.75.0",
   "updated_at": "2026-11-29",
   "scope": "pilot",
   "records": [
@@ -3642,6 +3642,62 @@
       "source_kind": "landing_page",
       "title": "選挙の種類とそれぞれの任期の満了日について",
       "url": "https://www.city.kochi.kochi.jp/soshiki/99/ninki.html"
+    },
+    {
+      "availability": "published",
+      "category": "election",
+      "confidence": "high",
+      "id": "tokushima-city-mayor-election-2024-results",
+      "indexed_at": "2026-11-29",
+      "municipality_key": "tokushima-city",
+      "notes": "市選挙管理委員会の現行公式ページ。候補者別得票数（遠藤あきよし48,292票・当選、ふくやま守35,218票）、当日有権者数205,296人・投票者総数84,933人・投票率41.37%を掲載する。有効投票数・無効投票数の掲載はないため、得票の検算は市選管『令和6年度徳島市長選挙結果調』（tokushima-city-mayor-election-2024-record）で実施した。段階1（2026-11-29）に直接確認した。",
+      "organization": "徳島市選挙管理委員会",
+      "review_status": "reviewed",
+      "source_kind": "landing_page",
+      "title": "令和6年4月7日執行 徳島市長選挙 投票・開票結果",
+      "url": "https://www.city.tokushima.tokushima.jp/shisei/senkyo/senkyo_kekka/r6mayor.html"
+    },
+    {
+      "availability": "published",
+      "category": "election",
+      "confidence": "high",
+      "id": "tokushima-city-mayor-election-2024-record",
+      "indexed_at": "2026-11-29",
+      "municipality_key": "tokushima-city",
+      "notes": "市選挙管理委員会の公式記録（市公式サイトの選挙結果調索引 https://www.city.tokushima.tokushima.jp/shisei/senkyo/kekka.html から公表）。開票結果として候補者別得票数（遠藤あきよし48,292票・ふくやま守35,218票）、有効投票数83,510票、無効投票数1,422票を掲載し、段階1（2026-11-29）に候補者別得票数の合計83,510票が有効投票数と一致することを検算した。「7 選挙公営」には選挙公報の発行・配布実績（令和6年4月1日〜5日に122,553部を配布）の記録があり、参考資料（2）として選挙公報そのものを転載する（32〜33ページ。転載分は画像形式で、本段階では候補者欄の目視確認・転記は行っていない。原典性の判定は段階3）。",
+      "organization": "徳島市選挙管理委員会",
+      "review_status": "reviewed",
+      "source_kind": "document",
+      "title": "令和6年度 徳島市長選挙結果調",
+      "url": "https://www.city.tokushima.tokushima.jp/shisei/senkyo/kekka.files/R06.shityoukekkashirabe.pdf"
+    },
+    {
+      "availability": "published",
+      "category": "election",
+      "confidence": "high",
+      "id": "tokushima-pref-mayor-term-expiry-list",
+      "indexed_at": "2026-11-29",
+      "municipality_key": "tokushima-city",
+      "notes": "県選挙管理委員会の公式一覧。徳島市の市町村長任期満了日として令和10年4月17日（2028年4月17日）を明記する（段階1の2026-11-29に直接確認）。徳島市議会の議員任期満了日は令和9年5月1日、議員定数は30人と掲載される。県選管の別資料「長及び議会の議員の任期満了日」（令和8年6月2日現在）でも、長の任期満了日として令和10年4月17日に徳島市が挙げられており、両資料は整合する。",
+      "organization": "徳島県選挙管理委員会",
+      "review_status": "reviewed",
+      "source_kind": "document",
+      "title": "市町村長・議会議員任期満了日、議員定数（令和8年1月1日現在）",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1044038.pdf"
+    },
+    {
+      "availability": "published",
+      "category": "election",
+      "confidence": "high",
+      "id": "tokushima-city-mayor-inauguration-2024",
+      "indexed_at": "2026-11-29",
+      "municipality_key": "tokushima-city",
+      "notes": "市公式の広報紙のウェブ版。「4月7日に行われた徳島市長選挙で、当選した遠藤彰良新市長が、4月18日の朝…初登庁」と記録しており、現任期の開始日（2024年4月18日）の根拠となる。遠藤市長の前回任期も平成28年4月18日就任・令和2年4月17日満了であり、同じ日付パターンである。",
+      "organization": "徳島市",
+      "review_status": "reviewed",
+      "source_kind": "landing_page",
+      "title": "広報とくしま 令和6年5月1日号（遠藤彰良市長の初登庁の記録）",
+      "url": "https://www.city.tokushima.tokushima.jp/shisei/koho_kocho/kohoshi/text/2024/0501.html"
     }
   ]
 }

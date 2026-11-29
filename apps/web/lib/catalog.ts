@@ -85,7 +85,8 @@ export type MunicipalityKey =
   | "fukushima-city"
   | "akita-city"
   | "yamagata-city"
-  | "matsuyama-city";
+  | "matsuyama-city"
+  | "tokushima-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -433,6 +434,12 @@ export const municipalityMeta: Record<
   "matsuyama-city": {
     name: "松山市", type: "中核市",
     summary: "第7次松山市総合計画（基本構想2025〜2034年度・前期基本計画2025〜2029年度）、2026年度当初予算、2022〜2024年度の普通会計決算に加え、中野 泰誠市長の現任期を公式出典で確認します。選挙公報の所在は確認済みで、公約原文の登録は今後の段階で行います。自治体別ページは準備中です。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
+  "tokushima-city": {
+    name: "徳島市", type: "県庁所在地",
+    summary: "徳島市総合計画2025（基本構想2025〜2034年度・前期基本計画2025〜2029年度）、2026年度当初予算、2022〜2024年度の普通会計決算に加え、遠藤 彰良市長の現任期を公式出典で確認します。選挙公報の原典確認は今後の段階で行います。自治体別ページは準備中です。",
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },

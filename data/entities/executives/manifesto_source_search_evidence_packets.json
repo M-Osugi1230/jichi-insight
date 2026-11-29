@@ -2435,5 +2435,48 @@
     "review_status": "reviewed",
     "subject_id": "manifesto-source-search-kochi-city-2023",
     "subject_type": "manifesto_source_search"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "checked_source_ids",
+        "location_note": "市選管の選挙結果ページと結果調索引（いずれも2026-11-29取得）。",
+        "review_note": "確認した出典は checked_source_ids に列挙した。",
+        "source_ids": [
+          "tokushima-city-mayor-election-2024-results",
+          "tokushima-city-mayor-election-2024-record"
+        ],
+        "statement": "徳島市選挙管理委員会の令和6年市長選挙の投票・開票結果ページと、選挙結果調の索引ページを確認し、さらに『令和6年度徳島市長選挙結果調』本体を通読して、選挙公報への導線と転載の有無を確認した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "manifesto_source_ids_found",
+        "location_note": "結果調の目次（13 参考資料（2）選挙公報）と「7 選挙公営（1）選挙公報」の配布実績表。",
+        "review_note": "転載の存在は確認したが、候補者欄の内容確認が未了のため、本段階では原典として登録しない。",
+        "source_ids": [
+          "tokushima-city-mayor-election-2024-record"
+        ],
+        "statement": "現行公式ページ上に選挙公報そのものの掲載・導線はなかったため、manifesto_source_ids_found は空である。ただし市選管の公式記録『令和6年度徳島市長選挙結果調』が参考資料として選挙公報を転載していること（32〜33ページ）と、公報が発行・配布された事実（令和6年4月1日〜5日に122,553部を配布）は同調で確認した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "result_status",
+        "location_note": "探索記録 manifesto-source-search-tokushima-city-2024 の review_note に判断の詳細を記載。",
+        "review_note": "不存在の断定はしない（nonexistence_claim は false）。",
+        "source_ids": [
+          "tokushima-city-mayor-election-2024-record"
+        ],
+        "statement": "初期探索の段階であり、結果調の転載分という具体的な見込みがあるため、result_status を follow_up_required とし、原典性の判定は段階3の本格探索で行う。公約レコードは現時点では作成しない。"
+      }
+    ],
+    "id": "evidence-manifesto-source-search-tokushima-city-2024",
+    "open_questions": [
+      "結果調の転載分（32〜33ページ）は画像形式で、本段階では候補者欄の目視確認ができていない。段階3で目視確認し、掲載候補者（遠藤あきよし・ふくやま守の2人）と開票結果の候補者構成が一致するかを含めて判定する。",
+      "Wayback Machine 等における市公式の選挙公報ページ・公報PDFの保存の有無は未確認であり、段階3で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "manifesto-source-search-tokushima-city-2024",
+    "subject_type": "manifesto_source_search"
   }
 ]
