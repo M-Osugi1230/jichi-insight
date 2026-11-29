@@ -1,0 +1,208 @@
+{
+ "issue": 1158,
+ "municipality_id": "jp-local-360007",
+ "municipality_key": "tokushima-prefecture",
+ "population": {
+  "description": "徳島新未来創生総合計画（県政運営指針として最上位に位置する総合的な計画であり、都道府県まち・ひと・しごと創生総合戦略も兼ねる。計画期間2024〜2028年度、現行は令和8年度版）の17戦略（ミッション「安心度UP」に戦略1〜7、「魅力度UP」に戦略8〜14、「透明度UP」に戦略15〜17）を母集団とする。計画の体系は基本構想編（ビジョン・3ミッション）―基本計画編（17戦略―75戦術―93KPI）であり、各戦略にはKPIが設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。登録単位は計画自身の戦略単位とし（段階1の plan_review で第一候補として確定）、母集団の全17戦略を登録した。",
+  "fiscal_year": 2026,
+  "project_count": 17,
+  "source_ids": [
+   "tokushima-pref-plan-full-2026",
+   "tokushima-pref-plan-page"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "initial",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である総合計画の17戦略の全件を、計画の掲載順（戦略1→17）に登録した。金額順・規模順では選んでいない。各戦略のKPIは、計画第2章の当該戦略のKPI表に設定され巻末のKPI一覧にも掲載された指標の全件（93件）とし、戦術（75件）は登録単位が戦略であるため個別の project としては登録していない（各 project の purpose に構成を記録した）。"
+ },
+ "selections": [
+  {
+   "area_number": 1,
+   "official_title": "徳島新未来創生に向けた教育再生",
+   "project_id": "jp-local-360007-project-2026-education-renewal",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「安心度UP」の戦略1で、計画の掲載順では第1位。",
+   "series_id": "jp-local-360007-project-series-education-renewal",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 2,
+   "official_title": "一人ひとりが自分らしく輝ける社会づくり",
+   "project_id": "jp-local-360007-project-2026-inclusive-society",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「安心度UP」の戦略2で、計画の掲載順では第2位。",
+   "series_id": "jp-local-360007-project-series-inclusive-society",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 3,
+   "official_title": "切れ目のない子育て支援をはじめとした「こどもまんなか社会」の実現",
+   "project_id": "jp-local-360007-project-2026-child-centered-society",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「安心度UP」の戦略3で、計画の掲載順では第3位。",
+   "series_id": "jp-local-360007-project-series-child-centered-society",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 4,
+   "official_title": "グリーン社会の構築",
+   "project_id": "jp-local-360007-project-2026-green-society",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「安心度UP」の戦略4で、計画の掲載順では第4位。",
+   "series_id": "jp-local-360007-project-series-green-society",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 5,
+   "official_title": "健康づくりの推進と医療・介護・福祉の充実",
+   "project_id": "jp-local-360007-project-2026-health-medical-welfare",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「安心度UP」の戦略5で、計画の掲載順では第5位。",
+   "series_id": "jp-local-360007-project-series-health-medical-welfare",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 6,
+   "official_title": "危機管理体制の充実と県土強靱化（レジリエンス）の推進",
+   "project_id": "jp-local-360007-project-2026-crisis-management-resilience",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「安心度UP」の戦略6で、計画の掲載順では第6位。",
+   "series_id": "jp-local-360007-project-series-crisis-management-resilience",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 7,
+   "official_title": "県民生活の安全・安心確保",
+   "project_id": "jp-local-360007-project-2026-safety-security",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「安心度UP」の戦略7で、計画の掲載順では第7位。",
+   "series_id": "jp-local-360007-project-series-safety-security",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 8,
+   "official_title": "観光立県の推進～徳島観光復活ビッグバン～",
+   "project_id": "jp-local-360007-project-2026-tourism-prefecture",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「魅力度UP」の戦略8で、計画の掲載順では第8位。",
+   "series_id": "jp-local-360007-project-series-tourism-prefecture",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 9,
+   "official_title": "文化芸術の振興",
+   "project_id": "jp-local-360007-project-2026-culture-arts",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「魅力度UP」の戦略9で、計画の掲載順では第9位。",
+   "series_id": "jp-local-360007-project-series-culture-arts",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 10,
+   "official_title": "スポーツ立県の推進",
+   "project_id": "jp-local-360007-project-2026-sports-prefecture",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「魅力度UP」の戦略10で、計画の掲載順では第10位。",
+   "series_id": "jp-local-360007-project-series-sports-prefecture",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 11,
+   "official_title": "攻めの農林水産業",
+   "project_id": "jp-local-360007-project-2026-agriculture-forestry-fisheries",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「魅力度UP」の戦略11で、計画の掲載順では第11位。",
+   "series_id": "jp-local-360007-project-series-agriculture-forestry-fisheries",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 12,
+   "official_title": "地域経済を牽引する企業の成長と新産業の創生",
+   "project_id": "jp-local-360007-project-2026-industry-growth",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「魅力度UP」の戦略12で、計画の掲載順では第12位。",
+   "series_id": "jp-local-360007-project-series-industry-growth",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 13,
+   "official_title": "労働力・後継者不足対策の推進",
+   "project_id": "jp-local-360007-project-2026-workforce-successors",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「魅力度UP」の戦略13で、計画の掲載順では第13位。",
+   "series_id": "jp-local-360007-project-series-workforce-successors",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 14,
+   "official_title": "国内外から選ばれる魅力的な地域づくり",
+   "project_id": "jp-local-360007-project-2026-attractive-region",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「魅力度UP」の戦略14で、計画の掲載順では第14位。",
+   "series_id": "jp-local-360007-project-series-attractive-region",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 15,
+   "official_title": "開かれた県政運営の推進",
+   "project_id": "jp-local-360007-project-2026-open-government",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「透明度UP」の戦略15で、計画の掲載順では第15位。",
+   "series_id": "jp-local-360007-project-series-open-government",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 16,
+   "official_title": "時代のニーズに対応する県政運営体制",
+   "project_id": "jp-local-360007-project-2026-administration-system",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「透明度UP」の戦略16で、計画の掲載順では第16位。",
+   "series_id": "jp-local-360007-project-series-administration-system",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 17,
+   "official_title": "持続可能な財政運営の推進",
+   "project_id": "jp-local-360007-project-2026-sustainable-finance",
+   "selection_basis": "登録単位は総合計画の戦略であり、母集団17戦略の全てを登録対象とした。本戦略はミッション「透明度UP」の戦略17で、計画の掲載順では第17位。",
+   "series_id": "jp-local-360007-project-series-sustainable-finance",
+   "source_ids": [
+    "tokushima-pref-plan-full-2026",
+    "tokushima-pref-plan-page"
+   ]
+  }
+ ]
+}

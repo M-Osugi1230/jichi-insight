@@ -1,0 +1,1855 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「安心度UP」の戦略1である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「徳島新未来創生に向けた教育再生」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略1の「目指すべき将来の姿」として掲げる姿は次のとおり。特色・魅力ある学校で、主体性・多様性・国際性を育み、個性と可能性を最大限に伸ばす教育が提供され、自らの進みたい未来に向けて果敢に挑戦する児童生徒が育まれています。／教員の働き方改革が積極的に進められ、児童生徒と向き合う時間が十分確保されるとともに、いじめで悩むことのない、児童生徒の状況に応じた、質の高い「学びの場」が提供されています。／社会全体で学びを支える環境の中で、幅広い視野を身につけた多くの若者が、「ふるさと徳島」への愛着と誇りを抱きながら、持続可能な社会の創り手として活躍しています。実行施策群である戦術は5項目（主体性・多様性・国際性を育む教育の推進、全ての子どもが安心して学べる環境づくり、多様化するニーズに対応する魅力ある学校づくり、地域・家庭・学校が連携し、協働する教育の推進、文化・スポーツが躍動する教育の推進）で構成される（基本計画編・戦略1の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは5件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-education-renewal",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-education-renewal",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「安心度UP」の戦略2である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「一人ひとりが自分らしく輝ける社会づくり」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略2の「目指すべき将来の姿」として掲げる姿は次のとおり。年齢や性別、国籍、障がいの有無等に関わらず、一人ひとりの人権や価値観が尊重され、多様性が受容される「個性に寛容な徳島」が実現し、生涯にわたり学び続けることができる環境が整うことにより、誰もが持てる力を最大限に発揮して活躍し、自らの能力を伸ばしています。／ＤＶや性暴力のない社会が実現し、住み慣れた地域で安心して生活することができています。／言語や文化の違いを超えた「多文化共生のまちづくり」が進むとともに、様々な国際交流を通じて、本県への理解が深まり、経済・文化・スポーツ・教育等の多様な分野のグローバル化が進展しています。実行施策群である戦術は6項目（地域の絆が深まり、人権が尊重される共生社会づくり、生涯を通じた学びの充実、国際交流の推進と多文化共生社会の実現に向けたまちづくり、男女共同参画社会の実現、アクティブシニアの活躍推進、障がい者の自立と社会参加の促進）で構成される（基本計画編・戦略2の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは8件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-inclusive-society",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-inclusive-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「安心度UP」の戦略3である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「切れ目のない子育て支援をはじめとした「こどもまんなか社会」の実現」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略3の「目指すべき将来の姿」として掲げる姿は次のとおり。子育てと仕事の両立ができ、充実した生活を送ることのできる環境が整うことにより、結婚や妊娠・出産の希望が叶う社会が実現しています。／子育て家庭の心理的・経済的負担が軽減され、希望する誰もが幼児教育・保育サービスを利用できるとともに、子どもたちは放課後を安全・安心に過ごし、笑顔があふれています。／安全で安心できる「こどもの居場所」が充実し、地域で子どもや家庭を見守る体制が整備されています。実行施策群である戦術は3項目（結婚・妊娠・出産の希望が叶う環境づくり、子どもの健やかな育ちを支える環境づくり、地域で子ども・若者を見守る体制づくり）で構成される（基本計画編・戦略3の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは4件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-child-centered-society",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-child-centered-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「安心度UP」の戦略4である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「グリーン社会の構築」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略4の「目指すべき将来の姿」として掲げる姿は次のとおり。2050年カーボンニュートラルに向けて、県民主役による脱炭素化が加速するとともに、地域資源の有効活用による経済と環境の好循環が生まれ、「環境負荷の低減」と「経済成長」を両立する「持続可能なグリーン社会」の構築が着実に進んでいます。／ごみ処理の適正化や、新技術の活用による廃棄物の減量化・再資源化の更なる推進により、全てを資源につなげる県「ゼロ・エミッション徳島」として、環境負荷が低減された循環型社会への転換を遂げています。／環境と調和した地域づくりの推進により、本県の水環境や森林環境は更に豊かになるとともに、生物多様性の確保や野生鳥獣の適正管理により、人と自然が共生する徳島が実現されています。実行施策群である戦術は6項目（脱炭素型ライフスタイルへの変革、脱炭素社会の実現に向けた基盤整備、循環型社会構築の推進、良好な生活環境づくりの推進、人と生物が共生する環境づくり、鳥獣被害対策の推進と阿波地美栄の有効活用）で構成される（基本計画編・戦略4の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは8件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-green-society",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-green-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「安心度UP」の戦略5である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「健康づくりの推進と医療・介護・福祉の充実」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略5の「目指すべき将来の姿」として掲げる姿は次のとおり。地域住民の方々が、世代や分野を超えつながり支え合うとともに、適切な生活習慣の定着や、がん・難病・疾病対策等の推進により、健康寿命の延伸が図られ、心身ともに健康で幸せに暮らせています。／県民一人ひとりの状態に適応した保健・医療・介護・福祉サービスの包括的な連携・充実が図られることにより、誰もが住み慣れた地域で、安心して暮らせています。／官民による包括的・重層的な支援体制が構築され、人と地域がつながることにより、「孤独・孤立」や「生活困窮」の課題を克服し、社会参加・地域貢献できる地域共生社会が実現しています。実行施策群である戦術は6項目（ライフコースに応じた健康づくりの展開、がん・難病対策等の充実強化、安全・安心な地域医療提供体制の充実、医療連携体制の構築、誰もが住み慣れた地域で暮らせる社会づくり、誰ひとり取り残さない共生社会づくり）で構成される（基本計画編・戦略5の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは8件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-health-medical-welfare",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-health-medical-welfare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「安心度UP」の戦略6である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「危機管理体制の充実と県土強靱化（レジリエンス）の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略6の「目指すべき将来の姿」として掲げる姿は次のとおり。南海トラフ巨大地震をはじめとする大規模災害への対応から地域の将来のあり方までを見据え、社会基盤整備や事前の高台移転など、持続可能な災害に強いまちづくりが着実に進められ、県民の安全・安心が確保されています。／災害・危機管理対応の司令塔となる災害対策本部の高度化、防災関係機関との連携強化、県域を越えた災害応援の充実などにより、災害や危機事象に迅速かつ的確に対応できる危機管理体制が整っています。／住民の防災意識が向上するとともに、地域の人材育成が進むことにより、災害発生時には、迅速かつ適切な避難や被災者一人ひとりに寄り添うきめ細やかな支援が行われるとともに、より快適な避難環境が構築されています。実行施策群である戦術は6項目（危機管理体制の充実、事前復興の推進と快適な避難環境の確保、地域防災力の向上と防災人材の育成、強靱な道路ネットワークの構築、流域治水の推進、インフラメンテナンスと防災対策の推進）で構成される（基本計画編・戦略6の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは9件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-crisis-management-resilience",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-crisis-management-resilience",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「安心度UP」の戦略7である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「県民生活の安全・安心確保」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略7の「目指すべき将来の姿」として掲げる姿は次のとおり。県民一人ひとりが主役となり、人、社会及び環境に配慮した思いやりのある消費活動であるエシカル消費が県全域で展開されるとともに、安全で安心な食生活や暮らしが確保され、公正かつ持続可能な社会に資する消費者市民社会が実現しています。／防犯意識の高まりや効果的なパトロール活動等により、犯罪が減少し、体感治安が向上するとともに、交通安全意識・交通マナーの向上により、交通事故が低減するなど、幼児から高齢者まで安全で安心して暮らすことができる地域社会が実現しています。／飼育動物に対する動物愛護や適正飼養が定着するとともに、人、動物の健康及び環境の健全性を一体のものとして守る「ワンヘルス」に関する県民意識の向上や実践が進展し、人と動物がともに活き活きと暮らせる社会が実現しています。実行施策群である戦術は6項目（先駆的な消費者行政の推進、食の安全・安心の推進、生活衛生施設における衛生水準の維持と事業継続、犯罪抑止対策の推進、交通安全対策の推進、人と動物が安心して暮らせる社会づくり）で構成される（基本計画編・戦略7の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは7件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-safety-security",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-safety-security",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「魅力度UP」の戦略8である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「観光立県の推進～徳島観光復活ビッグバン～」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略8の「目指すべき将来の姿」として掲げる姿は次のとおり。空路では、徳島阿波おどり空港において、国際線や国内線ともに路線が充実し、陸路ではリニア中央新幹線の新大阪への延伸時期をターゲットとして、四国の新幹線が開業し、海路ではクルーズ船やスーパーヨットが寄港するなど、利便性が飛躍的に向上しています。／自然・歴史・文化などの洗練された観光資源に加え、数多く開催されるトップレベルの競技大会やプロスポーツ、コンサート、国際会議等、誰もが「何度も行きたい」と思える魅力的な場所・機会が創出され、国内外からのたくさんの人出で賑わっています。／質の高いサービスを提供する宿泊・観光施設の増加、おもてなし力の向上、観光ＤＸの推進により、観光産業の生産性・収益向上、従業員の待遇改善が図られ、「稼げる産業」へと変革しています。実行施策群である戦術は5項目（国内外との動線確保、高付加価値なコンテンツの充実、持続可能な観光地づくり、国内外への情報発信の強化と本県の認知度向上、大阪・関西万博を契機とする誘客促進）で構成される（基本計画編・戦略8の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは7件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-tourism-prefecture",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-tourism-prefecture",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「魅力度UP」の戦略9である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「文化芸術の振興」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略9の「目指すべき将来の姿」として掲げる姿は次のとおり。あわ文化の継承・発展・創造の努力がたゆみなく続けられ、阿波藍、阿波人形浄瑠璃、阿波おどりなどの伝統文化や様々な芸術文化が息づく、魅力ある地域が育まれています。／あわ文化の魅力が国内のみならず海外にも広く認知され、多くの人々が継続的に本県を訪れ、その魅力と感動を県民とともに共有しています。／地域の宝である文化財が、魅力ある地域資源として、国内外で認知が広がるとともに、県内各地において、「県民総ぐるみ」による保存・継承が進み、観光振興をはじめ活力ある地域づくりに活かされています。実行施策群である戦術は3項目（あわ文化の継承発展による地域活性化、世界遺産登録への挑戦、文化財等の保存・活用の推進）で構成される（基本計画編・戦略9の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは2件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-culture-arts",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-culture-arts",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「魅力度UP」の戦略10である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「スポーツ立県の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略10の「目指すべき将来の姿」として掲げる姿は次のとおり。性別・年齢・障がいの有無、地域事情等に関わらず、自分のライフスタイルや興味に応じてスポーツに取り組むことができる環境が整備され、誰もが生涯にわたって気軽にスポーツを楽しめる、生涯スポーツ社会が実現しています。／世界で活躍するトップアスリートが育ち、国際大会や全国大会におけるアスリートの活躍が、県民に夢と感動を与えるとともに、スポーツへの関心を高め、活力ある地域社会が創造されます。／スポーツを通じた交流人口の拡大や地域活性化とともに、地元プロスポーツチームの活躍による地域の連帯感の強化、スポーツ環境の整備によるにぎわい創出等が図られています。実行施策群である戦術は3項目（スポーツ力の向上、スポーツ環境の向上、スポーツ振興によるにぎわいづくり）で構成される（基本計画編・戦略10の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは3件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-sports-prefecture",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-sports-prefecture",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「魅力度UP」の戦略11である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「攻めの農林水産業」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略11の「目指すべき将来の姿」として掲げる姿は次のとおり。スマート農林水産業の導入や生産基盤の整備等により、多様化する消費者等のニーズにも対応した生産拠点や物流体制が構築され、本県の食料供給力が維持・強化されるとともに、農林水産業が地域経済を支える基幹産業として発展しています。／県産農林水産物・食品が国内外で広く認知され、高く評価されるとともに、「輸出」が、本県農林水産業の維持・発展に大きな役割を果たしています。／経営感覚に優れた意欲ある多様な担い手により、「環境」と「経済」が両立した持続性のある農林水産業経営が行われ、農山漁村地域が活気に満ちあふれています。実行施策群である戦術は6項目（持続可能で競争力のある農業の実現、持続可能で競争力のある畜産業の実現、持続可能な林業と競争力のある木材産業の実現、持続可能で競争力のある水産業の実現、農林水産物の国内外への販路拡大と流通対策の推進、農林水産業を下支えする地域・環境づくり）で構成される（基本計画編・戦略11の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは7件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-agriculture-forestry-fisheries",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-agriculture-forestry-fisheries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「魅力度UP」の戦略12である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「地域経済を牽引する企業の成長と新産業の創生」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略12の「目指すべき将来の姿」として掲げる姿は次のとおり。光関連分野、ＩＣＴや環境・エネルギー、蓄電池等の先進的分野の企業や研究開発機関の集積、人やモノ等が行き交う拠点整備が進むとともに、時代のニーズに応える事業展開、オープンイノベーションでの企業連携が活発となり、新産業・新サービスの創出やグローバル展開が図られています。／地域産業においては、世界の成長力と融合して進化し、新たな価値を次々と生み出すことにより、賃上げや雇用につなげ、更なる投資を促進する好循環を生み出すとともに、早期の後継者確保の動きや、オープンネーム型のＭ＆Ａ、移住、起業の手段としての承継が活発化し、円滑な事業継承が進んでいます。／学びやチャレンジできる環境が充実する徳島では、起業家やスタートアップ企業が次々と誕生し、地域内外からイノベーションを生む多様な人財・知・産業が集積する好循環が生まれています。実行施策群である戦術は3項目（地域産業の持続的発展、地域産業を支える交通インフラ整備の促進、新たな産業とスタートアップの創出）で構成される（基本計画編・戦略12の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは7件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-industry-growth",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-industry-growth",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「魅力度UP」の戦略13である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「労働力・後継者不足対策の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略13の「目指すべき将来の姿」として掲げる姿は次のとおり。技術革新やビジネスモデルの変化に対応したスキルアップや能力開発を図るリスキリングが充実し、県民が主体的にキャリアを形成しています。／円滑な労働移動により、企業と個人のマッチ度が高まり、県全体の生産性が向上するとともに、働きたい人全てが、家庭・地域生活等と職業生活を両立し、時間や場所にとらわれない柔軟な働き方を実現しています。／少子高齢・人口減少社会が進む中で、建設業や農林水産業などが、働きやすい職場・魅力ある産業と認知されるとともに、多様な「働き手」の活躍や「デジタル技術」による生産性の向上等が図られ、「成長する産業」へと発展しています。実行施策群である戦術は5項目（幅広い人材マッチング・定着支援と生産性向上・賃上げの推進、職業能力開発の充実強化、多様な働き方の推進と公正な待遇の確保、農林水産業の担い手育成・確保、建設業・物流業の担い手育成・確保）で構成される（基本計画編・戦略13の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは4件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-workforce-successors",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-workforce-successors",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「魅力度UP」の戦略14である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「国内外から選ばれる魅力的な地域づくり」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略14の「目指すべき将来の姿」として掲げる姿は次のとおり。豊かな自然、伝統文化や食などの「本県の魅力」が最大化されつつ、大切に継承されるとともに、活力ある中心市街地の形成や、デジタル技術が実装されたスマートシティの構築が進むことにより国内外から注目を集め、「世界から選ばれる徳島」になっています。／徳島と強い絆で結ばれ、シビックプライドを有する「徳島ゆかりの人材」が国内外にあふれるとともに、地域との関わりを深めることにより、課題解決や魅力向上が実践され、地域の活力を創出しています。／県内の様々な地域において、最適化された多様な移動手段が連携され、利便性の向上と利用促進の好循環が生み出す持続可能な公共交通ネットワークが構築されています。実行施策群である戦術は5項目（持続可能で魅力的なまちづくり、移住・二地域居住の促進、県民主役の協働・共創による地域づくり、国内外から徳島とつながる絆づくり、ストレスフリーな公共交通）で構成される（基本計画編・戦略14の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは5件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-attractive-region",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-attractive-region",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「透明度UP」の戦略15である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「開かれた県政運営の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略15の「目指すべき将来の姿」として掲げる姿は次のとおり。県政に関する県民の知る権利が尊重された情報公開の総合的な推進及び適正な公文書管理により、県民参加による公正で開かれた、県民が主役となる県政が実現しています。／県民をはじめ、国内外の方との双方向コミュニケーションが活発に行われ、即時性に富んだ魅力的な情報発信により、本県の注目度の向上や交流人口の拡大が図られています。実行施策群である戦術は2項目（県政の透明化、情報発信力の強化）で構成される（基本計画編・戦略15の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは2件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-open-government",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-open-government",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「透明度UP」の戦略16である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「時代のニーズに対応する県政運営体制」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略16の「目指すべき将来の姿」として掲げる姿は次のとおり。行政ＤＸが実現し、行政事務手続の簡素化や審査の迅速化・効率化が図られ、県民目線でより質の高い行政サービスが提供されています。／業務の効率化や場所に制限されない執務環境の整備など行政ＤＸの推進により、県民と対話する時間の確保や現場でしか分からない課題の発見、職員間のフラットな意見交換が可能となり、県民のニーズと現場の実情を的確に施策に反映した行政運営が行われています。／戦略的な定数管理・組織人員体制の最適化により、組織執行力の維持・向上が図られているとともに、職員一人ひとりがいきいきと働ける魅力ある職場環境が形成されています。実行施策群である戦術は2項目（スマート県庁への転換、バランスの取れた体制づくりと魅力ある職場環境づくり）で構成される（基本計画編・戦略16の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは4件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-administration-system",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-administration-system",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画第2章（基本計画編）の戦略・戦術・KPI体系、計画ページの計画体系、および段階1の plan_review。",
+    "review_note": "計画自身の戦略単位であり、KPIは戦略ごとに設定され、県の進行管理（毎年度改訂）も戦略・KPIを軸に行われる。段階1の plan_review で登録単位の第一候補として確定し、本段階で固定した。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "登録単位は徳島新未来創生総合計画の戦略とし、本件はミッション「透明度UP」の戦略17である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画第2章の戦略見出し、および巻末のKPI一覧の戦略見出し。",
+    "review_note": "要約・言い換えをせず原典の表記を用いた。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "公式名称は「持続可能な財政運営の推進」。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "選定カタログ data/catalog/tokushima_prefecture_priority_project_selection.json",
+    "review_note": "母集団の全件登録であり、金額順・規模順の選定は行っていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "母集団は総合計画の17戦略。本戦略を含む全17戦略を計画の掲載順に登録した（選定による抽出なし）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画第2章の当該戦略の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」。",
+    "review_note": "計画の将来像と戦術の構成に基づく記録であり、県の評価や当方の解釈は加えていない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "計画が戦略17の「目指すべき将来の姿」として掲げる姿は次のとおり。不断の歳入歳出改革により強靱でしなやかな財政基盤を確立し、「未来への投資の実現」と「健全財政」を両立しています。／公共施設等の維持・更新にかかる財政負担の軽減、平準化が図られ、計画的な長寿命化を推進するなど、総合的な管理が実現しています。実行施策群である戦術は3項目（持続可能な財政運営と新時代の予算編成の推進、財政調整的基金の適正管理と債券運用の拡大、県債残高の適正管理と多様な資金調達手段の確保）で構成される（基本計画編・戦略17の「目指すべき将来の姿」と「施策の方向性と実現に向けた工程表」に基づく）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画ページ（令和8年度版）の掲載資料の範囲（全体版・概要版のみ）と、策定時（令和6年3月）の所管部局・担当一覧の存在。",
+    "review_note": "版の異なる資料から所管を接続することは行わない（版の混在の禁止）。令和8年度版に対応する所管一覧が公表された場合に接続する。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "令和8年度版の全体版は、戦略・KPIごとの所管部局を掲載していない。所管部局・担当一覧は策定時（令和6年3月）版のみが計画ページに掲載されており、本登録の対象版（令和8年度版）とは版が異なるため、responsible_department は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画および県の予算公表の範囲（戦略単位の金額の記載なし）。",
+    "review_note": "金額が公表されていないことを欠損として明示し、事業単位の予算額を戦略へ按分・推測していない。",
+    "source_ids": [
+     "tokushima-pref-plan-page",
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "徳島新未来創生総合計画および県の公表資料は、戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、戦略との公式の対応表（合計額）がないため、本登録では金額を接続していない。このため金額は欠損として明示し、推測で補完しない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画の「計画の進捗管理」の記載と総合計画審議会の公表範囲。",
+    "review_note": "戦略単位の評定ラベルは公表されていない。審議会は進捗状況の評価を議論する場であり、戦略ごとの評定を公表するものではない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026",
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "県は計画の進行管理をPDCAによる政策評価と毎年度の改訂で行い、総合計画審議会で進捗状況の評価を議論しているが、戦略単位の評定（格付ラベル）は公表していないため、official_evaluation は null とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画第2章の当該戦略のKPI表（基準値・2028年度目標・指標の説明・設定の考え方）と巻末「KPI一覧」。",
+    "review_note": "基準値・目標値は公表どおりに転記し、第2章とKPI一覧の双方で照合した。現状値の一覧公表はないため actual は登録していない。",
+    "source_ids": [
+     "tokushima-pref-plan-full-2026"
+    ],
+    "statement": "本戦略のKPIは3件。いずれも計画第2章の当該戦略のKPI表に設定され、巻末のKPI一覧にも掲載されたもので、基準値・目標値を公表どおりに登録した。県は計画の進行管理を点検評価サイクル（PDCA）による政策評価と毎年度の計画の改善見直しにより行うとしており、KPIごとの現状値や進捗評価の一覧は公表していないため、assessmentはnot_assessableとし、現状値（actual）は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プロジェクトのレビュー委任の経緯（2026-11-15、所有者から Muse へ委任）。",
+    "review_note": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+    "source_ids": [
+     "tokushima-pref-plan-page"
+    ],
+    "statement": "本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+   }
+  ],
+  "id": "evidence-jp-local-360007-project-2026-sustainable-finance",
+  "open_questions": [
+   "令和9年度版への改訂時に、戦略・戦術・KPIおよび目標値の変更を確認し、本登録を更新する。",
+   "戦略単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+   "令和8年度版に対応する所管部局・担当一覧が公表された場合は、responsible_department を接続する。",
+   "段階3（知事公約）の登録後に、本戦略と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-360007-project-2026-sustainable-finance",
+  "subject_type": "project"
+ }
+]
