@@ -63,7 +63,7 @@ const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
   "yamagata-prefecture":
     "令和7年度決算は未認定です。議案の提出・審査と認定を区別します。",
   "akita-prefecture":
-    "段階4は部分登録です。令和8年9月議会は決算関係2件のみ確認済みです。"
+    "令和8年9月議会・10月議会の議案等は全件登録済みです。"
     + " 令和8年12月議会は未閉会のため対象外です。",
 };
 
