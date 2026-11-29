@@ -125,7 +125,9 @@ def test_takamatsu_sources_match_the_reviewed_package():
 
 def test_takamatsu_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    # Stage 1 (Issue #1112) added the FY2026 local-tax record to
+    # the three Phase 15 records.
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -138,19 +140,29 @@ def test_takamatsu_fiscal_records_match_budget_and_settlement_sources():
     assert budget["metric"] == "total_expenditure"
     assert budget["metric_label"] == "一般会計当初予算総額"
     assert budget["stage"] == "initial_budget"
-    assert budget["sources"] == ["takamatsu-budget-2026"]
+    # Stage 1 confirmed the adoption wording from the plenary
+    # minutes, so the total record now also cites the minutes.
+    assert budget["sources"] == [
+        "takamatsu-budget-2026",
+        "takamatsu-budget-2026-minutes",
+    ]
 
     text = json.dumps(records, ensure_ascii=False)
     # Bill 議案第2号 carries the result wording printed in the council's
     # official results list (可決); the vote date 2026-03-23 was
     # identified from the plenary minutes agenda, and the amount stays
-    # at the published thousand-yen precision. The wording is never
-    # upgraded to an as-proposed or amended adoption.
+    # at the published thousand-yen precision. At Phase 15 the
+    # adoption wording was deliberately not upgraded, because the
+    # chair's declaration had not been read in the minutes; stage 1
+    # (Issue #1112) read the 2026-03-23 plenary minutes directly
+    # and confirmed the declaration 「議案第2号は、原案のとおり
+    # 可決されました」, so the records now state the as-proposed
+    # adoption. It was not an amended adoption.
     assert "議案第2号" in text
     assert "「可決」" in text
     assert "2026年3月23日" in text
     assert "192,800,000千円" in text
-    assert "原案可決" not in text
+    assert "原案可決" in text
     assert "修正可決" not in text
     assert "修正議決" not in text
 
@@ -184,7 +196,8 @@ def test_takamatsu_fiscal_records_match_budget_and_settlement_sources():
 
 def test_takamatsu_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    # Stage 1 (Issue #1112) added the FY2026 local-tax packet.
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -194,6 +207,7 @@ def test_takamatsu_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-372013-fiscal-2026-total-expenditure",
+        "jp-local-372013-fiscal-2026-local-tax",
         "jp-local-372013-fiscal-2024-total-revenue",
         "jp-local-372013-fiscal-2024-total-expenditure",
     }
@@ -203,7 +217,9 @@ def test_takamatsu_evidence_packets_confirm_fiscal_claims():
     assert "認定第1号" in text
     assert "レビュー済みレコード" in text
     assert "人間による確認待ちステージング" not in text
-    assert "原案可決" not in text
+    # Stage 1 confirmed the as-proposed adoption from the plenary
+    # minutes (see the fiscal-records test above).
+    assert "原案可決" in text
     assert "修正可決" not in text
     assert "修正議決" not in text
     assert "不認定" not in text
@@ -314,7 +330,8 @@ def test_takamatsu_progress_review_keeps_machizukuri_plan_framework():
 def test_takamatsu_finance_sources_are_reviewed():
     finance = load(ROOT / "data/catalog/takamatsu_city_finance_sources.json")
     assert finance["version"] == "0.1.0"
-    assert finance["updated_at"] == "2026-11-19"
+    # Stage 1 (Issue #1112) added two records and refreshed the date.
+    assert finance["updated_at"] == "2026-11-29"
     assert finance["scope"] == "phase15-core-capital-review"
 
     by_id = {record["id"]: record for record in finance["records"]}
@@ -329,15 +346,29 @@ def test_takamatsu_finance_sources_are_reviewed():
         "takamatsu-city-fiscal-situation-collection-fy2022",
         "takamatsu-city-fiscal-situation-collection-fy2023",
         "takamatsu-city-fiscal-situation-collection-fy2024",
+        # Issue #1112 stage-1 sources: the budget overview (revenue
+        # table) and the plenary minutes (adoption declaration).
+        "takamatsu-budget-2026-overview",
+        "takamatsu-budget-2026-minutes",
     }
     for record in finance["records"]:
         assert record["municipality_key"] == "takamatsu-city"
-        assert record["source_kind"] == "document"
+        if record["id"] == "takamatsu-budget-2026-minutes":
+            # The council minutes viewer is a landing page, not a
+            # downloadable document.
+            assert record["source_kind"] == "landing_page"
+        else:
+            assert record["source_kind"] == "document"
         assert record["availability"] == "published"
         assert record["review_status"] == "reviewed"
         assert record["confidence"] == "high"
         assert record["url"].startswith(
-            ("https://www.city.takamatsu.kagawa.jp/", "https://www.soumu.go.jp/", "https://www.pref.kagawa.lg.jp/")
+            (
+                "https://www.city.takamatsu.kagawa.jp/",
+                "https://www.soumu.go.jp/",
+                "https://www.pref.kagawa.lg.jp/",
+                "https://ssp.kaigiroku.net/",
+            )
         )
 
 

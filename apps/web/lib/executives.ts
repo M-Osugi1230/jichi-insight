@@ -106,6 +106,7 @@ export type ManifestoSourceSearchEvidencePacket = {
 const municipalityIdToKey = {
   "jp-local-072010": "fukushima-city",
   "jp-local-032018": "morioka-city",
+  "jp-local-372013": "takamatsu-city",
   "jp-local-052019": "akita-city",
   "jp-local-062014": "yamagata-city",
   "jp-local-431001": "kumamoto-city",
@@ -122,7 +123,9 @@ const municipalityIdToKey = {
   "jp-local-020001": "aomori-prefecture",
   "jp-local-380008": "ehime-prefecture",
   "jp-local-022012": "aomori-city",
+  "jp-local-382019": "matsuyama-city",
   "jp-local-030007": "iwate-prefecture",
+  "jp-local-370002": "kagawa-prefecture",
   "jp-local-060003": "yamagata-prefecture",
   "jp-local-050008": "akita-prefecture",
   "jp-local-221007": "shizuoka-city",

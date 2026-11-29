@@ -1,0 +1,61 @@
+[
+  {
+    "id": "evidence-kagawa-prefecture-2026-initial-budget-total-revenue",
+    "subject_id": "jp-local-370002-fiscal-2026-total-revenue",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度香川県一般会計当初予算の歳入総額は522,199,000千円であり、議案第1号として2026年3月16日に「原案可決」で議決された。",
+        "location_note": "県『財政事情（第157回、令和8年5月）』「令和8年度当初予算の概要」および第1表「一般会計歳入予算の内訳」、ならびに香川県議会の議決一覧（令和8年2月定例会）の議案第1号の欄。",
+        "source_ids": [
+          "kagawa-pref-budget-2026-fiscal-report",
+          "kagawa-pref-assembly-2026-feb-session-results"
+        ],
+        "decision": "accepted",
+        "review_note": "財政事情の千円単位の印字値を円単位へ換算して保存。歳入内訳の各款の合計が総額と一致することも検算した。議決文言は議決一覧の表記「原案可決」を資料どおりに記録した。"
+      }
+    ],
+    "open_questions": [],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kagawa-prefecture-2026-initial-budget-local-tax",
+    "subject_id": "jp-local-370002-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度香川県一般会計当初予算の県税は141,421,012千円である。",
+        "location_note": "県『財政事情（第157回、令和8年5月）』第1表「一般会計歳入予算の内訳」の県税の欄、および第2表「県税の内訳」。",
+        "source_ids": [
+          "kagawa-pref-budget-2026-fiscal-report"
+        ],
+        "decision": "accepted",
+        "review_note": "千円単位の印字値を円単位へ換算して保存。前年度当初予算額133,729,011千円・増減7,692,001千円とも整合する。県税の内訳表の合計（普通税141,417,012千円＋目的税4,000千円）とも一致する。"
+      }
+    ],
+    "open_questions": [],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kagawa-prefecture-2026-initial-budget-total-expenditure",
+    "subject_id": "jp-local-370002-fiscal-2026-total-expenditure",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度香川県一般会計当初予算の歳出総額は522,199,000千円であり、歳入総額と同額である。",
+        "location_note": "県『財政事情（第157回、令和8年5月）』第3表「一般会計歳出予算の目的別内訳」の合計欄。",
+        "source_ids": [
+          "kagawa-pref-budget-2026-fiscal-report",
+          "kagawa-pref-assembly-2026-feb-session-results"
+        ],
+        "decision": "accepted",
+        "review_note": "財政事情の千円単位の印字値を円単位へ換算して保存。目的別内訳の合計が総額と一致し、歳入総額と同額であることを確認した。"
+      }
+    ],
+    "open_questions": [],
+    "review_status": "reviewed"
+  }
+]
