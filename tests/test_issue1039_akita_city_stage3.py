@@ -290,7 +290,7 @@ def test_search_and_review_records() -> None:
     assert "公約レコード5件を作成し" in search["review_note"]
 
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 43
+    assert len(reviews) == 44
     review = next(record for record in reviews if record["id"] == REVIEW_ID)
     assert review["executive_term_id"] == TERM_ID
     assert review["source_id"] == BULLETIN_ID

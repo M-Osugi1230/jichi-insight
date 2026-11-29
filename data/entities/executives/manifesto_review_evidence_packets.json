@@ -1901,5 +1901,57 @@
       "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-tokushima-prefecture-2023-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-360007-2023",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "後藤田まさずみ候補欄は選挙公報2ページ目下段に掲載され、顔写真と候補者名、大見出し「徳島を取り戻す」、「県民主役の県政に」、「安心度UP」「魅力度UP」「透明度UP」の3句、「新時代へカウントダウン」、「徳島県2023」、「ずっと居りたいケン」「いつも帰りたいケン」「みんな行きたいケン」の3句で構成される。政策項目の列挙・本文・経歴欄はない。",
+        "source_ids": [
+          "tokushima-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ）の2ページ目下段。",
+        "decision": "accepted",
+        "review_note": "2026-11-29に県選管の現行公式結果ページから原典ファイルを取得し、描画画像（全体150dpi・300dpi、候補者欄250dpi）で候補者欄の構成を確認した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "候補者欄の文言はすべて標語・キャッチコピーまたは方向を示す抽象的な句であり、個別の政策の約束として分割できる表明が存在しないため、公約レコードは作成せず、segmentation_status を not_segmented とした。標語をレコード化しない判断は仙台市長・神戸市長の先例に、「安心度UP」等の方向の句をレコード化しない判断は高松市長の「3つの指向」の先例に倣った。",
+        "source_ids": [
+          "tokushima-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "候補者欄の全構成要素（標語・方向の句のみ）。",
+        "decision": "accepted",
+        "review_note": "境界判断の詳細はレビュー記録（manifesto-review-jp-local-360007-2023）のreview_note に保持し、再検討条件は open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は徳島県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは県選管の現行公式結果ページに現在も掲載されており、段階3（2026-11-29）に同ページから取得したファイルは2,636,457バイト・全2ページで、SHA-256 は段階1の出典記録と一致した（SHA-256: 9a900d41e2106b74ede6d7f254ca8958f9813960708e573a67b3a633b1c93502）。公報の掲載候補者4名（後藤田正純・三木亨・飯泉嘉門・古田元則）は県選管の公式開票結果の候補者構成と一致する。公報は全文が画像でテキスト層はないため、候補者欄の確認は描画画像の目視による。",
+        "source_ids": [
+          "tokushima-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ、SHA-256: 9a900d41e2106b74ede6d7f254ca8958f9813960708e573a67b3a633b1c93502）。",
+        "decision": "accepted",
+        "review_note": "原典が現行公式ページに現存し、ダイジェストが段階1記録と一致したため confidence は high とした。"
+      },
+      {
+        "field": "promise_records_created",
+        "statement": "公約レコードは作成しなかった（0件）。公約総数は626件のまま変わらない。後藤田候補の政策内容は、県の最上位計画「徳島新未来創生総合計画」の戦略17件・KPI93件として段階2で別途登録されており、本段階で公報から重ねて公約化はしない。",
+        "source_ids": [
+          "tokushima-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "公約レコード0件（promises.json に徳島県知事 term のレコードはない）。",
+        "decision": "accepted",
+        "review_note": "公約資料が登録済みであることと、個別公約が作成されたことは分けて扱う（MANIFESTO_REVIEW 契約）。"
+      }
+    ],
+    "open_questions": [
+      "「安心度UP」「魅力度UP」「透明度UP」を公約化しなかった判断は境界判断であり、候補者が公表した詳細な政策資料（マニフェスト等）の安定した一次資料が確認できれば、その資料を対象に改めてレビューする。",
+      "選挙公報の掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
