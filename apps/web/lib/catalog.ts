@@ -19,6 +19,7 @@ import kumamotoFinanceCatalog from "../../../data/catalog/kumamoto_prefecture_fi
 import fukushimaFinanceCatalog from "../../../data/catalog/fukushima_prefecture_finance_sources.json";
 import aomoriFinanceCatalog from "../../../data/catalog/aomori_prefecture_finance_sources.json";
 import ehimeFinanceCatalog from "../../../data/catalog/ehime_prefecture_finance_sources.json";
+import kochiFinanceCatalog from "../../../data/catalog/kochi_prefecture_finance_sources.json";
 import iwateFinanceCatalog from "../../../data/catalog/iwate_prefecture_finance_sources.json";
 import kagawaFinanceCatalog from "../../../data/catalog/kagawa_prefecture_finance_sources.json";
 import akitaFinanceCatalog from "../../../data/catalog/akita_prefecture_finance_sources.json";
@@ -72,6 +73,7 @@ export type MunicipalityKey =
   | "fukushima-prefecture"
   | "aomori-prefecture"
   | "ehime-prefecture"
+  | "kochi-prefecture"
   | "aomori-city"
   | "iwate-prefecture"
   | "kagawa-prefecture"
@@ -209,6 +211,12 @@ export const municipalityMeta: Record<
     name: "愛媛県", type: "都道府県",
     summary: "愛媛県総合計画～未来につなぐ えひめチャレンジプラン～（2023年度開始）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算と中村時広知事の現任期を確認します。",
     status: "財政データ公開", href: "/municipalities/ehime-prefecture",
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "kochi-prefecture": {
+    name: "高知県", type: "都道府県",
+    summary: "高知県元気な未来創造戦略（2024年度開始）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算と濵田省司知事の現任期を確認します。",
+    status: "財政データ公開", href: "/municipalities/kochi-prefecture",
     fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
   },
   "yamagata-prefecture": {
@@ -458,6 +466,7 @@ export const sourceCatalog = [
   ...(fukushimaFinanceCatalog.records as SourceRecord[]),
   ...(aomoriFinanceCatalog.records as SourceRecord[]),
   ...(ehimeFinanceCatalog.records as SourceRecord[]),
+  ...(kochiFinanceCatalog.records as SourceRecord[]),
   ...(iwateFinanceCatalog.records as SourceRecord[]),
   ...(kagawaFinanceCatalog.records as SourceRecord[]),
   ...(yamagataFinanceCatalog.records as SourceRecord[]),

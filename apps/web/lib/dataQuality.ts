@@ -54,6 +54,10 @@ import ehimeFiscalRecords from "../../../data/reviewed/ehime-prefecture/fiscal_r
 import ehimeSettlementRecords from "../../../data/reviewed/ehime-prefecture/settlement_records.json";
 import ehimeFiscalEvidence from "../../../data/reviewed/ehime-prefecture/evidence_packets.json";
 import ehimeSettlementEvidence from "../../../data/reviewed/ehime-prefecture/settlement_evidence_packets.json";
+import kochiFiscalRecords from "../../../data/reviewed/kochi-prefecture/fiscal_records.json";
+import kochiSettlementRecords from "../../../data/reviewed/kochi-prefecture/settlement_records.json";
+import kochiFiscalEvidence from "../../../data/reviewed/kochi-prefecture/evidence_packets.json";
+import kochiSettlementEvidence from "../../../data/reviewed/kochi-prefecture/settlement_evidence_packets.json";
 import moriokaFiscalRecords from "../../../data/reviewed/morioka-city/fiscal_records.json";
 import moriokaSettlementRecords from "../../../data/reviewed/morioka-city/settlement_records.json";
 import moriokaFiscalEvidence from "../../../data/reviewed/morioka-city/evidence_packets.json";
@@ -216,6 +220,7 @@ const municipalityNames: Record<MunicipalityKey, string> = {
   "fukushima-prefecture": "福島県",
   "aomori-prefecture": "青森県",
   "ehime-prefecture": "愛媛県",
+  "kochi-prefecture": "高知県",
   "morioka-city": "盛岡市",
   "takamatsu-city": "高松市",
   "aomori-city": "青森市",
@@ -270,6 +275,7 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "fukushima-prefecture": [...fukushimaFiscalRecords, ...fukushimaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "aomori-prefecture": [...aomoriFiscalRecords, ...aomoriSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "ehime-prefecture": [...ehimeFiscalRecords, ...ehimeSettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "kochi-prefecture": [...kochiFiscalRecords, ...kochiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "morioka-city": [...moriokaFiscalRecords, ...moriokaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "takamatsu-city": [...takamatsuFiscalRecords, ...takamatsuSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "aomori-city": [...aomoriCityFiscalRecords, ...aomoriCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -323,6 +329,7 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "fukushima-prefecture": [...fukushimaFiscalEvidence, ...fukushimaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "aomori-prefecture": [...aomoriFiscalEvidence, ...aomoriSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "ehime-prefecture": [...ehimeFiscalEvidence, ...ehimeSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "kochi-prefecture": [...kochiFiscalEvidence, ...kochiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "morioka-city": [...moriokaFiscalEvidence, ...moriokaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "takamatsu-city": [...takamatsuFiscalEvidence, ...takamatsuSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "aomori-city": [...aomoriCityFiscalEvidence, ...aomoriCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

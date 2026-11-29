@@ -2347,5 +2347,50 @@
       "公報の中野泰誠候補欄の構成（公約の見出し・項目数・数値目標の有無）は段階3で実物から確定する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-kochi-pref-2023",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-kochi-pref-2023",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県選挙管理委員会の候補者情報ページと候補者一覧（候補者4名）、県選管『選挙の記録（R5知事選）』、総務省「高知県知事選挙 選挙結果調」（濵田省司197,816票、候補者別合計242,696票が有効投票数と一致）を確認した（いずれも段階1で照合済み）。",
+        "source_ids": [
+          "kochi-pref-governor-election-2023-candidates",
+          "kochi-pref-governor-election-2023-candidate-list",
+          "kochi-pref-governor-election-2023-record",
+          "kochi-pref-governor-election-2023-mic-results"
+        ],
+        "location_note": "県選管の候補者情報ページ・候補者一覧・選挙の記録、および総務省の選挙結果調。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報は県選管の候補者情報ページに現存し、PDF（2ページ）を取得した。候補者欄は画像形式で、テキスト層からは転記できない。",
+        "source_ids": [
+          "kochi-pref-governor-election-2023-candidates",
+          "kochi-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "県選管「高知県知事選挙 候補者情報について」ページと選挙公報PDF。",
+        "decision": "accepted",
+        "review_note": "取得ファイルは6,428,805バイト、SHA-256: 8e5674dd33416af4721b57e1f78aeeabefad7b3b72fea2c42949bfc9e97e923a。公約の転記は段階3で行う。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報の所在が県選管の公式ページで確定したため、result_status を source_registered とした。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "kochi-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "選挙公報そのもの（県選管の公式ページ掲載のPDF）であるため confidence は high とする。"
+      }
+    ],
+    "open_questions": [
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
   }
 ]
