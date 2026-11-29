@@ -1,0 +1,2037 @@
+[
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-revenue",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "total_revenue",
+    "metric_label": "普通会計歳入総額",
+    "amount_yen": 734178021000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "総務省『令和4年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和4年度財政状況資料集』総括表でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-expenditure",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "total_expenditure",
+    "metric_label": "普通会計歳出総額",
+    "amount_yen": 707431134000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "総務省『令和4年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和4年度財政状況資料集』総括表でも一致を確認。目的別・性質別の内訳合計は歳出総額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-local-tax",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "local_tax",
+    "metric_label": "普通会計県税",
+    "amount_yen": 192499721000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "歳入のうち県税。総務省『令和4年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和4年度財政状況資料集』「普通会計の状況」でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-formal-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "formal_balance",
+    "metric_label": "普通会計形式収支",
+    "amount_yen": 26746887000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "歳入歳出差引額。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-carryover-resources",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "carryover_resources",
+    "metric_label": "翌年度へ繰り越すべき財源",
+    "amount_yen": 20884756000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "翌年度へ繰り越すべき財源。総務省『令和4年度都道府県決算カード』（愛媛県シート）の印字値を収録し、形式収支から実質収支を差し引いた額とも一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-real-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_balance",
+    "metric_label": "普通会計実質収支",
+    "amount_yen": 5862131000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-real-balance-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_balance_ratio",
+    "metric_label": "実質収支比率",
+    "amount_yen": null,
+    "value": 1.6,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "実質収支比率。総務省『令和4年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、総務省が公表する愛媛県『令和4年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-standard-fiscal-scale",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "standard_fiscal_scale",
+    "metric_label": "標準財政規模",
+    "amount_yen": 362869208000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "総務省『令和4年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和4年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-expenditure-by-purpose",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "expenditure_by_purpose",
+    "metric_label": "普通会計目的別歳出",
+    "amount_yen": null,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "総務省『令和4年度都道府県決算カード』（愛媛県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ],
+    "breakdown": [
+      {
+        "key": "assembly",
+        "label": "議会費",
+        "amount_yen": 1195976000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "general_affairs",
+        "label": "総務費",
+        "amount_yen": 38950176000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "welfare",
+        "label": "民生費",
+        "amount_yen": 105873364000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "public_health",
+        "label": "衛生費",
+        "amount_yen": 58747654000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "labor",
+        "label": "労働費",
+        "amount_yen": 2016353000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "agriculture_forestry_fisheries",
+        "label": "農林水産業費",
+        "amount_yen": 39627765000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "commerce_industry",
+        "label": "商工費",
+        "amount_yen": 87905122000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "civil_engineering",
+        "label": "土木費",
+        "amount_yen": 87477101000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "police",
+        "label": "警察費",
+        "amount_yen": 32395913000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "education",
+        "label": "教育費",
+        "amount_yen": 128400087000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "disaster_recovery",
+        "label": "災害復旧費",
+        "amount_yen": 5544232000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "debt_service",
+        "label": "公債費",
+        "amount_yen": 80772481000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "miscellaneous_expenditures",
+        "label": "諸支出金",
+        "amount_yen": 2441000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "interest_allocation_grant",
+        "label": "利子割交付金",
+        "amount_yen": 145021000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "dividend_allocation_grant",
+        "label": "配当割交付金",
+        "amount_yen": 869841000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "capital_gains_allocation_grant",
+        "label": "株式等譲渡所得割交付金",
+        "amount_yen": 715817000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "local_consumption_tax_grant",
+        "label": "地方消費税交付金",
+        "amount_yen": 33034406000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "golf_course_tax_grant",
+        "label": "ゴルフ場利用税交付金",
+        "amount_yen": 247283000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "automobile_environment_tax_grant",
+        "label": "自動車税環境性能割交付金",
+        "amount_yen": 395342000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "corporate_enterprise_tax_grant",
+        "label": "法人事業税交付金",
+        "amount_yen": 3114759000,
+        "parent_key": null,
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-expenditure-by-nature",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "expenditure_by_nature",
+    "metric_label": "普通会計性質別歳出",
+    "amount_yen": null,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "総務省『令和4年度都道府県決算カード』（愛媛県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。投資及び出資金・前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ],
+    "breakdown": [
+      {
+        "key": "mandatory_expenses",
+        "label": "義務的経費計",
+        "amount_yen": 273557177000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "personnel",
+        "label": "人件費",
+        "amount_yen": 162201867000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "staff_salaries",
+        "label": "うち職員給",
+        "amount_yen": 116280111000,
+        "parent_key": "personnel",
+        "note": null
+      },
+      {
+        "key": "assistance",
+        "label": "扶助費",
+        "amount_yen": 30604633000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "debt_service",
+        "label": "公債費",
+        "amount_yen": 80750677000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "other_expenses",
+        "label": "その他の経費",
+        "amount_yen": 318360934000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "goods_and_services",
+        "label": "物件費",
+        "amount_yen": 34131858000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "maintenance",
+        "label": "維持補修費",
+        "amount_yen": 3965632000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "subsidies",
+        "label": "補助費等",
+        "amount_yen": 184015412000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "transfers_out",
+        "label": "繰出金",
+        "amount_yen": 7804896000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "fund_contributions",
+        "label": "積立金",
+        "amount_yen": 13937111000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "loans",
+        "label": "貸付金",
+        "amount_yen": 74506025000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "capital_expenses",
+        "label": "投資的経費計",
+        "amount_yen": 115513023000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "construction",
+        "label": "普通建設事業費",
+        "amount_yen": 109971455000,
+        "parent_key": "capital_expenses",
+        "note": null
+      },
+      {
+        "key": "subsidized_construction",
+        "label": "うち補助",
+        "amount_yen": 77408060000,
+        "parent_key": "construction",
+        "note": null
+      },
+      {
+        "key": "independent_construction",
+        "label": "うち単独",
+        "amount_yen": 21594447000,
+        "parent_key": "construction",
+        "note": null
+      },
+      {
+        "key": "disaster_recovery_works",
+        "label": "災害復旧事業費",
+        "amount_yen": 5541568000,
+        "parent_key": "capital_expenses",
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-fund-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "fund_balance",
+    "metric_label": "普通会計基金残高",
+    "amount_yen": 115771393000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "年度末の積立金現在高（財政調整基金・減債基金・その他特定目的基金の3区分）。総務省『令和4年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和4年度財政状況資料集』総括表でも一致を確認。内訳の合計は基金残高と一致する（検算済み）。定額運用基金・土地開発基金は積立金現在高の区分に含まれないため含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ],
+    "breakdown": [
+      {
+        "key": "fiscal_adjustment_fund",
+        "label": "財政調整基金",
+        "amount_yen": 30305935000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "debt_redemption_fund",
+        "label": "減債基金",
+        "amount_yen": 18788119000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "other_specific_purpose_funds",
+        "label": "その他特定目的基金",
+        "amount_yen": 66677339000,
+        "parent_key": null,
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-debt-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "debt_balance",
+    "metric_label": "普通会計地方債残高",
+    "amount_yen": 994691862000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "年度末の地方債現在高（臨時財政対策債を含む）。総務省『令和4年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算。内訳の「地方債現在高（臨時財政対策債を除く）」は総務省が公表する愛媛県『令和4年度財政状況資料集』総括表の印字値であり、「臨時財政対策債」は現在高からこれを差し引いた算出値。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ],
+    "breakdown": [
+      {
+        "key": "bonds_excluding_temporary_fiscal",
+        "label": "地方債現在高（臨時財政対策債を除く）",
+        "amount_yen": 582020223000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "temporary_fiscal_measures_bonds",
+        "label": "臨時財政対策債",
+        "amount_yen": 412671639000,
+        "parent_key": null,
+        "note": "地方債現在高から「地方債現在高（臨時財政対策債を除く）」の印字値を差し引いた算出値。"
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-current-balance-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "current_balance_ratio",
+    "metric_label": "経常収支比率",
+    "amount_yen": null,
+    "value": 87.6,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "経常収支比率。総務省『令和4年度都道府県決算カード』（愛媛県シート）の印字値（括弧内の「減収補塡債（特例分）及び臨時財政対策債を除く」変種値は収録していない）。総務省が公表する愛媛県『令和4年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-real-debt-service-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_debt_service_ratio",
+    "metric_label": "実質公債費比率",
+    "amount_yen": null,
+    "value": 11.1,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "実質公債費比率（健全化判断比率）。総務省『令和4年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、再計算による置き換えはしていない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-future-burden-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "future_burden_ratio",
+    "metric_label": "将来負担比率",
+    "amount_yen": null,
+    "value": 124.4,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "将来負担比率（健全化判断比率）。総務省『令和4年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、再計算による置き換えはしていない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-fiscal-strength-index",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "fiscal_strength_index",
+    "metric_label": "財政力指数",
+    "amount_yen": null,
+    "value": 0.42197,
+    "unit": "index",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "財政力指数（過去3年平均）。総務省『令和4年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録する。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2022-ordinary-population",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2022,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "population",
+    "metric_label": "住民基本台帳人口",
+    "amount_yen": null,
+    "value": 1327185,
+    "unit": "persons",
+    "value_status": "available",
+    "period_start": "2022-04-01",
+    "period_end": "2023-03-31",
+    "note": "住民基本台帳人口（2023年1月1日現在）。総務省『令和4年度都道府県決算カード』（愛媛県シート）の値（総務省が公表する愛媛県『令和4年度財政状況資料集』総括表でも一致）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2022",
+      "ehime-prefecture-fiscal-situation-collection-fy2022"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-revenue",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "total_revenue",
+    "metric_label": "普通会計歳入総額",
+    "amount_yen": 765414818000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "総務省『令和5年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和5年度財政状況資料集』総括表でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-expenditure",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "total_expenditure",
+    "metric_label": "普通会計歳出総額",
+    "amount_yen": 740769253000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "総務省『令和5年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和5年度財政状況資料集』総括表でも一致を確認。目的別・性質別の内訳合計は歳出総額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-local-tax",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "local_tax",
+    "metric_label": "普通会計県税",
+    "amount_yen": 196688537000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "歳入のうち県税。総務省『令和5年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和5年度財政状況資料集』「普通会計の状況」でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-formal-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "formal_balance",
+    "metric_label": "普通会計形式収支",
+    "amount_yen": 24645565000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "歳入歳出差引額。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-carryover-resources",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "carryover_resources",
+    "metric_label": "翌年度へ繰り越すべき財源",
+    "amount_yen": 19398473000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "翌年度へ繰り越すべき財源。総務省『令和5年度都道府県決算カード』（愛媛県シート）の印字値を収録し、形式収支から実質収支を差し引いた額とも一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-real-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_balance",
+    "metric_label": "普通会計実質収支",
+    "amount_yen": 5247092000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-real-balance-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_balance_ratio",
+    "metric_label": "実質収支比率",
+    "amount_yen": null,
+    "value": 1.4,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "実質収支比率。総務省『令和5年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、総務省が公表する愛媛県『令和5年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-standard-fiscal-scale",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "standard_fiscal_scale",
+    "metric_label": "標準財政規模",
+    "amount_yen": 363639715000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "総務省『令和5年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和5年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-expenditure-by-purpose",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "expenditure_by_purpose",
+    "metric_label": "普通会計目的別歳出",
+    "amount_yen": null,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "総務省『令和5年度都道府県決算カード』（愛媛県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ],
+    "breakdown": [
+      {
+        "key": "assembly",
+        "label": "議会費",
+        "amount_yen": 1242124000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "general_affairs",
+        "label": "総務費",
+        "amount_yen": 44150102000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "welfare",
+        "label": "民生費",
+        "amount_yen": 106879572000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "public_health",
+        "label": "衛生費",
+        "amount_yen": 37633717000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "labor",
+        "label": "労働費",
+        "amount_yen": 1997918000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "agriculture_forestry_fisheries",
+        "label": "農林水産業費",
+        "amount_yen": 40231964000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "commerce_industry",
+        "label": "商工費",
+        "amount_yen": 129198882000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "civil_engineering",
+        "label": "土木費",
+        "amount_yen": 96590430000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "police",
+        "label": "警察費",
+        "amount_yen": 30117644000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "education",
+        "label": "教育費",
+        "amount_yen": 130095671000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "disaster_recovery",
+        "label": "災害復旧費",
+        "amount_yen": 3835345000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "debt_service",
+        "label": "公債費",
+        "amount_yen": 79469523000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "miscellaneous_expenditures",
+        "label": "諸支出金",
+        "amount_yen": 2304000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "interest_allocation_grant",
+        "label": "利子割交付金",
+        "amount_yen": 93015000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "dividend_allocation_grant",
+        "label": "配当割交付金",
+        "amount_yen": 970446000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "capital_gains_allocation_grant",
+        "label": "株式等譲渡所得割交付金",
+        "amount_yen": 1172977000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "local_consumption_tax_grant",
+        "label": "地方消費税交付金",
+        "amount_yen": 32822526000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "golf_course_tax_grant",
+        "label": "ゴルフ場利用税交付金",
+        "amount_yen": 244838000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "automobile_acquisition_tax_grant",
+        "label": "自動車取得税交付金",
+        "amount_yen": 58577000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "automobile_environment_tax_grant",
+        "label": "自動車税環境性能割交付金",
+        "amount_yen": 516184000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "corporate_enterprise_tax_grant",
+        "label": "法人事業税交付金",
+        "amount_yen": 3445494000,
+        "parent_key": null,
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-expenditure-by-nature",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "expenditure_by_nature",
+    "metric_label": "普通会計性質別歳出",
+    "amount_yen": null,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "総務省『令和5年度都道府県決算カード』（愛媛県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。投資及び出資金・前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ],
+    "breakdown": [
+      {
+        "key": "mandatory_expenses",
+        "label": "義務的経費計",
+        "amount_yen": 263442218000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "personnel",
+        "label": "人件費",
+        "amount_yen": 152103410000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "staff_salaries",
+        "label": "うち職員給",
+        "amount_yen": 116108404000,
+        "parent_key": "personnel",
+        "note": null
+      },
+      {
+        "key": "assistance",
+        "label": "扶助費",
+        "amount_yen": 31890655000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "debt_service",
+        "label": "公債費",
+        "amount_yen": 79448153000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "other_expenses",
+        "label": "その他の経費",
+        "amount_yen": 352111742000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "goods_and_services",
+        "label": "物件費",
+        "amount_yen": 29361822000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "maintenance",
+        "label": "維持補修費",
+        "amount_yen": 3921564000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "subsidies",
+        "label": "補助費等",
+        "amount_yen": 158461077000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "transfers_out",
+        "label": "繰出金",
+        "amount_yen": 8076135000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "fund_contributions",
+        "label": "積立金",
+        "amount_yen": 30697176000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "loans",
+        "label": "貸付金",
+        "amount_yen": 121593968000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "capital_expenses",
+        "label": "投資的経費計",
+        "amount_yen": 125215293000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "construction",
+        "label": "普通建設事業費",
+        "amount_yen": 121381452000,
+        "parent_key": "capital_expenses",
+        "note": null
+      },
+      {
+        "key": "subsidized_construction",
+        "label": "うち補助",
+        "amount_yen": 84413378000,
+        "parent_key": "construction",
+        "note": null
+      },
+      {
+        "key": "independent_construction",
+        "label": "うち単独",
+        "amount_yen": 24645971000,
+        "parent_key": "construction",
+        "note": null
+      },
+      {
+        "key": "disaster_recovery_works",
+        "label": "災害復旧事業費",
+        "amount_yen": 3833841000,
+        "parent_key": "capital_expenses",
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-fund-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "fund_balance",
+    "metric_label": "普通会計基金残高",
+    "amount_yen": 129188657000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "年度末の積立金現在高（財政調整基金・減債基金・その他特定目的基金の3区分）。総務省『令和5年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和5年度財政状況資料集』総括表でも一致を確認。内訳の合計は基金残高と一致する（検算済み）。定額運用基金・土地開発基金は積立金現在高の区分に含まれないため含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ],
+    "breakdown": [
+      {
+        "key": "fiscal_adjustment_fund",
+        "label": "財政調整基金",
+        "amount_yen": 27371587000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "debt_redemption_fund",
+        "label": "減債基金",
+        "amount_yen": 21052817000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "other_specific_purpose_funds",
+        "label": "その他特定目的基金",
+        "amount_yen": 80764253000,
+        "parent_key": null,
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-debt-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "debt_balance",
+    "metric_label": "普通会計地方債残高",
+    "amount_yen": 972070523000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "年度末の地方債現在高（臨時財政対策債を含む）。総務省『令和5年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算。内訳の「地方債現在高（臨時財政対策債を除く）」は総務省が公表する愛媛県『令和5年度財政状況資料集』総括表の印字値であり、「臨時財政対策債」は現在高からこれを差し引いた算出値。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ],
+    "breakdown": [
+      {
+        "key": "bonds_excluding_temporary_fiscal",
+        "label": "地方債現在高（臨時財政対策債を除く）",
+        "amount_yen": 585909354000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "temporary_fiscal_measures_bonds",
+        "label": "臨時財政対策債",
+        "amount_yen": 386161169000,
+        "parent_key": null,
+        "note": "地方債現在高から「地方債現在高（臨時財政対策債を除く）」の印字値を差し引いた算出値。"
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-current-balance-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "current_balance_ratio",
+    "metric_label": "経常収支比率",
+    "amount_yen": null,
+    "value": 86,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "経常収支比率。総務省『令和5年度都道府県決算カード』（愛媛県シート）の印字値（括弧内の「減収補塡債（特例分）及び臨時財政対策債を除く」変種値は収録していない）。総務省が公表する愛媛県『令和5年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-real-debt-service-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_debt_service_ratio",
+    "metric_label": "実質公債費比率",
+    "amount_yen": null,
+    "value": 11.2,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "実質公債費比率（健全化判断比率）。総務省『令和5年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、再計算による置き換えはしていない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-future-burden-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "future_burden_ratio",
+    "metric_label": "将来負担比率",
+    "amount_yen": null,
+    "value": 119,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "将来負担比率（健全化判断比率）。総務省『令和5年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、再計算による置き換えはしていない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-fiscal-strength-index",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "fiscal_strength_index",
+    "metric_label": "財政力指数",
+    "amount_yen": null,
+    "value": 0.4205,
+    "unit": "index",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "財政力指数（過去3年平均）。総務省『令和5年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録する。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2023-ordinary-population",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2023,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "population",
+    "metric_label": "住民基本台帳人口",
+    "amount_yen": null,
+    "value": 1312298,
+    "unit": "persons",
+    "value_status": "available",
+    "period_start": "2023-04-01",
+    "period_end": "2024-03-31",
+    "note": "住民基本台帳人口（2024年1月1日現在）。総務省『令和5年度都道府県決算カード』（愛媛県シート）の値（総務省が公表する愛媛県『令和5年度財政状況資料集』総括表でも一致）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2023",
+      "ehime-prefecture-fiscal-situation-collection-fy2023"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-revenue",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "total_revenue",
+    "metric_label": "普通会計歳入総額",
+    "amount_yen": 770750165000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "総務省『令和6年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和6年度財政状況資料集』総括表でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-expenditure",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "total_expenditure",
+    "metric_label": "普通会計歳出総額",
+    "amount_yen": 746872509000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "総務省『令和6年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和6年度財政状況資料集』総括表でも一致を確認。目的別・性質別の内訳合計は歳出総額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-local-tax",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "local_tax",
+    "metric_label": "普通会計県税",
+    "amount_yen": 209878224000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "歳入のうち県税。総務省『令和6年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和6年度財政状況資料集』「普通会計の状況」でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-formal-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "formal_balance",
+    "metric_label": "普通会計形式収支",
+    "amount_yen": 23877656000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "歳入歳出差引額。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-carryover-resources",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "carryover_resources",
+    "metric_label": "翌年度へ繰り越すべき財源",
+    "amount_yen": 18897497000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "翌年度へ繰り越すべき財源。総務省『令和6年度都道府県決算カード』（愛媛県シート）の印字値を収録し、形式収支から実質収支を差し引いた額とも一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-real-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_balance",
+    "metric_label": "普通会計実質収支",
+    "amount_yen": 4980159000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-real-balance-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_balance_ratio",
+    "metric_label": "実質収支比率",
+    "amount_yen": null,
+    "value": 1.3,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "実質収支比率。総務省『令和6年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、総務省が公表する愛媛県『令和6年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-standard-fiscal-scale",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "standard_fiscal_scale",
+    "metric_label": "標準財政規模",
+    "amount_yen": 371359956000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "総務省『令和6年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和6年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-expenditure-by-purpose",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "expenditure_by_purpose",
+    "metric_label": "普通会計目的別歳出",
+    "amount_yen": null,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "総務省『令和6年度都道府県決算カード』（愛媛県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ],
+    "breakdown": [
+      {
+        "key": "assembly",
+        "label": "議会費",
+        "amount_yen": 1240338000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "general_affairs",
+        "label": "総務費",
+        "amount_yen": 37787569000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "welfare",
+        "label": "民生費",
+        "amount_yen": 110645481000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "public_health",
+        "label": "衛生費",
+        "amount_yen": 27934862000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "labor",
+        "label": "労働費",
+        "amount_yen": 2288417000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "agriculture_forestry_fisheries",
+        "label": "農林水産業費",
+        "amount_yen": 40266149000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "commerce_industry",
+        "label": "商工費",
+        "amount_yen": 124139333000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "civil_engineering",
+        "label": "土木費",
+        "amount_yen": 98124686000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "police",
+        "label": "警察費",
+        "amount_yen": 31839324000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "education",
+        "label": "教育費",
+        "amount_yen": 138798355000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "disaster_recovery",
+        "label": "災害復旧費",
+        "amount_yen": 3598399000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "debt_service",
+        "label": "公債費",
+        "amount_yen": 86044102000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "miscellaneous_expenditures",
+        "label": "諸支出金",
+        "amount_yen": 2775000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "interest_allocation_grant",
+        "label": "利子割交付金",
+        "amount_yen": 142573000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "dividend_allocation_grant",
+        "label": "配当割交付金",
+        "amount_yen": 1360140000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "capital_gains_allocation_grant",
+        "label": "株式等譲渡所得割交付金",
+        "amount_yen": 2021360000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "local_consumption_tax_grant",
+        "label": "地方消費税交付金",
+        "amount_yen": 36114878000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "golf_course_tax_grant",
+        "label": "ゴルフ場利用税交付金",
+        "amount_yen": 239054000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "automobile_environment_tax_grant",
+        "label": "自動車税環境性能割交付金",
+        "amount_yen": 565923000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "corporate_enterprise_tax_grant",
+        "label": "法人事業税交付金",
+        "amount_yen": 3718791000,
+        "parent_key": null,
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-expenditure-by-nature",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "expenditure_by_nature",
+    "metric_label": "普通会計性質別歳出",
+    "amount_yen": null,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "総務省『令和6年度都道府県決算カード』（愛媛県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。投資及び出資金・前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ],
+    "breakdown": [
+      {
+        "key": "mandatory_expenses",
+        "label": "義務的経費計",
+        "amount_yen": 286046965000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "personnel",
+        "label": "人件費",
+        "amount_yen": 165525550000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "staff_salaries",
+        "label": "うち職員給",
+        "amount_yen": 120133637000,
+        "parent_key": "personnel",
+        "note": null
+      },
+      {
+        "key": "assistance",
+        "label": "扶助費",
+        "amount_yen": 34493137000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "debt_service",
+        "label": "公債費",
+        "amount_yen": 86028278000,
+        "parent_key": "mandatory_expenses",
+        "note": null
+      },
+      {
+        "key": "other_expenses",
+        "label": "その他の経費",
+        "amount_yen": 334134766000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "goods_and_services",
+        "label": "物件費",
+        "amount_yen": 30673982000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "maintenance",
+        "label": "維持補修費",
+        "amount_yen": 4524369000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "subsidies",
+        "label": "補助費等",
+        "amount_yen": 149303234000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "transfers_out",
+        "label": "繰出金",
+        "amount_yen": 7735756000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "fund_contributions",
+        "label": "積立金",
+        "amount_yen": 24476240000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "loans",
+        "label": "貸付金",
+        "amount_yen": 117421185000,
+        "parent_key": "other_expenses",
+        "note": null
+      },
+      {
+        "key": "capital_expenses",
+        "label": "投資的経費計",
+        "amount_yen": 126690778000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "construction",
+        "label": "普通建設事業費",
+        "amount_yen": 123092379000,
+        "parent_key": "capital_expenses",
+        "note": null
+      },
+      {
+        "key": "subsidized_construction",
+        "label": "うち補助",
+        "amount_yen": 84054644000,
+        "parent_key": "construction",
+        "note": null
+      },
+      {
+        "key": "independent_construction",
+        "label": "うち単独",
+        "amount_yen": 26454393000,
+        "parent_key": "construction",
+        "note": null
+      },
+      {
+        "key": "disaster_recovery_works",
+        "label": "災害復旧事業費",
+        "amount_yen": 3598399000,
+        "parent_key": "capital_expenses",
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-fund-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "fund_balance",
+    "metric_label": "普通会計基金残高",
+    "amount_yen": 130227675000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "年度末の積立金現在高（財政調整基金・減債基金・その他特定目的基金の3区分）。総務省『令和6年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算し、総務省が公表する愛媛県『令和6年度財政状況資料集』総括表でも一致を確認。内訳の合計は基金残高と一致する（検算済み）。定額運用基金・土地開発基金は積立金現在高の区分に含まれないため含めない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ],
+    "breakdown": [
+      {
+        "key": "fiscal_adjustment_fund",
+        "label": "財政調整基金",
+        "amount_yen": 26114173000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "debt_redemption_fund",
+        "label": "減債基金",
+        "amount_yen": 22930876000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "other_specific_purpose_funds",
+        "label": "その他特定目的基金",
+        "amount_yen": 81182626000,
+        "parent_key": null,
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-debt-balance",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "debt_balance",
+    "metric_label": "普通会計地方債残高",
+    "amount_yen": 944469620000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "年度末の地方債現在高（臨時財政対策債を含む）。総務省『令和6年度都道府県決算カード』（愛媛県シート）の千円単位の値を円換算。内訳の「地方債現在高（臨時財政対策債を除く）」は総務省が公表する愛媛県『令和6年度財政状況資料集』総括表の印字値であり、「臨時財政対策債」は現在高からこれを差し引いた算出値。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ],
+    "breakdown": [
+      {
+        "key": "bonds_excluding_temporary_fiscal",
+        "label": "地方債現在高（臨時財政対策債を除く）",
+        "amount_yen": 591681629000,
+        "parent_key": null,
+        "note": null
+      },
+      {
+        "key": "temporary_fiscal_measures_bonds",
+        "label": "臨時財政対策債",
+        "amount_yen": 352787991000,
+        "parent_key": null,
+        "note": "地方債現在高から「地方債現在高（臨時財政対策債を除く）」の印字値を差し引いた算出値。"
+      }
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-current-balance-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "current_balance_ratio",
+    "metric_label": "経常収支比率",
+    "amount_yen": null,
+    "value": 89.9,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "経常収支比率。総務省『令和6年度都道府県決算カード』（愛媛県シート）の印字値（括弧内の「減収補塡債（特例分）及び臨時財政対策債を除く」変種値は収録していない）。総務省が公表する愛媛県『令和6年度財政状況資料集』総括表でも一致を確認。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-real-debt-service-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "real_debt_service_ratio",
+    "metric_label": "実質公債費比率",
+    "amount_yen": null,
+    "value": 11,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "実質公債費比率（健全化判断比率）。総務省『令和6年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、再計算による置き換えはしていない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-future-burden-ratio",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "future_burden_ratio",
+    "metric_label": "将来負担比率",
+    "amount_yen": null,
+    "value": 111.5,
+    "unit": "percent",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "将来負担比率（健全化判断比率）。総務省『令和6年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録し、再計算による置き換えはしていない。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-fiscal-strength-index",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "fiscal_strength_index",
+    "metric_label": "財政力指数",
+    "amount_yen": null,
+    "value": 0.44758,
+    "unit": "index",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "財政力指数（過去3年平均）。総務省『令和6年度都道府県決算カード』（愛媛県シート）の印字値をそのまま収録する。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2024-ordinary-population",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2024,
+    "account_type": "ordinary",
+    "stage": "settlement",
+    "metric": "population",
+    "metric_label": "住民基本台帳人口",
+    "amount_yen": null,
+    "value": 1296359,
+    "unit": "persons",
+    "value_status": "available",
+    "period_start": "2024-04-01",
+    "period_end": "2025-03-31",
+    "note": "住民基本台帳人口（2025年1月1日現在）。総務省『令和6年度都道府県決算カード』（愛媛県シート）の値（総務省が公表する愛媛県『令和6年度財政状況資料集』総括表でも一致）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-prefecture-mic-settlement-card-fy2024",
+      "ehime-prefecture-fiscal-situation-collection-fy2024"
+    ]
+  }
+]

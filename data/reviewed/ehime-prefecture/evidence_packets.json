@@ -1,0 +1,66 @@
+[
+  {
+    "id": "evidence-ehime-prefecture-2026-initial-budget-total-revenue",
+    "subject_id": "jp-local-380008-fiscal-2026-total-revenue",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度愛媛県一般会計当初予算の歳入総額は782,720,000千円であり、知事提出議案第1号として2026年3月19日に「原案可決」で議決された。",
+        "location_note": "愛媛県「令和8年度愛媛県一般会計予算書」（定第1号議案）第1条、愛媛県財政課『令和8年度当初予算（案）の概要（計数資料編）』の歳入表、令和8年度一般会計補正予算（第1号）（定第57号議案）第1条の補正前の額、および愛媛県議会「提出議案（第395回定例会）」における議案第1号の欄。",
+        "source_ids": [
+          "ehime-pref-budget-2026-bill",
+          "ehime-pref-budget-2026-figures",
+          "ehime-pref-budget-2026-supplementary-1",
+          "ehime-pref-assembly-395-session-proposals"
+        ],
+        "decision": "accepted",
+        "review_note": "予算書第1条の総額と計数資料編の印字値が一致し、補正予算（第1号）第1条の補正前の額（782,720,000千円）とも一致を確認した。議決日と結果文言「原案可決」は県議会の提出議案一覧で確認した。"
+      }
+    ],
+    "open_questions": [],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-prefecture-2026-initial-budget-local-tax",
+    "subject_id": "jp-local-380008-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度愛媛県一般会計当初予算の県税は188,800,000千円（うち法定普通税187,062,296千円）。",
+        "location_note": "愛媛県財政課『令和8年度当初予算（案）の概要（計数資料編）』の「令和8年度 県税・地方消費税清算金・地方譲与税予算計上額調」。",
+        "source_ids": [
+          "ehime-pref-budget-2026-figures",
+          "ehime-pref-assembly-395-session-proposals"
+        ],
+        "decision": "accepted",
+        "review_note": "計数資料編の県税調の千円単位の印字値を円単位へ換算して保存。県税を含む議案第1号は2026年3月19日に「原案可決」で議決された。"
+      }
+    ],
+    "open_questions": [],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-prefecture-2026-initial-budget-total-expenditure",
+    "subject_id": "jp-local-380008-fiscal-2026-total-expenditure",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度愛媛県一般会計当初予算の歳出総額は782,720,000千円で、歳入総額と一致する。",
+        "location_note": "愛媛県「令和8年度愛媛県一般会計予算書」（定第1号議案）第1条、計数資料編の歳出表、および補正予算（第1号）第1条の補正前の額。",
+        "source_ids": [
+          "ehime-pref-budget-2026-bill",
+          "ehime-pref-budget-2026-figures",
+          "ehime-pref-budget-2026-supplementary-1",
+          "ehime-pref-assembly-395-session-proposals"
+        ],
+        "decision": "accepted",
+        "review_note": "歳入総額と同額であることを予算書第1条で確認した。"
+      }
+    ],
+    "open_questions": [],
+    "review_status": "reviewed"
+  }
+]

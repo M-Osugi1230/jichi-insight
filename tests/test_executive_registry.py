@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 225
-    assert len({record["id"] for record in catalog["records"]}) == 225
+    assert len(catalog["records"]) == 234
+    assert len({record["id"] for record in catalog["records"]}) == 234
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 47
+    assert len(terms) == 48
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-032018",
         "jp-local-022012",
@@ -98,6 +98,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-050008",
         "jp-local-060003",
         "jp-local-072010",
+        "jp-local-380008",
     }
     for term in terms:
         assert validation_errors("schemas/executive_term.schema.json", term) == []
@@ -375,6 +376,13 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         "jp-local-060003": "2029-02-13",
         "jp-local-070009": "2030-11-11",
         "jp-local-020001": "2027-06-28",
+        # Ehime Prefecture's end (2026-11-30) is stated directly in
+        # the prefectural election commission's official 2026
+        # election schedule (令和8年中の県選挙日程); its start
+        # (2022-12-01) follows the Article 259 proviso chain,
+        # anchored by the previous term's expiry (2022-11-30) in
+        # the same four-year cycle, and the two values agree.
+        "jp-local-380008": "2026-11-30",
         # Niigata Prefecture's end (2030-06-09) is stated directly in
         # the prefectural election commission's official term-expiry
         # list (2026-10-16 edition: 花角英世 R12年6月9日, third
@@ -489,6 +497,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-072010": "2025-12-08",
         "jp-local-030007": "2023-09-11",
         "jp-local-032018": "2023-09-02",
+        "jp-local-380008": "2022-12-01",
     }
     for term in terms:
         assert term["term_start"] == expected_term_starts[term["municipality_id"]]

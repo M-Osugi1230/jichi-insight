@@ -33,7 +33,7 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 47
+    assert len(searches) == 48
     assert {search["executive_term_id"] for search in searches} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -82,6 +82,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-020001-executive-2023-06-29",
         "jp-local-030007-executive-2023-09-11",
         "jp-local-072010-executive-2025-12-08",
+        "jp-local-380008-executive-2026-12-01",
     }
 
     for search in searches:
@@ -212,9 +213,13 @@ def test_manifesto_source_search_references_and_evidence_are_complete():
 
     # Kumamoto City's 2026 search (Issue #975) references the term
     # starting 2026-12-03, which is registered only once it starts
-    # (Issue #706); until then it is the single permitted forward
-    # reference.
-    pending_term_ids = {"jp-local-431001-executive-2026-12-03"}
+    # (Issue #706); until then it is a permitted forward reference.
+    # Ehime Prefecture's 2026 search (Issue #1113) likewise
+    # references the term starting 2026-12-01.
+    pending_term_ids = {
+        "jp-local-431001-executive-2026-12-03",
+        "jp-local-380008-executive-2026-12-01",
+    }
     assert {search["executive_term_id"] for search in searches} <= (
         term_ids | pending_term_ids
     )

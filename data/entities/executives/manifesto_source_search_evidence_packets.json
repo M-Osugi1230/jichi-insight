@@ -2154,5 +2154,50 @@
       "宮下候補の公式サイト等に掲載された詳細な政策資料の安定した所在は特定していない（存在しないと判定するものではない）。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-ehime-pref-2026",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-ehime-pref-2026",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県選挙管理委員会の第21回愛媛県知事選挙「投票・開票情報」ページと、開票結果（中村時広382,623票、候補者3名の得票合計451,417票が有効投票数と一致）・投票結果（投票者数457,724人・投票率42.63%）の各PDFを確認した（いずれも段階1で照合済み）。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-results",
+          "ehime-pref-governor-election-2026-ballot-results",
+          "ehime-pref-governor-election-2026-turnout"
+        ],
+        "location_note": "県選管の投・開票情報ページと開票結果・投票結果PDF（段階0の棚卸しと段階1で確認済み）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報は県選管の「愛媛県知事選挙 選挙公報（前回分）」ページに移設・現存し、PDF（2ページ）を取得した。候補者欄は画像形式で、テキスト層からは転記できない。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin-page",
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "県選管「愛媛県知事選挙 選挙公報（前回分）」ページと選挙公報PDF。",
+        "decision": "accepted",
+        "review_note": "取得ファイルは7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5。公約の転記は段階3で行う。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報の所在が県選管の公式ページで確定したため、result_status を source_registered とした。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "選挙公報そのもの（県選管の公式ページ掲載のPDF）であるため confidence は high とする。"
+      }
+    ],
+    "open_questions": [
+      "本レコードの executive_term_id は、2026年12月1日に開始する新任期のID（jp-local-380008-executive-2026-12-01）を指す。新任期の term レコードは任期開始後に Issue #706 の更新サイクルで登録し、その際に本レコードの出典（ehime-pref-governor-election-2026-bulletin）を新任期 term の manifesto_source_ids へ接続する。現任期（2022年12月1日〜2026年11月30日）の term の manifesto_source_ids は、2022年選挙に基づく任期であるため空のまま維持する。",
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
   }
 ]

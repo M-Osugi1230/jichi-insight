@@ -2752,5 +2752,70 @@
       "選挙公報は県選管の現行公式ページに現存し出典登録済みだが、公約レコードの抽出・登録は段階3で行う。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-380008-executive-2022-12-01",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "愛媛県の現職知事が中村時広であることを県公式「知事プロフィール」で確認した（現在4期目）。",
+        "source_ids": [
+          "ehime-pref-governor-profile"
+        ],
+        "location_note": "愛媛県公式サイト「知事プロフィール」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名を保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2022年11月20日に執行された第20回愛媛県知事選挙（任期満了に伴う選挙）であり、中村時広が341,064票で当選した。県選挙管理委員会「知事選挙の歩み」が、林紀子36,526票・投票率33.95%をあわせて示す。",
+        "source_ids": [
+          "ehime-pref-governor-election-history"
+        ],
+        "location_note": "愛媛県選挙管理委員会「知事選挙の歩み」（第20回の欄）。",
+        "decision": "accepted",
+        "review_note": "得票数は県選管自身の公表資料の値を採用した。報道の値は用いていない。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期の開始は2022年12月1日。2022年の知事選挙は前任期の満了日（2022年11月30日）より前に執行された任期満了選挙であるため、公職選挙法259条ただし書により任期は満了日の翌日から起算される。4年周期（満了日2026年11月30日）とも整合する。",
+        "source_ids": [
+          "ehime-pref-governor-election-history",
+          "ehime-pref-election-schedule-2026"
+        ],
+        "location_note": "県選管「令和8年中の県選挙日程」が示す満了日からの法定の起算構成。",
+        "decision": "accepted",
+        "review_note": "開始日を日にちまで直接印字する公式文書は確認できていないため、満了日の公式明記と法定の起算構成で確定した（段階0の OQ-2）。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2026年11月30日。県選挙管理委員会「令和8年中の県選挙日程」が愛媛県知事選挙の任期満了日として明示する。",
+        "source_ids": [
+          "ehime-pref-election-schedule-2026"
+        ],
+        "location_note": "愛媛県選挙管理委員会「令和8年中の県選挙日程」（愛媛県知事選挙の欄）。",
+        "decision": "accepted",
+        "review_note": "県選管自身の公表が満了日を日にちまで直接明記する。"
+      },
+      {
+        "field": "election_2026_result",
+        "statement": "2026年11月15日執行の第21回愛媛県知事選挙で中村時広が382,623票（有効投票451,417票、投票率42.63%）で5選した。新任期は2026年12月1日から2030年11月30日となるが、本登録時点（2026年11月29日）では開始前のため、term としては登録しない。満了日2030年11月30日と得票数382,623票は都道府県選挙管理委員会連合会の知事一覧でも一致する。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-ballot-results",
+          "ehime-pref-governor-election-2026-turnout",
+          "ehime-governors-term-list"
+        ],
+        "location_note": "県選管「開票結果」「投票結果」、および都道府県選挙管理委員会連合会の知事一覧。",
+        "decision": "accepted",
+        "review_note": "新任期の開始後に executive_terms.json へ term を追加する。開始前の term は登録しない。候補者3名の得票合計451,417票が有効投票数と一致すること、有効投票451,417票＋無効投票6,304票＋持ち帰り等3票が投票者数457,724人と一致することを検算した。"
+      }
+    ],
+    "open_questions": [
+      "2026年11月15日執行の愛媛県知事選挙で再選した中村時広氏の新任期（2026-12-01〜2030-11-30）は開始前のため term 未登録。新任期開始後に executive_terms.json へ追加し、選挙公報の出典（ehime-pref-governor-election-2026-bulletin）を manifesto_source_ids へ接続すること。",
+      "現任期の開始日（2022年12月1日）を日にちまで直接印字する県公式文書は確認できていない（段階0の OQ-2）。満了日の公式明記と公職選挙法259条ただし書の起算構成で確定している。"
+    ],
+    "review_status": "reviewed"
   }
 ]
