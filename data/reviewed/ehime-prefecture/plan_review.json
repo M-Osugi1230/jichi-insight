@@ -1,0 +1,55 @@
+{
+  "id": "phase22-ehime-plan-review",
+  "name_ja": "愛媛県",
+  "next_action": "Register the priority projects in the project stage with the registration unit fixed as the measures (37 items, the first candidate, because KGIs are set and reported per measure), after confirming the published form of the KGI reports and the publication status of the successor plan starting FY2027; register the governor's promises in the promise stage from the official 2026 election bulletin, which survives on the election commission's previous-election bulletin page; add the governor's new term (2026-12-01 to 2030-11-30) under the Issue #706 cycle once it starts and connect the bulletin source to it; add the assembly layer in the assembly stage, where the FY2025 settlement stands unapproved (continuing review) and member-level votes are published; keep supplementary budgets, execution and settlement as separate states.",
+  "official_code": "380008",
+  "quality_boundary": "The prefecture's top-level plan is the Ehime Prefecture Comprehensive Plan 'Mirai ni tsunagu Ehime Challenge Plan' (愛媛県総合計画～未来につなぐ えひめチャレンジプラン～, the successor to the 6th Ehime Prefecture Long-Term Plan, also serving as the prefectural comprehensive strategy under the Town, People and Work Creation Act, period FY2023-FY2026, in its final year at registration). This review fixes that identity, the structure of three fields carrying nine policies and 37 measures, the implementation layer of cross-cutting perspectives (Chapter 4) and area concepts (Chapter 6) with annual published revisions of measure KGIs, and the progress governance based on annual KGI reports. A Phase 9 reviewed record for the same plan's measure KGIs exists separately (data/reviewed/phase9/38.json) and agrees on the plan identity and period. A successor plan starting FY2027 is under preparation, so the registered plan edition must be re-checked at stage 2. Ehime Prefecture had no reviewed deep-dive package in this repository before this stage. This review rests on the prefecture's and the MIC's own published documents alone. The registration unit for the project stage is provisionally the measure (施策), because KGIs are set per measure and the annual KGI reports track them.",
+  "records": [
+    {
+      "decision": "accepted",
+      "evidence_location": "愛媛県公式サイト「愛媛県総合計画」ページ",
+      "evidence_role": "current_plan_identity",
+      "id": "ehime-plan-current-identity",
+      "review_note": "計画名・位置付け・計画期間・基本理念は県公式の計画ページで一致を確認した。Phase 9 の既存 reviewed 記録（data/reviewed/phase9/38.json）とも計画名・期間が一致する。",
+      "source_url": "https://www.pref.ehime.jp/page/4588.html",
+      "statement": "愛媛県の最上位計画は「愛媛県総合計画～未来につなぐ えひめチャレンジプラン～」であり、第6次愛媛県長期計画の後継として策定され、まち・ひと・しごと創生法第9条第1項に基づく県総合戦略（愛媛県デジタル田園都市構想総合戦略）も兼ねる。計画期間は2023年度から2026年度までの4年間で、基本理念は「愛のくに 愛顔（えがお）あふれる愛媛県」である。",
+      "title": "現行計画（愛媛県総合計画～未来につなぐ えひめチャレンジプラン～、2023年度開始）",
+      "value": "愛媛県総合計画～未来につなぐ えひめチャレンジプラン～（2023年度〜2026年度）"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "計画第5章「分野別計画」の体系図（p.33）",
+      "evidence_role": "policy_structure",
+      "id": "ehime-plan-policy-structure",
+      "review_note": "政策数・施策数と政策別の内訳は計画第5章の体系図で数えた。段階2の登録単位の第一候補は施策（37件）とする。",
+      "source_url": "https://www.pref.ehime.jp/uploaded/attachment/19191.pdf",
+      "statement": "計画の体系は、第5章「分野別計画」において3分野（人・経済・暮らし）のもとに9政策・37施策を置く（政策別の施策数は5・4・5・4・2・4・4・6・3で計37）。各施策にはKGI（施策KGI）が設定されている。",
+      "title": "計画の体系（3分野・9政策・37施策）",
+      "value": "3分野（人・経済・暮らし）／9政策／37施策"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "計画第4章・第6章、および県公式サイトの施策KGI見直しの公表資料",
+      "evidence_role": "implementation_layer",
+      "id": "ehime-plan-implementation-layer",
+      "review_note": "章構成は計画ページで確認した。施策KGIの見直しの公表は令和6年度分・令和7年度分を確認した。",
+      "source_url": "https://www.pref.ehime.jp/page/4588.html",
+      "statement": "計画の実施面は、第4章に政策横断的な視点を置き、第6章にエリア構想を置く構成であり、あわせて施策KGIの目標値の見直しが年度ごとに文書で公表される。",
+      "title": "実施面（政策横断的視点・エリア構想と施策KGIの年次見直し）",
+      "value": "第4章（政策横断的視点）／第6章（エリア構想）／施策KGIの見直しは年度ごとに公表"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "愛媛県公式サイト「KGIレポート（令和8年8月時点）」",
+      "evidence_role": "progress_governance",
+      "id": "ehime-plan-progress-governance",
+      "review_note": "公式の進行管理が施策KGIを軸とするため、段階2の登録単位の第一候補は「施策」（37件）とする。KGIレポートの集計単位の詳細は段階2で実物確認する。次期計画（令和9年度始期）の策定が進行中のため、段階2では登録対象の版を取り違えないよう公表状況を確認する。",
+      "source_url": "https://www.pref.ehime.jp/uploaded/attachment/190922.pdf",
+      "statement": "進行管理は、政策・施策のKGIの成果動向を確認する年次のKGIレポート（令和6・7・8年の各8月時点版が公表済み）により行われ、「えひめチャレンジプラン」推進懇話会が毎年度開催される。",
+      "title": "KGIレポートによる進行管理",
+      "value": "年次KGIレポート（政策・施策のKGIの成果動向）／推進懇話会を毎年度開催"
+    }
+  ],
+  "review_status": "reviewed",
+  "reviewed_at": "2026-11-29"
+}

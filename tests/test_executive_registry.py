@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 237
-    assert len({record["id"] for record in catalog["records"]}) == 237
+    assert len(catalog["records"]) == 246
+    assert len({record["id"] for record in catalog["records"]}) == 246
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 50
+    assert len(terms) == 51
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-032018",
         "jp-local-022012",
@@ -58,6 +58,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-030007",
         "jp-local-370002",
         "jp-local-372013",
+        "jp-local-380008",
         "jp-local-062014",
         "jp-local-400009",
         "jp-local-401307",
@@ -434,6 +435,13 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # term-expiry list is still outstanding and is recorded
         # as an open question in the evidence packet.
         "jp-local-372013": "2027-05-01",
+        # Ehime Prefecture's end (2026-11-30) is stated directly in
+        # the prefectural election commission's official 2026
+        # election schedule (令和8年中の県選挙日程); its start
+        # (2022-12-01) follows the Article 259 proviso chain,
+        # anchored by the previous term's expiry (2022-11-30) in
+        # the same four-year cycle, and the two values agree.
+        "jp-local-380008": "2026-11-30",
         "jp-local-030007": "2027-09-10",
         # Morioka City's end (2027-09-01) is stated directly in the
         # Iwate Prefectural Election Commission's official
@@ -525,6 +533,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-030007": "2023-09-11",
         "jp-local-370002": "2026-09-05",
         "jp-local-372013": "2023-05-02",
+        "jp-local-380008": "2022-12-01",
         "jp-local-032018": "2023-09-02",
     }
     for term in terms:

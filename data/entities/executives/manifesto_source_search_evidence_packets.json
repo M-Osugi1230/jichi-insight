@@ -2112,50 +2112,6 @@
     "review_status": "reviewed"
   },
   {
-    "id": "evidence-manifesto-source-search-takamatsu-city-2023",
-    "subject_type": "manifesto_source_search",
-    "subject_id": "manifesto-source-search-takamatsu-city-2023",
-    "claims": [
-      {
-        "field": "checked_source_ids",
-        "statement": "市選挙管理委員会の結果調の索引ページには令和5年市長選の結果調のみが掲載され、選挙公報への導線はない。結果調には選挙公報の配布に関する調と掲載順序に関する調が含まれ、公報が発行・配布された事実は公式記録で確認できる。市長の所信表明・定例会見の記録は任期情報のみで、公約原文は含まない。",
-        "source_ids": [
-          "takamatsu-city-mayor-election-2023-results",
-          "takamatsu-city-mayor-term-start-statement",
-          "takamatsu-city-mayor-term-end-statement"
-        ],
-        "location_note": "市選管の選挙結果調ページと市公式サイトの市長発言記録（いずれも公式公表）。",
-        "decision": "accepted",
-        "review_note": "公式資料側に公約原文の掲載がないこと、および公報の発行事実そのものは結果調で確認できることを記録する。"
-      },
-      {
-        "field": "manifesto_source_ids_found",
-        "statement": "政治山に高松市長選挙の選挙公報とされる複写が存在し、実在と内容（全2ページ、選管の枠文と候補者2名の候補者欄、投票案内）を確認したが、公式URLのWayback Machine保存は公報ページ・複写URLのいずれについても見つからず、ダイジェスト照合による原典性の担保が取れないため、原典としては採用しない。",
-        "source_ids": [
-          "takamatsu-city-mayor-election-2023-bulletin-copy"
-        ],
-        "location_note": "政治山の公報複写PDF（SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）と、Wayback Machineの保存照会結果に基づく。",
-        "decision": "accepted",
-        "review_note": "複写の存在自体は証拠として記録するが、検証基準の原典性担保のいずれにも該当しないため located とはしない。段階3で再判断する。"
-      },
-      {
-        "field": "result_status",
-        "statement": "検証可能な原典を特定できなかったため、result_status を no_stable_primary_source_found とし、公約レコードは作成しない。候補者の政策要約や就任後の所信表明は選挙公報の代替として採用しない。",
-        "source_ids": [
-          "takamatsu-city-mayor-election-2023-results"
-        ],
-        "location_note": "探索記録 manifesto-source-search-takamatsu-city-2023 の review_note に判断の詳細を記載。",
-        "decision": "accepted",
-        "review_note": "不存在の断定はしない（nonexistence_claim は false。公報の発行・配布の事実は結果調で確認済み）。段階3で再判断する。"
-      }
-    ],
-    "open_questions": [
-      "国立国会図書館WARPの高松市公式サイト2023年収集分に選挙公報が含まれていないかの個別確認は、本探索では特定に至らなかった（WARPの収集対象であることは確認済み）。段階3で再確認する。",
-      "紙の選挙公報の現物確認（選挙管理委員会の保管分・図書館所蔵の現物）はオフライン経路が必要で、本探索の範囲外として残る。"
-    ],
-    "review_status": "reviewed"
-  },
-  {
     "id": "evidence-manifesto-source-search-aomori-pref-2023",
     "subject_type": "manifesto_source_search",
     "subject_id": "manifesto-source-search-aomori-pref-2023",
@@ -2196,6 +2152,95 @@
     "open_questions": [
       "公約レコードの抽出・登録は段階3で行う（本探索は公報の所在確定まで）。",
       "宮下候補の公式サイト等に掲載された詳細な政策資料の安定した所在は特定していない（存在しないと判定するものではない）。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-ehime-pref-2026",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-ehime-pref-2026",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県選挙管理委員会の第21回愛媛県知事選挙「投票・開票情報」ページと、開票結果（中村時広382,623票、候補者3名の得票合計451,417票が有効投票数と一致）・投票結果（投票者数457,724人・投票率42.63%）の各PDFを確認した（いずれも段階1で照合済み）。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-results",
+          "ehime-pref-governor-election-2026-ballot-results",
+          "ehime-pref-governor-election-2026-turnout"
+        ],
+        "location_note": "県選管の投・開票情報ページと開票結果・投票結果PDF（段階0の棚卸しと段階1で確認済み）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報は県選管の「愛媛県知事選挙 選挙公報（前回分）」ページに移設・現存し、PDF（2ページ）を取得した。候補者欄は画像形式で、テキスト層からは転記できない。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin-page",
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "県選管「愛媛県知事選挙 選挙公報（前回分）」ページと選挙公報PDF。",
+        "decision": "accepted",
+        "review_note": "取得ファイルは7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5。公約の転記は段階3で行う。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報の所在が県選管の公式ページで確定したため、result_status を source_registered とした。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "選挙公報そのもの（県選管の公式ページ掲載のPDF）であるため confidence は high とする。"
+      }
+    ],
+    "open_questions": [
+      "本レコードの executive_term_id は、2026年12月1日に開始する新任期のID（jp-local-380008-executive-2026-12-01）を指す。新任期の term レコードは任期開始後に Issue #706 の更新サイクルで登録し、その際に本レコードの出典（ehime-pref-governor-election-2026-bulletin）を新任期 term の manifesto_source_ids へ接続する。現任期（2022年12月1日〜2026年11月30日）の term の manifesto_source_ids は、2022年選挙に基づく任期であるため空のまま維持する。",
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-takamatsu-city-2023",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-takamatsu-city-2023",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市選挙管理委員会の結果調の索引ページには令和5年市長選の結果調のみが掲載され、選挙公報への導線はない。結果調には選挙公報の配布に関する調と掲載順序に関する調が含まれ、公報が発行・配布された事実は公式記録で確認できる。市長の所信表明・定例会見の記録は任期情報のみで、公約原文は含まない。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-results",
+          "takamatsu-city-mayor-term-start-statement",
+          "takamatsu-city-mayor-term-end-statement"
+        ],
+        "location_note": "市選管の選挙結果調ページと市公式サイトの市長発言記録（いずれも公式公表）。",
+        "decision": "accepted",
+        "review_note": "公式資料側に公約原文の掲載がないこと、および公報の発行事実そのものは結果調で確認できることを記録する。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "政治山に高松市長選挙の選挙公報とされる複写が存在し、実在と内容（全2ページ、選管の枠文と候補者2名の候補者欄、投票案内）を確認したが、公式URLのWayback Machine保存は公報ページ・複写URLのいずれについても見つからず、ダイジェスト照合による原典性の担保が取れないため、原典としては採用しない。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-bulletin-copy"
+        ],
+        "location_note": "政治山の公報複写PDF（SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）と、Wayback Machineの保存照会結果に基づく。",
+        "decision": "accepted",
+        "review_note": "複写の存在自体は証拠として記録するが、検証基準の原典性担保のいずれにも該当しないため located とはしない。段階3で再判断する。"
+      },
+      {
+        "field": "result_status",
+        "statement": "検証可能な原典を特定できなかったため、result_status を no_stable_primary_source_found とし、公約レコードは作成しない。候補者の政策要約や就任後の所信表明は選挙公報の代替として採用しない。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-results"
+        ],
+        "location_note": "探索記録 manifesto-source-search-takamatsu-city-2023 の review_note に判断の詳細を記載。",
+        "decision": "accepted",
+        "review_note": "不存在の断定はしない（nonexistence_claim は false。公報の発行・配布の事実は結果調で確認済み）。段階3で再判断する。"
+      }
+    ],
+    "open_questions": [
+      "国立国会図書館WARPの高松市公式サイト2023年収集分に選挙公報が含まれていないかの個別確認は、本探索では特定に至らなかった（WARPの収集対象であることは確認済み）。段階3で再確認する。",
+      "紙の選挙公報の現物確認（選挙管理委員会の保管分・図書館所蔵の現物）はオフライン経路が必要で、本探索の範囲外として残る。"
     ],
     "review_status": "reviewed"
   },

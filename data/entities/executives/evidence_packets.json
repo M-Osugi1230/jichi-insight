@@ -2701,59 +2701,6 @@
     "review_status": "reviewed"
   },
   {
-    "id": "evidence-takamatsu-city-current-mayor-term",
-    "subject_type": "executive_term",
-    "subject_id": "jp-local-372013-executive-2023-05-02",
-    "claims": [
-      {
-        "field": "person_name",
-        "statement": "高松市の現市長は大西 秀人である。",
-        "source_ids": [
-          "takamatsu-city-mayor-election-2023-results",
-          "takamatsu-city-mayor-term-start-statement"
-        ],
-        "location_note": "市選挙管理委員会「令和5年4月23日執行 高松市議会議員選挙・高松市長選挙 結果調」（候補者別得票数に関する調は「大西 ひでと」表記、開票立会人に関する調ほかで漢字氏名「大西秀人」を確認）および市公式サイトの市長所信表明。",
-        "decision": "accepted",
-        "review_note": "両出典とも大西秀人を2023年市長選挙の当選人・現市長（5期目）として記載する。"
-      },
-      {
-        "field": "election_date",
-        "statement": "高松市長選挙は2023年4月23日に執行され、大西秀人が90,485票を得て当選した（5期目）。",
-        "source_ids": [
-          "takamatsu-city-mayor-election-2023-results"
-        ],
-        "location_note": "市選挙管理委員会「結果調」の候補者別得票数に関する調および開票結果に関する調。",
-        "decision": "accepted",
-        "review_note": "得票数は候補者別得票数の合計143,283票（大西90,485票・灘波52,798票）が得票総数143,283票＝有効投票数143,283票と一致し、無効投票2,949票を加えた投票総数146,232票、投票者数146,234人（投票率42.26%）とも整合することを、2026-11-29に結果調PDFの実物で検算した。"
-      },
-      {
-        "field": "term_start",
-        "statement": "大西秀人市長の現任期（5期目）は2023年5月2日に始まった。",
-        "source_ids": [
-          "takamatsu-city-mayor-term-start-statement"
-        ],
-        "location_note": "市公式サイト「市長所信表明（令和5年第3回高松市議会臨時会、2023年5月30日）」の冒頭。",
-        "decision": "accepted",
-        "review_note": "市長自身が所信表明で「去る5月2日から5期目の任期をスタートさせた」と述べており、開始日は公式資料の直接の明記で確認できる（法定構成に依存しない）。"
-      },
-      {
-        "field": "term_end",
-        "statement": "大西秀人市長の現任期は2027年5月1日に満了する。",
-        "source_ids": [
-          "takamatsu-city-mayor-term-end-statement"
-        ],
-        "location_note": "市公式サイト「市長定例会見（令和8年9月30日）」の記録。",
-        "decision": "accepted",
-        "review_note": "定例会見で市長自身が「任期は、来年の5月1日まで」と述べており、満了日は市公式サイトの直接の明記で確認した（2026-11-29）。開始日（2023年5月2日）と4年の任期から構成される満了日とも一致する。香川県選挙管理委員会の任期満了日一覧での明記照合は未実施であり、open questionとして残す。"
-      }
-    ],
-    "open_questions": [
-      "任期満了日（2027年5月1日）の香川県選挙管理委員会「任期満了日一覧」等での明記照合は未実施である。満了日は市の公式記録（市長定例会見）で市長本人が直接述べた値であり、開始日の直接明記とも整合する。県選管の公式一覧で明記が確認できれば照合する（Issue #706の追跡対象）。",
-      "2023年高松市長選挙の選挙公報は市選管の現行公式ページに現存せず、公式URLのWayback Machine保存も見つからなかった。政治山に複写が存在するが原典性の担保が取れないため、段階1では公約原文資料として登録しない。原典性の担保の可否は段階3で再判断する。"
-    ],
-    "review_status": "reviewed"
-  },
-  {
     "id": "evidence-aomori-pref-current-governor-term",
     "subject_id": "jp-local-020001-executive-2023-06-29",
     "subject_type": "executive_term",
@@ -2803,6 +2750,124 @@
     "open_questions": [
       "任期満了日2027年6月28日を直接印字した青森県選挙管理委員会自身の文書（任期一覧等）は未確認であり、満了日は都道府県選挙管理委員会連合会の一覧の明示値と、前任期満了日（2023年6月28日）の翌日開始＋4年の構成で確定している。県選管が任期一覧を公表した場合はそちらで再確認する。",
       "選挙公報は県選管の現行公式ページに現存し出典登録済みだが、公約レコードの抽出・登録は段階3で行う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-380008-executive-2022-12-01",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "愛媛県の現職知事が中村時広であることを県公式「知事プロフィール」で確認した（現在4期目）。",
+        "source_ids": [
+          "ehime-pref-governor-profile"
+        ],
+        "location_note": "愛媛県公式サイト「知事プロフィール」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名を保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2022年11月20日に執行された第20回愛媛県知事選挙（任期満了に伴う選挙）であり、中村時広が341,064票で当選した。県選挙管理委員会「知事選挙の歩み」が、林紀子36,526票・投票率33.95%をあわせて示す。",
+        "source_ids": [
+          "ehime-pref-governor-election-history"
+        ],
+        "location_note": "愛媛県選挙管理委員会「知事選挙の歩み」（第20回の欄）。",
+        "decision": "accepted",
+        "review_note": "得票数は県選管自身の公表資料の値を採用した。報道の値は用いていない。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期の開始は2022年12月1日。2022年の知事選挙は前任期の満了日（2022年11月30日）より前に執行された任期満了選挙であるため、公職選挙法259条ただし書により任期は満了日の翌日から起算される。4年周期（満了日2026年11月30日）とも整合する。",
+        "source_ids": [
+          "ehime-pref-governor-election-history",
+          "ehime-pref-election-schedule-2026"
+        ],
+        "location_note": "県選管「令和8年中の県選挙日程」が示す満了日からの法定の起算構成。",
+        "decision": "accepted",
+        "review_note": "開始日を日にちまで直接印字する公式文書は確認できていないため、満了日の公式明記と法定の起算構成で確定した（段階0の OQ-2）。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2026年11月30日。県選挙管理委員会「令和8年中の県選挙日程」が愛媛県知事選挙の任期満了日として明示する。",
+        "source_ids": [
+          "ehime-pref-election-schedule-2026"
+        ],
+        "location_note": "愛媛県選挙管理委員会「令和8年中の県選挙日程」（愛媛県知事選挙の欄）。",
+        "decision": "accepted",
+        "review_note": "県選管自身の公表が満了日を日にちまで直接明記する。"
+      },
+      {
+        "field": "election_2026_result",
+        "statement": "2026年11月15日執行の第21回愛媛県知事選挙で中村時広が382,623票（有効投票451,417票、投票率42.63%）で5選した。新任期は2026年12月1日から2030年11月30日となるが、本登録時点（2026年11月29日）では開始前のため、term としては登録しない。満了日2030年11月30日と得票数382,623票は都道府県選挙管理委員会連合会の知事一覧でも一致する。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-ballot-results",
+          "ehime-pref-governor-election-2026-turnout",
+          "ehime-governors-term-list"
+        ],
+        "location_note": "県選管「開票結果」「投票結果」、および都道府県選挙管理委員会連合会の知事一覧。",
+        "decision": "accepted",
+        "review_note": "新任期の開始後に executive_terms.json へ term を追加する。開始前の term は登録しない。候補者3名の得票合計451,417票が有効投票数と一致すること、有効投票451,417票＋無効投票6,304票＋持ち帰り等3票が投票者数457,724人と一致することを検算した。"
+      }
+    ],
+    "open_questions": [
+      "2026年11月15日執行の愛媛県知事選挙で再選した中村時広氏の新任期（2026-12-01〜2030-11-30）は開始前のため term 未登録。新任期開始後に executive_terms.json へ追加し、選挙公報の出典（ehime-pref-governor-election-2026-bulletin）を manifesto_source_ids へ接続すること。",
+      "現任期の開始日（2022年12月1日）を日にちまで直接印字する県公式文書は確認できていない（段階0の OQ-2）。満了日の公式明記と公職選挙法259条ただし書の起算構成で確定している。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-takamatsu-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-372013-executive-2023-05-02",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "高松市の現市長は大西 秀人である。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-results",
+          "takamatsu-city-mayor-term-start-statement"
+        ],
+        "location_note": "市選挙管理委員会「令和5年4月23日執行 高松市議会議員選挙・高松市長選挙 結果調」（候補者別得票数に関する調は「大西 ひでと」表記、開票立会人に関する調ほかで漢字氏名「大西秀人」を確認）および市公式サイトの市長所信表明。",
+        "decision": "accepted",
+        "review_note": "両出典とも大西秀人を2023年市長選挙の当選人・現市長（5期目）として記載する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "高松市長選挙は2023年4月23日に執行され、大西秀人が90,485票を得て当選した（5期目）。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-results"
+        ],
+        "location_note": "市選挙管理委員会「結果調」の候補者別得票数に関する調および開票結果に関する調。",
+        "decision": "accepted",
+        "review_note": "得票数は候補者別得票数の合計143,283票（大西90,485票・灘波52,798票）が得票総数143,283票＝有効投票数143,283票と一致し、無効投票2,949票を加えた投票総数146,232票、投票者数146,234人（投票率42.26%）とも整合することを、2026-11-29に結果調PDFの実物で検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "大西秀人市長の現任期（5期目）は2023年5月2日に始まった。",
+        "source_ids": [
+          "takamatsu-city-mayor-term-start-statement"
+        ],
+        "location_note": "市公式サイト「市長所信表明（令和5年第3回高松市議会臨時会、2023年5月30日）」の冒頭。",
+        "decision": "accepted",
+        "review_note": "市長自身が所信表明で「去る5月2日から5期目の任期をスタートさせた」と述べており、開始日は公式資料の直接の明記で確認できる（法定構成に依存しない）。"
+      },
+      {
+        "field": "term_end",
+        "statement": "大西秀人市長の現任期は2027年5月1日に満了する。",
+        "source_ids": [
+          "takamatsu-city-mayor-term-end-statement"
+        ],
+        "location_note": "市公式サイト「市長定例会見（令和8年9月30日）」の記録。",
+        "decision": "accepted",
+        "review_note": "定例会見で市長自身が「任期は、来年の5月1日まで」と述べており、満了日は市公式サイトの直接の明記で確認した（2026-11-29）。開始日（2023年5月2日）と4年の任期から構成される満了日とも一致する。香川県選挙管理委員会の任期満了日一覧での明記照合は未実施であり、open questionとして残す。"
+      }
+    ],
+    "open_questions": [
+      "任期満了日（2027年5月1日）の香川県選挙管理委員会「任期満了日一覧」等での明記照合は未実施である。満了日は市の公式記録（市長定例会見）で市長本人が直接述べた値であり、開始日の直接明記とも整合する。県選管の公式一覧で明記が確認できれば照合する（Issue #706の追跡対象）。",
+      "2023年高松市長選挙の選挙公報は市選管の現行公式ページに現存せず、公式URLのWayback Machine保存も見つからなかった。政治山に複写が存在するが原典性の担保が取れないため、段階1では公約原文資料として登録しない。原典性の担保の可否は段階3で再判断する。"
     ],
     "review_status": "reviewed"
   },

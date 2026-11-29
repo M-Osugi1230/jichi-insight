@@ -1,0 +1,72 @@
+[
+  {
+    "id": "jp-local-380008-fiscal-2026-total-revenue",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "total_revenue",
+    "metric_label": "一般会計歳入総額",
+    "amount_yen": 782720000000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "愛媛県財政課『令和8年度当初予算（案）の概要（計数資料編）』の歳入表の印字値。愛媛県議会第395回定例会の提出議案では、知事提出議案第1号「令和8年度愛媛県一般会計予算」は2026年3月19日に「原案可決」と記録されている。成立後の予算書（定第1号議案）第1条が一般会計予算の総額を782,720,000千円と明示し、令和8年度一般会計補正予算（第1号）（定第57号議案）第1条でも、補正前の額が782,720,000千円（17,923,806千円を追加し総額800,643,806千円）と一致することを確認した。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-budget-2026-bill",
+      "ehime-pref-budget-2026-figures",
+      "ehime-pref-budget-2026-supplementary-1",
+      "ehime-pref-assembly-395-session-proposals"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2026-local-tax",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "local_tax",
+    "metric_label": "一般会計県税",
+    "amount_yen": 188800000000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "愛媛県財政課『令和8年度当初予算（案）の概要（計数資料編）』の「令和8年度 県税・地方消費税清算金・地方譲与税予算計上額調」の印字値（県税188,800,000千円、うち法定普通税187,062,296千円）。議案第1号「令和8年度愛媛県一般会計予算」は2026年3月19日に「原案可決」で議決された。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-budget-2026-figures",
+      "ehime-pref-assembly-395-session-proposals"
+    ]
+  },
+  {
+    "id": "jp-local-380008-fiscal-2026-total-expenditure",
+    "municipality_id": "jp-local-380008",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "total_expenditure",
+    "metric_label": "一般会計歳出総額",
+    "amount_yen": 782720000000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "予算書（定第1号議案）第1条および計数資料編の歳出表の印字値で、歳入総額と一致する。補正予算（第1号）第1条の補正前の額が782,720,000千円と一致することも確認した。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "ehime-pref-budget-2026-bill",
+      "ehime-pref-budget-2026-figures",
+      "ehime-pref-budget-2026-supplementary-1",
+      "ehime-pref-assembly-395-session-proposals"
+    ]
+  }
+]
