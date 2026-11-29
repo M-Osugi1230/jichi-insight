@@ -2754,6 +2754,62 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-kagawa-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-370002-executive-2026-09-05",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "香川県知事は池田豊人氏（2期目）である。",
+        "location_note": "県公式サイトの知事のプロフィル、および都道府県選挙管理委員会連合会の知事一覧。",
+        "source_ids": [
+          "kagawa-pref-governor",
+          "kagawa-pref-governor-term-list"
+        ],
+        "decision": "accepted",
+        "review_note": "現職知事の氏名は県公式プロフィールで確認し、2期目であることは同プロフィールの「令和8年9月 香川県知事再任」の記載と連合会一覧の連続就任回数2で確認した。"
+      },
+      {
+        "field": "election_date",
+        "statement": "直近の香川県知事選挙は2026年8月30日に執行され、池田豊人氏が193,244票で当選した（投票率35.68%）。",
+        "location_note": "都道府県選挙管理委員会連合会の知事一覧（香川県の行）。",
+        "source_ids": [
+          "kagawa-pref-governor-term-list"
+        ],
+        "decision": "accepted",
+        "review_note": "得票数193,244票と投票率35.68%は連合会一覧の印字値で直接確認した。ただし県選挙管理委員会自身の開票結果資料（『選挙の記録』等）は2026-11-29時点でWeb上の公表を確認できず、全候補の得票合計と有効投票数の一致の検算は完了していない（段階0棚卸しOQ-3。詳細は open_questions）。報道数値は用いていない。"
+      },
+      {
+        "field": "term_start",
+        "statement": "現任期の開始日は2026年9月5日である。",
+        "location_note": "都道府県選挙管理委員会連合会の知事一覧に明記された現任期の満了日（2030年9月4日）と、前任期の開始・満了の連続性による構成。県公式プロフィールは「令和8年9月 香川県知事再任」と月単位の明記にとどまる。",
+        "source_ids": [
+          "kagawa-pref-governor-term-list",
+          "kagawa-pref-governor",
+          "kagawa-pref-governor-inauguration-2022"
+        ],
+        "decision": "accepted",
+        "review_note": "開始日を日付で直接明記した県公式文書は本登録時点で特定できなかった（段階0棚卸しOQ-2）。前任期は2022年9月5日に始まったことが、1期目就任のご挨拶の公開日（2022年9月5日）等の県公式公表で裏付けられ、任期満了に伴う選挙であった本選挙では、前任期の満了日（2026年9月4日）の翌日が現任期の開始日となる構成（公職選挙法第259条ただし書・地方自治法第140条の4年の任期）で確定した。2期目のご挨拶が令和8年9月7日付で公表されていることも、開始後の公表として整合する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "現任期の満了日は2030年9月4日である。",
+        "location_note": "都道府県選挙管理委員会連合会の知事一覧（香川県の行）。",
+        "source_ids": [
+          "kagawa-pref-governor-term-list"
+        ],
+        "decision": "accepted",
+        "review_note": "連合会一覧が満了日「令和12年9月4日」を直接明記する。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2026年9月5日）を日付で直接明記した県公式文書（知事プロフィールの歴代任期一覧・就任公表等）は本登録時点で特定できていない。開始日は連合会一覧の現任期満了日の明記と前任期との連続性による構成で確定しており、県公式の直接の明記が確認できれば照合する（段階0棚卸しOQ-2、Issue #706の追跡対象）。",
+      "県選挙管理委員会自身の開票結果資料（『選挙の記録』等）は2026-11-29時点でWeb上の公表を確認できなかったため、全候補の得票合計（段階0棚卸しの記録では池田豊人193,244票・姓納文彦49,296票・田辺健一24,225票・曽根克典4,986票の合計271,751票）と有効投票数の一致の検算は完了していない。当選者の193,244票は連合会一覧で直接確認済みである。県選管資料が公表され次第、検算を実施する（段階0棚卸しOQ-3、Issue #706の追跡対象）。",
+      "令和8年香川県知事選挙の選挙公報は県選挙管理委員会の現行公式ページでの残存が確認できておらず、公約は未登録である（探索記録 manifesto-source-search-kagawa-pref-2026）。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-matsuyama-city-current-mayor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-382019-executive-2026-11-28",
