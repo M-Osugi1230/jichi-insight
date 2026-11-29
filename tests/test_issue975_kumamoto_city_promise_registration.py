@@ -58,9 +58,9 @@ def promise_id(index: int) -> str:
 
 def test_bulletin_source_registered_from_single_wayback_capture() -> None:
     catalog = load_json(ROOT / "data" / "catalog" / "executive_sources.json")
-    assert catalog["version"] == "0.76.0"
-    assert len(catalog["records"]) == 268
-    assert len(catalog["records"]) == 268
+    assert catalog["version"] == "0.77.0"
+    assert len(catalog["records"]) == 271
+    assert len(catalog["records"]) == 271
     by_id = {record["id"]: record for record in catalog["records"]}
     bulletin = by_id[BULLETIN_ID]
     assert bulletin["municipality_key"] == "kumamoto-city"
@@ -103,7 +103,7 @@ def test_search_and_review_records() -> None:
     assert "manifesto_source_ids へ接続する" in search["review_note"]
 
     reviews = load_json(EXECUTIVES / "manifesto_reviews.json")
-    assert len(reviews) == 44
+    assert len(reviews) == 45
     review = {record["id"]: record for record in reviews}[
         "manifesto-review-jp-local-431001-2026"
     ]
@@ -193,7 +193,7 @@ def test_search_and_review_evidence_packets() -> None:
     assert any("manifesto_source_ids へ接続する" in q for q in packet["open_questions"])
 
     review_packets = load_json(EXECUTIVES / "manifesto_review_evidence_packets.json")
-    assert len(review_packets) == 44
+    assert len(review_packets) == 45
     review_packet = {p["id"]: p for p in review_packets}[
         "evidence-kumamoto-city-2026-manifesto-review"
     ]
