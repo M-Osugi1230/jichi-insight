@@ -53,6 +53,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-032018",
         "jp-local-022012",
+        "jp-local-382019",
         "jp-local-020001",
         "jp-local-030007",
         "jp-local-370002",
@@ -185,6 +186,16 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
     # (2026-02-08) stated in the election commission's 2025-05-16
     # press release, and the two values agree.
     expected_term_ends = {
+        # Matsuyama City's end (2030-11-27) is the statutory
+        # four-year calculation from its start (2026-11-28); the
+        # start follows the day after the previous mayor's expiry
+        # (2026-11-27), which the Ehime Prefectural Election
+        # Commission's official term-expiry list states directly
+        # (2026-06-17 edition). The list had not yet been updated
+        # to the new mayor at registration time, so the end is a
+        # calculated value pending cross-check against the updated
+        # list (see the evidence packet's open questions).
+        "jp-local-382019": "2030-11-27",
         # Aomori City's end (2027-06-03) is stated directly in
         # the Aomori Prefectural Election Commission's official
         # term-expiry list (2026-11-25 edition: 青森市 R9.6.3);
@@ -497,6 +508,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-070009": "2026-11-12",
         "jp-local-020001": "2023-06-29",
         "jp-local-022012": "2023-06-04",
+        "jp-local-382019": "2026-11-28",
         "jp-local-072010": "2025-12-08",
         "jp-local-030007": "2023-09-11",
         "jp-local-370002": "2026-09-05",
@@ -676,6 +688,16 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     # checked at stage 1 (see the source search record; the full
     # search is stage 3).
     assert by_municipality["jp-local-022012"]["manifesto_source_ids"] == []
+    # Matsuyama City registers the 2026 bulletin: it was published
+    # on the city election commission's official page during the
+    # election (confirmed at stage 0) and removed after the
+    # election, but the Wayback Machine capture of the official
+    # URL was retrieved and visually confirmed, so the bulletin is
+    # connected to the mayor's term at stage 1 (the Sendai City
+    # archived-copy precedent).
+    assert by_municipality["jp-local-382019"]["manifesto_source_ids"] == [
+        "matsuyama-city-mayor-election-2026-bulletin",
+    ]
 
 
 def test_every_executive_has_evidence_and_known_sources() -> None:

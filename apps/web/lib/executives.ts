@@ -121,6 +121,7 @@ const municipalityIdToKey = {
   "jp-local-070009": "fukushima-prefecture",
   "jp-local-020001": "aomori-prefecture",
   "jp-local-022012": "aomori-city",
+  "jp-local-382019": "matsuyama-city",
   "jp-local-030007": "iwate-prefecture",
   "jp-local-370002": "kagawa-prefecture",
   "jp-local-060003": "yamagata-prefecture",

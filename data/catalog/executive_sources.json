@@ -3208,6 +3208,62 @@
       "review_status": "reviewed",
       "confidence": "high",
       "notes": "池田豊人の2期目就任にあたっての県公式のご挨拶。令和8年9月7日付で公表され、2期目の県政運営の方針（「人生100年時代のフロンティア県2.0」）を示す。任期開始日そのものの日付明記はない。2026-11-29に直接確認した。"
+    },
+    {
+      "id": "matsuyama-city-mayor-election-2026-results",
+      "municipality_key": "matsuyama-city",
+      "organization": "松山市選挙管理委員会",
+      "category": "election",
+      "title": "令和8年11月15日執行 松山市長選挙 投・開票結果（松山市選挙管理委員会）",
+      "url": "https://www.city.matsuyama.ehime.jp/shisei/senkyo/senkyodata/senkyokekka/20261115kekka.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "市選挙管理委員会の現行公式ページ。投票結果（当日有権者数413,150人・投票者数188,101人・投票率45.53%）と開票結果（中野たいせい84,859票・当選、田中エリナ80,171票、木下ごう20,122票、有効投票185,152票、無効票2,950票）を掲載する。段階1（2026-11-29）に同ページの投・開票結果PDFを直接確認し、候補者別得票数の合計185,152票が有効投票数と一致することを検算した。"
+    },
+    {
+      "id": "matsuyama-city-mayor-election-2026-bulletin",
+      "municipality_key": "matsuyama-city",
+      "organization": "松山市選挙管理委員会",
+      "category": "election",
+      "title": "令和8年11月15日執行 松山市長選挙 選挙公報（松山市選挙管理委員会）",
+      "url": "https://www.city.matsuyama.ehime.jp/shisei/senkyo/senkyotohyo/kouhosyakouhou.files/shicho_koho.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "候補者3人の政見を掲載する選挙公報（PDF 2ページ、候補者欄は画像形式）。選挙期間中は市選挙管理委員会の現行ページ「候補者情報・選挙公報」から公開され、段階0棚卸し（docs/research/ehime/stage0-inventory-city-2026-11-29.md）で現存を直接確認した。段階1の2026-11-29の確認時点では、選挙終了後に同ページ（2026年11月16日更新）からリンクが外れ、PDFの現行URLは404となっている。一方、Wayback Machine には公式URLの保存（2026年11月12日取得、HTTP 200）が存在し、段階1で取得して全候補欄（中野たいせい・田中エリナ・木下ごう）の掲載を目視で確認した（取得ファイルのSHA-256: d32036b5f240b0ab45d19a911cbd7bef57e191f23b2fa8248eaf9482372b7210）。段階3の公約登録ではこの保存分を原典として用いる。"
+    },
+    {
+      "id": "matsuyama-city-election-bulletin-page",
+      "municipality_key": "matsuyama-city",
+      "organization": "松山市選挙管理委員会",
+      "category": "election",
+      "title": "候補者情報・選挙公報（松山市選挙管理委員会）",
+      "url": "https://www.city.matsuyama.ehime.jp/shisei/senkyo/senkyotohyo/kouhosyakouhou.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "選挙公報の配布方法（各世帯の郵便受け等への直接配布、市役所本館1階・各支所・各公民館・各期日前投票所・各当日投票所への設置）と「選挙管理委員会のホームページでも公開する予定です」との定めを明記する市選挙管理委員会の現行公式ページ（2026年11月16日更新）。段階1の2026-11-29の確認時点では、令和8年市長選挙の選挙公報PDFへのリンクは掲載されていない。"
+    },
+    {
+      "id": "ehime-pref-mayor-term-expiry-list",
+      "municipality_key": "matsuyama-city",
+      "organization": "愛媛県選挙管理委員会",
+      "category": "election",
+      "title": "各種選挙の日程-任期満了日一覧-（愛媛県選挙管理委員会）",
+      "url": "https://www.pref.ehime.jp/page/12142.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "県選挙管理委員会の公式一覧。段階1の2026-11-29の確認時点では2026年6月17日更新版で、松山市長の任期満了日として令和8年11月27日（2026年11月27日）が明記されている。これは前任者・野志克仁の任期満了日であり、中野泰誠市長の任期がその翌日（2026年11月28日）に開始したことの根拠となる。中野市長の任期満了日（2030年11月27日）は公職選挙法第259条の任期4年の算定によるもので、本一覧の更新後に中野市長分の明記を照合する（未了）。"
     }
   ]
 }
