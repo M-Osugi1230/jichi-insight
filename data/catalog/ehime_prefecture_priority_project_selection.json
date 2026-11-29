@@ -1,0 +1,429 @@
+{
+ "issue": 1121,
+ "municipality_id": "jp-local-380008",
+ "municipality_key": "ehime-prefecture",
+ "population": {
+  "description": "愛媛県総合計画～未来につなぐ えひめチャレンジプラン～（第6次愛媛県長期計画の後継として策定され、県総合戦略も兼ねる。計画期間2023〜2026年度）の37施策（分野「人」：政策1に5施策・政策2に4施策・政策3に5施策、分野「経済」：政策4に4施策・政策5に2施策、分野「暮らし」：政策6に4施策・政策7に4施策・政策8に6施策・政策9に3施策）を母集団とする。計画の体系は3分野―9政策―37施策であり、各施策には施策KGIが設定され、県の進行管理は年次のKGIレポートで施策KGIを軸に公表される。登録単位は計画自身の施策単位とし（段階1の plan_review で確定）、母集団の全37施策を登録した。",
+  "fiscal_year": 2025,
+  "project_count": 37,
+  "source_ids": [
+   "ehime-pref-plan-chapter5-structure",
+   "ehime-pref-kgi-report-2026",
+   "ehime-pref-plan-page"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "initial",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である総合計画の37施策の全件を、計画の掲載順（政策1→9、各政策内は施策番号順）に登録した。金額順・規模順では選んでいない。各施策のKPIは、KGIレポート（令和8年8月時点）の施策KGI表に当該施策の施策KGIとして公表された指標の全件（参考指標、および施策25の重要事業成果指標4件を含む）とし、政策KGIは登録単位が施策であるため登録していない。"
+ },
+ "selections": [
+  {
+   "area_number": 1,
+   "official_title": "愛媛ファンづくりと移住促進",
+   "project_id": "jp-local-380008-project-2025-ehime-fan-migration",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策1「人を惹きつける住み続けたい愛媛づくり」（分野：人）の施策1で、計画の掲載順では第1位。",
+   "series_id": "jp-local-380008-project-series-ehime-fan-migration",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 2,
+   "official_title": "魅力ある地域の基盤づくりと地域への定着の推進",
+   "project_id": "jp-local-380008-project-2025-community-attachment",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策1「人を惹きつける住み続けたい愛媛づくり」（分野：人）の施策2で、計画の掲載順では第2位。",
+   "series_id": "jp-local-380008-project-series-community-attachment",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 3,
+   "official_title": "若者が活躍できる環境の整備",
+   "project_id": "jp-local-380008-project-2025-youth-career-environment",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策1「人を惹きつける住み続けたい愛媛づくり」（分野：人）の施策3で、計画の掲載順では第3位。",
+   "series_id": "jp-local-380008-project-series-youth-career-environment",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 4,
+   "official_title": "性別に関わりなく活躍できる雇用環境の整備",
+   "project_id": "jp-local-380008-project-2025-gender-free-employment",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策1「人を惹きつける住み続けたい愛媛づくり」（分野：人）の施策4で、計画の掲載順では第4位。",
+   "series_id": "jp-local-380008-project-series-gender-free-employment",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 5,
+   "official_title": "結婚から妊娠、出産、子育てに至るまでの切れ目のない支援の充実",
+   "project_id": "jp-local-380008-project-2025-seamless-childcare-support",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策1「人を惹きつける住み続けたい愛媛づくり」（分野：人）の施策5で、計画の掲載順では第5位。",
+   "series_id": "jp-local-380008-project-series-seamless-childcare-support",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 6,
+   "official_title": "生涯を通じた健康づくりの推進",
+   "project_id": "jp-local-380008-project-2025-lifelong-health",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策2「誰もが健康で豊かな生活を送ることができる愛媛づくり」（分野：人）の施策6で、計画の掲載順では第6位。",
+   "series_id": "jp-local-380008-project-series-lifelong-health",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 7,
+   "official_title": "シニアが活躍できる社会の推進",
+   "project_id": "jp-local-380008-project-2025-senior-participation",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策2「誰もが健康で豊かな生活を送ることができる愛媛づくり」（分野：人）の施策7で、計画の掲載順では第7位。",
+   "series_id": "jp-local-380008-project-series-senior-participation",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 8,
+   "official_title": "障がいのある人が活躍できる社会の推進",
+   "project_id": "jp-local-380008-project-2025-disability-participation",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策2「誰もが健康で豊かな生活を送ることができる愛媛づくり」（分野：人）の施策8で、計画の掲載順では第8位。",
+   "series_id": "jp-local-380008-project-series-disability-participation",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 9,
+   "official_title": "スポーツや文化芸術などの充実",
+   "project_id": "jp-local-380008-project-2025-sports-culture-arts",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策2「誰もが健康で豊かな生活を送ることができる愛媛づくり」（分野：人）の施策9で、計画の掲載順では第9位。",
+   "series_id": "jp-local-380008-project-series-sports-culture-arts",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 10,
+   "official_title": "子どもたちの可能性を伸ばす多様な教育の提供",
+   "project_id": "jp-local-380008-project-2025-diverse-education",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」（分野：人）の施策10で、計画の掲載順では第10位。",
+   "series_id": "jp-local-380008-project-series-diverse-education",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 11,
+   "official_title": "安全・安心な教育環境の整備・充実",
+   "project_id": "jp-local-380008-project-2025-safe-school-environment",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」（分野：人）の施策11で、計画の掲載順では第11位。",
+   "series_id": "jp-local-380008-project-series-safe-school-environment",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 12,
+   "official_title": "特別支援教育の充実",
+   "project_id": "jp-local-380008-project-2025-special-needs-education",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」（分野：人）の施策12で、計画の掲載順では第12位。",
+   "series_id": "jp-local-380008-project-series-special-needs-education",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 13,
+   "official_title": "全ての子どもたちの学びの保障",
+   "project_id": "jp-local-380008-project-2025-learning-guarantee",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」（分野：人）の施策13で、計画の掲載順では第13位。",
+   "series_id": "jp-local-380008-project-series-learning-guarantee",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 14,
+   "official_title": "教職員の資質・能力の向上と学校組織の活性化",
+   "project_id": "jp-local-380008-project-2025-teacher-capacity",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策3「子どもたちのたくましい成長を支える教育立県えひめの実現」（分野：人）の施策14で、計画の掲載順では第14位。",
+   "series_id": "jp-local-380008-project-series-teacher-capacity",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 15,
+   "official_title": "新技術の研究・開発の推進",
+   "project_id": "jp-local-380008-project-2025-new-technology-rd",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策4「地域の稼ぐ力と県民所得の向上」（分野：経済）の施策15で、計画の掲載順では第15位。",
+   "series_id": "jp-local-380008-project-series-new-technology-rd",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 16,
+   "official_title": "製造業・サービス産業の成長促進と新企業の誘致",
+   "project_id": "jp-local-380008-project-2025-manufacturing-services-growth",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策4「地域の稼ぐ力と県民所得の向上」（分野：経済）の施策16で、計画の掲載順では第16位。",
+   "series_id": "jp-local-380008-project-series-manufacturing-services-growth",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 17,
+   "official_title": "農林水産業の生産振興",
+   "project_id": "jp-local-380008-project-2025-agriculture-forestry-fisheries",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策4「地域の稼ぐ力と県民所得の向上」（分野：経済）の施策17で、計画の掲載順では第17位。",
+   "series_id": "jp-local-380008-project-series-agriculture-forestry-fisheries",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 18,
+   "official_title": "県産品の販売力強化",
+   "project_id": "jp-local-380008-project-2025-prefectural-products-sales",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策4「地域の稼ぐ力と県民所得の向上」（分野：経済）の施策18で、計画の掲載順では第18位。",
+   "series_id": "jp-local-380008-project-series-prefectural-products-sales",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 19,
+   "official_title": "インバウンド誘客による国外からの活力の取り込み",
+   "project_id": "jp-local-380008-project-2025-inbound-tourism",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策5「交流人口拡大による国内外からの活力の取り込み」（分野：経済）の施策19で、計画の掲載順では第19位。",
+   "series_id": "jp-local-380008-project-series-inbound-tourism",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 20,
+   "official_title": "本県ならではの魅力ある観光まちづくりの推進",
+   "project_id": "jp-local-380008-project-2025-tourism-town-development",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策5「交流人口拡大による国内外からの活力の取り込み」（分野：経済）の施策20で、計画の掲載順では第20位。",
+   "series_id": "jp-local-380008-project-series-tourism-town-development",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 21,
+   "official_title": "高齢者が安心して暮らせる社会の実現",
+   "project_id": "jp-local-380008-project-2025-elderly-secure-living",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策6「誰もが安心して暮らせる社会づくり」（分野：暮らし）の施策21で、計画の掲載順では第21位。",
+   "series_id": "jp-local-380008-project-series-elderly-secure-living",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 22,
+   "official_title": "障がい者が安心して暮らせる社会の実現",
+   "project_id": "jp-local-380008-project-2025-disability-secure-living",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策6「誰もが安心して暮らせる社会づくり」（分野：暮らし）の施策22で、計画の掲載順では第22位。",
+   "series_id": "jp-local-380008-project-series-disability-secure-living",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 23,
+   "official_title": "様々な困難を抱えている人を地域ぐるみで支える社会の実現",
+   "project_id": "jp-local-380008-project-2025-community-support-inclusion",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策6「誰もが安心して暮らせる社会づくり」（分野：暮らし）の施策23で、計画の掲載順では第23位。",
+   "series_id": "jp-local-380008-project-series-community-support-inclusion",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 24,
+   "official_title": "児童虐待防止と社会的養育の充実",
+   "project_id": "jp-local-380008-project-2025-child-abuse-prevention",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策6「誰もが安心して暮らせる社会づくり」（分野：暮らし）の施策24で、計画の掲載順では第24位。",
+   "series_id": "jp-local-380008-project-series-child-abuse-prevention",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 25,
+   "official_title": "暮らしを支える地域交通の維持と基盤整備",
+   "project_id": "jp-local-380008-project-2025-regional-transport",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策7「地域の都市機能の維持・最適化」（分野：暮らし）の施策25で、計画の掲載順では第25位。",
+   "series_id": "jp-local-380008-project-series-regional-transport",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 26,
+   "official_title": "公共施設の適正なマネジメント",
+   "project_id": "jp-local-380008-project-2025-public-facility-management",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策7「地域の都市機能の維持・最適化」（分野：暮らし）の施策26で、計画の掲載順では第26位。",
+   "series_id": "jp-local-380008-project-series-public-facility-management",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 27,
+   "official_title": "住民の暮らしを便利にするスマート行政の実現（DX）",
+   "project_id": "jp-local-380008-project-2025-smart-administration-dx",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策7「地域の都市機能の維持・最適化」（分野：暮らし）の施策27で、計画の掲載順では第27位。",
+   "series_id": "jp-local-380008-project-series-smart-administration-dx",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 28,
+   "official_title": "県民の暮らしを支える行財政改革",
+   "project_id": "jp-local-380008-project-2025-administrative-reform",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策7「地域の都市機能の維持・最適化」（分野：暮らし）の施策28で、計画の掲載順では第28位。",
+   "series_id": "jp-local-380008-project-series-administrative-reform",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 29,
+   "official_title": "大規模災害に備えたまちづくり",
+   "project_id": "jp-local-380008-project-2025-disaster-resilient-town",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」（分野：暮らし）の施策29で、計画の掲載順では第29位。",
+   "series_id": "jp-local-380008-project-series-disaster-resilient-town",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 30,
+   "official_title": "医療体制の整備",
+   "project_id": "jp-local-380008-project-2025-medical-care-system",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」（分野：暮らし）の施策30で、計画の掲載順では第30位。",
+   "series_id": "jp-local-380008-project-series-medical-care-system",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 31,
+   "official_title": "新興感染症への備え",
+   "project_id": "jp-local-380008-project-2025-emerging-infectious-diseases",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」（分野：暮らし）の施策31で、計画の掲載順では第31位。",
+   "series_id": "jp-local-380008-project-series-emerging-infectious-diseases",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 32,
+   "official_title": "犯罪に強い安全な社会の確保",
+   "project_id": "jp-local-380008-project-2025-crime-safe-society",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」（分野：暮らし）の施策32で、計画の掲載順では第32位。",
+   "series_id": "jp-local-380008-project-series-crime-safe-society",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 33,
+   "official_title": "交通安全対策の推進",
+   "project_id": "jp-local-380008-project-2025-traffic-safety",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」（分野：暮らし）の施策33で、計画の掲載順では第33位。",
+   "series_id": "jp-local-380008-project-series-traffic-safety",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 34,
+   "official_title": "公衆衛生の向上と消費者の安全確保",
+   "project_id": "jp-local-380008-project-2025-public-health-consumer-safety",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策8「リスクから県民の命を守る安全・安心な生活基盤の充実」（分野：暮らし）の施策34で、計画の掲載順では第34位。",
+   "series_id": "jp-local-380008-project-series-public-health-consumer-safety",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 35,
+   "official_title": "地球温暖化対策への取組み",
+   "project_id": "jp-local-380008-project-2025-climate-action",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策9「環境を守り自然と共生する社会の実現」（分野：暮らし）の施策35で、計画の掲載順では第35位。",
+   "series_id": "jp-local-380008-project-series-climate-action",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 36,
+   "official_title": "循環型社会の構築と良好な生活環境の保全",
+   "project_id": "jp-local-380008-project-2025-circular-society",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策9「環境を守り自然と共生する社会の実現」（分野：暮らし）の施策36で、計画の掲載順では第36位。",
+   "series_id": "jp-local-380008-project-series-circular-society",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  },
+  {
+   "area_number": 37,
+   "official_title": "自然との共生",
+   "project_id": "jp-local-380008-project-2025-nature-coexistence",
+   "selection_basis": "登録単位は総合計画の施策であり、母集団37施策の全てを登録対象とした。本施策は政策9「環境を守り自然と共生する社会の実現」（分野：暮らし）の施策37で、計画の掲載順では第37位。",
+   "series_id": "jp-local-380008-project-series-nature-coexistence",
+   "source_ids": [
+    "ehime-pref-plan-chapter5-structure",
+    "ehime-pref-plan-page"
+   ]
+  }
+ ]
+}
