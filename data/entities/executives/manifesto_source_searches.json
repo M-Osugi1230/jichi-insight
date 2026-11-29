@@ -1436,5 +1436,33 @@
     ],
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-kagawa-pref-2026",
+    "executive_term_id": "jp-local-370002-executive-2026-09-05",
+    "searched_at": "2026-11-29",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "candidate_publication_search",
+      "general_web_search"
+    ],
+    "result_status": "no_stable_primary_source_found",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "kagawa-pref-governor-term-list",
+      "kagawa-pref-governor"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "令和8年8月30日執行の香川県知事選挙の選挙公報は、県選挙管理委員会の現行公式ページでは2026-11-29時点で掲載を確認できなかった（県公式サイト内に選挙管理委員会の専用セクション自体が確認できず、選挙関連の公表は県報の告示PDF等に限られる）。一般ウェブ検索でも、県選管が発行した公報の公式掲載・公式URLの保存記録・ダイジェスト照合が可能な複写のいずれも特定できなかった。以上により、検証可能な原典を特定できなかったものとして公約は未登録とする。これは選挙公報が存在しないという主張ではない。本レビューは、所有者が2026-11-15にレビュー・昇格判断を Muse へ委任したことに基づき、Muse が一次資料で検証して行ったものであり、所有者本人のレビューではない。公報の本格探索と公約登録は段階3で行う。",
+    "next_actions": [
+      "県選挙管理委員会が『選挙の記録』や選挙公報を公式ページへ掲載した場合に、原典として再探索・登録し、全候補の得票検算もあわせて実施する",
+      "段階3で選挙公報の原典性担保（現行公式ページへの現存・公式URLの保存記録・ダイジェスト照合が可能な複写のいずれか）を改めて判定する",
+      "紙の選挙公報の現物（選挙管理委員会の保管分・図書館所蔵）がオフラインで特定できれば、原典として登録する",
+      "2030年の任期満了に伴う次回知事選挙では、選挙期間中に選挙公報の公式掲載を確認し、新任期の公約原文資料として登録する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
   }
 ]

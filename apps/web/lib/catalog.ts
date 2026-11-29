@@ -19,6 +19,7 @@ import kumamotoFinanceCatalog from "../../../data/catalog/kumamoto_prefecture_fi
 import fukushimaFinanceCatalog from "../../../data/catalog/fukushima_prefecture_finance_sources.json";
 import aomoriFinanceCatalog from "../../../data/catalog/aomori_prefecture_finance_sources.json";
 import iwateFinanceCatalog from "../../../data/catalog/iwate_prefecture_finance_sources.json";
+import kagawaFinanceCatalog from "../../../data/catalog/kagawa_prefecture_finance_sources.json";
 import akitaFinanceCatalog from "../../../data/catalog/akita_prefecture_finance_sources.json";
 import okayamaFinanceCatalog from "../../../data/catalog/okayama_prefecture_finance_sources.json";
 import yamagataFinanceCatalog from "../../../data/catalog/yamagata_prefecture_finance_sources.json";
@@ -71,6 +72,7 @@ export type MunicipalityKey =
   | "aomori-prefecture"
   | "aomori-city"
   | "iwate-prefecture"
+  | "kagawa-prefecture"
   | "morioka-city"
   | "yamagata-prefecture"
   | "akita-prefecture"
@@ -403,6 +405,12 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: "/municipalities/iwate-prefecture",
     fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
   },
+  "kagawa-prefecture": {
+    name: "香川県", type: "都道府県",
+    summary: "香川県総合計画「人生100年時代のフロンティア県・香川」実現計画（令和3年度〜令和8年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算と池田豊人知事の現任期を確認します。",
+    status: "財政データ公開", href: "/municipalities/kagawa-prefecture",
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -428,6 +436,7 @@ export const sourceCatalog = [
   ...(fukushimaFinanceCatalog.records as SourceRecord[]),
   ...(aomoriFinanceCatalog.records as SourceRecord[]),
   ...(iwateFinanceCatalog.records as SourceRecord[]),
+  ...(kagawaFinanceCatalog.records as SourceRecord[]),
   ...(yamagataFinanceCatalog.records as SourceRecord[]),
   ...(akitaFinanceCatalog.records as SourceRecord[]),
   ...(aichiFinanceCatalog.records as SourceRecord[]),

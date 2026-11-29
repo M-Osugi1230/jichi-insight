@@ -2154,5 +2154,48 @@
       "宮下候補の公式サイト等に掲載された詳細な政策資料の安定した所在は特定していない（存在しないと判定するものではない）。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-kagawa-pref-2026",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-kagawa-pref-2026",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "都道府県選挙管理委員会連合会の知事一覧で選挙の執行日・得票数・任期満了日を確認し、県公式の知事プロフィールで現職知事を確認したうえで、選挙公報の所在を県公式サイトと一般ウェブで探索した。",
+        "source_ids": [
+          "kagawa-pref-governor-term-list",
+          "kagawa-pref-governor"
+        ],
+        "location_note": "連合会の知事一覧と県公式の知事プロフィール（いずれも2026-11-29取得）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報の公式掲載・公式URLの保存記録・ダイジェスト照合が可能な複写のいずれも特定できなかったため、manifesto_source_ids_found は空である。",
+        "source_ids": [
+          "kagawa-pref-governor-term-list"
+        ],
+        "location_note": "県公式サイト（選挙管理委員会の専用セクション自体が確認できない）と一般ウェブ検索の確認結果に基づく。",
+        "decision": "accepted",
+        "review_note": "県公式サイト内に選挙管理委員会の専用セクションが確認できず、公報への導線はなかった。"
+      },
+      {
+        "field": "result_status",
+        "statement": "検証可能な原典を特定できなかったため、result_status を no_stable_primary_source_found とし、公約レコードは作成しない。",
+        "source_ids": [
+          "kagawa-pref-governor"
+        ],
+        "location_note": "探索記録 manifesto-source-search-kagawa-pref-2026 の review_note に判断の詳細を記載。",
+        "decision": "accepted",
+        "review_note": "不存在の断定はしない（nonexistence_claim は false）。公報の本格探索は段階3で行う。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報の公式原典（県選管の現行公式ページ掲載分）は確認できていない（段階0棚卸しOQ-6）。段階3で再探索する。",
+      "紙の選挙公報の現物確認（選挙管理委員会の保管分・図書館所蔵の現物）はオフライン経路が必要で、本探索の範囲外として残る。"
+    ],
+    "review_status": "reviewed"
   }
 ]
