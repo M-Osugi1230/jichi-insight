@@ -1943,5 +1943,100 @@
       "判読を確定できなかった3項目は、より高解像度の公報複写が得られれば転記を確定し、追加登録する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kochi-pref-2023-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-390003-2023",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "濵田せいじ候補欄は選挙公報（全2ページ）の1ページ目上段に配置され、大見出し「共感と前進で、県政の進化に挑戦！」、候補者名「浜田せいじ」の見出しと顔写真、灰色欄の「2期目の主な取り組み方針」（■項目3件）、番号付きの3つの柱（①いきいきと仕事ができる高知、②いきいきと生活ができる高知、③安全・安心な高知）と、左端の「浜田県政 4年間の実績」5ブロックとプロフィールで構成されている。",
+        "source_ids": [
+          "kochi-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ）の1ページ目上段の濵田せいじ候補欄。",
+        "decision": "accepted",
+        "review_note": "2026-11-29に描画画像（全体200dpi・候補者欄400dpi）で候補者欄の構成を確認し、複数解像度で照合した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "取り組み方針の■項目3件は枠組みの表明として一体で1レコード、番号付きの3つの柱は見出しと●項目を一体で各1レコードとし、計4レコードを作成した。大見出しと「県勢浮揚へさらに前進！」（標語）、1期目の実績5ブロック（過去の実績の提示）、候補者名の見出し・写真・プロフィールは公約として分割しなかった。各●項目の吹き出しは例示として各レコードの extraction_note に記録した。",
+        "source_ids": [
+          "kochi-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "候補者欄の取り組み方針欄・3つの柱・実績欄とその他の構成要素。",
+        "decision": "accepted",
+        "review_note": "登録単位は、愛媛県知事（枠組みの表明と黒帯ブロック）、熊本市長（原則文）、岩手県知事（主題ブロック）の先例に倣った境界判断であり、open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は高知県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは県選管の候補者情報ページに現在も掲載されており、同ページから直接取得した（全2ページ、6,428,805バイト、SHA-256: 8e5674dd33416af4721b57e1f78aeeabefad7b3b72fea2c42949bfc9e97e923a）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "kochi-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報の表頭と県選管の公式ページ上の掲載URL、段階1の出典レコードの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      }
+    ],
+    "open_questions": [
+      "登録単位（取り組み方針の一体登録、3つの柱の柱単位）は既存の段階3の先例に倣った境界判断であり、資料上の項目境界の解釈が変われば見直す。",
+      "柱3（安全・安心な高知）に対応する事業は段階2の登録単位に含まれておらず未接続である。対応する事業が登録されれば接続を検討する。",
+      "候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-tokushima-prefecture-2023-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-360007-2023",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "後藤田まさずみ候補欄は選挙公報2ページ目下段に掲載され、顔写真と候補者名、大見出し「徳島を取り戻す」、「県民主役の県政に」、「安心度UP」「魅力度UP」「透明度UP」の3句、「新時代へカウントダウン」、「徳島県2023」、「ずっと居りたいケン」「いつも帰りたいケン」「みんな行きたいケン」の3句で構成される。政策項目の列挙・本文・経歴欄はない。",
+        "source_ids": [
+          "tokushima-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ）の2ページ目下段。",
+        "decision": "accepted",
+        "review_note": "2026-11-29に県選管の現行公式結果ページから原典ファイルを取得し、描画画像（全体150dpi・300dpi、候補者欄250dpi）で候補者欄の構成を確認した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "候補者欄の文言はすべて標語・キャッチコピーまたは方向を示す抽象的な句であり、個別の政策の約束として分割できる表明が存在しないため、公約レコードは作成せず、segmentation_status を not_segmented とした。標語をレコード化しない判断は仙台市長・神戸市長の先例に、「安心度UP」等の方向の句をレコード化しない判断は高松市長の「3つの指向」の先例に倣った。",
+        "source_ids": [
+          "tokushima-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "候補者欄の全構成要素（標語・方向の句のみ）。",
+        "decision": "accepted",
+        "review_note": "境界判断の詳細はレビュー記録（manifesto-review-jp-local-360007-2023）のreview_note に保持し、再検討条件は open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は徳島県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは県選管の現行公式結果ページに現在も掲載されており、段階3（2026-11-29）に同ページから取得したファイルは2,636,457バイト・全2ページで、SHA-256 は段階1の出典記録と一致した（SHA-256: 9a900d41e2106b74ede6d7f254ca8958f9813960708e573a67b3a633b1c93502）。公報の掲載候補者4名（後藤田正純・三木亨・飯泉嘉門・古田元則）は県選管の公式開票結果の候補者構成と一致する。公報は全文が画像でテキスト層はないため、候補者欄の確認は描画画像の目視による。",
+        "source_ids": [
+          "tokushima-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ、SHA-256: 9a900d41e2106b74ede6d7f254ca8958f9813960708e573a67b3a633b1c93502）。",
+        "decision": "accepted",
+        "review_note": "原典が現行公式ページに現存し、ダイジェストが段階1記録と一致したため confidence は high とした。"
+      },
+      {
+        "field": "promise_records_created",
+        "statement": "公約レコードは作成しなかった（0件）。公約総数は626件のまま変わらない。後藤田候補の政策内容は、県の最上位計画「徳島新未来創生総合計画」の戦略17件・KPI93件として段階2で別途登録されており、本段階で公報から重ねて公約化はしない。",
+        "source_ids": [
+          "tokushima-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "公約レコード0件（promises.json に徳島県知事 term のレコードはない）。",
+        "decision": "accepted",
+        "review_note": "公約資料が登録済みであることと、個別公約が作成されたことは分けて扱う（MANIFESTO_REVIEW 契約）。"
+      }
+    ],
+    "open_questions": [
+      "「安心度UP」「魅力度UP」「透明度UP」を公約化しなかった判断は境界判断であり、候補者が公表した詳細な政策資料（マニフェスト等）の安定した一次資料が確認できれば、その資料を対象に改めてレビューする。",
+      "選挙公報の掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する。"
+    ],
+    "review_status": "reviewed"
   }
 ]

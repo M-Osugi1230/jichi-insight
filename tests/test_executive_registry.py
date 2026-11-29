@@ -41,8 +41,8 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 269
-    assert len({record["id"] for record in catalog["records"]}) == 269
+    assert len(catalog["records"]) == 272
+    assert len({record["id"] for record in catalog["records"]}) == 272
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
@@ -761,16 +761,14 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     assert by_municipality["jp-local-372013"]["manifesto_source_ids"] == [
         "takamatsu-city-mayor-election-2023-bulletin",
     ]
-    # Tokushima City registers the 2024 bulletin at stage 3: the
-    # bulletin was issued and distributed (documented in the city
-    # election commission's own results record), and that record
-    # reproduces the bulletin itself as a reference annex.  At
-    # stage 3 the reproduced candidate pages were visually
-    # confirmed (both candidates' panels, matching the official
-    # count; the record PDF is byte-identical to its Wayback
-    # capture of 2024-07-02), so the reproduced bulletin is
-    # adopted as the primary source (the Kawasaki precedent) and
-    # connected to the mayor's term.
+    # Tokushima City registers the 2024 bulletin: at stage 3 the
+    # candidate pages of the copy reproduced as a reference annex
+    # in the city election commission's own results record were
+    # visually confirmed against the official vote results, and
+    # the record file proved byte-identical to the Wayback
+    # capture of the official URL, so the reproduced bulletin in
+    # the official record is registered as the primary source
+    # (the Kawasaki precedent).
     assert by_municipality["jp-local-362018"]["manifesto_source_ids"] == [
         "tokushima-city-mayor-election-2024-bulletin",
     ]
