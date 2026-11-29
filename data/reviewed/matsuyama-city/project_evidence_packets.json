@@ -1,0 +1,3906 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「結婚・出産を望む人への支援」（施策番号011）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「結婚・出産を望む人への支援」は、政策01「こどもを輝く未来へつなぐ」【こども・教育】に属する。同政策の政策別未来像は「地域でこどもを育てている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-marriage-childbirth-support",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-marriage-childbirth-support",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「切れ目のない子育て支援」（施策番号012）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「切れ目のない子育て支援」は、政策01「こどもを輝く未来へつなぐ」【こども・教育】に属する。同政策の政策別未来像は「地域でこどもを育てている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全4件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-seamless-childcare-support",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-seamless-childcare-support",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「学校教育の推進」（施策番号013）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「学校教育の推進」は、政策01「こどもを輝く未来へつなぐ」【こども・教育】に属する。同政策の政策別未来像は「地域でこどもを育てている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全4件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-school-education",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-school-education",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「こどもが主役のまちづくりの推進」（施策番号014）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「こどもが主役のまちづくりの推進」は、政策01「こどもを輝く未来へつなぐ」【こども・教育】に属する。同政策の政策別未来像は「地域でこどもを育てている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全6件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-children-lead-city",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-children-lead-city",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「持続可能な社会保障制度の運営」（施策番号021）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「持続可能な社会保障制度の運営」は、政策02「人と人の支えあいをつなぐ」【福祉】に属する。同政策の政策別未来像は「つながりと支えあいを大切にしている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-social-security-operation",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-social-security-operation",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「高齢者福祉の充実」（施策番号022）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「高齢者福祉の充実」は、政策02「人と人の支えあいをつなぐ」【福祉】に属する。同政策の政策別未来像は「つながりと支えあいを大切にしている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-elderly-welfare",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-elderly-welfare",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「障がい者福祉の充実」（施策番号023）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「障がい者福祉の充実」は、政策02「人と人の支えあいをつなぐ」【福祉】に属する。同政策の政策別未来像は「つながりと支えあいを大切にしている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全3件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-disability-welfare",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-disability-welfare",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「地域福祉の促進」（施策番号024）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「地域福祉の促進」は、政策02「人と人の支えあいをつなぐ」【福祉】に属する。同政策の政策別未来像は「つながりと支えあいを大切にしている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-community-welfare",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-community-welfare",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「健康づくりの推進」（施策番号031）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「健康づくりの推進」は、政策03「健康をつなぐ」【健康・医療】に属する。同政策の政策別未来像は「健康でいきいき暮らしている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-health-promotion",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-health-promotion",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「医療・保健・衛生体制の整備」（施策番号032）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「医療・保健・衛生体制の整備」は、政策03「健康をつなぐ」【健康・医療】に属する。同政策の政策別未来像は「健康でいきいき暮らしている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全5件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-medical-health-system",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-medical-health-system",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「多様な価値観が認められるまちづくりの推進」（施策番号041）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「多様な価値観が認められるまちづくりの推進」は、政策04「自分らしさと誇りをつなぐ」【共生社会・コミュニティ】に属する。同政策の政策別未来像は「大好きな松山で、自分らしくいられる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全4件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-diverse-values",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-diverse-values",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「愛着と誇りが高まる地域づくりの推進」（施策番号042）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「愛着と誇りが高まる地域づくりの推進」は、政策04「自分らしさと誇りをつなぐ」【共生社会・コミュニティ】に属する。同政策の政策別未来像は「大好きな松山で、自分らしくいられる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全5件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-attachment-pride",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-attachment-pride",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「地域活動・市民活動の活性化」（施策番号043）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「地域活動・市民活動の活性化」は、政策04「自分らしさと誇りをつなぐ」【共生社会・コミュニティ】に属する。同政策の政策別未来像は「大好きな松山で、自分らしくいられる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-community-activities",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-community-activities",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「生涯学習、生涯スポーツ・文化芸術活動の推進」（施策番号044）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「生涯学習、生涯スポーツ・文化芸術活動の推進」は、政策04「自分らしさと誇りをつなぐ」【共生社会・コミュニティ】に属する。同政策の政策別未来像は「大好きな松山で、自分らしくいられる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全3件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-lifelong-learning-sports-culture",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-lifelong-learning-sports-culture",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「人と仕事を呼び込む情報発信」（施策番号051）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「人と仕事を呼び込む情報発信」は、政策05「ワクワクを全国・世界へつなぐ」【都市の魅力】に属する。同政策の政策別未来像は「松山ファンが増えて、集まってくる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全3件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-information-outreach",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-information-outreach",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「人を引き付けるまちの魅力向上」（施策番号052）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「人を引き付けるまちの魅力向上」は、政策05「ワクワクを全国・世界へつなぐ」【都市の魅力】に属する。同政策の政策別未来像は「松山ファンが増えて、集まってくる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全5件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-city-appeal",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-city-appeal",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「地域経済を支える人づくりの推進」（施策番号061）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「地域経済を支える人づくりの推進」は、政策06「人と仕事と暮らしをつなぐ」【経済・産業】に属する。同政策の政策別未来像は「さまざまな仕事や働き方で、暮らしが豊かになる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-human-resources-economy",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-human-resources-economy",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「地域産業の振興」（施策番号062）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「地域産業の振興」は、政策06「人と仕事と暮らしをつなぐ」【経済・産業】に属する。同政策の政策別未来像は「さまざまな仕事や働き方で、暮らしが豊かになる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全5件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-regional-industry",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-regional-industry",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「産業を支える基盤づくりの推進」（施策番号063）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「産業を支える基盤づくりの推進」は、政策06「人と仕事と暮らしをつなぐ」【経済・産業】に属する。同政策の政策別未来像は「さまざまな仕事や働き方で、暮らしが豊かになる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全4件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-industry-infrastructure",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-industry-infrastructure",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「良好な移動環境の整備」（施策番号071）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「良好な移動環境の整備」は、政策07「まちとまちをつなぐ」【交通】に属する。同政策の政策別未来像は「自分に合った移動手段で、気軽に出かけられる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-mobility-environment",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-mobility-environment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「交通基盤の整備」（施策番号072）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「交通基盤の整備」は、政策07「まちとまちをつなぐ」【交通】に属する。同政策の政策別未来像は「自分に合った移動手段で、気軽に出かけられる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-transport-infrastructure",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-transport-infrastructure",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「にぎわいのある都市空間の形成」（施策番号081）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「にぎわいのある都市空間の形成」は、政策08「にぎわいと住みやすいまちをつなぐ」【都市空間】に属する。同政策の政策別未来像は「都会と田舎の住みやすさが共存している」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全5件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-urban-space-vitality",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-urban-space-vitality",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「安全な都市基盤の整備」（施策番号082）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「安全な都市基盤の整備」は、政策08「にぎわいと住みやすいまちをつなぐ」【都市空間】に属する。同政策の政策別未来像は「都会と田舎の住みやすさが共存している」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全3件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-safe-urban-infrastructure",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-safe-urban-infrastructure",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「脱炭素・循環型まちづくりの推進」（施策番号091）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「脱炭素・循環型まちづくりの推進」は、政策09「豊かな自然と暮らしをつなぐ」【環境】に属する。同政策の政策別未来像は「自然を大事にして、環境にやさしい暮らしをしている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全3件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-decarbonization-circular",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-decarbonization-circular",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「自然と共生するまちづくりの推進」（施策番号092）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「自然と共生するまちづくりの推進」は、政策09「豊かな自然と暮らしをつなぐ」【環境】に属する。同政策の政策別未来像は「自然を大事にして、環境にやさしい暮らしをしている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全3件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-coexist-with-nature",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-coexist-with-nature",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「地域の防災力向上」（施策番号101）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「地域の防災力向上」は、政策10「安全と安心をつなぐ」【安全・安心】に属する。同政策の政策別未来像は「災害への備えがあり、安心できる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全4件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-disaster-resilience",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-disaster-resilience",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「消防・救急・救助体制の整備」（施策番号102）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「消防・救急・救助体制の整備」は、政策10「安全と安心をつなぐ」【安全・安心】に属する。同政策の政策別未来像は「災害への備えがあり、安心できる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-fire-emergency-rescue",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-fire-emergency-rescue",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「防犯・交通安全・消費者保護の推進」（施策番号103）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「防犯・交通安全・消費者保護の推進」は、政策10「安全と安心をつなぐ」【安全・安心】に属する。同政策の政策別未来像は「災害への備えがあり、安心できる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全3件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-crime-traffic-consumer-safety",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-crime-traffic-consumer-safety",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「連携の強化・促進」（施策番号111）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「連携の強化・促進」は、政策11「つなぐを支える」【連携】に属する。同政策の政策別未来像は「つながりがまちの活力になっている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-collaboration-promotion",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-collaboration-promotion",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「持続可能な行財政運営の推進」（施策番号112）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「持続可能な行財政運営の推進」は、政策11「つなぐを支える」【連携】に属する。同政策の政策別未来像は「つながりがまちの活力になっている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全4件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-sustainable-administration",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-sustainable-administration",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「DX の推進」（施策番号113）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「DX の推進」は、政策11「つなぐを支える」【連携】に属する。同政策の政策別未来像は「つながりがまちの活力になっている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全3件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-dx-promotion",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-dx-promotion",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "前期基本計画の政策・施策体系（各論）、段階1 plan_review、資料編「指標一覧」の構成",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録の単位は、第7次松山市総合計画前期基本計画の「施策」とした。段階1の plan_review が11の政策分野の下の32施策を昇格対象として枠組みを保持しており、最終本編は施策ごとにねらい・主な取組・成果指標を完結した単位で定める。政策指標（市民の実感指標・客観指標）は政策レベルの指標であり施策へ帰属させられないため本登録のKPIには含めていない。基本構想（2025～2034年度）と前期基本計画（2025～2029年度）の施策は同一計画文書内の体系であり、版をまたぐ対応付けは行っていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "前期基本計画の政策・施策体系図と各施策の見出し",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策の公式名称は「市民参画と広報・広聴の促進」（施策番号114）であり、前期基本計画の表記どおりに登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "parent_policy",
+        "location_note": "前期基本計画の政策・施策体系図",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "施策「市民参画と広報・広聴の促進」は、政策11「つなぐを支える」【連携】に属する。同政策の政策別未来像は「つながりがまちの活力になっている」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "前期基本計画の各施策「施策のねらい」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "purpose は、前期基本計画における本施策の「施策のねらい」の本文を転記したものである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "前期基本計画（施策単位の所管部局の記載なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画本編は施策ごとの所管部局を印字していないため、responsible_department は null とした。市の組織図等からの推定は行わない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "基本構想「総合計画の進行管理」、令和8年度実施計画「実施計画の期間と総合計画の進行管理」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "市は総合計画の進行管理として、外部の視点を取り入れたPDCAサイクルと、政策指標・成果指標の達成状況の毎年度の点検・評価を枠組みとして定めているが、施策単位の総合評価（評定）は公表していない。本登録時点（2026年11月29日）では前期基本計画の初年度（令和7年度）の指標実績も市の公式ページに公表されていないため、official_evaluation は null とし、欠損明示とした。市の進行管理を本サイト独自の達成判定へ変換しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records.initial_budget",
+        "location_note": "前期基本計画・実施計画（施策単位の金額の公表なし）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "計画は施策単位の予算額・決算額を公表していない。実施計画は事業単位の計画であり施策単位の金額合計は公表されていないため、事業金額の合算は行わず、金額は未登録（null）とし、0では補完しない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "前期基本計画の各施策「成果（アウトカム）指標」、資料編「指標一覧」",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本施策のKPIは、主な取組ごとに設定された成果（アウトカム）指標の全2件を、計画本編（資料編「指標一覧」）の印字どおりに登録した。baseline は計画の基準値、target は前期基本計画最終年度（令和11年度。特例表記がある指標はその年度）の目標値である。市は本計画の指標について達成度の段階評定（評定）を公表しておらず、前期基本計画の初年度である令和7年度の実績値も本登録時点（2026年11月29日）で市の公式ページに公表されていないため、換算・判定は行わず assessment は not_assessable とした。これは市の評価ではなく、公表状況の記録である。値はすべて公表形のままであり、推測や0補完はしていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_provenance",
+        "location_note": "本リポジトリの運用記録（所有者から Muse へのレビュー・昇格判断の委任、2026-11-15）",
+        "review_note": null,
+        "source_ids": [
+          "matsuyama-city-seventh-plan-page",
+          "matsuyama-city-seventh-plan-basic-plan",
+          "matsuyama-city-seventh-plan-indicator-list"
+        ],
+        "statement": "本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。review_status の reviewed はこの委任に基づくレビュー済みを意味する。"
+      }
+    ],
+    "id": "evidence-jp-local-382019-project-2025-citizen-participation-public-relations",
+    "open_questions": [
+      "金額は未登録である。施策単位の金額を掲載した公式資料は確認できていない。公表され次第、更新サイクル（Issue #706）で登録する。",
+      "令和7年度以降の指標実績と市の点検・評価結果が公表され次第、更新サイクル（Issue #706）で actuals と assessment を更新する。市の評定が公表される場合は、換算規則を明文化できた範囲でのみ換算する。",
+      "後期基本計画（令和12年度～令和16年度）の策定時に施策体系が変更される場合は、公式対応表の公表を待って判断する。版をまたぐ対応付けは行っていない。",
+      "首長公約との接続は段階3で検討する。本段階では接続を行っていない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-382019-project-2025-citizen-participation-public-relations",
+    "subject_type": "project"
+  }
+]
