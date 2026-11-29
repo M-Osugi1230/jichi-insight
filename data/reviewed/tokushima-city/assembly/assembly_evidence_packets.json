@@ -1,0 +1,94 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tokushima-pref-term-expiry",
+     "tokushima-city-assembly-faction-officers"
+    ],
+    "statement": "徳島県公式「長及び議会の議員の任期満了日」一覧で徳島市議会議員の任期満了日は令和9年（2027年）5月1日。会派役員名簿の会派結成日（2023年5月2日）と合わせ、任期を2023年5月2日〜2027年5月1日として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tokushima-city-assembly-members",
+     "tokushima-city-assembly-vote-table-2026-3"
+    ],
+    "statement": "定数は30人。議員名簿（2026年11月17日更新）に現員30人を掲載し、議決結果一覧の記号列も30列（うち議長1列は全件「／」）である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tokushima-city-assembly-dayori-193",
+     "tokushima-city-assembly-faction-officers"
+    ],
+    "statement": "会派構成は、とくしま市議会だより第193号（2026年10月30日発行）3面の会派別議員名簿により、令和8年第3回定例会時点の11会派・計30人として登録した。市公式「会派役員名簿」（2026年10月19日更新）では本田泰広が無所属（4人）に移り新政会が掲載されていないが、これは会期後の変更であり、本登録には反映していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tokushima-city-assembly-committees"
+    ],
+    "statement": "「委員会の構成」（2026年11月4日更新）により常任委員会4（総務・文教厚生・産業交通・建設）と議会運営委員会の名称を登録した。同ページには委員個人の所属も掲載されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "membership_changes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tokushima-city-assembly-members",
+     "tokushima-city-assembly-vote-table-2026-3",
+     "tokushima-city-assembly-seimu-2025"
+    ],
+    "statement": "議長は2026年1月時点では黒田達哉（令和7年度政務活動費収支報告書の宛名で確認）で、2026年3月24日に佐々木昌也が就任した（議員名簿）。9月定例会の議長は佐々木昌也であり、議決結果一覧でも全件「／」（議決権なし）である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_method",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tokushima-city-assembly-vote-table-2026-3",
+     "tokushima-city-assembly-dayori-193",
+     "tokushima-city-assembly-minutes-guide"
+    ],
+    "statement": "議決結果一覧は議員ごとの記号（○賛成・×反対・欠欠席・退退席・除除斥・／議長のため議決権なし）を全議決34件について公表する。会議録検索システム（VOICES）の収録は登録時点で第2回定例会（2026年6月）までで、第3回定例会の会議録との突合ができないため、賛否表の性質は確定せず、全voteのmethodをunknownとした。なお議会だよりは問責決議案について記名投票（議長を除く）による採決と記している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expenses_scope",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tokushima-city-assembly-seimu-system",
+     "tokushima-city-assembly-seimu-2025"
+    ],
+    "statement": "政務活動費は議員個人へ交付対象期間ごとに交付され（条例第2条・第3条：4月1日〜12月31日は63万円、1月1日〜3月31日は21万円）、公式公開単位である議員別・期間別の収支報告書（様式第3号）60件をそのまま登録単位とした。"
+   }
+  ],
+  "id": "evidence-jp-local-362018-assembly-2023",
+  "open_questions": [
+   "賛否表（議決結果一覧）の性質を、令和8年第3回定例会の会議録の公表後に突合して確定する（Issue #706 で追跡）。",
+   "令和7年度決算14件（議案第99〜104号・第108〜115号）の結論は令和8年12月定例会（2026年12月3日〜18日予定）で出る見込み。公表後に outcome を更新する（Issue #706 で追跡）。",
+   "決算14件の議案番号は、現時点で入手可能な公式Web資料のいずれにも印字されていない。議決結果一覧が単行議案の両端（利益の処分＝議案第97・98号、市道路線の廃止等＝議案第105〜107号）を確定させ、記者発表資料が単行議案の提出順序を固定するため、連続番号の括り付けにより企業会計決算6件＝議案第99〜104号、一般・特別会計決算8件＝議案第108〜115号と決まる。12月定例会の議決結果一覧の公表後に番号を照合する（Issue #706 で追跡）。",
+   "本田泰広の会派変更（新政会→無所属、会派役員名簿2026年10月19日更新で確認）の時期と経緯は一次資料で追跡できていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-362018-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
