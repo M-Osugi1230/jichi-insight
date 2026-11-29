@@ -1,0 +1,91 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "matsuyama-city-assembly-members"
+    ],
+    "statement": "松山市公式「議員紹介」（2026年11月9日更新）で、現任期は令和8年（2026年）5月25日から令和12年（2030年）5月24日と明記されている。議員は2026年4月26日執行の一般選挙で選出された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "matsuyama-city-assembly-vote-table-2026-4",
+     "matsuyama-city-assembly-roster-2026-10"
+    ],
+    "statement": "定数は43人。令和7年9月定例会で議員定数条例が改正され、次の一般選挙（2030年）から41人となる。本登録は現行定数43人として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "matsuyama-city-assembly-vote-table-2026-4",
+     "matsuyama-city-assembly-roster-2026-10"
+    ],
+    "statement": "令和8年9月定例会の議案等議員別表決結果一覧表の見出しと会派別名簿（令和8年10月30日現在）により、会派構成は自由民主党議員団12人、公明党議員団7人、新政まつやま7人、新風まつやまチェンジアクション5人、参政・保守の会3人、日本共産党議員団2人、国民・民社クラブ2人、キズナ松山1人、非武装中立ともに社会党1人の計40人（いずれも表決に加わる議員）で、議長は大塚啓史（表決に加わらない）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "matsuyama-city-assembly-committee-ordinance-2026"
+    ],
+    "statement": "松山市議会委員会条例の一部改正（議案第65号、令和8年3月19日提出、令和8年5月25日施行）により、常任委員会は総務理財委員会、文教消防市民委員会（文教消防委員会から改称）、健康福祉委員会（市民福祉委員会から改称）、都市企業委員会（都市整備委員会から改称）、産経環境委員会（産業経済委員会から改称）の5つに再編された。あわせて議会運営委員会を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "membership_changes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "matsuyama-city-assembly-vote-table-2026-4",
+     "matsuyama-city-assembly-roster-2026-10",
+     "matsuyama-city-assembly-members"
+    ],
+    "statement": "9月定例会の表決結果一覧表に氏名が掲載される議員は議長を含め41人で、定数43人に対し2議席が欠けた状態だった（欠員の経緯は追跡できていない）。田中エリナ（新風まつやまチェンジアクション）は2026年10月30日に欠員となった旨が会派別名簿に注記され、議員紹介（2026年11月9日更新）の現員は40人である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_method",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "matsuyama-city-assembly-vote-table-2026-4"
+    ],
+    "statement": "賛否は市の公表する議案等議員別表決結果一覧表（議員ごとの○×退欠）どおりに登録した。この表が本会議の表決そのものの事後記録かどうかは、会議録（定例会終了後おおむね2か月後に公開）との突合が未了のため断定せず、全議案の表決方法を unknown とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expenses_scope",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "matsuyama-city-assembly-seimu-2025-summary",
+     "matsuyama-city-assembly-seimu-index"
+    ],
+    "statement": "政務活動費は議員個人へ月額102,000円を交付する制度で、最新の公表は令和7年度分（改選前の任期の議員43人）。収支一覧の全行について「交付額＋利息等−支出額＝差引額」「内訳合計＝支出額」を検算し、合計欄（交付額52,632,000円、支出額46,131,083円、戻入額8,474,800円）とも一致した。"
+   }
+  ],
+  "id": "evidence-jp-local-382019-assembly-2026",
+  "open_questions": [
+   "賛否表（議案等議員別表決結果一覧表）の性質を、令和8年第4回定例会の会議録の公表後に突合して確定する（Issue #706 で追跡）。",
+   "令和7年度決算（認定第1号・第2号）の結論は令和8年12月定例会（12月11日〜25日）で出る見込み。公表後に outcome を更新する（Issue #706 で追跡）。",
+   "9月定例会時点で欠けていた2議席の欠員経緯（辞職等の時期と理由）は一次資料で追跡できていない。",
+   "委員会別の委員名簿（個人の所属）のWeb公表は確認できていない。公表が確認できれば committee_composition を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-382019-assembly-2026",
+  "subject_type": "assembly"
+ }
+]
