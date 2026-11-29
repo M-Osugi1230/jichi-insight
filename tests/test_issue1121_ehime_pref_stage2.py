@@ -114,6 +114,30 @@ EXPECTED_KPI_COUNTS = {
     PREFIX + "nature-coexistence": 1,
 }
 
+# Reverse links added by stage 3 (Issue #1129): the governor's
+# eight promises registered from the 2026 election bulletin,
+# connected by theme (inferred, low confidence cap).
+_TERM22 = "jp-local-380008-executive-2026-12-01"
+EXPECTED_RELATED_PROMISES = {
+    PREFIX + "ehime-fan-migration": [
+        f"{_TERM22}-promise-002",
+        f"{_TERM22}-promise-006",
+    ],
+    PREFIX + "seamless-childcare-support": [f"{_TERM22}-promise-002"],
+    PREFIX + "new-technology-rd": [f"{_TERM22}-promise-003"],
+    PREFIX + "manufacturing-services-growth": [f"{_TERM22}-promise-003"],
+    PREFIX + "administrative-reform": [f"{_TERM22}-promise-005"],
+    PREFIX + "elderly-secure-living": [f"{_TERM22}-promise-006"],
+    PREFIX + "disability-secure-living": [f"{_TERM22}-promise-006"],
+    PREFIX + "inbound-tourism": [f"{_TERM22}-promise-006"],
+    PREFIX + "regional-transport": [f"{_TERM22}-promise-007"],
+    PREFIX + "disaster-resilient-town": [
+        f"{_TERM22}-promise-001",
+        f"{_TERM22}-promise-007",
+    ],
+    PREFIX + "sports-culture-arts": [f"{_TERM22}-promise-008"],
+}
+
 
 def _load(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -134,8 +158,12 @@ def test_projects_validate_against_schema() -> None:
         assert project["municipality_id"] == MID
         assert project["fiscal_year"] == 2025
         assert project["review_status"] == "reviewed"
-        # Stage 3 will link the governor's promises once registered.
-        assert project["related_promise_ids"] == []
+        # Stage 3 (Issue #1129) linked the governor's promises;
+        # the exact links are pinned in the stage-3 test, here the
+        # reverse side only checks the linked projects by id.
+        assert project["related_promise_ids"] == EXPECTED_RELATED_PROMISES.get(
+            project["id"], []
+        )
         # The parent policy is the plan's policy (政策).
         assert project["parent_policy"].startswith("政策")
         assert "「" in project["parent_policy"]
