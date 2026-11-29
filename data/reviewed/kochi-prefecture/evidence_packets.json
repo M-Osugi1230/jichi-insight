@@ -1,0 +1,68 @@
+[
+  {
+    "id": "evidence-kochi-prefecture-2026-initial-budget-total-revenue",
+    "subject_id": "jp-local-390003-fiscal-2026-total-revenue",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度高知県一般会計当初予算の歳入総額は507,097,462千円であり、議案第1号として2026年3月24日に「原案可決」で議決された。",
+        "location_note": "高知県財政課『第157回高知県財政状況』「令和8年度当初予算の概要」の款別予算構成（歳入）表、および高知県議会「令和8年2月定例会の概要」の議決結果一覧における第1号の欄。",
+        "source_ids": [
+          "kochi-pref-budget-2026-fiscal-situation",
+          "kochi-pref-assembly-2026-feb-session-overview"
+        ],
+        "decision": "accepted",
+        "review_note": "款別内訳の合計が総額と一致することを検算した。議決日と結果文言「原案可決」は県議会の定例会概要で直接確認した。"
+      }
+    ],
+    "open_questions": [
+      "FY2026当初予算の千円単位の値は、成立後に公表された県財政課『第157回高知県財政状況』の款別予算構成表で確認した。成立後の予算書（議案第1号本体）の第1条の総額による再検証は未了であり、補正予算議案の「補正前の額」による裏付けが得られ次第、照合する（段階0の OQ-3）。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kochi-prefecture-2026-initial-budget-local-tax",
+    "subject_id": "jp-local-390003-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度高知県一般会計当初予算の県税は71,344,386千円。",
+        "location_note": "高知県財政課『第157回高知県財政状況』「令和8年度当初予算の概要」の款別予算構成（歳入）表の第1款「県税」、および同資料の県税内訳表。",
+        "source_ids": [
+          "kochi-pref-budget-2026-fiscal-situation",
+          "kochi-pref-assembly-2026-feb-session-overview"
+        ],
+        "decision": "accepted",
+        "review_note": "款別表の印字値と県税内訳表の合計が一致することを確認した。県税を含む議案第1号は2026年3月24日に「原案可決」で議決された。"
+      }
+    ],
+    "open_questions": [
+      "FY2026当初予算の千円単位の値は、成立後に公表された県財政課『第157回高知県財政状況』の款別予算構成表で確認した。成立後の予算書（議案第1号本体）の第1条の総額による再検証は未了であり、補正予算議案の「補正前の額」による裏付けが得られ次第、照合する（段階0の OQ-3）。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kochi-prefecture-2026-initial-budget-total-expenditure",
+    "subject_id": "jp-local-390003-fiscal-2026-total-expenditure",
+    "subject_type": "fiscal_record",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "2026年度高知県一般会計当初予算の歳出総額は507,097,462千円で、歳入総額と一致する。",
+        "location_note": "高知県財政課『第157回高知県財政状況』「令和8年度当初予算の概要」の款別予算構成（歳出）表。",
+        "source_ids": [
+          "kochi-pref-budget-2026-fiscal-situation",
+          "kochi-pref-assembly-2026-feb-session-overview"
+        ],
+        "decision": "accepted",
+        "review_note": "款別内訳の合計が総額と一致し、歳入総額と同額であることを検算した。"
+      }
+    ],
+    "open_questions": [
+      "FY2026当初予算の千円単位の値は、成立後に公表された県財政課『第157回高知県財政状況』の款別予算構成表で確認した。成立後の予算書（議案第1号本体）の第1条の総額による再検証は未了であり、補正予算議案の「補正前の額」による裏付けが得られ次第、照合する（段階0の OQ-3）。"
+    ],
+    "review_status": "reviewed"
+  }
+]

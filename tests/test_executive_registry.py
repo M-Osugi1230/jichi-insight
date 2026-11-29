@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 251
-    assert len({record["id"] for record in catalog["records"]}) == 251
+    assert len(catalog["records"]) == 258
+    assert len({record["id"] for record in catalog["records"]}) == 258
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 51
+    assert len(terms) == 52
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-032018",
         "jp-local-022012",
@@ -59,6 +59,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-370002",
         "jp-local-372013",
         "jp-local-380008",
+        "jp-local-390003",
         "jp-local-062014",
         "jp-local-400009",
         "jp-local-401307",
@@ -442,6 +443,14 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # anchored by the previous term's expiry (2022-11-30) in
         # the same four-year cycle, and the two values agree.
         "jp-local-380008": "2026-11-30",
+        # Kochi Prefecture's end (2027-12-06) is stated directly in
+        # the governors' term list of the prefectural election
+        # commissions' federation; its start (2023-12-07) follows
+        # the Article 259 proviso chain, anchored by the previous
+        # term's expiry (2023-12-06), which the prefectural
+        # election commission's official election record states
+        # as the reason for the 2023 election.
+        "jp-local-390003": "2027-12-06",
         "jp-local-030007": "2027-09-10",
         # Morioka City's end (2027-09-01) is stated directly in the
         # Iwate Prefectural Election Commission's official
@@ -534,6 +543,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-370002": "2026-09-05",
         "jp-local-372013": "2023-05-02",
         "jp-local-380008": "2022-12-01",
+        "jp-local-390003": "2023-12-07",
         "jp-local-032018": "2023-09-02",
     }
     for term in terms:

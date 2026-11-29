@@ -1,0 +1,68 @@
+[
+  {
+    "id": "jp-local-390003-fiscal-2026-total-revenue",
+    "municipality_id": "jp-local-390003",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "total_revenue",
+    "metric_label": "一般会計歳入総額",
+    "amount_yen": 507097462000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "高知県財政課『第157回高知県財政状況』（財政状況の公表）の「令和8年度当初予算の概要」の款別予算構成表の印字値。高知県議会「令和8年2月定例会の概要」（会期2026年2月24日〜3月24日）の議決結果一覧で、議案第1号「令和8年度高知県一般会計予算」が2026年3月24日に「原案可決」と記録されている。歳入の款別内訳の合計（507,097,462千円）と一致する。成立後の予算書（議案本体）による千円単位の再検証は未了であり、証拠パケットの open question に残す（段階0の OQ-3）。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "kochi-pref-budget-2026-fiscal-situation",
+      "kochi-pref-assembly-2026-feb-session-overview"
+    ]
+  },
+  {
+    "id": "jp-local-390003-fiscal-2026-local-tax",
+    "municipality_id": "jp-local-390003",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "local_tax",
+    "metric_label": "県税",
+    "amount_yen": 71344386000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "高知県財政課『第157回高知県財政状況』（財政状況の公表）の「令和8年度当初予算の概要」の款別予算構成表の印字値。高知県議会「令和8年2月定例会の概要」（会期2026年2月24日〜3月24日）の議決結果一覧で、議案第1号「令和8年度高知県一般会計予算」が2026年3月24日に「原案可決」と記録されている。県税は款別歳入表の第1款「県税」の印字値で、同資料の県税内訳表の合計（71,344,386千円）とも一致する。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "kochi-pref-budget-2026-fiscal-situation",
+      "kochi-pref-assembly-2026-feb-session-overview"
+    ]
+  },
+  {
+    "id": "jp-local-390003-fiscal-2026-total-expenditure",
+    "municipality_id": "jp-local-390003",
+    "fiscal_year": 2026,
+    "account_type": "general",
+    "stage": "initial_budget",
+    "metric": "total_expenditure",
+    "metric_label": "一般会計歳出総額",
+    "amount_yen": 507097462000,
+    "value": null,
+    "unit": "yen",
+    "value_status": "available",
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "note": "高知県財政課『第157回高知県財政状況』（財政状況の公表）の「令和8年度当初予算の概要」の款別予算構成表の印字値。高知県議会「令和8年2月定例会の概要」（会期2026年2月24日〜3月24日）の議決結果一覧で、議案第1号「令和8年度高知県一般会計予算」が2026年3月24日に「原案可決」と記録されている。歳出の款別内訳の合計（507,097,462千円）と一致し、歳入総額と同額である。",
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "kochi-pref-budget-2026-fiscal-situation",
+      "kochi-pref-assembly-2026-feb-session-overview"
+    ]
+  }
+]

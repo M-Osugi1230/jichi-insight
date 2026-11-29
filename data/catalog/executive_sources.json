@@ -1,5 +1,5 @@
 {
-  "version": "0.72.0",
+  "version": "0.73.0",
   "updated_at": "2026-11-29",
   "scope": "pilot",
   "records": [
@@ -3516,6 +3516,104 @@
       "review_status": "reviewed",
       "confidence": "high",
       "notes": "高松市長選挙の選挙公報そのもの（候補者から提出された原稿をそのまま製版して印刷したもの。全2ページ、候補者2人）。大西ひでと候補欄は1ページ目下段にあり、大見出し「夢と誇りが持てる 世界都市・高松を目指して！」、「3つの指向」（独創・未来・世界）、「7つの政策」（番号付きの政策見出し7件）、略歴欄で構成される。公約レコードはこの「7つの政策」7項目から作成した。公報PDFは選挙期間中、市公式サイトの統一地方選挙ページ内の案内ページ「高松市議会議員選挙及び高松市長選挙 候補者情報（選挙公報）」（2023年4月16日更新、https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/senkyo/touitsu_takamatsu/20230423_kouhou.html）の添付ファイルとして掲載されていたが、現行の市公式URLは案内ページ・PDFとも404である。段階1（2026年11月29日）では公式URLの保存を特定できず、政治山の複写のみが確認されていたが、段階3（2026年11月29日）の再確認で Wayback Machine の CDX 記録を市公式ドメインの選挙セクションについて完全列挙し、公式URLの2023年4月19日05時36分34秒（UTC）の保存（HTTP 200、application/pdf、CDXダイジェスト 75O46HDZ2HOY63KJVT2BWJZYEHDXKIVG）を取得したところ、1,553,504バイト・全2ページで、政治山の複写とバイト単位で完全一致した（SHA-256: 3f123d4d869f23381631064261949f0026ad571063e3021928492aee3f4f0111）。案内ページの保存（2023年4月19日）には「高松市長選挙 選挙公報はこちらから（PDF：1,517KB）」と明示され、容量も一致する。よって検証基準の原典性担保 (2)（公式URLのWayback Machine保存コピー）および (3)（保存記録のダイジェストと一致する複写）の双方を満たす。国立国会図書館WARPでは公報PDF・案内ページのURL検索はいずれも0件であり（市公式サイトの2023年収集は2023年3月8日＝告示前と2023年12月2日＝選挙ページ撤去後）、Common Crawl の2023年各クロールおよび archive.today にも公報PDFの収録はなかった。公報の掲載候補者2名（なんばひろし・大西ひでと）は市公式の開票結果の候補者構成と一致する。公報は全文が画像でテキスト層はないため、登録文はPDFの描画画像（200dpi・400dpi）の目視転記を正とし、複数解像度で照合した。"
+    },
+    {
+      "id": "kochi-pref-governor-profile",
+      "municipality_key": "kochi-prefecture",
+      "organization": "高知県",
+      "category": "executive",
+      "title": "知事プロフィール（高知県）",
+      "url": "https://www.pref.kochi.lg.jp/chiji/profile.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "現職知事・濵田省司の公式プロフィール。現在2期目であることを示す。"
+    },
+    {
+      "id": "kochi-pref-governor-election-2023-record",
+      "municipality_key": "kochi-prefecture",
+      "organization": "高知県選挙管理委員会",
+      "category": "election",
+      "title": "選挙の記録（令和5年高知県知事選挙）（高知県選挙管理委員会）",
+      "url": "https://www.pref.kochi.lg.jp/doc/2026070300077/file_contents/file_2024329511474_1.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "令和5年11月26日執行の高知県知事選挙の記録（令和6年3月）。選挙が「令和5年12月6日の任期満了に伴い」行われたことを明記し、選挙公報の印刷・配布状況を含む。"
+    },
+    {
+      "id": "kochi-pref-governor-election-2023-mic-results",
+      "municipality_key": "kochi-prefecture",
+      "organization": "総務省",
+      "category": "election",
+      "title": "高知県知事選挙 選挙結果調（総務省）",
+      "url": "https://www.soumu.go.jp/main_content/000914802.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "開票結果: 濵田省司197,816票（当選）・米田稔33,303票・中島康治8,661票・山下陽一2,916票で、候補者別合計242,696票が有効投票数と一致する。投票率42.47%。得票数の主たる確定経路。"
+    },
+    {
+      "id": "kochi-pref-governor-election-2023-candidates",
+      "municipality_key": "kochi-prefecture",
+      "organization": "高知県選挙管理委員会",
+      "category": "election",
+      "title": "高知県知事選挙 候補者情報について（高知県選挙管理委員会）",
+      "url": "https://www.pref.kochi.lg.jp/doc/2023110800122/",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "県選管の候補者情報ページ。候補者一覧と選挙公報へのリンクが現在も掲載されている（2026年11月29日確認）。"
+    },
+    {
+      "id": "kochi-pref-governor-election-2023-candidate-list",
+      "municipality_key": "kochi-prefecture",
+      "organization": "高知県選挙管理委員会",
+      "category": "election",
+      "title": "高知県知事選挙 候補者一覧（高知県選挙管理委員会）",
+      "url": "https://www.pref.kochi.lg.jp/doc/2023110800122/file_contents/file_20231194171715_1.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "候補者4名（いずれも無所属、現職1名・新人3名）の届出一覧。"
+    },
+    {
+      "id": "kochi-pref-governor-election-2023-bulletin",
+      "municipality_key": "kochi-prefecture",
+      "organization": "高知県選挙管理委員会",
+      "category": "election",
+      "title": "高知県知事選挙 選挙公報（高知県選挙管理委員会）",
+      "url": "https://www.pref.kochi.lg.jp/doc/2023110800122/file_contents/file_2023111201075_1.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "令和5年11月26日執行の高知県知事選挙の選挙公報（2ページ、候補者欄は画像形式）。取得ファイルは6,428,805バイト、SHA-256: 8e5674dd33416af4721b57e1f78aeeabefad7b3b72fea2c42949bfc9e97e923a。段階3の公約登録の原典。"
+    },
+    {
+      "id": "kochi-governors-term-list",
+      "municipality_key": "kochi-prefecture",
+      "organization": "都道府県選挙管理委員会連合会",
+      "category": "election",
+      "title": "知事一覧",
+      "url": "https://todofuken-senkan.jp/pref/",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-11-29",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "高知県の行が、令和5年11月26日選挙・濵田省司197,816票・投票率42.47%・任期満了日令和9年12月6日・就任回数2を明示する。任期満了日の主たる確定経路。"
     }
   ]
 }
