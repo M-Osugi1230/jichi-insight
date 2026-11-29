@@ -1,0 +1,192 @@
+{
+  "issue": 1119,
+  "municipality_id": "jp-local-370002",
+  "municipality_key": "kagawa-prefecture",
+  "population": {
+    "description": "香川県総合計画「人生100年時代のフロンティア県・香川」実現計画（令和3〜8年度）の基本構想編に掲載された重点政策17件の全件。計画の指標135件のうち、基本構想編で重点政策の関連施策として掲載された施策（再掲施策を含む）に属する125件を、複数系列の分割と再掲先への接続を含めて157件のKPIとして登録した。施策28・34・36・38・39・69・70に属する9指標と、施策番号を持たない指標135「県人口」は、公式の対応付けがないため接続していない。",
+    "fiscal_year": 2025,
+    "project_count": 17,
+    "source_ids": [
+      "kagawa-pref-plan-basic-concept",
+      "kagawa-pref-admin-evaluation-r8",
+      "kagawa-pref-plan-indicator-revision"
+    ]
+  },
+  "review_status": "reviewed",
+  "scope": "initial",
+  "selection_rule": {
+    "description": "登録単位は計画の公式構造である重点政策（3つの基本方針の下位に置かれた17件）とし、基本構想編の掲載順に全件を登録した。KPIは、指標の所属施策または再掲施策が基本構想編で当該重点政策の関連施策として掲載されている場合に接続した。複数系列を持つ指標は系列ごとに分割して登録した（青森県段階2の先例）。重点政策単位の金額・評定・担当部局は公表されていないため登録しない。県の指標評価（A〜D）は進捗率に基づく評定であり、達成度への公式の対応表は公表されていないため、assessmentへの換算は行わない。"
+  },
+  "selections": [
+    {
+      "area_number": 1,
+      "official_title": "「子育て県かがわ」をつくる",
+      "project_id": "jp-local-370002-project-2025-childrearing-prefecture",
+      "selection_basis": "基本構想編の重点政策1。関連施策は施策1、施策2、施策3（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-childrearing-prefecture",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 2,
+      "official_title": "教育の充実",
+      "project_id": "jp-local-370002-project-2025-education-enhancement",
+      "selection_basis": "基本構想編の重点政策2。関連施策は施策4、施策5、施策35（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-education-enhancement",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 3,
+      "official_title": "女性や高齢者、障害者が活躍する社会づくり",
+      "project_id": "jp-local-370002-project-2025-diverse-participation",
+      "selection_basis": "基本構想編の重点政策3。関連施策は施策6、施策7、施策8、施策9、施策10、施策11、施策12、施策59（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-diverse-participation",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 4,
+      "official_title": "安心できる医療・介護体制を構築",
+      "project_id": "jp-local-370002-project-2025-medical-care-system",
+      "selection_basis": "基本構想編の重点政策4。関連施策は施策14、施策15、施策16、施策17（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-medical-care-system",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 5,
+      "official_title": "災害や渇水に強い県土をつくる",
+      "project_id": "jp-local-370002-project-2025-disaster-resilient-land",
+      "selection_basis": "基本構想編の重点政策5。関連施策は施策18、施策19、施策20、施策21、施策22、施策23、施策24（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-disaster-resilient-land",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 6,
+      "official_title": "交通事故や犯罪のない安全安心な社会をつくる",
+      "project_id": "jp-local-370002-project-2025-safe-secure-society",
+      "selection_basis": "基本構想編の重点政策6。関連施策は施策13、施策25、施策26、施策27、施策37（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-safe-secure-society",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 7,
+      "official_title": "人口100万人計画",
+      "project_id": "jp-local-370002-project-2025-population-one-million",
+      "selection_basis": "基本構想編の重点政策7。関連施策は施策29、施策30、施策31、施策32、施策33（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-population-one-million",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 8,
+      "official_title": "産業拠点香川へ",
+      "project_id": "jp-local-370002-project-2025-industrial-hub",
+      "selection_basis": "基本構想編の重点政策8。関連施策は施策40、施策41、施策42、施策43、施策44、施策45、施策46（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-industrial-hub",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 9,
+      "official_title": "「四国の玄関口」として確かなインフラ整備を進める",
+      "project_id": "jp-local-370002-project-2025-shikoku-gateway-infrastructure",
+      "selection_basis": "基本構想編の重点政策9。関連施策は施策18、施策40、施策47、施策48、施策71、施策77（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-shikoku-gateway-infrastructure",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 10,
+      "official_title": "農林水産業の先進県へ",
+      "project_id": "jp-local-370002-project-2025-agriculture-forestry-fisheries",
+      "selection_basis": "基本構想編の重点政策10。関連施策は施策49、施策50、施策51、施策52、施策53、施策54、施策55、施策72（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-agriculture-forestry-fisheries",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 11,
+      "official_title": "県産品の販路拡大",
+      "project_id": "jp-local-370002-project-2025-local-products-sales",
+      "selection_basis": "基本構想編の重点政策11。関連施策は施策56、施策57、施策58（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-local-products-sales",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 12,
+      "official_title": "あらゆる世代・人材で香川の産業を支える",
+      "project_id": "jp-local-370002-project-2025-workforce-support",
+      "selection_basis": "基本構想編の重点政策12。関連施策は施策44、施策59、施策60、施策61、施策62、施策73（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-workforce-support",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 13,
+      "official_title": "グリーン社会の実現",
+      "project_id": "jp-local-370002-project-2025-green-society",
+      "selection_basis": "基本構想編の重点政策13。関連施策は施策63、施策64、施策65、施策66、施策67、施策68（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-green-society",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 14,
+      "official_title": "デジタル社会を形成する",
+      "project_id": "jp-local-370002-project-2025-digital-society",
+      "selection_basis": "基本構想編の重点政策14。関連施策は施策74、施策75（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-digital-society",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 15,
+      "official_title": "観光客2割UPを目指して",
+      "project_id": "jp-local-370002-project-2025-tourism-growth",
+      "selection_basis": "基本構想編の重点政策15。関連施策は施策76、施策77（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-tourism-growth",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 16,
+      "official_title": "まち全体の美化推進",
+      "project_id": "jp-local-370002-project-2025-town-beautification",
+      "selection_basis": "基本構想編の重点政策16。関連施策は施策71、施策76、施策77（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-town-beautification",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    },
+    {
+      "area_number": 17,
+      "official_title": "文化芸術、スポーツの振興による地域活性化",
+      "project_id": "jp-local-370002-project-2025-culture-sports-revitalization",
+      "selection_basis": "基本構想編の重点政策17。関連施策は施策12、施策77、施策78、施策79、施策80、施策81、施策82（基本構想編・各論編第1章の関連施策表による）。",
+      "series_id": "jp-local-370002-project-series-culture-sports-revitalization",
+      "source_ids": [
+        "kagawa-pref-plan-basic-concept"
+      ]
+    }
+  ]
+}
