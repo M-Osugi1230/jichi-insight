@@ -33,7 +33,7 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 53
+    assert len(searches) == 54
     assert {search["executive_term_id"] for search in searches} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -87,6 +87,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-380008-executive-2026-12-01",
         "jp-local-390003-executive-2023-12-07",
         "jp-local-362018-executive-2024-04-18",
+        "jp-local-392014-executive-2023-11-30",
         "jp-local-072010-executive-2025-12-08",
     }
 
@@ -134,7 +135,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # election commission's official election record, as is the
     # Yamagata Prefecture bulletin in the prefectural election
     # commission's official election record).
-    # Nine searches remain exceptions:
+    # Ten searches remain exceptions:
     # Toyota City (the 2024 bulletin is not extant as an official web
     # publication), Asahikawa City (the 2025 bulletin has no official
     # web publication), Sakai City (the 2023 bulletin has no official
@@ -162,17 +163,22 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # prefecture's official site has no election commission section
     # and no official publication, archived capture or
     # digest-verifiable copy of the bulletin was identified; the
+    # full search is stage 3) and Kochi City
+    # (the 2023 bulletin could not be located on the city's current
+    # official pages at stage 1 — the city publishes no election
+    # record of its own for the 2023 mayoral election and its
+    # election record page has not been updated since 2018; the
     # full search is stage 3) and Aomori City
     # (the 2023 bulletin issuance ordinance exists, but the bulletin
     # itself is not linked from the city election commission's
     # current official pages, the prefectural election record
     # reprints no bulletin, and no archived capture of the bulletin
-    # was identified at stage 1; the full search is stage 3); in all nine
+    # was identified at stage 1; the full search is stage 3); in all ten
     # cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 9
+    assert len(missing) == 10
     assert {search["executive_term_id"] for search in missing} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -183,6 +189,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-150002-executive-2026-06-10",
         "jp-local-430005-executive-2024-04-16",
         "jp-local-370002-executive-2026-09-05",
+        "jp-local-392014-executive-2023-11-30",
     }
     assert all(search["manifesto_source_ids_found"] == [] for search in missing)
 
