@@ -69,10 +69,13 @@ def test_sessions_are_completed_parts_of_second_regular_session():
 
 def test_proposals_are_the_three_settlement_certifications():
     proposals = load("proposals.json")
-    assert len(proposals) == 3
-    assert all(p["kind"] == "settlement" for p in proposals)
-    assert all(p["outcome"] == "approved" for p in proposals)
-    assert all(p["submitted_by"] == "executive" for p in proposals)
+    # The September part's remaining 28 items were added under Issue
+    # #1183; the three settlement certifications stay as registered.
+    assert len(proposals) == 31
+    settlements = [p for p in proposals if p["kind"] == "settlement"]
+    assert len(settlements) == 3
+    assert all(p["outcome"] == "approved" for p in settlements)
+    assert all(p["submitted_by"] == "executive" for p in settlements)
     by_number = {p["proposal_number"]: p for p in proposals}
     assert by_number["認定第3号"]["session_id"] == SESSION_OCT
     assert by_number["認定第3号"]["title"] == "令和7年度秋田県歳入歳出決算の認定について"
@@ -87,7 +90,7 @@ def test_proposals_are_the_three_settlement_certifications():
 
 def test_votes_match_printed_totals_and_member_symbols():
     votes = load("votes.json")
-    assert len(votes) == 3
+    assert len(votes) == 31
     for vote in votes:
         assert vote["member_vote_availability"] == "published"
         assert len(vote["member_votes"]) == 41
@@ -191,7 +194,7 @@ def test_evidence_packets_cover_all_subjects():
     # unregistered remainder of the September part stay as open questions.
     assert len(packet["open_questions"]) == 4
     pv_packets = load("proposal_vote_evidence_packets.json")
-    assert len(pv_packets) == 3
+    assert len(pv_packets) == 31
     assert {p["subject_id"] for p in pv_packets} == {
         p["id"] for p in load("proposals.json")
     }

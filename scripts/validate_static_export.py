@@ -2193,7 +2193,7 @@ def validate_tohoku_cluster_export() -> list[str]:
     for slug, needed in {
         "fukushima-prefecture": ("継続審査中", "4議案"),
         "yamagata-prefecture": ("未認定",),
-        "akita-prefecture": ("部分登録", "決算関係2件", "未閉会"),
+        "akita-prefecture": ("全件登録済み", "未閉会"),
         "iwate-prefecture": ("継続審査中", "pending"),
         "aomori-prefecture": ("7議案", "pending"),
         "aomori-city": ("採決方法", "unknown"),
