@@ -70,9 +70,89 @@ import aomoriCitySettlement from "../../../data/reviewed/aomori-city/settlement_
 import aomoriCityBudgetEvidence from "../../../data/reviewed/aomori-city/evidence_packets.json";
 import aomoriCitySettlementEvidence from "../../../data/reviewed/aomori-city/settlement_evidence_packets.json";
 import aomoriCitySources from "../../../data/catalog/aomori_city_finance_sources.json";
-export type TohokuSlug = "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
+import kagawaPrefectureMunicipality from "../../../data/reviewed/kagawa-prefecture/municipality.json";
+import kagawaPrefecturePlan from "../../../data/reviewed/kagawa-prefecture/plan_review.json";
+import kagawaPrefectureFiscal from "../../../data/reviewed/kagawa-prefecture/fiscal_records.json";
+import kagawaPrefectureSettlement from "../../../data/reviewed/kagawa-prefecture/settlement_records.json";
+import kagawaPrefectureBudgetEvidence from "../../../data/reviewed/kagawa-prefecture/evidence_packets.json";
+import kagawaPrefectureSettlementEvidence from "../../../data/reviewed/kagawa-prefecture/settlement_evidence_packets.json";
+import kagawaPrefectureSources from "../../../data/catalog/kagawa_prefecture_finance_sources.json";
+import takamatsuCityMunicipality from "../../../data/reviewed/takamatsu-city/municipality.json";
+import takamatsuCityPlan from "../../../data/reviewed/takamatsu-city/plan_review.json";
+import takamatsuCityFiscal from "../../../data/reviewed/takamatsu-city/fiscal_records.json";
+import takamatsuCitySettlement from "../../../data/reviewed/takamatsu-city/settlement_records.json";
+import takamatsuCityBudgetEvidence from "../../../data/reviewed/takamatsu-city/evidence_packets.json";
+import takamatsuCitySettlementEvidence from "../../../data/reviewed/takamatsu-city/settlement_evidence_packets.json";
+import takamatsuCitySources from "../../../data/catalog/takamatsu_city_finance_sources.json";
+import ehimePrefectureMunicipality from "../../../data/reviewed/ehime-prefecture/municipality.json";
+import ehimePrefecturePlan from "../../../data/reviewed/ehime-prefecture/plan_review.json";
+import ehimePrefectureFiscal from "../../../data/reviewed/ehime-prefecture/fiscal_records.json";
+import ehimePrefectureSettlement from "../../../data/reviewed/ehime-prefecture/settlement_records.json";
+import ehimePrefectureBudgetEvidence from "../../../data/reviewed/ehime-prefecture/evidence_packets.json";
+import ehimePrefectureSettlementEvidence from "../../../data/reviewed/ehime-prefecture/settlement_evidence_packets.json";
+import ehimePrefectureSources from "../../../data/catalog/ehime_prefecture_finance_sources.json";
+import matsuyamaCityMunicipality from "../../../data/reviewed/matsuyama-city/municipality.json";
+import matsuyamaCityPlan from "../../../data/reviewed/matsuyama-city/plan_review.json";
+import matsuyamaCityFiscal from "../../../data/reviewed/matsuyama-city/fiscal_records.json";
+import matsuyamaCitySettlement from "../../../data/reviewed/matsuyama-city/settlement_records.json";
+import matsuyamaCityBudgetEvidence from "../../../data/reviewed/matsuyama-city/evidence_packets.json";
+import matsuyamaCitySettlementEvidence from "../../../data/reviewed/matsuyama-city/settlement_evidence_packets.json";
+import matsuyamaCitySources from "../../../data/catalog/matsuyama_city_finance_sources.json";
+export type TohokuSlug = "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
 export type TohokuFinance = { municipality: {id:string; official_code:string;name_ja:string;last_verified_at:string;data_status:string}; records: FiscalRecord[]; evidencePackets: EvidencePacket[]; sources: SourceRecord[]; plan: {records: Array<{id:string;title:string;statement:string;decision:string;source_url?:string;evidence_location?:string}>; reviewed_at?:string; quality_boundary?:string} };
 export const tohokuFinance: Record<TohokuSlug, TohokuFinance> = {
+  "kagawa-prefecture": {
+    municipality: kagawaPrefectureMunicipality,
+    plan: kagawaPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(kagawaPrefectureFiscal as FiscalRecord[]),
+      ...(kagawaPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(kagawaPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(kagawaPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: kagawaPrefectureSources.records as SourceRecord[],
+  },
+  "takamatsu-city": {
+    municipality: takamatsuCityMunicipality,
+    plan: takamatsuCityPlan as TohokuFinance["plan"],
+    records: [
+      ...(takamatsuCityFiscal as FiscalRecord[]),
+      ...(takamatsuCitySettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(takamatsuCityBudgetEvidence as EvidencePacket[]),
+      ...(takamatsuCitySettlementEvidence as EvidencePacket[]),
+    ],
+    sources: takamatsuCitySources.records as SourceRecord[],
+  },
+  "ehime-prefecture": {
+    municipality: ehimePrefectureMunicipality,
+    plan: ehimePrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(ehimePrefectureFiscal as FiscalRecord[]),
+      ...(ehimePrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(ehimePrefectureBudgetEvidence as EvidencePacket[]),
+      ...(ehimePrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: ehimePrefectureSources.records as SourceRecord[],
+  },
+  "matsuyama-city": {
+    municipality: matsuyamaCityMunicipality,
+    plan: matsuyamaCityPlan as TohokuFinance["plan"],
+    records: [
+      ...(matsuyamaCityFiscal as FiscalRecord[]),
+      ...(matsuyamaCitySettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(matsuyamaCityBudgetEvidence as EvidencePacket[]),
+      ...(matsuyamaCitySettlementEvidence as EvidencePacket[]),
+    ],
+    sources: matsuyamaCitySources.records as SourceRecord[],
+  },
   "iwate-prefecture": {
     municipality: iwatePrefectureMunicipality,
     plan: iwatePrefecturePlan as TohokuFinance["plan"],
