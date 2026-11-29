@@ -1,0 +1,77 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-city-assembly-roster"
+    ],
+    "statement": "高知市公式「議員名簿について」で、現任期は令和5年（2023年）5月2日から令和9年（2027年）5月1日までと明記されている。議員は2023年4月23日執行の一般選挙で選出された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-city-assembly-roster"
+    ],
+    "statement": "条例定数は34人、現員は32人（議員名簿ページの明記）。欠員2人の内訳は、令和8年2月までに自由民主党・無所属の会と日本共産党高知市議団の所属議員数が各1人減少したこと（政務活動費会派別一覧の注記）と整合する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-city-assembly-vote-results-2026-09",
+     "kochi-city-assembly-roster"
+    ],
+    "statement": "第514回定例会の賛否一覧表の見出し区分と議員名簿（令和8年6月15日現在）により、会派構成は自由民主党・無所属の会13人（議長・清水おさむを含む）、高知市議会公明党6人、市民クラブ6人、日本共産党高知市議団5人、参政党1人、さきがけ高知1人の計32人。なお賛否一覧表は参政党の会派名を「参政党」と表記し、政務活動費会派別一覧は「参政党高知市議団」と表記する（資料ごとの表記差異）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-city-assembly-session-514-overview"
+    ],
+    "statement": "常任委員会は総務・建設環境・経済文教・厚生・予算決算の5つ（予算決算常任委員会は平成30年9月設置）で、これに議会運営委員会を加えた6委員会を登録した。委員個人の所属名簿のWeb公表は確認できなかった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "session",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-city-assembly-session-514-overview"
+    ],
+    "statement": "対象会期は令和8年第514回定例会（2026年9月8日〜9月30日、会期23日間）。開会日に市長提出議案26件（市第105号〜市第130号）が提出され、9月11日に市第131号と市議第17号、9月17日に市議第18号が提出され、閉会日に人事議案2件（市第132号・市第133号）が追加提出された。全38件のうち市第131号・市議第17号は9月11日に、その他36件は閉会日（9月30日）に議決された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_nature",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-city-assembly-vote-results-2026-09",
+     "kochi-city-assembly-minutes-index"
+    ],
+    "statement": "賛否一覧表は「議案について、賛成、反対の双方あった場合のみ、表示しています」と明記され、賛否が割れた9件のみ議員別賛否（〇・×・／）を掲載する。会議録検索システムの本会議録は令和8年6月定例会分までしか公開されておらず（次回更新は令和8年12月上旬の予定）、第514回定例会分の会議録との突合ができないため、賛否表の性質は断定せず全議案の表決方法を unknown とした。"
+   }
+  ],
+  "id": "evidence-jp-local-392014-assembly-2023",
+  "open_questions": [
+   "第514回定例会の会議録（令和8年12月上旬に公開予定）との突合で賛否表の性質を追認し、method を更新する（Issue #706 で追跡）。",
+   "令和7年度決算（市第128号〜市第130号で認定）の財政レコードは Issue #706 の更新サイクルで登録し、related_fiscal_record_ids を接続する。",
+   "常任委員会・議会運営委員会の委員個人の所属名簿が公表されれば committee_composition を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-392014-assembly-2023",
+  "subject_type": "assembly"
+ }
+]

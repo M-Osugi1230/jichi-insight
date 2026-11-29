@@ -1,0 +1,101 @@
+[
+ {
+  "as_of": "2026-11-29",
+  "assembly_id": "jp-local-392014-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-392014-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿ページ（令和8年6月15日現在）に現員32人（条例定数34人）の氏名・所属会派・顔写真を掲載。議員任期は令和5年5月2日から令和9年5月1日までと明記。",
+    "source_url": "https://www.city.kochi.kochi.jp/soshiki/97/meibo.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "第514回定例会の賛否一覧表の見出しと議員名簿により、会派構成は自由民主党・無所属の会13人、高知市議会公明党6人、市民クラブ6人、日本共産党高知市議団5人、参政党1人、さきがけ高知1人の計32人（議長を含む）。",
+    "source_url": "https://www.city.kochi.kochi.jp/uploaded/life/270927_1167935_misc.pdf"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "常任委員会（総務・建設環境・経済文教・厚生・予算決算）と議会運営委員会の存在は確認できるが、委員個人の所属を一覧化した名簿のWeb公表は確認できなかった。",
+    "source_url": "https://www.city.kochi.kochi.jp/soshiki/97/iinnkaikaisaiyotei.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに議案審議結果ページと議決結果及び賛否一覧表（PDF）で、議案の件名・議決結果を公表。",
+    "source_url": "https://www.city.kochi.kochi.jp/soshiki/97/teirei514.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否集計は公表されていない。議員別賛否が公表された議案については、議員別賛否からの集計として区別して登録した。",
+    "source_url": "https://www.city.kochi.kochi.jp/uploaded/life/270927_1167935_misc.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "賛否一覧表に議員ごとの印（〇賛成・×反対・／採決に加わっていない者）を掲載。ただし「賛成、反対の双方あった場合のみ表示」とされ、第514回定例会では38件中9件のみが対象。議長は採決に加わらない旨が明記されている。割れていない議案の議員別賛否は公表されていない。",
+    "source_url": "https://www.city.kochi.kochi.jp/uploaded/life/270927_1167935_misc.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度分の会派別一覧（PDF）をWeb公開。交付は会派へ所属議員1人につき月額10万円で、議員個人への交付はない。",
+    "source_url": "https://www.city.kochi.kochi.jp/uploaded/attachment/183199.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "年度ごとに収支報告書及び領収書等の写しをWeb公開（政務活動費の執行状況・インターネット公開についてのページからリンク）。議会図書室でも閲覧可能。",
+    "source_url": "https://www.city.kochi.kochi.jp/soshiki/97/joukyou.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "自議会の委員会視察について、議会サイトでの視察報告書の一覧公表は確認できなかった。",
+    "source_url": "https://www.city.kochi.kochi.jp/soshiki/97/index-2.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システムで本会議録を公開。ただし公開範囲は令和8年6月定例会分までで、第514回定例会分は未公表（次回更新は令和8年12月上旬の予定）。そのため賛否表の性質の会議録との突合は未了。",
+    "source_url": "https://www.city.kochi.kochi.jp/soshiki/97/kaigirokukenn.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の映像配信（ライブ・録画）を議会中継として公開している。",
+    "source_url": "https://www.city.kochi.kochi.jp/soshiki/97/boutyou.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は議決結果（議決結果及び賛否一覧表・議案審議結果）に含めて公表される。第514回定例会では請願・陳情の提出はなく、登録対象はなかった（前回第513回定例会では請願第1号が採択されている）。",
+    "source_url": "https://www.city.kochi.kochi.jp/uploaded/life/270927_1167935_misc.pdf"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "kochi-city-assembly-vote-results-2026-09",
+   "kochi-city-assembly-roster",
+   "kochi-city-assembly-seimu-index",
+   "kochi-city-assembly-minutes-index"
+  ]
+ }
+]
