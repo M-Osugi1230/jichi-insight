@@ -2238,7 +2238,7 @@ def validate_tohoku_cluster_export() -> list[str]:
         promise for promise in promises
         if promise["review_status"] in ("reviewed", "verified")
     ]
-    if len(terms) != 48 or len(reviewed) != 597:
+    if len(terms) != 49 or len(reviewed) != 597:
         failures.append(
             f"Unexpected executive registry counts: {len(terms)} terms, "
             f"{len(reviewed)} reviewed promises"
@@ -2246,7 +2246,7 @@ def validate_tohoku_cluster_export() -> list[str]:
     promises_page = EXPORT_ROOT / "promises/index.html"
     if promises_page.is_file():
         html = normalized_html(promises_page)
-        for marker in ("597件", "48件"):
+        for marker in ("597件", "49件"):
             if marker not in html:
                 failures.append(f"Promises page missing updated count: {marker}")
     return failures
