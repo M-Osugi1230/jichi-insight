@@ -1,0 +1,101 @@
+[
+ {
+  "as_of": "2026-11-29",
+  "assembly_id": "jp-local-382019-assembly-2026",
+  "confidence": "high",
+  "id": "jp-local-382019-assembly-2026-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員紹介ページ（2026年11月9日更新）に現員40人（議長・副議長を含む）の氏名・会派を掲載。令和8年9月定例会時点の在籍は41人で、田中エリナは2026年10月30日に辞職した（会派別名簿の注記）。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/syoukai/syoukai.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別名簿（令和8年10月30日現在、PDF）に9会派と議長の人数・氏名を掲載。9月定例会時点では新風まつやまチェンジアクションは5人（田中エリナを含む）。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/syoukai/20200729-giinmeibo.files/20261030kaihabetsu.pdf"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "委員会条例（令和8年5月25日施行の改正）で常任委員会5つ（総務理財・文教消防市民・健康福祉・都市企業・産経環境）の名称・定数は確認できるが、委員個人の所属名簿のWeb公表は確認できなかった。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/20200318gian.files/20260319gianshogiinn1.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに議案等議員別表決結果一覧表（PDF）で議案等の件名・議決結果・議決日を公表。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/giketu/hyouketsu.files/20260930giketuketuka.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否集計は公表されていない。議員別表から算出は可能だが、市の公表値ではないため登録は議員別賛否からの集計として区別する。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/giketu/hyouketsu.files/20260930giketuketuka.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議案等議員別表決結果一覧表に議員ごとの印（○賛成・×反対・退＝退席・欠＝欠席）を掲載。議長は表決に加わらない旨が明記されている。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/giketu/hyouketsu.files/20260930giketuketuka.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度分の個人別収支一覧（PDF）と議員個人別の収支報告書をWeb公開。交付は議員個人へ月額102,000円。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/info/seimukatudouhi2022.files/R7syuushi.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_receipts",
+    "note": "令和2年度交付分から収支報告書及び添付書類（領収書等）も政務活動費収支報告ページでWeb公開されている。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/info/seimukatudouhi2022.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "自議会の視察報告書の公表状況は確認できなかった。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/syoukai/syoukai.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "松山市議会会議録検索システムで本会議の会議録を公開。市公式FAQによれば会議録は定例会終了後おおむね2か月後に公開される運用で、令和8年第4回定例会分は登録時点（2026年11月29日）では未公表のため、賛否表の性質の突合は未了。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/syoukai/syoukai.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の映像配信の有無は登録時点では確認しなかった。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/syoukai/syoukai.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "議案等議員別表決結果一覧表に請願の議決結果（採択・不採択・撤回承認）と議員別賛否も掲載される。",
+    "source_url": "https://www.city.matsuyama.ehime.jp/shigikai/giketu/hyouketsu.files/20260930giketuketuka.pdf"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "matsuyama-city-assembly-vote-table-2026-4",
+   "matsuyama-city-assembly-roster-2026-10",
+   "matsuyama-city-assembly-members",
+   "matsuyama-city-assembly-seimu-index"
+  ]
+ }
+]

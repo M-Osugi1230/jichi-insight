@@ -1,0 +1,101 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "ehime-pref-assembly-roster-districts",
+     "ehime-pref-assembly-roster-factions"
+    ],
+    "statement": "愛媛県議会の定数は47名、現員は45名（欠員2名）。選挙区別名簿の選挙区別定数の合計47と掲載人数の合計45が一致することを検算した。議員の任期は2023年4月30日から2027年4月29日まで（令和5年統一地方選挙による任期）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "ehime-pref-assembly-roster-factions",
+     "ehime-pref-assembly-2026-sep-vote-results"
+    ],
+    "statement": "会派別議員名簿（令和8年7月10日現在）の印字どおり、自由民主党30名・愛媛維新の会4名・公明党3名・リベラル愛媛2名・日本共産党1名・ネットワーク市民の窓1名・国民民主党1名・無所属3名の計45名を登録した。賛否表の会派別列構成（30/4/3/2/1/1/1/3）とも一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vacancies",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "ehime-pref-assembly-roster-districts"
+    ],
+    "statement": "欠員2名の内訳は、選挙区別名簿の定数と掲載人数の差から算定した。松山市・上浮穴郡選挙区（定数16・現員15）に1名、西条市選挙区（定数4・現員3）に1名。全13選挙区の定数合計47・現員合計45で検算が一致した。名簿自体に「欠員」の明記はないため、算定であることを明記する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "ehime-pref-assembly-committees"
+    ],
+    "statement": "委員会名簿（令和8年9月24日現在）の印字どおり、常任委員会6・議会運営委員会・特別委員会5の計12委員会を登録した。愛媛県歯と口腔の健康づくり推進条例審査特別委員会は当該議案の審査のための会期固有の委員会のため登録せず、本記録に留める。"
+   },
+   {
+    "decision": "accepted",
+    "field": "member_name_notation",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "ehime-pref-assembly-member-name-notation",
+     "ehime-pref-assembly-2026-sep-vote-results"
+    ],
+    "statement": "議員氏名は「議員氏名の正確な表記」ページに従い、山﨑洋靖（「﨑」が正字）を正式表記として登録した（名簿ページのHTML表記は山崎洋靖）。賛否表の45名は両名簿と完全一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_nature",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "ehime-pref-assembly-top",
+     "ehime-pref-assembly-2026-sep-vote-results"
+    ],
+    "statement": "県議会の会議録は冊子刊行のみで公式サイトに公表されておらず、会議録検索システムも存在しないため、第397回定例会の賛否表の性質（事後の表決結果か事前の態度表明か）は会議録と突合できなかった。よって全30件の method は unknown とし、追認確認を Issue #706 の追跡事項とする。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-assembly-2023",
+  "open_questions": [
+   "議案第78〜81号（令和7年度決算の認定4件）は決算特別委員会に付託され閉会中の継続審査となったため pending とした。結論は第398回定例会（2026年12月）以降に確認する（Issue #706 の追跡事項）。",
+   "賛否表の性質は会議録がWeb公表されていないため判定できず method=unknown とした。会議録の公表後に追認確認を行う（Issue #706 の追跡事項）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-assembly-2023",
+  "subject_type": "assembly"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "session_outline",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "ehime-pref-assembly-session-397",
+     "ehime-pref-assembly-2026-sep-governor-bills",
+     "ehime-pref-assembly-2026-sep-member-bills",
+     "ehime-pref-assembly-2026-sep-petitions",
+     "ehime-pref-assembly-2026-sep-vote-results"
+    ],
+    "statement": "令和8年9月第397回定例会は2026年9月9日から10月6日まで（28日間）開かれた。知事提出議案20件（第73〜91号と諮問第1号）と報告第9〜19号が提出され、議員提出議案（議発）10件、請願4件が審議された。報告は議決対象ではないため登録していない。決算4件（第78〜81号）は決算特別委員会で閉会中の継続審査となったため pending とし、投票記録は作っていない。"
+   }
+  ],
+  "id": "evidence-jp-local-380008-assembly-2023-session-2026-09",
+  "open_questions": [],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-380008-assembly-2023-session-2026-09",
+  "subject_type": "session"
+ }
+]
