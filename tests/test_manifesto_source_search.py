@@ -99,7 +99,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         for search in searches
         if search["result_status"] == "no_stable_primary_source_found"
     ]
-    # Thirty-nine searches have registered a primary source (Fukuoka
+    # Forty searches have registered a primary source (Fukuoka
     # Prefecture, Fukuoka City, Kitakyushu City, Aichi Prefecture,
     # Nagoya City, Sapporo City, Hokkaido, Osaka Prefecture, Osaka
     # City, Kanagawa Prefecture, Yokohama City, Kawasaki City,
@@ -110,10 +110,11 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # Hiroshima City, Kyoto Prefecture, Kyoto City, Niigata City,
     # Okayama City, Kumamoto City, Yamagata City, Fukushima
     # Prefecture, Fukushima City, Akita Prefecture, Akita City,
-    # Yamagata Prefecture, Aomori Prefecture and Iwate Prefecture,
+    # Yamagata Prefecture, Aomori Prefecture, Iwate Prefecture and
+    # Takamatsu City,
     # each closed by its
     # official election bulletin (the Sendai, Shizuoka City,
-    # Hiroshima City and Kumamoto City bulletins survive only as archived copies
+    # Hiroshima City, Kumamoto City and Takamatsu City bulletins survive only as archived copies
     # of the cities' official election-period URLs; the Akita
     # Prefecture bulletin survives as a copy on the Yurihonjo City
     # official site, proven byte-identical to the Wayback Machine
@@ -131,7 +132,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # election commission's official election record, as is the
     # Yamagata Prefecture bulletin in the prefectural election
     # commission's official election record).
-    # Ten searches remain exceptions:
+    # Nine searches remain exceptions:
     # Toyota City (the 2024 bulletin is not extant as an official web
     # publication), Asahikawa City (the 2025 bulletin has no official
     # web publication), Sakai City (the 2023 bulletin has no official
@@ -159,24 +160,17 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # prefecture's official site has no election commission section
     # and no official publication, archived capture or
     # digest-verifiable copy of the bulletin was identified; the
-    # full search is stage 3) and Takamatsu City (the 2023 bulletin
-    # was issued and distributed — the city election commission's
-    # results record documents its printing and newspaper-insert
-    # distribution — but it is not extant on the commission's
-    # current official page, no Wayback capture of an official URL
-    # was found, and the copy on a private election site cannot be
-    # digest-verified against an official capture; the provenance
-    # question is revisited at stage 3) and Aomori City
+    # full search is stage 3) and Aomori City
     # (the 2023 bulletin issuance ordinance exists, but the bulletin
     # itself is not linked from the city election commission's
     # current official pages, the prefectural election record
     # reprints no bulletin, and no archived capture of the bulletin
-    # was identified at stage 1; the full search is stage 3); in all ten
+    # was identified at stage 1; the full search is stage 3); in all nine
     # cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 10
+    assert len(missing) == 9
     assert {search["executive_term_id"] for search in missing} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -187,7 +181,6 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-150002-executive-2026-06-10",
         "jp-local-430005-executive-2024-04-16",
         "jp-local-370002-executive-2026-09-05",
-        "jp-local-372013-executive-2023-05-02",
     }
     assert all(search["manifesto_source_ids_found"] == [] for search in missing)
 

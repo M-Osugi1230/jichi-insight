@@ -212,9 +212,12 @@ def test_mayor_term_and_votes() -> None:
     # record of his 2026-09-30 regular press conference.
     assert term["term_end"] == "2027-05-01"
     assert term["election_date"] == "2023-04-23"
-    # The bulletin could not be verified as a primary source, so
-    # nothing is connected at stage 1 (revisited at stage 3).
-    assert term["manifesto_source_ids"] == []
+    # Nothing was connected at stage 1; at stage 3 the archived
+    # capture of the official bulletin URL was located and the
+    # bulletin was connected (see the stage-3 test).
+    assert term["manifesto_source_ids"] == [
+        "takamatsu-city-mayor-election-2023-bulletin"
+    ]
     assert len([t for t in terms if t["municipality_id"] == MID]) == 1
 
     packets = load(ROOT / "data/entities/executives/evidence_packets.json")
@@ -239,15 +242,21 @@ def test_bulletin_search_registered_as_not_found() -> None:
     searches = load(ROOT / "data/entities/executives/manifesto_source_searches.json")
     search = next(s for s in searches if s["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM_ID
-    # The bulletin was issued and distributed (documented in the
-    # commission's own results record), but it is not extant on the
+    # At stage 1 the bulletin could not be verified as a primary
+    # source: it was issued and distributed (documented in the
+    # commission's own results record), but it was not extant on the
     # commission's current page, no Wayback capture of an official
-    # URL exists, and the private-site copy cannot be
-    # digest-verified, so the search honestly records that no
-    # verifiable primary source was found. It does not claim the
-    # bulletin does not exist.
-    assert search["result_status"] == "no_stable_primary_source_found"
-    assert search["manifesto_source_ids_found"] == []
+    # URL had been found, and the private-site copy could not be
+    # digest-verified, so the search honestly recorded that no
+    # verifiable primary source had been found (without claiming
+    # the bulletin does not exist). At stage 3 a full CDX
+    # enumeration located the official URL's election-period
+    # capture and the copy proved byte-identical to it, so the
+    # search now records the registered source.
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "takamatsu-city-mayor-election-2023-bulletin"
+    ]
     assert search["nonexistence_claim"] is False
     assert "takamatsu-city-mayor-election-2023-bulletin-copy" in (
         search["checked_source_ids"]
