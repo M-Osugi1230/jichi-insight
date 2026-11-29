@@ -52,6 +52,23 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "37", area: "香川県・高松市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "「人生100年時代のフロンティア県・香川」実現計画と高松市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["香川県", "高松市", "計画・財政・議会"],
+    href: "/municipalities/kagawa-prefecture", action: "香川クラスターを見る",
+  },
+  {
+    code: "38", area: "愛媛県・松山市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "愛媛県総合計画と第7次松山市総合計画。",
+    text: "予算と決算、重点事業、首長の公約・任期、議員別表決を原資料に沿って確認します。",
+    facts: ["愛媛県", "松山市", "計画・財政・議会"],
+    href: "/municipalities/ehime-prefecture", action: "愛媛クラスターを見る",
+  },
+
+  {
     code: "03", area: "岩手県・盛岡市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "いわて県民計画と盛岡市総合計画。",
@@ -269,6 +286,8 @@ export default function MunicipalitiesPage() {
               計画の枠組みと予算・決算を市ページで公開しています。接続できない範囲は判定不能のまま明示します。
             </p>
           </div>
+          <p><Link href="/municipalities/takamatsu-city">高松市の政策・財政・市長公約・議会を見る</Link></p>
+          <p><Link href="/municipalities/matsuyama-city">松山市の政策・財政・市長公約・議会を見る</Link></p>
           <p><Link href="/municipalities/morioka-city">盛岡市の計画・予算・決算・市長公約・議会を見る</Link></p>
           <p><Link href="/municipalities/aomori-city">青森市の計画・予算・決算・市長公約・議会を見る</Link></p>
           <p><Link href="/municipalities/fukushima-city">福島市の政策・予算・決算・首長公約・議会の詳細を見る</Link></p>
