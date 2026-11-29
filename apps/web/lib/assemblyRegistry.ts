@@ -772,11 +772,29 @@ function shizuokaAssemblyEvidence(packets: unknown[]): Evidence[] {
     })),
   }));
 }
+/** Convert text-only participant names into typed records without inventing roles. */
+function normalizeReviewedTrips(records: unknown[]): Trip[] {
+  return (records as Array<Trip & { participants: Array<string | Trip["participants"][number]> }>).map(
+    (trip) => ({
+      ...trip,
+      participants: trip.participants.map((participant) =>
+        typeof participant === "string"
+          ? { name: participant, role: "役職未収録", participant_type: "member" }
+          : participant,
+      ),
+    }),
+  );
+}
 export const assemblies: Record<AssemblySlug, Registry> = {
   "kagawa-prefecture": registry(
-    kagawaPrefectureAssembly, kagawaPrefectureDisclosure, kagawaPrefectureSessions,
+    kagawaPrefectureAssembly,
+    kagawaPrefectureDisclosure.map((profile) => ({
+      ...profile,
+      items: profile.items.map((item) => ({ source_url: null, ...item })),
+    })),
+    kagawaPrefectureSessions,
     kagawaPrefectureProposals, kagawaPrefectureVotes, kagawaPrefectureFactionVotes,
-    kagawaPrefectureExpenses, kagawaPrefectureTrips as unknown as Trip[],
+    kagawaPrefectureExpenses, normalizeReviewedTrips(kagawaPrefectureTrips),
     shizuokaAssemblyEvidence([
       ...kagawaPrefectureAssemblyEvidence, ...kagawaPrefectureVoteEvidence,
       ...kagawaPrefectureExpenseEvidence, ...kagawaPrefectureTripEvidence,
@@ -786,7 +804,7 @@ export const assemblies: Record<AssemblySlug, Registry> = {
   "takamatsu-city": registry(
     takamatsuCityAssembly, takamatsuCityDisclosure, takamatsuCitySessions,
     takamatsuCityProposals, takamatsuCityVotes, takamatsuCityFactionVotes,
-    takamatsuCityExpenses, takamatsuCityTrips as unknown as Trip[],
+    takamatsuCityExpenses, normalizeReviewedTrips(takamatsuCityTrips),
     shizuokaAssemblyEvidence([
       ...takamatsuCityAssemblyEvidence, ...takamatsuCityVoteEvidence,
       ...takamatsuCityExpenseEvidence, ...takamatsuCityTripEvidence,
@@ -796,7 +814,7 @@ export const assemblies: Record<AssemblySlug, Registry> = {
   "ehime-prefecture": registry(
     ehimePrefectureAssembly, ehimePrefectureDisclosure, ehimePrefectureSessions,
     ehimePrefectureProposals, ehimePrefectureVotes, ehimePrefectureFactionVotes,
-    ehimePrefectureExpenses, ehimePrefectureTrips as unknown as Trip[],
+    ehimePrefectureExpenses, normalizeReviewedTrips(ehimePrefectureTrips),
     shizuokaAssemblyEvidence([
       ...ehimePrefectureAssemblyEvidence, ...ehimePrefectureVoteEvidence,
       ...ehimePrefectureExpenseEvidence, ...ehimePrefectureTripEvidence,
@@ -806,7 +824,7 @@ export const assemblies: Record<AssemblySlug, Registry> = {
   "matsuyama-city": registry(
     matsuyamaCityAssembly, matsuyamaCityDisclosure, matsuyamaCitySessions,
     matsuyamaCityProposals, matsuyamaCityVotes, matsuyamaCityFactionVotes,
-    matsuyamaCityExpenses, matsuyamaCityTrips as unknown as Trip[],
+    matsuyamaCityExpenses, normalizeReviewedTrips(matsuyamaCityTrips),
     shizuokaAssemblyEvidence([
       ...matsuyamaCityAssemblyEvidence, ...matsuyamaCityVoteEvidence,
       ...matsuyamaCityExpenseEvidence, ...matsuyamaCityTripEvidence,
