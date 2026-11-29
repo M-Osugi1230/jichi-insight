@@ -25189,5 +25189,411 @@
       "この公約について候補者・市が公表した公式の進捗評価は確認しておらず、進捗は not_assessable のままである。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-2026-promise-001",
+    "subject_type": "promise",
+    "subject_id": "jp-local-380008-executive-2026-12-01-promise-001",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中村時広候補欄から、「政策の三本柱」①「防災・減災対策の更なる強化」をそのまま転記した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」①",
+        "decision": "accepted",
+        "review_note": "候補者欄は画像形式のため、PDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。版面上の丸印・番号・装飾はレイアウト要素であり文言に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は愛媛県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。掲載PDFは県選管の現行公式ページ「愛媛県知事選挙 選挙公報（前回分）」から直接取得した（全2ページ、7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭（「令和8年11月15日執行 愛媛県知事選挙 選挙公報 愛媛県選挙管理委員会」の表示）と、県選管の公式ページ上の掲載URLに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者のホームページに掲載された政策集の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した愛媛県総合計画の施策のうち、主題が対応する施策（jp-local-380008-project-2025-disaster-resilient-town）へ接続した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」①と、段階2で登録した愛媛県総合計画の施策レコードの主題との対応に基づく。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "新任期（2026年12月1日開始）は登録時点（2026年11月29日）でまだ始まっていないため not_started とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "新任期の開始日は段階1の探索記録（manifesto-source-search-ehime-pref-2026）と県選管の公表に基づく。",
+        "decision": "accepted",
+        "review_note": "任期開始前の前方参照登録である熊本市長（2026年12月3日開始の任期）の先例に倣った。任期開始後に進捗の確認対象とする。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、県が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-2026-promise-002",
+    "subject_type": "promise",
+    "subject_id": "jp-local-380008-executive-2026-12-01-promise-002",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中村時広候補欄から、「政策の三本柱」②「人口減少対策」をそのまま転記した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」②",
+        "decision": "accepted",
+        "review_note": "候補者欄は画像形式のため、PDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。版面上の丸印・番号・装飾はレイアウト要素であり文言に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は愛媛県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。掲載PDFは県選管の現行公式ページ「愛媛県知事選挙 選挙公報（前回分）」から直接取得した（全2ページ、7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭（「令和8年11月15日執行 愛媛県知事選挙 選挙公報 愛媛県選挙管理委員会」の表示）と、県選管の公式ページ上の掲載URLに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者のホームページに掲載された政策集の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した愛媛県総合計画の施策のうち、人口減少対策の中心主題（移住促進・子育て支援）に対応する施策へ接続した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」②と、段階2で登録した愛媛県総合計画の施策レコードの主題との対応に基づく。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "新任期（2026年12月1日開始）は登録時点（2026年11月29日）でまだ始まっていないため not_started とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "新任期の開始日は段階1の探索記録（manifesto-source-search-ehime-pref-2026）と県選管の公表に基づく。",
+        "decision": "accepted",
+        "review_note": "任期開始前の前方参照登録である熊本市長（2026年12月3日開始の任期）の先例に倣った。任期開始後に進捗の確認対象とする。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、県が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-2026-promise-003",
+    "subject_type": "promise",
+    "subject_id": "jp-local-380008-executive-2026-12-01-promise-003",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中村時広候補欄から、「政策の三本柱」③「DX／AXの推進による経済の活性化」をそのまま転記した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」③",
+        "decision": "accepted",
+        "review_note": "候補者欄は画像形式のため、PDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。版面上の丸印・番号・装飾はレイアウト要素であり文言に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は愛媛県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。掲載PDFは県選管の現行公式ページ「愛媛県知事選挙 選挙公報（前回分）」から直接取得した（全2ページ、7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭（「令和8年11月15日執行 愛媛県知事選挙 選挙公報 愛媛県選挙管理委員会」の表示）と、県選管の公式ページ上の掲載URLに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者のホームページに掲載された政策集の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した愛媛県総合計画の施策のうち、主題が対応する施策（新技術の研究・開発の推進、製造業・サービス産業の成長促進と新企業の誘致）へ接続した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「政策の三本柱」③と、段階2で登録した愛媛県総合計画の施策レコードの主題との対応に基づく。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "新任期（2026年12月1日開始）は登録時点（2026年11月29日）でまだ始まっていないため not_started とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "新任期の開始日は段階1の探索記録（manifesto-source-search-ehime-pref-2026）と県選管の公表に基づく。",
+        "decision": "accepted",
+        "review_note": "任期開始前の前方参照登録である熊本市長（2026年12月3日開始の任期）の先例に倣った。任期開始後に進捗の確認対象とする。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、県が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-2026-promise-004",
+    "subject_type": "promise",
+    "subject_id": "jp-local-380008-executive-2026-12-01-promise-004",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中村時広候補欄から、「二つの視点」の見出しと2項目（官民共創／若者・女性の視点の重視）を一体で転記した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の「二つの視点」（政策の三本柱とそれを支える二つの視点）",
+        "decision": "accepted",
+        "review_note": "候補者欄は画像形式のため、PDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。版面上の丸印・番号・装飾はレイアウト要素であり文言に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は愛媛県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。掲載PDFは県選管の現行公式ページ「愛媛県知事選挙 選挙公報（前回分）」から直接取得した（全2ページ、7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭（「令和8年11月15日執行 愛媛県知事選挙 選挙公報 愛媛県選挙管理委員会」の表示）と、県選管の公式ページ上の掲載URLに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者のホームページに掲載された政策集の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "statement_type が vision（県政運営の視点の表明）であるため、進捗は not_assessable とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "新任期の開始日は段階1の探索記録（manifesto-source-search-ehime-pref-2026）と県選管の公表に基づく。",
+        "decision": "accepted",
+        "review_note": "vision 類型の既存レコードの先例に倣った。任期開始後も達成度の判定対象とはしない。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、県が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-2026-promise-005",
+    "subject_type": "promise",
+    "subject_id": "jp-local-380008-executive-2026-12-01-promise-005",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中村時広候補欄から、見出しブロック「地方の時代に対する挑戦」とその細目3件を一体で転記した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「地方の時代に対する挑戦」とその細目",
+        "decision": "accepted",
+        "review_note": "候補者欄は画像形式のため、PDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。版面上の丸印・番号・装飾はレイアウト要素であり文言に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は愛媛県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。掲載PDFは県選管の現行公式ページ「愛媛県知事選挙 選挙公報（前回分）」から直接取得した（全2ページ、7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭（「令和8年11月15日執行 愛媛県知事選挙 選挙公報 愛媛県選挙管理委員会」の表示）と、県選管の公式ページ上の掲載URLに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者のホームページに掲載された政策集の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した愛媛県総合計画の施策のうち、主題が対応する施策（jp-local-380008-project-2025-administrative-reform）へ接続した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「地方の時代に対する挑戦」とその細目と、段階2で登録した愛媛県総合計画の施策レコードの主題との対応に基づく。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "新任期（2026年12月1日開始）は登録時点（2026年11月29日）でまだ始まっていないため not_started とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "新任期の開始日は段階1の探索記録（manifesto-source-search-ehime-pref-2026）と県選管の公表に基づく。",
+        "decision": "accepted",
+        "review_note": "任期開始前の前方参照登録である熊本市長（2026年12月3日開始の任期）の先例に倣った。任期開始後に進捗の確認対象とする。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、県が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-2026-promise-006",
+    "subject_type": "promise",
+    "subject_id": "jp-local-380008-executive-2026-12-01-promise-006",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中村時広候補欄から、見出しブロック「政策課題への挑戦」とその細目5件を一体で転記した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「政策課題への挑戦」とその細目",
+        "decision": "accepted",
+        "review_note": "候補者欄は画像形式のため、PDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。版面上の丸印・番号・装飾はレイアウト要素であり文言に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は愛媛県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。掲載PDFは県選管の現行公式ページ「愛媛県知事選挙 選挙公報（前回分）」から直接取得した（全2ページ、7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭（「令和8年11月15日執行 愛媛県知事選挙 選挙公報 愛媛県選挙管理委員会」の表示）と、県選管の公式ページ上の掲載URLに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者のホームページに掲載された政策集の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した愛媛県総合計画の施策のうち、細目の主題に直接対応する施策（移住促進、高齢者・障がい者の安心な暮らし、インバウンド誘客）へ接続した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「政策課題への挑戦」とその細目と、段階2で登録した愛媛県総合計画の施策レコードの主題との対応に基づく。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "新任期（2026年12月1日開始）は登録時点（2026年11月29日）でまだ始まっていないため not_started とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "新任期の開始日は段階1の探索記録（manifesto-source-search-ehime-pref-2026）と県選管の公表に基づく。",
+        "decision": "accepted",
+        "review_note": "任期開始前の前方参照登録である熊本市長（2026年12月3日開始の任期）の先例に倣った。任期開始後に進捗の確認対象とする。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、県が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-2026-promise-007",
+    "subject_type": "promise",
+    "subject_id": "jp-local-380008-executive-2026-12-01-promise-007",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中村時広候補欄から、見出しブロック「長期課題への挑戦」とその細目7件を一体で転記した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「長期課題への挑戦」とその細目",
+        "decision": "accepted",
+        "review_note": "候補者欄は画像形式のため、PDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。版面上の丸印・番号・装飾はレイアウト要素であり文言に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は愛媛県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。掲載PDFは県選管の現行公式ページ「愛媛県知事選挙 選挙公報（前回分）」から直接取得した（全2ページ、7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭（「令和8年11月15日執行 愛媛県知事選挙 選挙公報 愛媛県選挙管理委員会」の表示）と、県選管の公式ページ上の掲載URLに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者のホームページに掲載された政策集の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した愛媛県総合計画の施策のうち、主題が対応する施策（地域交通の維持と基盤整備、大規模災害に備えたまちづくり）へ接続した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「長期課題への挑戦」とその細目と、段階2で登録した愛媛県総合計画の施策レコードの主題との対応に基づく。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "新任期（2026年12月1日開始）は登録時点（2026年11月29日）でまだ始まっていないため not_started とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "新任期の開始日は段階1の探索記録（manifesto-source-search-ehime-pref-2026）と県選管の公表に基づく。",
+        "decision": "accepted",
+        "review_note": "任期開始前の前方参照登録である熊本市長（2026年12月3日開始の任期）の先例に倣った。任期開始後に進捗の確認対象とする。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、県が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ehime-pref-2026-promise-008",
+    "subject_type": "promise",
+    "subject_id": "jp-local-380008-executive-2026-12-01-promise-008",
+    "claims": [
+      {
+        "field": "original_text",
+        "statement": "選挙公報2ページ目の中村時広候補欄から、見出しブロック「大型イベントの計画的実施」とその細目4件を一体で転記した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「大型イベントの計画的実施」とその細目",
+        "decision": "accepted",
+        "review_note": "候補者欄は画像形式のため、PDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。版面上の丸印・番号・装飾はレイアウト要素であり文言に含めていない。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は愛媛県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。掲載PDFは県選管の現行公式ページ「愛媛県知事選挙 選挙公報（前回分）」から直接取得した（全2ページ、7,679,064バイト、SHA-256: 173d8efe9029ab28c940ca61f3facd12e4d8150b83f911fa0c255321a8bab6f5）。段階3の着手時に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭（「令和8年11月15日執行 愛媛県知事選挙 選挙公報 愛媛県選挙管理委員会」の表示）と、県選管の公式ページ上の掲載URLに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者のホームページに掲載された政策集の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で登録した愛媛県総合計画の施策のうち、主題が対応する施策（jp-local-380008-project-2025-sports-culture-arts）へ接続した。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目・中村時広候補欄の見出しブロック「大型イベントの計画的実施」とその細目と、段階2で登録した愛媛県総合計画の施策レコードの主題との対応に基づく。",
+        "decision": "needs_review",
+        "review_note": "文言・内容に基づく推定接続のため、確信度は low / inferred を上限とする。公式な対応付けが公表されれば見直す。"
+      },
+      {
+        "field": "progress_state",
+        "statement": "新任期（2026年12月1日開始）は登録時点（2026年11月29日）でまだ始まっていないため not_started とした。",
+        "source_ids": [
+          "ehime-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "新任期の開始日は段階1の探索記録（manifesto-source-search-ehime-pref-2026）と県選管の公表に基づく。",
+        "decision": "accepted",
+        "review_note": "任期開始前の前方参照登録である熊本市長（2026年12月3日開始の任期）の先例に倣った。任期開始後に進捗の確認対象とする。"
+      }
+    ],
+    "open_questions": [
+      "事業との接続は文言・内容に基づく推定であり、県が公約と事業の公式な対応付けを公表した場合は接続を見直す。",
+      "候補者のホームページに掲載された政策集（公報末尾で案内）の詳細が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
