@@ -353,5 +353,6 @@ export const projectSourceCatalog: SourceRecord[] = [...sourceCatalog,
   ...(fukushimaPrefProjectSources.records as SourceRecord[]),
   ...(aomoriPrefProjectSources.records as SourceRecord[]),
   ...(ehimePrefProjectSources.records as SourceRecord[]),
+  ...(kagawaPrefProjectSources.records as SourceRecord[]),
   ...(aomoriCityProjectSources.records as SourceRecord[]),
   ...(takamatsuCityProjectSources.records as SourceRecord[])];
