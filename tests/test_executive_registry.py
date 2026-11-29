@@ -41,8 +41,8 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 268
-    assert len({record["id"] for record in catalog["records"]}) == 268
+    assert len(catalog["records"]) == 269
+    assert len({record["id"] for record in catalog["records"]}) == 269
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
@@ -761,14 +761,19 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     assert by_municipality["jp-local-372013"]["manifesto_source_ids"] == [
         "takamatsu-city-mayor-election-2023-bulletin",
     ]
-    # Tokushima City: the 2024 bulletin was issued and distributed
-    # (documented in the city election commission's own results
-    # record, which also reproduces the bulletin as a reference
-    # annex), but the candidate pages of the reproduced copy have
-    # not yet been visually confirmed, so no source is connected
-    # at stage 1; the original-source determination is deferred
-    # to stage 3.
-    assert by_municipality["jp-local-362018"]["manifesto_source_ids"] == []
+    # Tokushima City registers the 2024 bulletin at stage 3: the
+    # bulletin was issued and distributed (documented in the city
+    # election commission's own results record), and that record
+    # reproduces the bulletin itself as a reference annex.  At
+    # stage 3 the reproduced candidate pages were visually
+    # confirmed (both candidates' panels, matching the official
+    # count; the record PDF is byte-identical to its Wayback
+    # capture of 2024-07-02), so the reproduced bulletin is
+    # adopted as the primary source (the Kawasaki precedent) and
+    # connected to the mayor's term.
+    assert by_municipality["jp-local-362018"]["manifesto_source_ids"] == [
+        "tokushima-city-mayor-election-2024-bulletin",
+    ]
     # Kochi City: the 2023 bulletin could not be located on the
     # city's current official pages at the stage-1 initial
     # search (the city publishes no election record of its own

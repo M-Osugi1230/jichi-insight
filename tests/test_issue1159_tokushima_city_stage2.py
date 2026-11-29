@@ -17,6 +17,41 @@ PLAN_REVIEW_PATH = ROOT / "data/reviewed/tokushima-city/plan_review.json"
 REGISTRY_PATH = ROOT / "apps/web/lib/projectRegistry.ts"
 
 _P = "jp-local-362018-project-2025-{}"
+
+_TERM = "jp-local-362018-executive-2024-04-18"
+_PP = "jp-local-362018-project-2025-"
+# Stage 3 (Issue #1167) connected the mayor's registered promises
+# to the measures whose themes correspond (inferred links).
+EXPECTED_PROMISE_LINKS = {
+    _PP + "compact-city-development": [
+        f"{_TERM}-promise-002",
+        f"{_TERM}-promise-005",
+    ],
+    _PP + "commerce-industry": [f"{_TERM}-promise-004"],
+    _PP + "tourism-exchange": [f"{_TERM}-promise-007"],
+    _PP + "child-rearing-support": [
+        f"{_TERM}-promise-008",
+        f"{_TERM}-promise-009",
+        f"{_TERM}-promise-010",
+        f"{_TERM}-promise-016",
+    ],
+    _PP + "trusted-education-environment": [
+        f"{_TERM}-promise-011",
+        f"{_TERM}-promise-012",
+    ],
+    _PP + "health-promotion": [
+        f"{_TERM}-promise-014",
+        f"{_TERM}-promise-017",
+    ],
+    _PP + "elderly-welfare": [f"{_TERM}-promise-015"],
+    _PP + "disaster-prevention": [
+        f"{_TERM}-promise-018",
+        f"{_TERM}-promise-019",
+    ],
+    _PP + "fire-emergency": [f"{_TERM}-promise-020"],
+    _PP + "recycling-waste": [f"{_TERM}-promise-021"],
+}
+
 EXPECTED_IDS = [
     _P.format("compact-city-development"),
     _P.format("multifunctional-urban-space"),
@@ -197,8 +232,12 @@ def test_selected_projects_match_records() -> None:
         assert record["municipality_id"] == MID
         assert record["fiscal_year"] == 2025
         assert record["review_status"] == "reviewed"
-        # Promise links are a stage-3 task; stage 2 leaves them empty.
-        assert record["related_promise_ids"] == []
+        # Promise links were a stage-3 task; stage 2 left them
+        # empty, and stage 3 (Issue #1167) connected 17 of the
+        # mayor's 22 registered promises to 10 of the measures.
+        assert record["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            item["project_id"], []
+        )
         assert "target_population" in record
     areas = [projects[pid]["policy_area"] for pid in EXPECTED_IDS]
     assert areas == EXPECTED_POLICY_AREAS

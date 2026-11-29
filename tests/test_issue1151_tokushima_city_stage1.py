@@ -21,7 +21,10 @@ election record (令和6年度徳島市長選挙結果調) reprints the
 bulletin (pages 32-33), but the reprint is image-only and its
 candidate panels have not yet been visually verified, so the
 search is recorded as follow_up_required for the full stage-3
-search; no nonexistence is claimed.
+search; no nonexistence is claimed.  At stage 3 (Issue #1167)
+the reprint was visually verified and the reproduced bulletin
+was registered as the primary source (the Kawasaki precedent),
+so the assertions below now reflect the stage-3 state.
 """
 from __future__ import annotations
 
@@ -101,10 +104,13 @@ def test_tokushima_mayor_term_and_votes() -> None:
     # Tokushima City mayor R10.4.17); it is not a calculation.
     assert term["term_end"] == "2028-04-17"
     assert term["election_date"] == "2024-04-07"
-    # The bulletin has not been registered as a primary source at
-    # stage 1 (see the search test below), so no manifesto source
-    # is connected yet.
-    assert term["manifesto_source_ids"] == []
+    # The bulletin was not registered as a primary source at
+    # stage 1; at stage 3 (Issue #1167) the reproduced bulletin
+    # in the commission's official record was visually verified
+    # and registered, and is now connected to the term.
+    assert term["manifesto_source_ids"] == [
+        "tokushima-city-mayor-election-2024-bulletin"
+    ]
     assert len([t for t in terms if t["municipality_id"] == MID]) == 1
 
     packets = load_json("data/entities/executives/evidence_packets.json")
@@ -127,16 +133,17 @@ def test_tokushima_manifesto_search_registered() -> None:
     searches = load_json("data/entities/executives/manifesto_source_searches.json")
     search = next(s for s in searches if s["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM_ID
-    # Stage 1 is the initial search. The city election
-    # commission's official election record reprints the bulletin
-    # (pages 32-33) and documents its issuance and distribution,
-    # but the reprint is image-only and its candidate panels have
-    # not been visually verified yet, so the bulletin is not
-    # registered as a primary source at this stage; the full
-    # search (visual verification of the reprint, re-check of the
-    # current pages, Wayback Machine captures) is stage 3.
-    assert search["result_status"] == "follow_up_required"
-    assert search["manifesto_source_ids_found"] == []
+    # Stage 1 was the initial search (follow_up_required). The
+    # full stage-3 search (Issue #1167) visually verified the
+    # reprint in the commission's official record, re-checked the
+    # current pages and enumerated the Wayback Machine captures;
+    # the reproduced bulletin was adopted as the primary source
+    # (the Kawasaki precedent) and the search is now closed as
+    # source_registered.
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "tokushima-city-mayor-election-2024-bulletin"
+    ]
     assert search["nonexistence_claim"] is False
     assert "結果調" in search["review_note"]
 
