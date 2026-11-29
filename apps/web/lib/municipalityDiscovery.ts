@@ -95,6 +95,8 @@ export function municipalityDiscoveryAvailability(officialCode: string) {
     "akita-prefecture", "akita-city",
     "iwate-prefecture", "morioka-city",
     "aomori-prefecture", "aomori-city",
+    "kagawa-prefecture", "takamatsu-city",
+    "ehime-prefecture", "matsuyama-city",
   ];
   for (const slug of tohokuSlugs) {
     const { municipality, records } = tohokuFinance[slug];
