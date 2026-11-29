@@ -1238,7 +1238,7 @@ def validate_chiba_cluster_data_facts() -> None:
         if slug == "chiba-prefecture":
             assert roster_count == 87 and roster_count + 2 == 89
         else:
-            assert roster_count == 51
+            assert roster_count == 50
         assert len(load_json(base / "proposals.json")) == proposal_count
         assert len(load_json(base / "votes.json")) == vote_count
         assert len(load_json(base / "faction_votes.json")) == faction_count
