@@ -125,7 +125,7 @@ def test_tokushima_sources_match_the_reviewed_package():
 
 def test_tokushima_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -180,7 +180,7 @@ def test_tokushima_fiscal_records_match_budget_and_settlement_sources():
 
 def test_tokushima_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -189,6 +189,7 @@ def test_tokushima_evidence_packets_confirm_fiscal_claims():
             assert claim["decision"] == "accepted"
             amounts.add(packet["subject_id"])
     assert amounts == {
+        "jp-local-362018-fiscal-2026-local-tax",
         "jp-local-362018-fiscal-2026-total-expenditure",
         "jp-local-362018-fiscal-2024-total-revenue",
         "jp-local-362018-fiscal-2024-total-expenditure",
