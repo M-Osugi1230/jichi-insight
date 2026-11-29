@@ -803,7 +803,10 @@ export const assemblies: Record<AssemblySlug, Registry> = {
     kagawaPrefectureSources.records,
   ),
   "takamatsu-city": registry(
-    takamatsuCityAssembly, takamatsuCityDisclosure, takamatsuCitySessions,
+    takamatsuCityAssembly, takamatsuCityDisclosure.map((profile) => ({
+      ...profile,
+      items: profile.items.map((item) => ({ ...item, granularity: item.granularity ?? "none" })),
+    })), takamatsuCitySessions,
     takamatsuCityProposals, takamatsuCityVotes, takamatsuCityFactionVotes,
     takamatsuCityExpenses, normalizeReviewedTrips(takamatsuCityTrips),
     shizuokaAssemblyEvidence([
