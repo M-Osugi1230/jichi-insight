@@ -33,7 +33,7 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 54
+    assert len(searches) == 55
     assert {search["executive_term_id"] for search in searches} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -88,6 +88,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-390003-executive-2023-12-07",
         "jp-local-362018-executive-2024-04-18",
         "jp-local-392014-executive-2023-11-30",
+        "jp-local-360007-executive-2023-05-18",
         "jp-local-072010-executive-2025-12-08",
     }
 
@@ -102,7 +103,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         for search in searches
         if search["result_status"] == "no_stable_primary_source_found"
     ]
-    # Forty-one searches have registered a primary source (Fukuoka
+    # Forty-two searches have registered a primary source (Fukuoka
     # Prefecture, Fukuoka City, Kitakyushu City, Aichi Prefecture,
     # Nagoya City, Sapporo City, Hokkaido, Osaka Prefecture, Osaka
     # City, Kanagawa Prefecture, Yokohama City, Kawasaki City,
@@ -114,7 +115,8 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # Okayama City, Kumamoto City, Yamagata City, Fukushima
     # Prefecture, Fukushima City, Akita Prefecture, Akita City,
     # Yamagata Prefecture, Aomori Prefecture, Iwate Prefecture,
-    # Takamatsu City and Kochi Prefecture,
+    # Takamatsu City, Kochi Prefecture and Tokushima
+    # Prefecture,
     # each closed by its
     # official election bulletin (the Sendai, Shizuoka City,
     # Hiroshima City, Kumamoto City and Takamatsu City bulletins survive only as archived copies

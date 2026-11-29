@@ -1,0 +1,33 @@
+{
+ "id": "phase23-tokushima-plan-review",
+ "name_ja": "徳島県",
+ "next_action": "Register the prefecture's projects in the project stage after fixing the registration unit as the strategies (戦略, 17 items) of the Tokushima New Future Creation Comprehensive Plan and fixing the edition to register (the plan is revised every fiscal year; the current edition is the FY2026 edition published on 2026-06-26), and confirming the published form of the plan's progress evaluation; register the governor's promises in the promise stage from the official election bulletin registered in stage 1 (the bulletin PDF survives on the prefectural election commission's current official results page; its candidate panels are image-only and their segmentation is confirmed in the promise stage); add the assembly layer in the assembly stage, where the FY2025 settlement certification reported by the press in the November 2026 regular session is confirmed against the assembly's official record first (stage 0 open question OQ-1); keep supplementary budgets, execution and settlement as separate states.",
+ "official_code": "360007",
+ "quality_boundary": "The prefecture's top-level plan is the Tokushima New Future Creation Comprehensive Plan (徳島新未来創生総合計画, FY2024-FY2028), which the prefecture itself positions as its highest-level comprehensive plan. This review fixes that identity, the plan's two-part structure (Basic Concept volume: vision and three missions; Basic Plan volume: 17 strategies, 75 tactics and 93 KPIs) and the annual-revision practice; it does not evaluate the plan's content or progress. A normalized plan record from the Phase 11 programme (data/catalog/phase11_tokushima_normalization.json) exists separately and is untouched; the project stage must avoid double registration against it. The strategies are the first candidate for the registration unit because the KPIs are set per strategy in the plan's own structure.",
+ "records": [
+  {
+   "decision": "accepted",
+   "evidence_location": "徳島県公式サイト「『徳島新未来創生総合計画』の策定について（改定:令和8年度版）」ページ（計画の位置付け・計画期間の欄）",
+   "evidence_role": "current_plan_identity",
+   "id": "tokushima-plan-current-identity",
+   "review_note": "計画名・計画期間・最上位計画としての位置付けは県公式の計画ページで確認した。毎年度改訂され現行が令和8年度版（2026年6月26日公表）であることも同ページの改定履歴で確認した。",
+   "source_url": "https://www.pref.tokushima.lg.jp/kenseijoho/kenseisogo/sogokeikaku/7238407/",
+   "statement": "徳島県の最上位計画は「徳島新未来創生総合計画」であり、県は「最上位に位置する総合的な計画」と位置づける。計画期間は2024（令和6）年度から2028（令和10）年度までの5年間で、毎年度改訂されており現行は令和8年度版である。",
+   "title": "現行計画（徳島新未来創生総合計画）",
+   "value": "徳島新未来創生総合計画（令和6年度〜令和10年度、現行は令和8年度版）"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "同計画ページおよび計画概要版（県公式PDF）の体系図",
+   "evidence_role": "policy_structure",
+   "id": "tokushima-plan-policy-structure",
+   "review_note": "2編構成と戦略17・戦術75・KPI93の体系は計画ページと概要版で直接確認した。段階2の登録単位は、KPIが戦略ごとに設定される公式構造に合わせ「戦略」を第一候補とし、登録対象の版の固定は段階2の冒頭で行う。",
+   "source_url": "https://www.pref.tokushima.lg.jp/file/attachment/913307.pdf",
+   "statement": "計画は基本構想編と基本計画編で構成される。基本構想編は10年先を見据えたビジョン「『未来に引き継げる徳島』の実現」と3つのミッション（安心度UP／魅力度UP／透明度UP）を定める。基本計画編は重点施策として戦略17項目、その実行施策群である戦術75項目、戦略ごとの数値目標であるKPI93項目を示す。進行管理は点検評価サイクル（PDCA）による政策評価を活用する。",
+   "title": "計画の体系（基本構想編・基本計画編と戦略17・戦術75・KPI93）",
+   "value": "基本構想編（ビジョン・3ミッション）／基本計画編（戦略17・戦術75・KPI93）"
+  }
+ ],
+ "review_status": "reviewed",
+ "reviewed_at": "2026-11-29"
+}
