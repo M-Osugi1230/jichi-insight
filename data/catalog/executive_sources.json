@@ -1,5 +1,5 @@
 {
- "version": "0.76.0",
+ "version": "0.77.0",
  "updated_at": "2026-11-29",
  "scope": "pilot",
  "records": [
@@ -3754,6 +3754,48 @@
    "review_status": "reviewed",
    "confidence": "high",
    "notes": "徳島県知事の任期満了日を令和9年5月17日と明示する（得票数130,993票・就任回数1回も併記され、開票結果と一致）。"
+  },
+  {
+   "id": "kochi-city-election-commission-section",
+   "municipality_key": "kochi-city",
+   "organization": "高知市選挙管理委員会",
+   "category": "election",
+   "title": "選挙管理委員会事務局トップページ（「選挙の記録」一覧）",
+   "url": "https://www.city.kochi.kochi.jp/soshiki/99/",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-11-29",
+   "review_status": "reviewed",
+   "confidence": "high",
+   "notes": "段階3（Issue #1169）の本格探索で2026-11-29に確認。高知市選挙管理委員会事務局の公式トップページ。「選挙の記録」欄は選挙種別ごとの記録ページへのリンクのみで、市長選挙の記録ページは2018年6月7日更新のまま据え置かれている。「選挙のお知らせ」欄にも令和5年11月26日執行の高知市長選挙に関するページは残っておらず、現行公式ページから同選挙の選挙公報・記録へ至る導線は確認できなかった。"
+  },
+  {
+   "id": "kochi-city-mayor-election-record-page",
+   "municipality_key": "kochi-city",
+   "organization": "高知市選挙管理委員会",
+   "category": "election",
+   "title": "高知市長選挙（「選挙の記録」ページ）",
+   "url": "https://www.city.kochi.kochi.jp/soshiki/99/senkyokekka-shichou.html",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-11-29",
+   "review_status": "reviewed",
+   "confidence": "medium",
+   "notes": "段階3（Issue #1169）の本格探索で2026-11-29に確認。高知市選挙管理委員会の市長選挙の「選挙の記録」ページ。事務局トップページの「選挙の記録」一覧では最終更新が2018年6月7日と表示されており、令和5年11月26日執行の市長選挙の記録は掲載範囲に含まれていない。本文のテキスト取得はフッター部分のみにとどまり掲載内容の詳細な列挙はできなかったが、最終更新日が2018年である以上、2023年の選挙記録・選挙公報への導線は存在しない。"
+  },
+  {
+   "id": "kochi-city-election-record-2023-unified-local",
+   "municipality_key": "kochi-city",
+   "organization": "高知市選挙管理委員会",
+   "category": "election",
+   "title": "選挙記録（令和5年4月9日執行 高知県議会議員選挙・令和5年4月23日執行 高知市議会議員選挙）",
+   "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/146492.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-11-29",
+   "review_status": "reviewed",
+   "confidence": "high",
+   "notes": "段階3（Issue #1169）の本格探索で2026-11-29に確認。高知市選挙管理委員会が市公式サイトで公表する『選挙記録』の令和5年統一地方選挙分。「4 選挙公営」に「(3) 選挙公報配布調」「(4) 選挙公報」を置き、県議会議員選挙・市議会議員選挙の双方について選挙公報を画像で転載する（公報部分にテキスト層はない）。市選管には選挙記録に公報を転載して公式サイトで公表する慣行がある一方、令和5年11月26日執行の高知市長選挙については、同形式の選挙記録PDFを、表題・候補者名・添付ファイルURLのパターンを用いた探索でも市公式サイトの掲載範囲・検索エンジンの索引のいずれでも特定できなかった。本書自体は市長選挙の公報ではない。"
   }
  ]
 }
