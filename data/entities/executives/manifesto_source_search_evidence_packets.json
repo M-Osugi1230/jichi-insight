@@ -2420,17 +2420,30 @@
     "decision": "accepted",
     "field": "result_status",
     "location_note": "探索記録 manifesto-source-search-kochi-city-2023 の review_note に判断の詳細を記載。",
-    "review_note": "不存在の断定はしない（nonexistence_claim は false）。本段階は初期探索であり、段階3の本格探索で判定を確定する。",
+    "review_note": "不存在の断定はしない（nonexistence_claim は false）。段階3の探索範囲と経路ごとの結果は、探索記録の review_note と本パケットの第4の claim に記録した。",
     "source_ids": [
      "kochi-pref-election-record-2023"
     ],
-    "statement": "段階1の初期探索では安定した一次資料（公式の選挙公報）を特定できなかったため、result_status を no_stable_primary_source_found とした。公約レコードは現時点では作成しない。段階3の本格探索（Wayback Machine の公式URL保存の CDX 列挙を含む）で再判定する。"
+    "statement": "段階1の初期探索に続き段階3の本格探索（2026-11-29）を実施したが、安定した一次資料（公式の選挙公報）を特定できなかったため、result_status を no_stable_primary_source_found のまま確定する。公約レコードは作成しない。"
+   },
+   {
+    "field": "result_status",
+    "statement": "段階3の本格探索（2026-11-29）では、(1) 市選管の現行公式ページで「選挙の記録」の市長選挙ページが2018年6月7日更新のまま据え置かれ、令和5年11月26日執行の市長選挙の記録・公報への導線がないこと、(2) 市選管には『選挙記録』に選挙公報を画像で転載して公式サイトで公表する慣行があり令和5年4月の統一地方選挙分ではその実物を確認したが、市長選挙分の選挙記録PDFは市公式サイトの掲載範囲・検索エンジンの索引のいずれでも特定できなかったこと、(3) 県選管『選挙の記録』の高知市長選挙の部は候補者別得票数のみで公報を収録せず、県選管の令和5年11月選挙の候補者情報ページは知事選挙のもので市長選挙の公報への導線がないこと、(4) 政治山・選挙ドットコムで本選挙の候補者ページ・公報複写を特定できなかったこと、を確認した。Wayback Machine は取得経路が403を返し公式URLの保存記録を列挙できず、NDLサーチは照会がタイムアウトして直接確認できなかった。",
+    "source_ids": [
+     "kochi-city-election-commission-section",
+     "kochi-city-mayor-election-record-page",
+     "kochi-city-election-record-2023-unified-local"
+    ],
+    "location_note": "各出典の notes に確認内容を記録（いずれも2026-11-29取得）。",
+    "decision": "accepted",
+    "review_note": "検証基準の原典性担保 (1) 現行公式ページへの現存、(2) 公式URLの保存記録、(3) ダイジェスト照合が可能な複写、のいずれも満たせないことを段階3で確定した。ただし (2) は取得経路の制約で列挙自体が未了であり、未解決事項として open_questions に残す。"
    }
   ],
   "id": "evidence-manifesto-source-search-kochi-city-2023",
   "open_questions": [
-   "Wayback Machine 等における市公式の選挙公報ページ・公報PDFの保存の有無は未確認であり、段階3で確認する。",
-   "選挙公報の発行・配布の実績（部数等）を記録する市選管・県選管の公式資料の有無は未確認であり、段階3で確認する。"
+   "Wayback Machine の CDX 列挙と保存コピーの取得は、取得経路が403を返したため実施できなかった。市公式URL（市選管セクション・市長選挙の記録ページ・添付ファイル）の保存記録が確認できれば再判定する。",
+   "NDLサーチの直接照会はタイムアウトし、市長選挙分の『選挙記録』の書誌・所蔵は確定できなかった。市選挙管理委員会の保管分またはオーテピア高知図書館等の所蔵で紙の選挙記録の現物が確認でき、公報が転載されていれば再判定する。",
+   "選挙公報の発行・配布の実績（部数等）を記録する公式資料は、令和5年4月の選挙記録には県議選・市議選分の配布調があるが、市長選挙分については特定できなかった。"
   ],
   "review_status": "reviewed",
   "subject_id": "manifesto-source-search-kochi-city-2023",
