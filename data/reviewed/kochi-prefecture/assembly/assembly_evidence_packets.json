@@ -1,0 +1,88 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-pref-assembly-roster",
+     "kochi-pref-assembly-overview"
+    ],
+    "statement": "高知県議会の定数は37名、現員は36名（欠員1名）。議員名簿（令和8年4月1日現在）と『高知県議会の概要』（令和8年度版）の双方に印字されている。議員の任期は2023年4月30日から2027年4月29日まで（令和5年統一地方選挙による任期）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-pref-assembly-roster",
+     "kochi-pref-assembly-2026-sep-vote-table"
+    ],
+    "statement": "議員名簿の印字どおり、自由民主党20名・日本共産党6名・県民の会4名・公明党3名・一燈立志の会2名・自由の風1名の計36名を登録した。合計が現員36名と一致し、議決結果一覧表の会派別列構成（20/2/3/1/4/6）とも一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "chair_and_vice_chair",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-pref-assembly-chairman"
+    ],
+    "statement": "議長は明神健夫（第105代、自由民主党）、副議長は土居央（第110代、自由民主党）で、いずれも令和8年3月24日に就任したことが議長・副議長ページに掲載されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-pref-assembly-overview",
+     "kochi-pref-assembly-committees"
+    ],
+    "statement": "『高知県議会の概要』と委員会活動報告ページに基づき、常任委員会4（総務・危機管理文化厚生・商工農林水産・産業振興土木）・議会運営委員会・決算特別委員会の計6委員会を登録した。新型コロナウイルス感染症対策調査特別委員会は令和2年以降の活動報告がなく、現行の構成には含めなかった。決算特別委員会は毎年9月定例会で設置され、12月定例会への報告をもって解散する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "session_selection",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-pref-assembly-session-2026-09",
+     "kochi-pref-assembly-2026-sep-vote-table"
+    ],
+    "statement": "対象会期は令和8年9月定例会（2026年9月25日開会・10月20日閉会、会期26日間）。公式の議決結果と議員別賛否が完全に公表されている直近の定例会として選定した。議案49件（知事提出12件・報告23件・議員提出14件）のうち決着した24件に議員別賛否が公表され、残り25件は継続審査である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "petitions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kochi-pref-assembly-session-2026-09",
+     "kochi-pref-assembly-overview"
+    ],
+    "statement": "高知県議会では請願は委員会審査を経て本会議で採決される制度である。令和8年9月定例会の議決結果一覧表と会期ページの本会議審議の結果には請願の議決は掲載されておらず、本会期で議決された請願は登録していない。陳情は一覧表を作成し本会議場で全議員に配付する取扱いで、議決対象ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_delegation",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [],
+    "statement": "本段階のレビューは、所有者が2026-11-15にClaudeへ委任したレビューとして実施したものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-390003-assembly-2023",
+  "open_questions": [
+   "知事提出第11号・第12号（令和7年度公営企業会計未処分利益剰余金の処分）と報第1号〜第23号（令和7年度決算）は決算特別委員会への付託により継続審査となったため pending とした。結論は令和8年12月定例会以降に確認する（Issue #706 の追跡事項）。",
+   "賛否表の性質は令和8年9月定例会の会議録が未公表のため判定できず method=unknown とした。会議録の公表後に追認確認を行う（Issue #706 の追跡事項）。",
+   "議員提出議案（議発第2号〜第14号）の提出年月日は公式公表が確認できなかったため null とした。会議録の公表後に確認する（Issue #706 の追跡事項）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-390003-assembly-2023",
+  "subject_type": "assembly"
+ }
+]

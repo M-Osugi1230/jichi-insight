@@ -1,0 +1,95 @@
+[
+ {
+  "as_of": "2026-11-29",
+  "assembly_id": "jp-local-390003-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-390003-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（令和8年4月1日現在）を公式サイトで公開。定数37名・現員36名（欠員1名）を明記し、議席順に氏名・会派・常任委員会・選挙区を掲載。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議員名簿に会派別の構成を掲載（自由民主党20名・日本共産党6名・県民の会4名・公明党3名・一燈立志の会2名・自由の風1名）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "『高知県議会の概要』（令和8年度版）と委員会活動報告ページで、常任委員会4・議会運営委員会・決算特別委員会の構成を公開。議員個人の常任委員会所属は議員名簿に掲載。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに会期ページで議案の件名・議決結果・議決年月日を公開。令和8年9月定例会は知事提出12件・報告23件・議員提出14件の計49件。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "県議会自身による会派別態度表の別途公表は確認できなかった。会派別の賛否は、公式の議員別賛否の状況（会派別に列を編成）から集計できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "「議員別賛否の状況」PDF（議決結果一覧表）で議員個人別の賛否（○＝賛成、×＝反対、議＝議長、欠＝欠席、除＝除斥、－＝議場に不在）と賛成者数・反対者数を掲載。令和8年9月定例会では決着した24件分を掲載。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派・議員個人の双方へ月額14万円/人を交付し、令和7年度の収支報告書を会派別・議員別に公開（会派6件・議員39件の計45件）。収支報告状況の総括表も公開。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書と併せて活動報告・出納簿・支出伝票（領収書等）を会派別・議員別のページで公開。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "常任委員会の県外調査について、委員会活動報告ページと調査出張報告書PDFを公開。参加議員の氏名と費用は報告書に掲載されていない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "会議録はPDF版と会議録検索システムで公開されているが、令和8年9月定例会分は未公表（PDF版は令和8年6月定例会分まで）。このため賛否表の性質は会議録と突合できず、method は unknown とした（追認は Issue #706 で追跡）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議のインターネット中継（ライブ・録画）を議会中継システムで公開。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は委員会審査を経て本会議で採決される制度（『高知県議会の概要』）。令和8年9月定例会の議決結果一覧表には請願の議決は掲載されていない。陳情は一覧表を作成し本会議場で全議員に配付する取扱い。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed"
+ }
+]
