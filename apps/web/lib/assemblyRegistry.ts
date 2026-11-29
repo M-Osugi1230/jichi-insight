@@ -774,16 +774,17 @@ function shizuokaAssemblyEvidence(packets: unknown[]): Evidence[] {
 }
 /** Convert text-only participant names into typed records without inventing roles. */
 function normalizeReviewedTrips(records: unknown[]): Trip[] {
-  return (records as Array<Trip & { participants: Array<string | Trip["participants"][number]> }>).map(
-    (trip) => ({
-      ...trip,
-      participants: trip.participants.map((participant) =>
-        typeof participant === "string"
-          ? { name: participant, role: "役職未収録", participant_type: "member" }
-          : participant,
-      ),
-    }),
-  );
+  type RawTrip = Omit<Trip, "participants"> & {
+    participants: Array<string | Trip["participants"][number]>;
+  };
+  return (records as RawTrip[]).map((trip) => ({
+    ...trip,
+    participants: trip.participants.map((participant) =>
+      typeof participant === "string"
+        ? { name: participant, role: "未収録", participant_type: "unknown" }
+        : participant,
+    ),
+  }));
 }
 export const assemblies: Record<AssemblySlug, Registry> = {
   "kagawa-prefecture": registry(
