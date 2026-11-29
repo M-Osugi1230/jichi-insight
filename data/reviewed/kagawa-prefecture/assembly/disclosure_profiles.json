@@ -1,0 +1,129 @@
+[
+ {
+  "as_of": "2026-11-29",
+  "assembly_id": "jp-local-370002-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-370002-assembly-2023-disclosure",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "選挙区別議員名簿と会派別所属議員を公式ページで公表している（令和8年9月1日現在）。",
+    "source_ids": [
+     "kagawa-pref-assembly-roster-factions",
+     "kagawa-pref-assembly-roster-districts"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派と所属議員のページで9会派の構成を公表している。",
+    "source_ids": [
+     "kagawa-pref-assembly-roster-factions"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "委員会委員名簿で委員長・副委員長・委員を個人名で公表している（令和8年9月28日現在）。",
+    "source_ids": [
+     "kagawa-pref-assembly-committees"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "議決一覧で知事提出議案・発議案の件名と議決結果を公表している。令和7年度決算4件は継続審査と明示される。",
+    "source_ids": [
+     "kagawa-pref-assembly-2026-sep-vote-results"
+    ]
+   },
+   {
+    "availability": "not_published",
+    "granularity": "none",
+    "item": "faction_votes",
+    "note": "議決一覧・県議会だより等に会派別の賛否は公表されていないことを確認した（2026年11月29日時点）。",
+    "source_ids": [
+     "kagawa-pref-assembly-2026-sep-vote-results"
+    ]
+   },
+   {
+    "availability": "not_published",
+    "granularity": "none",
+    "item": "member_votes",
+    "note": "議決一覧・県議会だより等に議員個人別の賛否は公表されていないことを確認した（2026年11月29日時点）。",
+    "source_ids": [
+     "kagawa-pref-assembly-2026-sep-vote-results"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は議員個人単位で収支報告書を公表し、総括表で全議員の交付額・支出額・残余額を一覧公表している。",
+    "source_ids": [
+     "kagawa-pref-assembly-activity-expenses-fy2025-summary",
+     "kagawa-pref-assembly-activity-expenses-fy2025"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_receipts",
+    "note": "令和5年度交付分から、収支報告書及び添付書類（領収書等）の全てをホームページで公開している（一部黒塗り処理あり）。",
+    "source_ids": [
+     "kagawa-pref-assembly-activity-expenses"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "議員の海外派遣についてトピックスページで訪問報告書を公表している。令和8年度桃園市と令和7年度ブラジルの2件を登録した。",
+    "source_ids": [
+     "kagawa-pref-assembly-trips-index",
+     "kagawa-pref-assembly-trips-taoyuan-fy2026",
+     "kagawa-pref-assembly-trips-brazil-fy2025"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システムで本会議・委員会の会議録を公表している。ただし令和8年9月定例会の本会議会議録は2026年11月29日時点で未収録（収録は令和8年6月定例会分まで）。",
+    "source_ids": [
+     "kagawa-pref-assembly-minutes"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "議会中継（ライブ・録画）を公式サイトから提供している。",
+    "source_ids": [
+     "kagawa-pref-assembly-top"
+    ]
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "petition_results",
+    "note": "請願・陳情の審査結果（件名・付託委員会・委員会審査結果・本会議結果）を公表している。",
+    "source_ids": [
+     "kagawa-pref-assembly-2026-sep-petition-results"
+    ]
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "kagawa-pref-assembly-top",
+   "kagawa-pref-assembly-2026-sep-vote-results",
+   "kagawa-pref-assembly-activity-expenses",
+   "kagawa-pref-assembly-minutes"
+  ]
+ }
+]

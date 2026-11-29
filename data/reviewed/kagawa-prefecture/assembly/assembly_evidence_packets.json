@@ -1,0 +1,78 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagawa-pref-assembly-roster-districts",
+     "kagawa-pref-assembly-roster-factions"
+    ],
+    "statement": "香川県議会の定数は41名、現員は41名である。選挙区別議員名簿に13選挙区の定数と現員数が印字され、合計が一致する。議員の任期満了日は2027年4月29日で、任期開始日2023年4月30日は前任期の満了日の翌日として構成した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagawa-pref-assembly-roster-factions"
+    ],
+    "statement": "会派と所属議員のページ（令和8年9月1日現在）の印字どおり、自由民主党香川県政会22名・香川県議会自由民主党議員会5名・香川県議会国民民主党議員会5名・香川県議会立憲民主党議員会3名・香川県議会公明党議員会2名・日本共産党香川県議会議員団1名・香川・せとうちnext1名・市民派改革ネット1名・自由保守の会1名の計41名を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagawa-pref-assembly-committees"
+    ],
+    "statement": "委員会委員名簿（令和8年9月28日現在）の印字どおり、常任委員会4（総務・環境建設・文教厚生・経済）、議会運営委員会、特別委員会5（総合防災対策、県立アリーナ整備等に関わる、デジタル田園都市推進、地域医療構想に関わる、決算行政評価）の計10委員会を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_nature",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagawa-pref-assembly-2026-sep-vote-results",
+     "kagawa-pref-assembly-dayori-119",
+     "kagawa-pref-assembly-minutes"
+    ],
+    "statement": "香川県議会は議員個人別の賛否表を公表していない。令和8年9月定例会の議決一覧は議案ごとの議決結果のみを掲載し、県議会だより第119号の審議結果面にも賛否の内訳はない。会派別の賛否も公表されていない。会議録検索システムでは令和8年9月定例会の本会議会議録が未収録（収録は令和8年6月定例会分まで）のため、採決方法は会議録との突合ができず、決した議案の method は unknown とし、賛否は not_published の欠損明示とした。公表されていない賛否は復元していない。"
+   }
+  ],
+  "id": "evidence-jp-local-370002-assembly-2023",
+  "open_questions": [
+   "議案第13〜16号（令和7年度決算の認定）は決算行政評価特別委員会に付託され閉会中の継続審査となったため pending とした。請願請7-6・陳情陳5-2も継続審査で pending とした。結論は後続会期で確認する（Issue #706 の追跡事項）。",
+   "令和8年9月定例会の本会議会議録が公表された後、採決方法（method）の追認確認を行うこと（Issue #706 の追跡事項）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-370002-assembly-2023",
+  "subject_type": "assembly"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "session_outline",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagawa-pref-assembly-session-convocation",
+     "kagawa-pref-assembly-2026-sep-vote-results",
+     "kagawa-pref-assembly-2026-sep-petition-results"
+    ],
+    "statement": "令和8年9月香川県議会定例会は、知事記者会見録（令和8年9月7日）の発言により令和8年9月24日午前10時に招集された。当初提案は補正予算3件と予算外議案9件の計12件と知事が表明した。議決一覧によれば、知事提出議案16件（うち令和7年度決算認定4件）と発議案10件が審議され、決した議案はすべて令和8年10月16日に議決された。会期の末日は最終議決日である2026年10月16日として登録した。請願4件・陳情1件もあわせて審議された。"
+   }
+  ],
+  "id": "evidence-jp-local-370002-assembly-2023-session-2026-09",
+  "open_questions": [],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-370002-assembly-2023-session-2026-09",
+  "subject_type": "session"
+ }
+]
