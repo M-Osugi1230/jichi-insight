@@ -2701,6 +2701,59 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-takamatsu-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-372013-executive-2023-05-02",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "高松市の現市長は大西 秀人である。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-results",
+          "takamatsu-city-mayor-term-start-statement"
+        ],
+        "location_note": "市選挙管理委員会「令和5年4月23日執行 高松市議会議員選挙・高松市長選挙 結果調」（候補者別得票数に関する調は「大西 ひでと」表記、開票立会人に関する調ほかで漢字氏名「大西秀人」を確認）および市公式サイトの市長所信表明。",
+        "decision": "accepted",
+        "review_note": "両出典とも大西秀人を2023年市長選挙の当選人・現市長（5期目）として記載する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "高松市長選挙は2023年4月23日に執行され、大西秀人が90,485票を得て当選した（5期目）。",
+        "source_ids": [
+          "takamatsu-city-mayor-election-2023-results"
+        ],
+        "location_note": "市選挙管理委員会「結果調」の候補者別得票数に関する調および開票結果に関する調。",
+        "decision": "accepted",
+        "review_note": "得票数は候補者別得票数の合計143,283票（大西90,485票・灘波52,798票）が得票総数143,283票＝有効投票数143,283票と一致し、無効投票2,949票を加えた投票総数146,232票、投票者数146,234人（投票率42.26%）とも整合することを、2026-11-29に結果調PDFの実物で検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "大西秀人市長の現任期（5期目）は2023年5月2日に始まった。",
+        "source_ids": [
+          "takamatsu-city-mayor-term-start-statement"
+        ],
+        "location_note": "市公式サイト「市長所信表明（令和5年第3回高松市議会臨時会、2023年5月30日）」の冒頭。",
+        "decision": "accepted",
+        "review_note": "市長自身が所信表明で「去る5月2日から5期目の任期をスタートさせた」と述べており、開始日は公式資料の直接の明記で確認できる（法定構成に依存しない）。"
+      },
+      {
+        "field": "term_end",
+        "statement": "大西秀人市長の現任期は2027年5月1日に満了する。",
+        "source_ids": [
+          "takamatsu-city-mayor-term-end-statement"
+        ],
+        "location_note": "市公式サイト「市長定例会見（令和8年9月30日）」の記録。",
+        "decision": "accepted",
+        "review_note": "定例会見で市長自身が「任期は、来年の5月1日まで」と述べており、満了日は市公式サイトの直接の明記で確認した（2026-11-29）。開始日（2023年5月2日）と4年の任期から構成される満了日とも一致する。香川県選挙管理委員会の任期満了日一覧での明記照合は未実施であり、open questionとして残す。"
+      }
+    ],
+    "open_questions": [
+      "任期満了日（2027年5月1日）の香川県選挙管理委員会「任期満了日一覧」等での明記照合は未実施である。満了日は市の公式記録（市長定例会見）で市長本人が直接述べた値であり、開始日の直接明記とも整合する。県選管の公式一覧で明記が確認できれば照合する（Issue #706の追跡対象）。",
+      "2023年高松市長選挙の選挙公報は市選管の現行公式ページに現存せず、公式URLのWayback Machine保存も見つからなかった。政治山に複写が存在するが原典性の担保が取れないため、段階1では公約原文資料として登録しない。原典性の担保の可否は段階3で再判断する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-aomori-pref-current-governor-term",
     "subject_id": "jp-local-020001-executive-2023-06-29",
     "subject_type": "executive_term",
