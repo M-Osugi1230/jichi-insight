@@ -35,6 +35,23 @@ SLUGS = [
 ]
 EXPECTED_IDS = [f"{MID}-project-2026-{slug}" for slug in SLUGS]
 
+# Stage 3 (Issue #1128) registered seven promises from the 2023
+# mayoral election bulletin and linked eleven of the policies.
+_TERM = "jp-local-372013-executive-2023-05-02"
+EXPECTED_PROMISE_LINKS = {
+    f"{MID}-project-2026-childbirth-childrearing": [f"{_TERM}-promise-001"],
+    f"{MID}-project-2026-decarbonized-society": [f"{_TERM}-promise-002"],
+    f"{MID}-project-2026-urban-space": [f"{_TERM}-promise-002"],
+    f"{MID}-project-2026-collaboration-community": [f"{_TERM}-promise-003"],
+    f"{MID}-project-2026-diversity-society": [f"{_TERM}-promise-003"],
+    f"{MID}-project-2026-disaster-resilience": [f"{_TERM}-promise-004"],
+    f"{MID}-project-2026-safe-secure-environment": [f"{_TERM}-promise-004"],
+    f"{MID}-project-2026-health-society": [f"{_TERM}-promise-005"],
+    f"{MID}-project-2026-welfare-society": [f"{_TERM}-promise-005"],
+    f"{MID}-project-2026-industry-promotion": [f"{_TERM}-promise-006"],
+    f"{MID}-project-2026-culture-sports": [f"{_TERM}-promise-007"],
+}
+
 EXPECTED_TITLES = [
     "子どもが健やかに生まれ育つ社会の形成",
     "支え合う福祉社会の形成",
@@ -162,10 +179,12 @@ def test_selected_projects_match_records() -> None:
         assert record["municipality_id"] == MID
         assert record["fiscal_year"] == 2026
         assert record["review_status"] == "reviewed"
-        # Stage 3 has not run for Takamatsu City (the 2023 mayoral
-        # election bulletin could not be located in stage 1), so no
-        # promise links are registered.
-        assert record["related_promise_ids"] == []
+        # Stage 3 registered seven promises from the 2023 mayoral
+        # election bulletin and linked eleven of the seventeen
+        # policies; the remaining six carry no promise link.
+        assert record["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            record["id"], []
+        )
         assert "target_population" in record
     areas = [projects[pid]["policy_area"] for pid in EXPECTED_IDS]
     assert areas == EXPECTED_POLICY_AREAS
