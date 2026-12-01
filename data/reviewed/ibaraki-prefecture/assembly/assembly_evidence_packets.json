@@ -1,0 +1,131 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "seat_count",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-roster"
+        ],
+        "statement": "議員定数は62人。議員名簿（令和8年9月1日現在）に「定数62人・現員59人」と明記されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-roster"
+        ],
+        "statement": "令和8年9月1日現在の会派別人数は、いばらき自民党41、公明党4、国民民主党4、茨城無所属・政策の会4、日本共産党1、市民ネットワーク1、日本維新の会1、無所属3の計59人（議員名簿による）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "term",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-roster"
+        ],
+        "statement": "現任期は2023年1月8日から2027年1月7日まで。任期満了日（2027年1月7日）は段階0棚卸しで都道府県選挙管理委員会連合会の一覧により確認済みで、開始日は4年任期の起算による。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-committees-standing",
+          "ibaraki-pref-assembly-committees-special",
+          "ibaraki-pref-assembly-committees-steering",
+          "ibaraki-pref-assembly-committees-info"
+        ],
+        "statement": "委員会は常任6（総務企画、防災環境産業、保健福祉医療、営業戦略農林水産、土木企業立地推進、文教警察）、特別3（予算特別、決算特別、県民の命を守る医療に関する調査特別）、議会運営委員会、情報委員会の計11（各委員会名簿ページによる）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "settlement_certification",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-session4-attitudes"
+        ],
+        "statement": "令和7年度決算は継続審査中ではない。令和8年第4回定例会の採決態度表（令和8年11月4日採決）で、認定第1号「令和7年度茨城県公営企業会計決算の認定について」・認定第2号「令和7年度茨城県一般会計及び同特別会計歳入歳出決算の認定について」がいずれも「認定」と公表されている（棚卸しOQ-2は解決）。決算議案は第4回定例会所属のため、本登録（第1回定例会）の議案には含めず、確定事実としてここに記録する。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-assembly-2023",
+    "open_questions": [
+      "採決態度表の性質: 本会議の表決は会議録上、挙手（賛成者多数）または異議なしで行われ、会議録に会派別・議員別の内訳は記録されていない。同表は議会が公表する会派等の態度の集約として登録し、method は unknown とした。表決方法の確定は #706 で追跡する。",
+      "2026年3月（第1回定例会）時点の会派別議員数は、当時の公式名簿で確定できなかったため、faction_votes の member_count は複数人会派について null とした（無所属の個人列は1）。議会プロファイルの会派別人数は令和8年9月1日現在の名簿によるもので、3月時点とは異なりうる。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session_span",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-session1-overview",
+          "ibaraki-pref-assembly-session1-schedule"
+        ],
+        "statement": "令和8年第1回茨城県議会定例会の会期は2026年2月26日から3月24日までの27日間（会期日程・定例会概要による）。採決は最終日3月24日の本会議で行われた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "submitted_at",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-session1-bill-summaries",
+          "ibaraki-pref-assembly-session1-schedule"
+        ],
+        "statement": "知事提出議案の提出日は、第1号議案について段階1で県財政課資料により2026年2月26日提出と確認済みのため同日を記録した。議案概要説明書（第1綴・第2綴）はいずれも「令和8年2月26日開会」と題され、会期日程でも知事提出議案説明は開会日のみだが、他の議案については議案ごとの提出日を公表資料で確定できないため submitted_at は null とした。議員等提出議案（議第1号〜議第4号）も提出日は確定できず null とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "petitions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-petitions",
+          "ibaraki-pref-assembly-session1-minutes-0324",
+          "ibaraki-pref-assembly-session1-agenda-0324"
+        ],
+        "statement": "本定例会で議決された請願はない。採決態度表に請願の部はなく、3月24日本会議の会議録・議事日程にも請願の議題はない。令和8年の請願第1号・第2号は第2回定例会で採択されており、本定例会提出分の請願は委員会付託のまま議決に至らなかった。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-assembly-2023-session-2026-02",
+    "open_questions": [],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-assembly-2023-session-2026-02",
+    "subject_type": "session"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "disclosure_profile",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ibaraki-pref-assembly-top",
+          "ibaraki-pref-assembly-session1-attitudes",
+          "ibaraki-pref-assembly-seimu-index"
+        ],
+        "statement": "公開プロファイルは2026年12月1日に公式サイトで確認した。議員別賛否と政務活動費領収書、議員派遣結果はオンライン公表なし。詳細は disclosure_profiles.json の各項目の注記による。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-assembly-2023-disclosure-profile",
+    "open_questions": [],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-assembly-2023-disclosure-profile",
+    "subject_type": "disclosure_profile"
+  }
+]
