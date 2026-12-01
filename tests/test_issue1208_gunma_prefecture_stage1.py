@@ -53,7 +53,7 @@ def test_municipality_identity() -> None:
     assert municipality["name_ja"] == "群馬県"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["last_verified_at"] == "2026-12-02"
 
 
@@ -171,7 +171,7 @@ def test_finance_source_catalog_shape() -> None:
         ROOT / "data" / "catalog" / "gunma_prefecture_finance_sources.json"
     )
     assert catalog["scope"] == "cluster26-gunma-deep-dive"
-    assert len(catalog["records"]) == 6
+    assert len(catalog["records"]) == 13
     assert all(
         r["municipality_key"] == "gunma-prefecture" for r in catalog["records"]
     )
