@@ -26,6 +26,9 @@ import akitaFinanceCatalog from "../../../data/catalog/akita_prefecture_finance_
 import okayamaFinanceCatalog from "../../../data/catalog/okayama_prefecture_finance_sources.json";
 import yamagataFinanceCatalog from "../../../data/catalog/yamagata_prefecture_finance_sources.json";
 import aichiFinanceCatalog from "../../../data/catalog/aichi_prefecture_finance_sources.json";
+import tokushimaFinanceCatalog from "../../../data/catalog/tokushima_prefecture_finance_sources.json";
+import ibarakiFinanceCatalog from "../../../data/catalog/ibaraki_prefecture_finance_sources.json";
+import tochigiFinanceCatalog from "../../../data/catalog/tochigi_prefecture_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -514,6 +517,9 @@ export const sourceCatalog = [
   ...(yamagataFinanceCatalog.records as SourceRecord[]),
   ...(akitaFinanceCatalog.records as SourceRecord[]),
   ...(aichiFinanceCatalog.records as SourceRecord[]),
+  ...(tokushimaFinanceCatalog.records as SourceRecord[]),
+  ...(ibarakiFinanceCatalog.records as SourceRecord[]),
+  ...(tochigiFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),
