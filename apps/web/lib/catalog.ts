@@ -29,6 +29,7 @@ import aichiFinanceCatalog from "../../../data/catalog/aichi_prefecture_finance_
 import tokushimaFinanceCatalog from "../../../data/catalog/tokushima_prefecture_finance_sources.json";
 import ibarakiFinanceCatalog from "../../../data/catalog/ibaraki_prefecture_finance_sources.json";
 import tochigiFinanceCatalog from "../../../data/catalog/tochigi_prefecture_finance_sources.json";
+import tokyoFinanceCatalog from "../../../data/catalog/tokyo_prefecture_finance_sources.json";
 import gunmaFinanceCatalog from "../../../data/catalog/gunma_prefecture_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
@@ -96,6 +97,8 @@ export type MunicipalityKey =
   | "ibaraki-prefecture"
   | "mito-city"
   | "tochigi-prefecture"
+  | "tokyo-prefecture"
+  | "shinjuku-city"
   | "gunma-prefecture"
   | "maebashi-city";
 export type SourceRecord = {
@@ -460,6 +463,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 3項目（当初予算3件）",
   },
+  "tokyo-prefecture": {
+    name: "東京都", type: "都道府県",
+    summary: "2050東京戦略（2025年策定）、FY2026一般会計当初予算と小池百合子知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+  },
+  "shinjuku-city": {
+    name: "新宿区", type: "特別区",
+    summary: "新宿区総合計画（2018〜2027年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、吉住健一区長の現任期を公式出典で確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
   "tokushima-prefecture": {
     name: "徳島県", type: "都道府県",
     summary: "徳島新未来創生総合計画（2024〜2028年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算と後藤田正純知事の現任期を確認します。",
@@ -542,6 +557,7 @@ export const sourceCatalog = [
   ...(tokushimaFinanceCatalog.records as SourceRecord[]),
   ...(ibarakiFinanceCatalog.records as SourceRecord[]),
   ...(tochigiFinanceCatalog.records as SourceRecord[]),
+  ...(tokyoFinanceCatalog.records as SourceRecord[]),
   ...(gunmaFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),

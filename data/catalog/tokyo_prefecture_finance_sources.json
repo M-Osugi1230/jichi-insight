@@ -1,0 +1,72 @@
+{
+ "version": "0.1.0",
+ "updated_at": "2026-12-02",
+ "scope": "cluster26-tokyo-deep-dive",
+ "records": [
+  {
+   "id": "tokyo-pref-home",
+   "municipality_key": "tokyo-prefecture",
+   "organization": "東京都",
+   "category": "official_profile",
+   "title": "東京都公式ホームページ",
+   "url": "https://www.metro.tokyo.lg.jp/",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "東京都の公式サイト。法人番号8000020130001（団体コード130001を含む）が東京都に付番されており、gBizINFO（法人番号公表データ）で団体コード130001の裏取りを行った。"
+  },
+  {
+   "id": "tokyo-pref-budget-2026-overview",
+   "municipality_key": "tokyo-prefecture",
+   "organization": "東京都",
+   "category": "budget",
+   "title": "令和8年度予算概要（統合版）（東京都財務局）",
+   "url": "https://www.zaimu.metro.tokyo.lg.jp/documents/d/zaimu/8yosangaiyou1",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "成立した令和8年度予算の概要（令和8年4月公表）の本編。一般会計歳入予算款別内訳表は千円単位で、歳入14款（都税7,385,632,321千円を含む）の合計が総額9,653,000,000千円と一致することを検算した。FY2026当初予算レコードの正本。"
+  },
+  {
+   "id": "tokyo-pref-budget-2026-overview-page",
+   "municipality_key": "tokyo-prefecture",
+   "organization": "東京都",
+   "category": "budget",
+   "title": "「令和8年度予算概要」について（東京都財務局）",
+   "url": "https://www.zaimu.metro.tokyo.lg.jp/zaisei/yosan/r8/8yosangaiyounituite/",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "財務局の令和8年度予算概要の公表ページ。統合版PDFおよび分割版への導線を掲載する。"
+  },
+  {
+   "id": "tokyo-pref-budget-2026-proposal",
+   "municipality_key": "tokyo-prefecture",
+   "organization": "東京都",
+   "category": "budget",
+   "title": "令和8年度東京都予算案の概要（東京都財務局）",
+   "url": "https://www.zaimu.metro.tokyo.lg.jp/zaisei/yosan/r8/8nendo_tokyotoyosan_an_gaiyou/",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "予算案段階の概要。一般会計9兆6,530億円・都税7兆3,856億円はいずれも概数であり、登録値には使わない（成立予算の千円単位の値と分離する）。"
+  },
+  {
+   "id": "tokyo-pref-assembly-2026-bill-results",
+   "municipality_key": "tokyo-prefecture",
+   "organization": "東京都",
+   "category": "assembly",
+   "title": "令和8年第1回定例会 議案・議決結果（東京都議会）",
+   "url": "https://www.gikai.metro.tokyo.lg.jp/bill/reg2026-1.html",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "第1号議案『令和8年度東京都一般会計予算』の議決結果は公式文言どおり「原案可決」。議決日は同定例会の最終本会議の日である2026年3月27日（同定例会の録画映像一覧で3月27日本会議「議案の議決など」を確認）。"
+  }
+ ]
+}

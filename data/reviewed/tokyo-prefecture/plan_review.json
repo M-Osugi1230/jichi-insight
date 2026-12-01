@@ -1,0 +1,33 @@
+{
+ "id": "phase26-tokyo-plan-review",
+ "name_ja": "東京都",
+ "next_action": "Stage 1 registers only the identity of the top-level plan (2050 Tokyo Strategy) and the FY2026 initial budget. Stage 2 (Issue #1209) fixes the registration unit against the plan's published policy-target list (25 policy areas, 304 policy targets, January 2026 edition) and registers the targets; stage 3 covers the governor's promises from the 2024 election bulletin and stage 4 the Tokyo Metropolitan Assembly. Update this review when the metropolis publishes progress evaluations of the policy targets.",
+ "official_code": "130001",
+ "quality_boundary": "The metropolis's top-level plan is the 2050 Tokyo Strategy (2050東京戦略 ～東京 もっとよくなる～), adopted on 28 March 2025 by the Bureau of Policy Planning (政策企画局), which the metropolis positions as its comprehensive plan. This review fixes that identity and the published structure of the policy-target list (25 policy areas and 304 policy targets in the January 2026 edition, whose source PDF digest is already recorded in data/reviewed/tokyo_policy_target_cards.json); it does not evaluate the plan's content or progress, and no individual policy target is registered at this stage. The registration unit for stage 2 is not yet fixed: it will be decided by matching the target list against the units in which the metropolis publishes official evaluations.",
+ "records": [
+  {
+   "decision": "accepted",
+   "evidence_location": "東京都政策企画局公式サイト「2050東京戦略」ページ（策定の記載）",
+   "evidence_role": "current_plan_identity",
+   "id": "tokyo-plan-current-identity",
+   "review_note": "計画名・策定日・都の総合計画としての位置付けは政策企画局の公式ページと段階0棚卸し（docs/research/tokyo/stage0-inventory-prefecture-2026-12-02.md）で確認した。",
+   "source_url": "https://www.seisakukikaku.metro.tokyo.lg.jp/basic-plan/2050-tokyo",
+   "statement": "東京都の最上位計画は「2050東京戦略 ～東京 もっとよくなる～」であり、都は総合計画と位置付ける。2025年3月28日に政策企画局が策定した。前戦略は「「未来の東京」戦略」（2021年策定）。",
+   "title": "現行計画（2050東京戦略）",
+   "value": "2050東京戦略 ～東京 もっとよくなる～（2025年3月28日策定）"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "「2050東京戦略 政策目標一覧（令和8年1月）」（政策企画局）の分野別構成と、data/reviewed/tokyo_policy_target_cards.json に記録された原典検証値",
+   "evidence_role": "policy_structure",
+   "id": "tokyo-plan-policy-structure",
+   "review_note": "政策目標一覧の原典PDF（60ページ）のSHA-256（b49d23d9dae4107f31d79cee762341e5634ae4b9e33779a498a13ff192077b8c）は既存の要約カタログに記録済みであり、本レビューはその同一性を引き継ぐ。個別の政策目標の登録は段階2で行う。",
+   "source_url": "https://www.seisakukikaku.metro.tokyo.lg.jp/documents/d/seisakukikaku/2050tokyo-seisakumokuhyo2026",
+   "statement": "計画の政策目標は「2050東京戦略 政策目標一覧（令和8年1月）」に25の政策分野と304件の政策目標として整理され、政策分野ごとに公表されている。段階1ではこの体系の同一性のみを固定し、政策目標の個別登録（段階2）は行っていない。",
+   "title": "計画の体系（政策分野25・政策目標304）",
+   "value": "政策分野25―政策目標304（登録単位は段階2で確定）"
+  }
+ ],
+ "review_status": "reviewed",
+ "reviewed_at": "2026-12-02"
+}

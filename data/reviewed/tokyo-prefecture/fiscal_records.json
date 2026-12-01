@@ -1,0 +1,68 @@
+[
+ {
+  "id": "jp-local-130001-fiscal-2026-total-revenue",
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "amount_yen": 9653000000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "東京都財務局『令和8年度予算概要』（令和8年4月公表、成立予算）本編の一般会計歳入予算款別内訳表の印字値で、千円単位。歳入14款の内訳（都税7,385,632,321千円・地方譲与税78,731,826千円・助成交付金45,738千円・地方特例交付金40,170,988千円・特別交付金2,893,268千円・分担金及負担金25,138,377千円・使用料及手数料92,266,404千円・国庫支出金493,654,345千円・財産収入60,251,319千円・寄附金24,000千円・繰入金888,797,234千円・諸収入362,819,180千円・都債222,574,000千円・繰越金1,000千円）の合計が印字総額9,653,000,000千円と一致する（検算済み）。議決は都議会令和8年第1回定例会の第1号議案『令和8年度東京都一般会計予算』で、議案・議決結果一覧の公式文言は「原案可決」（2026年3月27日の本会議で議決）。予算案段階の概数（9兆6,530億円）ではなく成立予算の千円単位の確定値である。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-pref-budget-2026-overview",
+   "tokyo-pref-assembly-2026-bill-results"
+  ]
+ },
+ {
+  "id": "jp-local-130001-fiscal-2026-local-tax",
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "local_tax",
+  "metric_label": "一般会計都税",
+  "amount_yen": 7385632321000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同予算概要の歳入予算款別内訳表の第1款都税の印字値（千円単位）。歳入14款の合計が印字総額9,653,000,000千円と一致するため（検算済み）、都税の値も千円単位の確定値として収録する。議決は2026年3月27日「原案可決」のため、成立値である。予算案段階の概数（7兆3,856億円）は使わない。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-pref-budget-2026-overview",
+   "tokyo-pref-assembly-2026-bill-results"
+  ]
+ },
+ {
+  "id": "jp-local-130001-fiscal-2026-total-expenditure",
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "amount_yen": 9653000000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同予算概要の一般会計総額の印字値で、歳入総額と同額（歳入歳出同額の当初予算）。議決は都議会令和8年第1回定例会の第1号議案で「原案可決」（2026年3月27日）。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-pref-budget-2026-overview",
+   "tokyo-pref-assembly-2026-bill-results"
+  ]
+ }
+]

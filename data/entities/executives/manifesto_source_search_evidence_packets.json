@@ -2631,6 +2631,50 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-manifesto-source-search-tokyo-governor-2024",
+    "subject_id": "manifesto-source-search-tokyo-governor-2024",
+    "subject_type": "manifesto_source_search",
+    "claims": [
+      {
+        "field": "result_status",
+        "statement": "選挙公報は都選管の『選挙公報（前回分）』ページに現存し、原典として登録した。",
+        "location_note": "同ページのリンク先PDF4ファイル（r06tochiji_kouhou1〜4）。小池ゆりこ候補欄は第1ファイルの3ページ目。",
+        "source_ids": [
+          "tokyo-governor-election-2024-bulletin",
+          "tokyo-governor-election-2024-index"
+        ],
+        "decision": "accepted",
+        "review_note": "取得した4ファイルのSHA-256（第1ファイル 66aacc91e58864c40cef20bc532a39314b409091dbfae899763bb0eaa8532262 ほか）を出典レコードに記録した。"
+      }
+    ],
+    "open_questions": [
+      "公報は画像形式のため候補者欄の目視分割は後続段階（段階3）で実施する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-shinjuku-mayor-2026",
+    "subject_id": "manifesto-source-search-shinjuku-mayor-2026",
+    "subject_type": "manifesto_source_search",
+    "claims": [
+      {
+        "field": "result_status",
+        "statement": "選挙公報（全体版）は区公式サイトに現存し、原典として登録した。",
+        "location_note": "『新宿区長選挙のご案内』ページのリンク先PDF（content/000470521.pdf）。",
+        "source_ids": [
+          "shinjuku-mayor-election-2026-bulletin",
+          "shinjuku-mayor-election-2026-index"
+        ],
+        "decision": "accepted",
+        "review_note": "取得したPDFのSHA-256（14f45e58db29ea0b43c527eab845522d963a7a49210204b9279f4385417053a7）を出典レコードに記録した。"
+      }
+    ],
+    "open_questions": [
+      "公報は画像形式のため候補者欄の目視分割は後続段階（段階3）で実施する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-manifesto-source-search-gunma-pref-2023",
     "subject_id": "manifesto-source-search-gunma-pref-2023",
     "subject_type": "manifesto_source_search",
