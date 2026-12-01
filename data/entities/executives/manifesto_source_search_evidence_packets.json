@@ -2702,19 +2702,41 @@
     "subject_type": "manifesto_source_search",
     "claims": [
       {
-        "field": "result_status",
-        "statement": "選挙公報は市の現行公式ページでは確認できておらず、本格探索を段階3で行うため follow_up_required とした。",
-        "location_note": "市長プロフィールページおよび広報まえばし令和8年2月号（選挙結果の掲載ページ）。",
+        "field": "checked_source_ids",
+        "statement": "段階1で市長プロフィールと広報まえばし令和8年2月号（選挙結果の掲載）を確認した。段階3（2026年12月2日）では、Wayback Machine の CDX 索引で市公式ドメインの選挙関係の添付ファイルを列挙し、選挙公報の市公式URLを特定した。",
+        "location_note": "各出典（段階1・段階3とも2026-12-02に確認）。",
         "source_ids": [
           "maebashi-city-mayor-profile",
           "maebashi-city-mayor-election-2026-results"
         ],
         "decision": "accepted",
-        "review_note": "不存在の主張はしていない。"
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "市公式URL（material/files/group/106/R8_sityousenkyosenkyokouhou.pdf）が2026年1月12日執行の前橋市長選挙の選挙公報（全2ページ、候補者5名）であることを特定した。同PDFは市の現行公式サイトに現存し（2026年12月2日にHTTP 200で取得、3,341,808バイト）、選挙期間中の2026年1月7日の Wayback Machine 捕捉とバイト単位で一致する（SHA-256: 0bec27e33e1ff6ba169b6c938a245ed0d163edd489ea7bad7e292da569ba508e）。小川あきら候補欄は1ページ目左上にあり、「これから取り組む公約」欄に箇条書き9項目を確認した。",
+        "location_note": "選挙公報PDF（全2ページ、市公式URL・現行サイトに現存）。",
+        "source_ids": [
+          "maebashi-city-mayor-election-2026-bulletin"
+        ],
+        "decision": "accepted",
+        "review_note": "公式URLが現行サイトに現存し、選挙期間中のアーカイブ捕捉とダイジェストが一致するため、所在の確度は high とする。登録文は描画画像（全体150dpi・候補者欄300dpi）の照合で転記した。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報を登録し、分割レビューを経て公約レコード9件を作成し、term へ接続したため、result_status を source_registered とした。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "location_note": "本探索レコード全体。",
+        "source_ids": [
+          "maebashi-city-mayor-election-2026-bulletin"
+        ],
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づき Muse が実施した委任レビューであり、所有者本人のレビューではない。"
       }
     ],
     "open_questions": [
-      "2026年・2024年両選挙の選挙公報の所在は未確認であり、段階3で本格探索する。"
+      "前橋市の計画プロジェクトは未登録のため事業接続は行っていない。対応する事業が登録されれば接続を検討する。（第七次前橋市総合計画のレビューは登録済みだが、事業単位のレコードはない。）",
+      "2024年市長選挙の選挙公報の所在は未確認である（第1期は完了した任期であり、本段階の登録対象外）。",
+      "小川候補の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
   }

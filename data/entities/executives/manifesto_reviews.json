@@ -902,5 +902,24 @@
     "last_reviewed_at": "2026-12-01",
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-review-jp-local-102016-2026",
+    "executive_term_id": "jp-local-102016-executive-2026-01-13",
+    "source_id": "maebashi-city-mayor-election-2026-bulletin",
+    "candidate_name": "小川 晶",
+    "source_location": "全2ページPDF・1ページ目左上の小川あきら候補欄全体",
+    "review_scope": "candidate_panel",
+    "statement_boundary": "mixed",
+    "segmentation_status": "segmented",
+    "promise_records_created": 9,
+    "reason_codes": [
+      "mixed_narrative",
+      "other"
+    ],
+    "review_note": "候補者欄は公報1ページ目の左上に配置され、大見出し「誰にも負けない 実績と覚悟。」と縦書きのエッセイ、プロフィール欄、左下の「これから取り組む公約」欄（丸印の箇条書き9項目、うち2項目に具体策の小字1行を伴う）からなる。エッセイは、第1期の実績説明（こども・子育て政策を最優先に転換し、農業の活性化、マイタク・公共交通の充実など、公約を着実に前進させてきた）、辞職に至った失敗への謝罪、信頼回復の決意表明であり、公約として登録しない（実績説明は公約レコードに含めていない）。登録単位は、「これから取り組む公約」欄の箇条書き1項目を各1レコードとし、計9件とした（徳島市の箇条書き単位の先例）。大見出しは標語、プロフィールと公式サイトのQRコードは登録単位に含めていない。9項目とも、項目全体としての数値目標・期限・財源の明示はない（第1項目の「半額」は数量の要素だが、基準となる保育料額・期限・財源の提示はない）ため、全件 directional_commitment とした。任期は2026年1月13日に開始しているが、公約ごとの公式の進捗評価は確認していないため、進捗は全件 not_assessable とした。前橋市は第七次前橋市総合計画のレビューが登録済みだが、事業単位の計画プロジェクトは未登録のため、事業接続は行っていない。公報原典は市の現行公式サイトに現存する市公式URLのPDFであり、選挙期間中の2026年1月7日の Wayback Machine 捕捉とバイト単位で一致する（SHA-256: 0bec27e33e1ff6ba169b6c938a245ed0d163edd489ea7bad7e292da569ba508e）。候補者欄は画像形式のため、登録文は描画画像（全体150dpi・候補者欄300dpi）の目視転記を正とし、複数解像度で照合した。本レビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づき Muse が行ったものであり、所有者本人のレビューとしては記録しない。",
+    "last_reviewed_at": "2026-12-02",
+    "review_status": "reviewed",
+    "confidence": "high"
   }
 ]
