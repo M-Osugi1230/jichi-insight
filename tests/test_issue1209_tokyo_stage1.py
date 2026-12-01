@@ -90,10 +90,12 @@ def test_plan_review_records() -> None:
     assert review["official_code"] == "130001"
     assert review["review_status"] == "reviewed"
     roles = {r["evidence_role"] for r in review["records"]}
-    # Stage 1 fixes the plan's identity and the structure of
-    # its published policy-target list only; the individual
-    # targets are registered in stage 2.
-    assert roles == {"current_plan_identity", "policy_structure"}
+    # Stage 1 fixed the plan's identity and the structure of its
+    # published policy-target list; stage 2 (Issue #1209) added the
+    # implementation-layer and progress-governance records when it
+    # registered the individual targets.
+    assert roles == {"current_plan_identity", "policy_structure",
+                     "implementation_layer", "progress_governance"}
     joined = " ".join(r["statement"] for r in review["records"])
     assert "2050東京戦略" in joined
     assert "政策目標304件" in joined or "304件の政策目標" in joined

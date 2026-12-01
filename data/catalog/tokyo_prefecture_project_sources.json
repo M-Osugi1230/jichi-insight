@@ -1,0 +1,36 @@
+{
+  "municipality_id": "jp-local-130001",
+  "municipality_key": "tokyo-prefecture",
+  "records": [
+    {
+      "availability": "published",
+      "category": "comprehensive_plan",
+      "confidence": "high",
+      "id": "tokyo-pref-plan-page",
+      "indexed_at": "2026-12-02",
+      "municipality_key": "tokyo-prefecture",
+      "notes": "2050東京戦略の公式ページ。2050東京戦略は都の総合計画であり、2050年代のビジョンの実現のため2035年に向けて取り組む政策をまとめたもの（東京都総合戦略に位置付け）。進捗管理は事業実施状況の政策レビューと政策目標の進捗ダッシュボードで行う旨が記載されている。",
+      "organization": "東京都",
+      "review_status": "reviewed",
+      "source_kind": "landing_page",
+      "title": "2050東京戦略（東京都政策企画局）",
+      "url": "https://www.seisakukikaku.metro.tokyo.lg.jp/basic-plan/2050-tokyo"
+    },
+    {
+      "availability": "published",
+      "category": "comprehensive_plan",
+      "confidence": "high",
+      "id": "tokyo-pref-plan-target-list",
+      "indexed_at": "2026-12-02",
+      "municipality_key": "tokyo-prefecture",
+      "notes": "2050東京戦略の政策目標一覧（令和8年1月版、全60ページ）。25政策分野・政策目標304件の母集団。段階0で記録したSHA-256（b49d23d9dae4107f31d79cee762341e5634ae4b9e33779a498a13ff192077b8c）と、2026-12-02に同URLから再取得したファイルのSHA-256（b54f75decaaeaffa6aca472b2fd082e57cbcd37edf116de0b159f7762bb4d6fb）は一致しないが、同版・同ページ数であり、記録済みカード304件の目標名と再取得ファイルの内容が一致することを確認した。ファイル再生成によるバイト相違と判断し、母集団は段階0・段階1で確定した記録済みカードを用いた。",
+      "organization": "東京都",
+      "review_status": "reviewed",
+      "source_kind": "pdf",
+      "title": "2050東京戦略 政策目標一覧（令和8年1月）（東京都政策企画局）",
+      "url": "https://www.seisakukikaku.metro.tokyo.lg.jp/documents/d/seisakukikaku/2050tokyo-seisakumokuhyo2026"
+    }
+  ],
+  "scope": "pilot",
+  "version": "1.0.0"
+}
