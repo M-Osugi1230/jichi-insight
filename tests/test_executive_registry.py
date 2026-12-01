@@ -41,16 +41,17 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 272
-    assert len({record["id"] for record in catalog["records"]}) == 272
+    assert len(catalog["records"]) == 277
+    assert len({record["id"] for record in catalog["records"]}) == 277
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 56
+    assert len(terms) == 57
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-080004",
         "jp-local-032018",
         "jp-local-022012",
         "jp-local-382019",
@@ -479,6 +480,10 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # directly in the federation of prefectural election
         # commissions' governor list.
         "jp-local-360007": "2027-05-17",
+        # Ibaraki Prefecture's end (2029-09-25) is stated
+        # directly in the federation of prefectural election
+        # commissions' governor list.
+        "jp-local-080004": "2029-09-25",
         "jp-local-030007": "2027-09-10",
         # Morioka City's end (2027-09-01) is stated directly in the
         # Iwate Prefectural Election Commission's official
@@ -586,6 +591,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-362018": "2024-04-18",
         "jp-local-392014": "2023-11-30",
         "jp-local-360007": "2023-05-18",
+        "jp-local-080004": "2025-09-26",
         "jp-local-032018": "2023-09-02",
     }
     # Ehime has two terms for the same office now: the dict above
@@ -815,6 +821,13 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     # results page and is registered with its SHA-256 digest.
     assert by_municipality["jp-local-360007"]["manifesto_source_ids"] == [
         "tokushima-pref-governor-election-2023-bulletin"
+    ]
+    # Ibaraki Prefecture: the official bulletin survives on
+    # the prefectural election commission's current official
+    # candidate page and is registered as a source; its
+    # SHA-256 digest is captured in stage 3.
+    assert by_municipality["jp-local-080004"]["manifesto_source_ids"] == [
+        "ibaraki-pref-governor-election-2025-bulletin"
     ]
     # Ehime Prefecture registers the 2026 bulletin on the fifth
     # term, which started 2026-12-01 (Issue #706). The list order
