@@ -3245,5 +3245,60 @@
    "選挙公報は画像形式のため、候補者欄の分割と公約の抽出は段階3で行う。"
   ],
   "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-tochigi-pref-current-governor-term",
+  "subject_type": "executive_term",
+  "subject_id": "jp-local-090000-executive-2024-12-09",
+  "claims": [
+   {
+    "field": "person_name",
+    "statement": "栃木県の現職知事が福田富一（6期目）であることを県公式の知事プロフィールと県選管の開票結果で確認した。連合会知事一覧も就任回数6を示す。",
+    "source_ids": [
+     "tochigi-pref-governor-profile",
+     "tochigi-pref-governor-election-2024-results",
+     "tochigi-pref-governor-term-expiry-list"
+    ],
+    "location_note": "県公式「知事プロフィール」の略歴、および県選管『開票速報（確定）』の当選者欄。",
+    "decision": "accepted",
+    "review_note": "現職知事の氏名と6期目であることを保持する。"
+   },
+   {
+    "field": "election_date",
+    "statement": "現任期に対応する知事選挙は2024年11月17日に執行された栃木県知事選挙であり、福田富一が413,985票で当選した。県選管の開票速報（確定）で針川佐久眞80,901票をあわせて照合し、候補者別得票数の合計494,886票が有効投票数494,886票と一致することを検算した（無効投票13,189票、投票総数508,075票、投票率32.05%）。連合会知事一覧でも413,985票が一致する。",
+    "source_ids": [
+     "tochigi-pref-governor-election-2024-results",
+     "tochigi-pref-governor-term-expiry-list"
+    ],
+    "location_note": "県選管『開票速報（確定）』の県計の候補者別得票欄。",
+    "decision": "accepted",
+    "review_note": "得票の合計と有効投票数が一致することを検算した。"
+   },
+   {
+    "field": "term_start",
+    "statement": "任期開始日は2024年12月9日。前任期の満了日（2024年12月8日）の翌日として構成した値であり、開始日を直接印字した県公式文書の確認は未了である。",
+    "source_ids": [
+     "tochigi-pref-governor-term-expiry-list"
+    ],
+    "location_note": "連合会知事一覧が示す前任期の満了日（2024年12月8日）および任期4年の構成。知事プロフィールの略歴（令和6年12月に6期目就任）とも整合する。",
+    "decision": "accepted",
+    "review_note": "満了日から構成される開始日。就任日を直接示す公式文書が確認できれば出典を差し替える。"
+   },
+   {
+    "field": "term_end",
+    "statement": "任期満了日は2028年12月8日である。",
+    "source_ids": [
+     "tochigi-pref-governor-term-expiry-list"
+    ],
+    "location_note": "都道府県選挙管理委員会連合会「知事一覧」の栃木県知事の任期満了日欄（令和10年12月8日）。宇都宮市公式「今後執行される選挙」の栃木県知事選挙の行でも同日が明記される。",
+    "decision": "accepted",
+    "review_note": "満了日は資料の明記値であり、計算値ではない。"
+   }
+  ],
+  "open_questions": [
+   "任期開始日（2024-12-09）を直接印字した県公式文書（就任の公表資料等）の確認は未了であり、確認できれば出典を差し替える。",
+   "選挙公報は画像形式のため、候補者欄の分割と公約の抽出は後続段階で行う。"
+  ],
+  "review_status": "reviewed"
  }
 ]

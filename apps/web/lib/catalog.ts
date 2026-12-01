@@ -87,7 +87,8 @@ export type MunicipalityKey =
   | "yamagata-city"
   | "matsuyama-city"
   | "tokushima-city"
-  | "tokushima-prefecture";
+  | "tokushima-prefecture"
+  | "tochigi-prefecture";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -437,6 +438,12 @@ export const municipalityMeta: Record<
     summary: "第7次松山市総合計画（基本構想2025〜2034年度・前期基本計画2025〜2029年度）、2026年度当初予算、2022〜2024年度の普通会計決算に加え、中野 泰誠市長の現任期を公式出典で確認します。選挙公報の所在は確認済みで、公約原文の登録は今後の段階で行います。自治体別ページは準備中です。",
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
+  "tochigi-prefecture": {
+    name: "栃木県", type: "都道府県",
+    summary: "新とちぎ未来創造プラン（2026〜2030年度）、FY2026一般会計当初予算と福田富一知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
   },
   "tokushima-prefecture": {
     name: "徳島県", type: "都道府県",
