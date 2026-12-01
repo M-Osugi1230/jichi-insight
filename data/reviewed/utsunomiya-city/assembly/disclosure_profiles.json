@@ -1,0 +1,106 @@
+[
+ {
+  "as_of": "2026-12-01",
+  "assembly_id": "jp-local-092010-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-092010-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "定例会ごとに「議案に対する各議員の賛否」として議員別の賛否（○賛成・×反対・欠欠席・退退席・除除斥）をPDFで公表。議長は斜線で採決に加わらない。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/012/197/1005sanpi.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない（市議会広報は賛否が分かれた案件について会派の賛否の概要を掲載するにとどまる）。本データの会派別表決は議員別賛否からの集計である。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/050/024/pdf206.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（個人）ページで議員の氏名・会派等を公表。登録時点の掲載は42人で、会期中に在職した議員の一部が掲載されていない（時点差）。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/gikai/giin/meibo/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "市議会広報「あなたと市議会」No.206（令和8年10月30日発行）に令和8年第3回定例会時点の9会派44人（定数45人・欠員1人）の構成を掲載。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/050/024/pdf206.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "委員会等名簿ページで常任委員会（総務・厚生・子ども教育・環境経済・建設）等の委員構成を公表。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/gikai/giin/iinkai/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（外部サイト）で本会議録を公開。登録時点で収録範囲は令和8年第2回定例会分までと表示され、第3回定例会分は未収録のため、賛否表の性質の会議録との突合は未了。",
+    "source_url": "https://www.kensakusystem.jp/utsunomiya/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "議会中継ページで本会議のライブ中継と録画配信を公開。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/gikai/kaigi/1008636.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "会議結果ページで会期ごとの議案・陳情・議員案の件名と議決結果（決定日を含む）を公表。議案書の全文公表は確認できなかった。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/gikai/kekka/kekka/1048830/1048831.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費ページで年度・会派別に収支報告書（様式第9号）と執行状況一覧を公表。交付は会派に対し議員1人あたり月額10万円。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/gikai/kokai/1027271/1048300.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書とあわせて領収書等の写し（様式第11号・第12号）を会派別PDFで公表。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/gikai/kokai/1027271/1048300.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会等視察報告ページで常任委員会・特別委員会ごとの視察報告を公表。本段階では個別の視察レコードは登録していない。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/gikai/kokai/shisatsu/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "会議結果ページで陳情の採択・不採択（継続審査を含む）を公表し、賛否表でも陳情ごとの議員別賛否を公表。請願・陳情の制度説明も同サイトに掲載。",
+    "source_url": "https://www.city.utsunomiya.lg.jp/gikai/kekka/kekka/1048830/1048831.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "utsunomiya-city-assembly-members",
+   "utsunomiya-city-assembly-committees",
+   "utsunomiya-city-assembly-dayori-206",
+   "utsunomiya-city-assembly-vote-table-2026-3",
+   "utsunomiya-city-assembly-seimu-2025",
+   "utsunomiya-city-assembly-seimu-index",
+   "utsunomiya-city-assembly-minutes",
+   "utsunomiya-city-assembly-shisatsu",
+   "utsunomiya-city-assembly-results-2026-3"
+  ]
+ }
+]
