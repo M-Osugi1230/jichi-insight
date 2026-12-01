@@ -154,8 +154,8 @@ def test_review_registry_totals() -> None:
     packets = load_json(
         "data/entities/executives/manifesto_review_evidence_packets.json"
     )
-    assert len(reviews) == 47
-    assert len(packets) == 47
+    assert len(reviews) == 48
+    assert len(packets) == 48
     assert {p["subject_id"] for p in packets} == {r["id"] for r in reviews}
 
 
