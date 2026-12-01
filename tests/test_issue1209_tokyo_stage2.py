@@ -24,6 +24,35 @@ KPI_COUNTS = [
     3, 2, 3, 2, 1, 5, 1, 3, 2, 3, 1, 2, 3, 2, 7, 4, 6, 3, 3, 6,
     1, 1, 5, 6, 9, 4, 6, 2, 3, 2, 2, 1, 3, 2, 1, 2, 2, 1, 2, 9,
 ]
+TERM = "jp-local-130001-executive-2024-07-31"
+# Stage 3 (Issue #1209) linked Governor Koike's three bulletin
+# blocks to 23 of the 100 policies by wording correspondence
+# (inferred links); every other project stays unlinked.
+PROMISE_LINKS = {
+    "storm-flood-measures": f"{TERM}-promise-001",
+    "collapse-resistant-city": f"{TERM}-promise-001",
+    "fire-resistant-city": f"{TERM}-promise-001",
+    "utility-pole-free": f"{TERM}-promise-001",
+    "community-disaster-capacity": f"{TERM}-promise-001",
+    "childrearing-environment": f"{TERM}-promise-002",
+    "global-talent-education": f"{TERM}-promise-002",
+    "long-term-care": f"{TERM}-promise-002",
+    "human-rights": f"{TERM}-promise-002",
+    "disability-inclusion": f"{TERM}-promise-002",
+    "multicultural-coexistence": f"{TERM}-promise-002",
+    "tourism-development": f"{TERM}-promise-003",
+    "arts-culture-city": f"{TERM}-promise-003",
+    "green-preservation": f"{TERM}-promise-003",
+    "green-utilization": f"{TERM}-promise-003",
+    "renewable-energy-mainstream": f"{TERM}-promise-003",
+    "energy-efficiency": f"{TERM}-promise-003",
+    "zero-emission-mobility": f"{TERM}-promise-003",
+    "hydrogen-energy": f"{TERM}-promise-003",
+    "gx-foundation": f"{TERM}-promise-003",
+    "circular-economy": f"{TERM}-promise-003",
+    "fluorocarbon-measures": f"{TERM}-promise-003",
+    "metropolitan-government-leadership": f"{TERM}-promise-003",
+}
 CLAIM_FIELDS = {
     "registration_unit", "official_title", "selection", "purpose",
     "responsible_department", "budget_records", "official_evaluation",
@@ -51,7 +80,9 @@ def test_projects_match_the_printed_policy_structure() -> None:
         assert project["review_status"] == "reviewed"
         assert project["official_evaluation"] is None
         assert project["responsible_department"] is None
-        assert project["related_promise_ids"] == []
+        slug = project["id"].removeprefix(PREFIX)
+        expected_links = [PROMISE_LINKS[slug]] if slug in PROMISE_LINKS else []
+        assert project["related_promise_ids"] == expected_links
         assert project["budget_records"][0]["amount_yen"] is None
         assert "公表していない" in project["budget_records"][0]["note"]
 
