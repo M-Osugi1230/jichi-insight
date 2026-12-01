@@ -78,6 +78,8 @@ import matsuyamaCityFiscalRecords from "../../../data/reviewed/matsuyama-city/fi
 import matsuyamaCitySettlementRecords from "../../../data/reviewed/matsuyama-city/settlement_records.json";
 import matsuyamaCityFiscalEvidence from "../../../data/reviewed/matsuyama-city/evidence_packets.json";
 import matsuyamaCitySettlementEvidence from "../../../data/reviewed/matsuyama-city/settlement_evidence_packets.json";
+import tochigiFiscalRecords from "../../../data/reviewed/tochigi-prefecture/fiscal_records.json";
+import tochigiFiscalEvidence from "../../../data/reviewed/tochigi-prefecture/evidence_packets.json";
 import tokushimaFiscalRecords from "../../../data/reviewed/tokushima-prefecture/fiscal_records.json";
 import tokushimaSettlementRecords from "../../../data/reviewed/tokushima-prefecture/settlement_records.json";
 import tokushimaFiscalEvidence from "../../../data/reviewed/tokushima-prefecture/evidence_packets.json";
@@ -244,6 +246,7 @@ const municipalityNames: Record<MunicipalityKey, string> = {
   "takamatsu-city": "高松市",
   "aomori-city": "青森市",
   "matsuyama-city": "松山市",
+  "tochigi-prefecture": "栃木県",
   "tokushima-prefecture": "徳島県",
   "ibaraki-prefecture": "茨城県",
   "mito-city": "水戸市",
@@ -304,6 +307,7 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "takamatsu-city": [...takamatsuFiscalRecords, ...takamatsuSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "aomori-city": [...aomoriCityFiscalRecords, ...aomoriCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "matsuyama-city": [...matsuyamaCityFiscalRecords, ...matsuyamaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "tochigi-prefecture": [...tochigiFiscalRecords] as typeof fukuokaPrefectureFinance.records,
   "tokushima-prefecture": [...tokushimaFiscalRecords, ...tokushimaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "ibaraki-prefecture": [...ibarakiFiscalRecords] as typeof fukuokaPrefectureFinance.records,
   "mito-city": [...mitoCityFiscalRecords, ...mitoCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -363,6 +367,7 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "takamatsu-city": [...takamatsuFiscalEvidence, ...takamatsuSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "aomori-city": [...aomoriCityFiscalEvidence, ...aomoriCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "matsuyama-city": [...matsuyamaCityFiscalEvidence, ...matsuyamaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "tochigi-prefecture": [...tochigiFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tokushima-prefecture": [...tokushimaFiscalEvidence, ...tokushimaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "ibaraki-prefecture": [...ibarakiFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "mito-city": [...mitoCityFiscalEvidence, ...mitoCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

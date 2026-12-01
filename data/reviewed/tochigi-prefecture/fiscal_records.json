@@ -1,0 +1,68 @@
+[
+ {
+  "id": "jp-local-090000-fiscal-2026-total-revenue",
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "amount_yen": 960680000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "栃木県公報第691号（2026-03-27）告示第156号『令和8年度栃木県一般会計予算』の印字値で、公報に「令和8年3月19日成立」と明記される。歳入15款の内訳（県税280,000,000千円・地方消費税清算金119,001,000千円・地方譲与税50,300,000千円・地方特例交付金12,500,000千円・地方交付税150,000,000千円・交通安全対策特別交付金400,000千円・分担金及び負担金7,174,161千円・使用料及び手数料9,764,277千円・国庫支出金101,872,144千円・財産収入2,253,304千円・寄附金139,580千円・繰入金29,193,697千円・繰越金1,000,000千円・諸収入139,381,837千円・県債57,700,000千円）の合計が印字総額960,680,000千円と一致する（検算済み）。議案第1号（第412回通常会議）の議案本文も同額。議決は県議会の議案議決結果一覧で2026年3月19日「可決」（公式文言どおり）。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-pref-budget-2026-gazette",
+   "tochigi-pref-assembly-2026-bill-results"
+  ]
+ },
+ {
+  "id": "jp-local-090000-fiscal-2026-local-tax",
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "amount_yen": 280000000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同公報の歳入内訳表の県税の印字値。歳入15款はいずれも千円単位で印字され、その合計が歳入合計960,680,000千円と一致するため（検算済み）、県税の値も千円単位の確定値として収録する。議決は2026年3月19日「可決」のため、成立値である。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-pref-budget-2026-gazette",
+   "tochigi-pref-assembly-2026-bill-results"
+  ]
+ },
+ {
+  "id": "jp-local-090000-fiscal-2026-total-expenditure",
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "amount_yen": 960680000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同公報の印字値で、歳入総額と同額である。議決は県議会の議案議決結果一覧で2026年3月19日「可決」。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-pref-budget-2026-gazette",
+   "tochigi-pref-assembly-2026-bill-results"
+  ]
+ }
+]

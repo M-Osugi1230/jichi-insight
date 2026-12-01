@@ -26,6 +26,9 @@ import akitaFinanceCatalog from "../../../data/catalog/akita_prefecture_finance_
 import okayamaFinanceCatalog from "../../../data/catalog/okayama_prefecture_finance_sources.json";
 import yamagataFinanceCatalog from "../../../data/catalog/yamagata_prefecture_finance_sources.json";
 import aichiFinanceCatalog from "../../../data/catalog/aichi_prefecture_finance_sources.json";
+import tokushimaFinanceCatalog from "../../../data/catalog/tokushima_prefecture_finance_sources.json";
+import ibarakiFinanceCatalog from "../../../data/catalog/ibaraki_prefecture_finance_sources.json";
+import tochigiFinanceCatalog from "../../../data/catalog/tochigi_prefecture_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -89,7 +92,8 @@ export type MunicipalityKey =
   | "tokushima-city"
   | "tokushima-prefecture"
   | "ibaraki-prefecture"
-  | "mito-city";
+  | "mito-city"
+  | "tochigi-prefecture";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -440,6 +444,12 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "tochigi-prefecture": {
+    name: "栃木県", type: "都道府県",
+    summary: "新とちぎ未来創造プラン（2026〜2030年度）、FY2026一般会計当初予算と福田富一知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+  },
   "tokushima-prefecture": {
     name: "徳島県", type: "都道府県",
     summary: "徳島新未来創生総合計画（2024〜2028年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算と後藤田正純知事の現任期を確認します。",
@@ -507,6 +517,9 @@ export const sourceCatalog = [
   ...(yamagataFinanceCatalog.records as SourceRecord[]),
   ...(akitaFinanceCatalog.records as SourceRecord[]),
   ...(aichiFinanceCatalog.records as SourceRecord[]),
+  ...(tokushimaFinanceCatalog.records as SourceRecord[]),
+  ...(ibarakiFinanceCatalog.records as SourceRecord[]),
+  ...(tochigiFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),
