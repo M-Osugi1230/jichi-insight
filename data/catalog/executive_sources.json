@@ -1,5 +1,5 @@
 {
-  "version": "0.86.0",
+  "version": "0.87.0",
   "updated_at": "2026-12-02",
   "scope": "pilot",
   "records": [
@@ -4398,6 +4398,20 @@
       "review_status": "reviewed",
       "notes": "2024年市長選挙の得票（小川晶60,486票・山本龍46,387票、投票率39.39%）を伝える報道記事。市選管の公式開票資料は未確認であり、本出典は報道値の根拠としてのみ用い、公式資料が確認できれば差し替える（Issue #1208）。",
       "confidence": "high"
+    },
+    {
+      "id": "maebashi-city-mayor-election-2026-bulletin",
+      "municipality_key": "maebashi-city",
+      "organization": "前橋市選挙管理委員会",
+      "category": "election",
+      "title": "令和8年前橋市長選挙 選挙公報（前橋市選挙管理委員会）",
+      "url": "https://www.city.maebashi.gunma.jp/material/files/group/106/R8_sityousenkyosenkyokouhou.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "2026年1月12日執行の前橋市長選挙の選挙公報（候補者5名、候補者欄は画像形式、2ページ）。市の現行公式サイトに現存する公式PDF（2026年12月2日にHTTP 200で取得）。取得ファイルは3,341,808バイト、SHA-256: 0bec27e33e1ff6ba169b6c938a245ed0d163edd489ea7bad7e292da569ba508e で、選挙期間中の2026年1月7日に Wayback Machine へ捕捉された同一URLのファイルとバイト単位で一致する。公約登録の原典（Issue #1208）。"
     }
   ]
 }

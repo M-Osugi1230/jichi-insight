@@ -36,10 +36,12 @@ The FY2026 local tax (57,467,368 thousand yen) is printed in
 Table 2 of the city's FY2026 initial-budget materials; the 22
 revenue items sum to the already-registered general account
 total 161,841,682 thousand yen, and the mayor's rounded
-summary figure was not used. Neither the 2026 nor the 2024
-election bulletin could be located on the city's current
-official pages, so the search record stays follow_up_required
-until the full search at stage 3.
+summary figure was not used. At stage 1 neither the 2026 nor
+the 2024 election bulletin could be located from the city's
+current official pages, so the search record stayed
+follow_up_required; at stage 3 the 2026 bulletin was found on
+the city's current official site and the search closed as
+source_registered (see test_issue1208_maebashi_city_stage3.py).
 """
 from __future__ import annotations
 
@@ -115,7 +117,10 @@ def test_maebashi_mayor_terms() -> None:
     # city's official newsletter.
     assert current["term_end"] == "2028-02-27"
     assert current["election_date"] == "2026-01-12"
-    assert current["manifesto_source_ids"] == []
+    # Stage 3 registered the 2026 bulletin and connected it.
+    assert current["manifesto_source_ids"] == [
+        "maebashi-city-mayor-election-2026-bulletin"
+    ]
 
     packets = load_json("data/entities/executives/evidence_packets.json")
     first_packet = next(p for p in packets if p["subject_id"] == TERM1_ID)
@@ -148,12 +153,17 @@ def test_maebashi_mayor_terms() -> None:
     assert current_packet["open_questions"]
 
 
-def test_maebashi_manifesto_search_follow_up_required() -> None:
+def test_maebashi_manifesto_search_closed_at_stage3() -> None:
+    # Stage 1 left the search follow_up_required; stage 3 found
+    # the 2026 bulletin on the city's current official site and
+    # closed the search as source_registered.
     searches = load_json(
         "data/entities/executives/manifesto_source_searches.json"
     )
     search = next(s for s in searches if s["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM2_ID
-    assert search["result_status"] == "follow_up_required"
-    assert search["manifesto_source_ids_found"] == []
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "maebashi-city-mayor-election-2026-bulletin"
+    ]
     assert search["nonexistence_claim"] is False
