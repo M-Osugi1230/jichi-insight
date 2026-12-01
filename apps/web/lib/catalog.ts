@@ -450,6 +450,7 @@ export const municipalityMeta: Record<
     summary: "第7次総合計画（基本構想2023〜2032年度・後期基本計画2023〜2027年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、佐藤栄一市長の現任期を公式出典で確認します。",
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 56項目（財政レコード5件・決算51件）",
+  },
   "tochigi-prefecture": {
     name: "栃木県", type: "都道府県",
     summary: "新とちぎ未来創造プラン（2026〜2030年度）、FY2026一般会計当初予算と福田富一知事の現任期を確認します。",
