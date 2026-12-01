@@ -650,15 +650,13 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-082015": "2023-05-29",
         "jp-local-032018": "2023-09-02",
         "jp-local-100005": "2023-07-28",
-        # Maebashi City's current term start (2026-01-14) is a
-        # constructed value: no official document printing the
-        # start day was located. The city's newsletter places
-        # the certificate ceremony on 2026-01-13 and a wire
-        # report attributed a "from the 13th" explanation to
-        # the city, while press reports put the first day at
-        # the office on 2026-01-14; the discrepancy is recorded
-        # in the evidence packet as an open question.
-        "jp-local-102016": "2026-01-14",
+        # Maebashi City's current term start is 2026-01-13,
+        # following the city's own explanation (wire report)
+        # and the certificate ceremony date in the city's
+        # newsletter; no official document printing the start
+        # day was located, so the packet keeps that
+        # confirmation as an open question.
+        "jp-local-102016": "2026-01-13",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's start, and the fifth term's start is

@@ -19,13 +19,15 @@ term is registered as completed and the current term runs to
 the original expiry 2028-02-27 under Article 259-2, which the
 newsletter states directly ("任期は令和10年2月27日まで").
 
-The current term's start (2026-01-14) is a constructed value:
-no official document printing the start day was located. The
+The current term's start is registered as 2026-01-13: no
+official document printing the start day was located, but the
 city newsletter places the certificate ceremony on
-2026-01-13, and a wire report attributed a "from the 13th"
-explanation to the city, while press reports put the first
-day at the office on 2026-01-14; the discrepancy is recorded
-in the evidence packet as an open question. The 2024 vote
+2026-01-13 and a wire report attributed a "from the 13th"
+explanation to the city. The first day at the office
+(2026-01-14, per press reports) is not the legal start and
+was not adopted; the packet records the reasoning and keeps
+the printed-official-document confirmation as an open
+question. The 2024 vote
 counts (Ogawa 60,486, Yamamoto 46,387) remain press-reported
 values pending the city election commission's official ballot
 report.
@@ -48,7 +50,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data" / "reviewed" / "maebashi-city"
 MID = "jp-local-102016"
 TERM1_ID = "jp-local-102016-executive-2024-02-28"
-TERM2_ID = "jp-local-102016-executive-2026-01-14"
+TERM2_ID = "jp-local-102016-executive-2026-01-13"
 SEARCH_ID = "manifesto-source-search-maebashi-city-2026"
 
 
@@ -107,7 +109,7 @@ def test_maebashi_mayor_terms() -> None:
 
     assert current["person_name"] == "小川 晶"
     assert current["status"] == "current"
-    assert current["term_start"] == "2026-01-14"
+    assert current["term_start"] == "2026-01-13"
     # The current term is the residue of the 2024 cycle under
     # Article 259-2; the expiry is stated directly in the
     # city's official newsletter.
