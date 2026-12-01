@@ -142,7 +142,20 @@ def test_projects_register_all_7_pillars() -> None:
         assert "KPI" in evaluation["rating"]
         assert p["responsible_department"] is None
         assert p["target_population"] is None
-        assert p["related_promise_ids"] == []
+        # Stage 3 (governor promises, Issue #1208) linked four
+        # pillars to bulletin items bidirectionally; the other
+        # pillars have no bulletin counterpart and stay unlinked.
+        term = "jp-local-100005-executive-2023-07-28"
+        expected_links = {
+            "co-creation-community": [
+                f"{term}-promise-002",
+                f"{term}-promise-005",
+            ],
+            "citizen-activity-society": [f"{term}-promise-004"],
+            "disaster-resilience": [f"{term}-promise-005"],
+            "regional-economic-circulation": [f"{term}-promise-006"],
+        }
+        assert p["related_promise_ids"] == expected_links.get(EXPECTED[i][0], [])
         assert "総括評価（詳細）のKPI番号" in p["purpose"]
 
 
