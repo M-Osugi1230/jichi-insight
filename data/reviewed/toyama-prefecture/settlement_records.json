@@ -1,0 +1,2065 @@
+[
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 643086782000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の千円単位の値を円換算し、富山県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 614212503000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 170733362000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 28874279000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 27708584000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 1165695000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 0.4,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 307388299000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 60666530000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 3441379000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 26702331000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 30522820000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 1139487713000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 795949163000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 343538550000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 93.8,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 13.8,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 223.7,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.45346,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 1037319,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）の値を、富山県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金・特別地方消費税交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 972336000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 33939413000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 72220376000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 33494902000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 1658573000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 45497490000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 99465000000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 78254127000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 24678306000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 100355090000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 551533000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 90635558000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "miscellaneous_payments",
+    "label": "諸支出金",
+    "amount_yen": 5047000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 72164000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 908346000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 646741000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 27335783000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 193650000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 8690000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 410335000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 2909043000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2022",
+   "toyama-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（富山県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 223597523000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 125954224000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 90601057000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 7065612000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 90577687000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 285011451000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 31170944000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 7577691000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 155134068000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 5145870000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 10170587000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 288621000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 75523670000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 105603529000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 105051996000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 68136234000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 24220202000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 551533000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 617351150000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の千円単位の値を円換算し、富山県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 588990295000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 171242294000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 28360855000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 26983587000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 1377268000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 0.4,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 309874046000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 61415984000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 2556494000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 23974991000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 34884499000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 1100305939000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 787916633000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 312389306000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 93.2,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 13.8,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 217.7,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.44924,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 1028440,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）の値を、富山県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金・特別地方消費税交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 1002798000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 32038747000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 70987968000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 22615502000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 1721668000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 39696348000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 95980710000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 76587377000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 24514964000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 96597701000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 3573053000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 90712981000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "miscellaneous_payments",
+    "label": "諸支出金",
+    "amount_yen": 4364000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 56128000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 1054785000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 1150082000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 27160442000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 191657000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 46756000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 489811000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 2806453000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2023",
+   "toyama-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（富山県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 216430394000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 119379735000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 91147577000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 6401462000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 90649197000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 273080486000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 25432818000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 8132939000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 139272286000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 4871811000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 12217468000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 269425000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 82883739000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 99479415000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 95906362000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 60752190000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 21737475000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 3573053000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 618553650000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の千円単位の値を円換算し、富山県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 589846555000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 178329686000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 28707095000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 27155440000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 1551655000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 0.5,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 314589744000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 63471192000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 3734377000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 29455919000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 30280896000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 1068247985000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 783979357000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 284268628000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 93.5,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 13.9,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 203,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.46593,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 1019004,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）の値を、富山県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 1012931000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 36842236000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 74980774000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 16043655000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 2062490000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 40608168000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 68649633000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 79552941000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 25506974000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 105882778000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 12212038000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 91643885000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "miscellaneous_payments",
+    "label": "諸支出金",
+    "amount_yen": 5254000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 82626000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 1449304000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 1863954000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 27638117000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 187469000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 548727000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 3072601000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-160008",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "toyama-prefecture-mic-settlement-card-fy2024",
+   "toyama-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-160008-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（富山県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 227083439000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 129137477000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 93442820000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 6363064000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 91582898000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 251500185000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 25929236000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 9640437000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 135120080000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 5549332000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 15196506000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 238592000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 59826002000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 111262931000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 99050893000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 60142245000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 24378376000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 12212038000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ }
+]
