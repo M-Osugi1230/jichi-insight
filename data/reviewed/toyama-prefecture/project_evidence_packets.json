@@ -1,0 +1,1274 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.21）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「こども・子育て」であり、政策の柱1「未来に向けた人づくり」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（6件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.21）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.21）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標6件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-children-and-childcare",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-children-and-childcare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.25）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「教育」であり、政策の柱1「未来に向けた人づくり」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（5件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.25）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.25）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標5件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-education",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-education",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.29）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「文化・スポーツ」であり、政策の柱1「未来に向けた人づくり」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（3件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.29）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.29）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標3件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-culture-and-sports",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-culture-and-sports",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.33）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「健康・医療・福祉」であり、政策の柱1「未来に向けた人づくり」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（7件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.33）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.33）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標7件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-health-medical-welfare",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-health-medical-welfare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.37）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「スタートアップ」であり、政策の柱1「未来に向けた人づくり」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（3件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.37）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.37）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標3件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-startup",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-startup",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.41）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「人材活躍・共生」であり、政策の柱1「未来に向けた人づくり」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（5件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.41）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.41）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標5件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-talent-and-coexistence",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-talent-and-coexistence",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.45）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「インフラ・県土強靭化」であり、政策の柱2「新しい社会経済システムの構築」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（6件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.45）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.45）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標6件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-infrastructure-and-resilience",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-infrastructure-and-resilience",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.49）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「まちづくり・交通」であり、政策の柱2「新しい社会経済システムの構築」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（2件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.49）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.49）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標2件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-community-and-transport",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-community-and-transport",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.53）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「農林水産」であり、政策の柱2「新しい社会経済システムの構築」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（3件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.53）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.53）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標3件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-agriculture-forestry-fisheries",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-agriculture-forestry-fisheries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.57）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「産業・GX」であり、政策の柱2「新しい社会経済システムの構築」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（3件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.57）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.57）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標3件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-industry-and-gx",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-industry-and-gx",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.61）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「観光」であり、政策の柱2「新しい社会経済システムの構築」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（3件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.61）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.61）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標3件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-tourism",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-tourism",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2章の政策分野の構造と、第3章「計画の進行管理」の政策評価の記載。",
+    "review_note": "段階1の plan_review の next_action（12の政策分野の下で個別事業と政策指標を登録する方針）とも一致する。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "登録単位は計画の12の政策分野とした。計画書第3章は、毎年、12の政策分野について客観的指標等に基づく成果目標の達成度を検証する政策評価により進行管理を行うと定めており、成果目標（政策指標）は政策分野ごとに設定され、県の政策評価も政策分野単位で行われるため、政策分野を登録単位とする構造が計画自身の進捗管理構造と一致する。分野の下の主要施策は取組の記述であり、独自の指標・公式評価は設定されていないため登録単位としない。2つの政策の柱は parent_policy として記録した。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標とは混同しないため登録していない。重点的に推進する人口減少対策は分野横断の再掲であり、独自の指標は設定されていないため登録単位としない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2章の当該政策分野の見出し（冊子p.65）。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野の名称は計画書第2章の印字どおり「環境」であり、政策の柱2「新しい社会経済システムの構築」に位置付けられている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2章の12の政策分野の一覧と、各分野の「5年後の姿（成果目標）」の〈現状〉〈目標〉の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である12の政策分野の全件を登録した。本分野の政策指標は、計画書の当該分野の成果目標に〈現状〉〈目標〉として印字された指標の全件（5件）であり、1つの指標名で複数の構成要素（学年別・男女別・職場/地域別・発生件数/死者数など）が別行で印字されている場合は構成要素ごとに分けて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の記載（冊子p.65）。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "分野の目的は計画書第2章の当該政策分野の「10年後の目指す姿」と「5年後の姿（成果目標）」の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策分野単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進は企画室ウェルビーイング・総合計画推進課が担うが、分野ごとの担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策分野単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "政策分野単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "計画書第3章の進行管理の記載および県公式の計画ページ（2026年12月2日確認）。",
+    "review_note": "未公表の評価を推測で補完していない。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "計画は毎年、政策分野ごとに政策評価を行うが、本計画に基づく初回の政策評価は2026年12月2日時点で未公表であるため、official_evaluationは未接続（null）とし、各政策指標の実績値も登録していない。評価が公表された場合は登録を更新する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2章の当該政策分野の成果目標の〈現状〉〈目標〉の印字（冊子p.65）。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "toyama-pref-plan-booklet"
+    ],
+    "statement": "本分野の政策指標5件は、計画書の成果目標に〈現状〉〈目標〉として印字された値の全件である。現状値の基準年は指標ごとに印字されていないため期間は「現状値」とし、目標は計画期間（2025〜2029年度）の最終年度（2029年度）を目標年次とする5年後の成果目標として登録した。「80万人」「10万人」「100%に近づける」「増加」「減少」「上昇」「平均寿命の増加を上回る増加」のように数値以外・概数で印字された目標は、換算や推測を行わず印字どおりの文言で登録した。初回政策評価が未公表のため実績値は登録せず、assessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（SHA-256は段階1の財政カタログ toyama-pref-plan-document の記録と一致）、および計画決定の報道発表（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "toyama-pref-plan-portal",
+     "toyama-pref-plan-booklet",
+     "toyama-pref-plan-release"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-160008-project-2025-environment",
+  "open_questions": [
+   "本計画に基づく初回の政策評価は2026年12月2日時点で未公表である。公表された場合は、政策分野ごとの評価と各政策指標の実績値・達成状況を登録に接続する。",
+   "政策分野単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "政策指標の現状値について、指標ごとの基準年は計画書に印字されていない。県が政策評価等で基準年を公表した場合は定義を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-160008-project-2025-environment",
+  "subject_type": "project"
+ }
+]
