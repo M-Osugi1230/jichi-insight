@@ -132,7 +132,12 @@ def test_projects_register_all_20_policies() -> None:
         assert p["official_evaluation"] is None
         assert p["responsible_department"] is None
         assert p["target_population"] is None
-        assert p["related_promise_ids"] == []
+        # Stage 3 (Issue #1188) linked each policy to the
+        # promise registered from the gazette box of its
+        # challenge (five policies per challenge, in order).
+        assert p["related_promise_ids"] == [
+            f"jp-local-080004-executive-2025-09-26-promise-{i // 5 + 1:03d}"
+        ]
         assert "施策は" in p["purpose"]
         assert "主要指標は" in p["purpose"]
 
