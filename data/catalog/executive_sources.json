@@ -1,5 +1,5 @@
 {
-  "version": "0.83.0",
+  "version": "0.84.0",
   "updated_at": "2026-12-01",
   "scope": "pilot",
   "records": [
@@ -3845,13 +3845,13 @@
       "organization": "宇都宮市選挙管理委員会",
       "category": "election",
       "title": "令和6年宇都宮市長選挙 選挙公報（宇都宮市選挙管理委員会）",
-      "url": "https://web.archive.org/web/20241117052235/https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/033/828/r6/senkyokohor6.pdf",
+      "url": "https://web.archive.org/web/20241117052235/https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/025/509/senkyokohor6.pdf",
       "source_kind": "document",
       "availability": "published",
       "indexed_at": "2026-12-01",
       "review_status": "reviewed",
       "confidence": "high",
-      "notes": "2024年11月17日執行の宇都宮市長選挙の選挙公報（候補者4名、候補者欄は画像形式、2ページ）。市公式PDFは現行サイトで404だが、Wayback Machine の捕捉3件（2024-11-15・2024-11-17の2件）のダイジェストが一致し同一性を担保できる。取得ファイルは2,599,728バイト、SHA-256: 40fc4fda8e13cdaeed0356c565779279f4d86ac723c313ebafc196fd42438716。公約登録の原典。"
+      "notes": "2024年11月17日執行の宇都宮市長選挙の選挙公報（候補者4名、候補者欄は画像形式、2ページ）。市公式PDFは現行サイトで404だが、Wayback Machine の捕捉3件（2024-11-15・2024-11-17の2件）のダイジェストが一致し同一性を担保できる。取得ファイルは2,599,728バイト、SHA-256: 40fc4fda8e13cdaeed0356c565779279f4d86ac723c313ebafc196fd42438716。公約登録の原典。段階3（2026年12月1日）で、登録URLの公式パスの転記誤り（001/033/828）を正しいパス（001/025/509）へ是正した。是正後の捕捉（同一時刻2024年11月17日）から再取得したファイルのSHA-256が記録値と一致することを確認した。"
     },
     {
       "id": "utsunomiya-city-election-schedule",
@@ -4047,7 +4047,7 @@
       "indexed_at": "2026-12-01",
       "review_status": "reviewed",
       "confidence": "medium",
-      "notes": "報道資料（一次資料ではない）。2023-04-23執行の水戸市長選挙の開票結果として、高橋靖67,194票（当選）・大内久美子24,788票、投票率42.58%、当日有権者数221,413人を掲載する。朝日新聞の報道（mito-city-mayor-election-2023-results-asahi）と数値が一致する。水戸市選挙管理委員会の公式な開票結果資料は市の現行公式サイトでは確認できておらず、得票数の公式確定は市選管の公式文書（令和5年度選挙管理委員会事務報告書等）による照合を残作業とする。"
+      "notes": "報道資料（一次資料ではない）。2023-04-23執行の水戸市長選挙の開票結果として、高橋靖67,194票（当選）・大内久美子24,788票、投票率42.58%、当日有権者数221,413人を掲載する。朝日新聞の報道（mito-city-mayor-election-2023-results-asahi）と数値が一致する。水戸市選挙管理委員会の公式な開票結果資料は市の現行公式サイトでは確認できておらず、得票数の公式確定は市選管の公式文書（令和5年度選挙管理委員会事務報告書等）による照合を残作業とする。なお段階3（2026年12月1日）で、市の現行公式サイトに候補者別得票を含む公式の投・開票状況ページ（mito-city-mayor-election-2023-results）が現存することを確認した。"
     },
     {
       "id": "mito-city-mayor-election-2023-results-asahi",
@@ -4061,7 +4061,7 @@
       "indexed_at": "2026-12-01",
       "review_status": "reviewed",
       "confidence": "medium",
-      "notes": "報道資料（一次資料ではない）。水戸市長選挙で高橋靖氏が4選したことと得票数を報じ、東京新聞の開票結果と数値が一致する。得票数の公式確定は市選管の公式文書による照合を残作業とする。"
+      "notes": "報道資料（一次資料ではない）。水戸市長選挙で高橋靖氏が4選したことと得票数を報じ、東京新聞の開票結果と数値が一致する。得票数の公式確定は市選管の公式文書による照合を残作業とする。なお段階3（2026年12月1日）で、市の現行公式サイトに候補者別得票を含む公式の投・開票状況ページ（mito-city-mayor-election-2023-results）が現存することを確認した。"
     },
     {
       "id": "mito-city-election-commission-annual-report-fy2024",
@@ -4075,7 +4075,49 @@
       "indexed_at": "2026-12-01",
       "review_status": "reviewed",
       "confidence": "high",
-      "notes": "市選挙管理委員会事務局の年度報告書で、市公式サイトに掲載される。令和6年10月27日執行の衆議院議員総選挙の結果等を収録する（2026-12-01に直接確認）。市選管には年度報告書に選挙結果を収録して公式サイトで公表する慣行があり、令和5年度分には令和5年4月23日執行の市長選挙の結果が収録される見込みである。段階3で令和5年度分を取得し、市長選の得票数の公式確定と選挙公報の転載の有無を確認する。"
+      "notes": "市選挙管理委員会事務局の年度報告書で、市公式サイトに掲載される。令和6年10月27日執行の衆議院議員総選挙の結果等を収録する（2026-12-01に直接確認）。市選管には年度報告書に選挙結果を収録して公式サイトで公表する慣行があり、令和5年度分には令和5年4月23日執行の市長選挙の結果が収録される見込みである。段階3で令和5年度分を取得し、市長選の得票数の公式確定と選挙公報の転載の有無を確認する。段階3では Wayback Machine の捕捉照合により選挙公報の原典を特定したため、令和5年度事務報告書による確認経路は未完のまま終了した。"
+    },
+    {
+      "id": "mito-city-mayor-election-2023-bulletin",
+      "municipality_key": "mito-city",
+      "organization": "水戸市選挙管理委員会",
+      "category": "election",
+      "title": "令和5年水戸市長選挙 選挙公報（水戸市選挙管理委員会）",
+      "url": "https://web.archive.org/web/20230418022112/https://www.city.mito.lg.jp/uploaded/attachment/30553.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-01",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "2023年4月23日執行の水戸市長選挙の選挙公報（候補者2名、候補者欄は画像形式、2ページ）。市公式PDF（uploaded/attachment/30553.pdf）は現行サイトで404だが、選挙期間中の2023年4月18日に Wayback Machine へ捕捉されており、その捕捉分を原典として採用した。取得ファイルは1,551,294バイト、SHA-256: 82e54be53eafb9a3a62abee9d964f5d08a0c05d0e7d18a3dfb619e43f21204ee で、選挙ドットコムCDNに掲載された複写（mito-city-mayor-election-2023-bulletin-copy-go2senkyo）とダイジェストが一致する。公約登録の原典。"
+    },
+    {
+      "id": "mito-city-mayor-election-2023-results",
+      "municipality_key": "mito-city",
+      "organization": "水戸市",
+      "category": "election",
+      "title": "令和5年4月23日執行 水戸市長・水戸市議会議員一般選挙 投・開票状況（水戸市公式サイト）",
+      "url": "https://www.city.mito.lg.jp/page/41017.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-12-01",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "市の現行公式サイトに現存する公式の投・開票状況ページ（2023年4月23日更新）。市長選挙の候補者別得票・無効投票数・当日有権者数・投票率を掲載する。段階1では公式の開票結果資料は現行公式サイトで確認できていなかったが、段階3（2026年12月1日）の探索で本ページの現存を確認した。本レコードは探索の証跡として登録するものであり、得票数を他のレコードへ転記するものではない。"
+    },
+    {
+      "id": "mito-city-mayor-election-2023-bulletin-copy-go2senkyo",
+      "municipality_key": "mito-city",
+      "organization": "選挙ドットコム（イチニ株式会社）",
+      "category": "election",
+      "title": "令和5年 水戸市長選挙 選挙公報（選挙ドットコム掲載の複写）",
+      "url": "https://prod-cdn.go2senkyo.com/public/senkyo_koho/23355/広報184水戸市長選挙_23355_44774.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-01",
+      "review_status": "reviewed",
+      "confidence": "medium",
+      "notes": "民間選挙情報サイト「選挙ドットコム」のCDNに掲載された、水戸市選挙管理委員会発行の選挙公報の複写。SHA-256（82e54be53eafb9a3a62abee9d964f5d08a0c05d0e7d18a3dfb619e43f21204ee）が市公式URLの Wayback Machine 捕捉と一致し、原典の同一性の担保に用いた。複写自体は原典として採用しない。"
     }
   ]
 }

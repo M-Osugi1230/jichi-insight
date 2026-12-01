@@ -47,6 +47,27 @@ EXPECTED = [
     ("smart-livable-town", "スマートで暮らしやすい「まち」づくりプロジェクト"),
     ("environment-next-generation", "次世代につなぐ環境立県プロジェクト"),
 ]
+
+# Stage-3 follow-up: each project is linked from exactly one
+# governor promise (inferred links; see the stage-3 test).
+_TERM = "jp-local-090000-executive-2024-12-09"
+EXPECTED_PROMISE_LINKS = [
+    f"{_TERM}-promise-001",
+    f"{_TERM}-promise-002",
+    f"{_TERM}-promise-001",
+    f"{_TERM}-promise-004",
+    f"{_TERM}-promise-004",
+    f"{_TERM}-promise-004",
+    f"{_TERM}-promise-003",
+    f"{_TERM}-promise-003",
+    f"{_TERM}-promise-003",
+    f"{_TERM}-promise-003",
+    f"{_TERM}-promise-003",
+    f"{_TERM}-promise-003",
+    f"{_TERM}-promise-005",
+    f"{_TERM}-promise-005",
+    f"{_TERM}-promise-005",
+]
 KPI_COUNTS = [9, 11, 12, 11, 13, 12, 10, 14, 9, 6, 9, 11, 10, 9, 9]
 STRATEGIES = (
     ["重点戦略1「人づくり戦略」"] * 3
@@ -140,7 +161,10 @@ def test_projects_register_all_15_projects() -> None:
         assert p["official_evaluation"] is None
         assert p["responsible_department"] is None
         assert p["target_population"] is None
-        assert p["related_promise_ids"] == []
+        # The stage-3 follow-up linked every project to exactly
+        # one governor promise (inferred from the pillar and
+        # strategy wording); see EXPECTED_PROMISE_LINKS below.
+        assert p["related_promise_ids"] == [EXPECTED_PROMISE_LINKS[i]]
         assert "プロジェクトの目標は" in p["purpose"]
         assert "成果指標" in p["purpose"]
 

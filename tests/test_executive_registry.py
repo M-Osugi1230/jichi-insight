@@ -41,8 +41,8 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 291
-    assert len({record["id"] for record in catalog["records"]}) == 291
+    assert len(catalog["records"]) == 294
+    assert len({record["id"] for record in catalog["records"]}) == 294
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
@@ -854,12 +854,15 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     assert by_municipality["jp-local-080004"]["manifesto_source_ids"] == [
         "ibaraki-pref-governor-election-2025-bulletin"
     ]
-    # Mito City: the 2023 bulletin could not be located on the
-    # city's current official pages at the stage-1 initial
-    # search, so no source is connected yet; the full search
-    # (including the election commission's FY2023 annual
-    # report) is stage 3.
-    assert by_municipality["jp-local-082015"]["manifesto_source_ids"] == []
+    # Mito City: the stage-1 initial search could not locate
+    # the 2023 bulletin on the city's current official pages,
+    # but the stage-3 full search identified it as a Wayback
+    # Machine capture of the city's official PDF (digest-
+    # matched against the go2senkyo copy), so the bulletin is
+    # now connected to the term.
+    assert by_municipality["jp-local-082015"]["manifesto_source_ids"] == [
+        "mito-city-mayor-election-2023-bulletin"
+    ]
     # Ehime Prefecture registers the 2026 bulletin on the fifth
     # term, which started 2026-12-01 (Issue #706). The list order
     # puts the fifth term after the fourth, so the

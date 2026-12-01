@@ -21,6 +21,15 @@ not be located on the current official pages either, so the
 manifesto search is recorded as follow_up_required for the
 full stage-3 search and no promises are created.
 
+Stage 3 (a later change) closed both open points: the
+bulletin original was identified as a Wayback Machine capture
+of the city's official PDF and three promises were registered,
+and the city's official results page was confirmed to exist on
+the current official site (the vote count itself was still not
+registered anywhere). The assertions below reflect that
+post-stage-3 state where they concern the search and the term's
+manifesto sources.
+
 The FY2026 local tax (46,137,000 thousand yen) is printed in
 the city's official budget overview; its seven breakdown items
 sum exactly to the printed total, and the revenue total agrees
@@ -105,9 +114,12 @@ def test_mito_mayor_term_and_votes() -> None:
     # calculation.
     assert term["term_end"] == "2027-05-28"
     assert term["election_date"] == "2023-04-23"
-    # No bulletin has been located yet, so no manifesto source
-    # is connected to the term.
-    assert term["manifesto_source_ids"] == []
+    # Stage 1 connected no manifesto source; stage 3 located
+    # the bulletin (a Wayback Machine capture of the city's
+    # official PDF) and connected it to the term.
+    assert term["manifesto_source_ids"] == [
+        "mito-city-mayor-election-2023-bulletin"
+    ]
     assert len([t for t in terms if t["municipality_id"] == MID]) == 1
 
     packets = load_json("data/entities/executives/evidence_packets.json")
@@ -129,15 +141,17 @@ def test_mito_manifesto_search_registered() -> None:
     searches = load_json("data/entities/executives/manifesto_source_searches.json")
     search = next(s for s in searches if s["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM_ID
-    # Stage 1 is the initial search: the bulletin could not be
-    # located on the city's current official pages, but the
-    # commission's FY2023 annual report remains a concrete
-    # route, so the search stays follow_up_required for the
-    # full stage-3 search. No nonexistence is claimed.
-    assert search["result_status"] == "follow_up_required"
-    assert search["manifesto_source_ids_found"] == []
+    # Stage 1 was the initial search (follow_up_required). The
+    # stage-3 full search identified the bulletin as a Wayback
+    # Machine capture of the city's official PDF (digest-matched
+    # against the go2senkyo copy), so the search is now closed
+    # as source_registered. No nonexistence was ever claimed.
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "mito-city-mayor-election-2023-bulletin"
+    ]
     assert search["nonexistence_claim"] is False
-    assert search["confidence"] == "medium"
+    assert search["confidence"] == "high"
 
     catalog = load_json("data/catalog/executive_sources.json")
     record = next(
