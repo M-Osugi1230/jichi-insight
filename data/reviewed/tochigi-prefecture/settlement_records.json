@@ -1,0 +1,2023 @@
+[
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 1010319939000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の千円単位の値を円換算し、栃木県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 979908390000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 317897923000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 30411549000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 9387176000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 21024373000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 4.7,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 451844183000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 106635364000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 24440268000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 34676363000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 47518733000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 1153053819000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 632768297000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 520285522000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 93.3,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 9.5,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 103.7,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.61003,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 1929434,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 1247855000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 49666165000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 129985446000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 80874832000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 1665584000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 37499776000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 182082809000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 105262898000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 44053261000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 189378678000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 2247825000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 95902685000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 76265000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 1472624000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 1093002000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 50178901000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 1616649000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 11044000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 760744000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 4831347000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2022",
+   "tochigi-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（栃木県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。投資及び出資金・前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 333254435000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 216977004000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 158554888000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 20453614000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 95823817000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 502308165000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 45054164000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 6933064000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 276172220000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 11086358000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 17582427000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 145479932000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 144345790000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 142098883000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 86947914000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 48934028000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 2246907000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 931727812000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の千円単位の値を円換算し、栃木県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 912533087000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 318940283000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 19194725000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 9143354000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 10051371000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 2.2,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 457322530000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 120357793000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 37613863000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 32812116000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 49931814000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 1136577637000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 650297334000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 486280303000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 92.6,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 9.4,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 102.8,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.60422,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 1916787,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 1403380000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 63810976000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 129628945000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 40794228000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 1682296000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 42021129000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 152590596000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 106024768000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 43198716000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 174652253000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 1187355000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 95055739000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 66759000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 1549157000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 1792397000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 49857060000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 1552373000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 60157000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 939855000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 4664948000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2023",
+   "tochigi-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（栃木県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。投資及び出資金・前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 321684083000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 207670871000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 159019743000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 19046216000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 94966996000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 448257205000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 29480998000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 7050456000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 225773704000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 10604505000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 32251847000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 143095695000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 142591799000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 141404444000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 87641106000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 47391895000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 1187355000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 921925761000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の千円単位の値を円換算し、栃木県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 901765533000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 332792386000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 20160228000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 8163105000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 11997123000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 2.6,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 465236085000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 114068361000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 29537222000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 33609794000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 50921345000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 1111409527000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 664523144000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 446886383000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 92.8,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 9.4,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 102.9,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.61911,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 1904173,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）の値を、栃木県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 1364120000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 51899007000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 137768087000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 42715544000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 1676162000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 38278114000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 127752504000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 103784956000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 45592233000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 186648945000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 2136370000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 96566048000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 106898000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 2153549000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 3060445000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 52232199000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 1537142000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 1048580000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 5444630000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-090000",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tochigi-prefecture-mic-settlement-card-fy2024",
+   "tochigi-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-090000-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（栃木県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。投資及び出資金・前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 335013927000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 219232996000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 162450421000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 19286021000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 96494910000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 427985162000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 30220235000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 7098252000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 232731252000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 10765656000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 23415284000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 123754483000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 138766444000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 136630074000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 83766978000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 46802919000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 2136370000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ }
+]

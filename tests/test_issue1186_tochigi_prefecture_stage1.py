@@ -20,7 +20,11 @@ stated directly in the federation of prefectural election
 commissions' governor list and cross-checked against Utsunomiya
 City's official upcoming-elections table; the term start is a
 construction from the previous term's expiry and stays an open
-question. Settlement records are not registered in this stage.
+question. The FY2022-FY2024 settlements were registered
+afterwards in the stage-1 extension (see
+test_issue1186_tochigi_prefecture_stage1_settlements.py);
+FY2025 settlements were still before the settlement special
+committee and remain pending.
 """
 from __future__ import annotations
 
@@ -45,7 +49,7 @@ def test_municipality_identity() -> None:
     assert municipality["name_ja"] == "栃木県"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["last_verified_at"] == "2026-12-01"
 
 
@@ -145,6 +149,6 @@ def test_manifesto_source_search_registration() -> None:
 def test_finance_source_catalog_shape() -> None:
     catalog = load_json(ROOT / "data" / "catalog" / "tochigi_prefecture_finance_sources.json")
     assert catalog["scope"] == "cluster25-tochigi-deep-dive"
-    assert len(catalog["records"]) == 7
+    assert len(catalog["records"]) == 14
     assert all(r["municipality_key"] == "tochigi-prefecture" for r in catalog["records"])
     assert all(r["review_status"] == "reviewed" for r in catalog["records"])
