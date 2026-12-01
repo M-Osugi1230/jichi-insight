@@ -87,7 +87,8 @@ export type MunicipalityKey =
   | "yamagata-city"
   | "matsuyama-city"
   | "tokushima-city"
-  | "tokushima-prefecture";
+  | "tokushima-prefecture"
+  | "ibaraki-prefecture";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -443,6 +444,12 @@ export const municipalityMeta: Record<
     summary: "徳島新未来創生総合計画（2024〜2028年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算と後藤田正純知事の現任期を確認します。",
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "ibaraki-prefecture": {
+    name: "茨城県", type: "都道府県",
+    summary: "第3次茨城県総合計画（2026〜2029年度）、FY2026一般会計当初予算と大井川和彦知事の現任期を確認します。決算の登録は今後の段階で行います。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
   },
   "tokushima-city": {
     name: "徳島市", type: "県庁所在地",

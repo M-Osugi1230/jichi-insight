@@ -1,0 +1,71 @@
+[
+ {
+  "id": "evidence-ibaraki-prefecture-2026-initial-budget-total-revenue",
+  "subject_id": "jp-local-080004-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳入総額は1,359,923,773千円。",
+    "location_note": "令和8年第1回定例会第1号議案『令和8年度茨城県一般会計予算』の第1条（総額）。",
+    "source_ids": [
+     "ibaraki-pref-budget-2026-bill",
+     "ibaraki-pref-assembly-2026-session1-vote-attitudes"
+    ],
+    "decision": "accepted",
+    "review_note": "議案本体の印字値であり、概数ではない。議決結果（2026年3月24日に「可決」）は県議会の採決態度資料で確認し、公表文言どおりに記録した。"
+   }
+  ],
+  "open_questions": [
+   "予算に関する説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-ibaraki-prefecture-2026-initial-budget-local-tax",
+  "subject_id": "jp-local-080004-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の県税は447,054,900千円。",
+    "location_note": "同議案の第1表（歳入）の県税欄。",
+    "source_ids": [
+     "ibaraki-pref-budget-2026-bill",
+     "ibaraki-pref-assembly-2026-session1-vote-attitudes"
+    ],
+    "decision": "accepted",
+    "review_note": "第1表は千円単位で印字されており、県税の値も千円単位の確定値と判断した。当初予算は可決のため、提案時の値が成立値である。"
+   }
+  ],
+  "open_questions": [
+   "予算に関する説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-ibaraki-prefecture-2026-initial-budget-total-expenditure",
+  "subject_id": "jp-local-080004-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳出総額は1,359,923,773千円で、歳入総額と同額。",
+    "location_note": "同議案の第1条（総額）。",
+    "source_ids": [
+     "ibaraki-pref-budget-2026-bill",
+     "ibaraki-pref-assembly-2026-session1-vote-attitudes"
+    ],
+    "decision": "accepted",
+    "review_note": "歳入総額と同額であることを第1条で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算に関する説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ }
+]

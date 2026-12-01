@@ -2515,5 +2515,28 @@
    "公報は画像形式のため候補者欄の目視分割は段階3で実施する。"
   ],
   "review_status": "reviewed"
- }
+ },
+{
+ "id": "evidence-manifesto-source-search-ibaraki-pref-2025",
+ "subject_id": "manifesto-source-search-ibaraki-pref-2025",
+ "subject_type": "manifesto_source_search",
+ "claims": [
+  {
+   "field": "result_status",
+   "statement": "選挙公報は県選管の現行公式の候補者情報ページに現存し、原典として登録した。",
+   "location_note": "候補者情報ページの「選挙公報（PDF：7,238KB）」リンク先PDF（documents/tijisenkyokouhou.pdf）。",
+   "source_ids": [
+    "ibaraki-pref-governor-election-2025-bulletin",
+    "ibaraki-pref-governor-election-2025-candidates"
+   ],
+   "decision": "accepted",
+   "review_note": "公報PDFはファイルが大きく、本段階では取得が完了しなかったためSHA-256は未記録である。段階3で取得し、ダイジェストを出典レコードに記録する。"
+  }
+ ],
+ "open_questions": [
+  "公報PDFのSHA-256の取得は段階3で実施する。",
+  "公報の候補者欄の目視分割は段階3で実施する。"
+ ],
+ "review_status": "reviewed"
+}
 ]

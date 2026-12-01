@@ -1,0 +1,68 @@
+[
+ {
+  "id": "jp-local-080004-fiscal-2026-total-revenue",
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "amount_yen": 1359923773000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "県財政課の財政公表資料『令和8年度茨城県一般会計予算』（令和8年第1回定例会第1号議案、2026-02-26提出）の第1条に印字された一般会計予算の総額（千円単位の確定値であり、概数ではない）。県議会公式『議案等に対する各会派等の採決態度（令和8年第1回定例会）』で第1号議案は2026年3月24日に「可決」と公表されており（反対は茨城無所属・政策の会と日本共産党）、公表文言どおり「可決」と記録する（「原案可決」とは公表されていないため、そのようには記録しない）。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-pref-budget-2026-bill",
+   "ibaraki-pref-assembly-2026-session1-vote-attitudes"
+  ]
+ },
+ {
+  "id": "jp-local-080004-fiscal-2026-local-tax",
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "amount_yen": 447054900000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同議案の第1表（歳入）の県税欄に印字された千円単位の確定値であり、概数ではない。当初予算は2026年3月24日に可決されたため、提案時の値が成立値である。県議会公式『議案等に対する各会派等の採決態度（令和8年第1回定例会）』で第1号議案は2026年3月24日に「可決」と公表されており（反対は茨城無所属・政策の会と日本共産党）、公表文言どおり「可決」と記録する（「原案可決」とは公表されていないため、そのようには記録しない）。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-pref-budget-2026-bill",
+   "ibaraki-pref-assembly-2026-session1-vote-attitudes"
+  ]
+ },
+ {
+  "id": "jp-local-080004-fiscal-2026-total-expenditure",
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "amount_yen": 1359923773000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同議案の第1条に印字された一般会計予算の総額で、歳入総額と同額である。県議会公式『議案等に対する各会派等の採決態度（令和8年第1回定例会）』で第1号議案は2026年3月24日に「可決」と公表されており（反対は茨城無所属・政策の会と日本共産党）、公表文言どおり「可決」と記録する（「原案可決」とは公表されていないため、そのようには記録しない）。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-pref-budget-2026-bill",
+   "ibaraki-pref-assembly-2026-session1-vote-attitudes"
+  ]
+ }
+]
