@@ -3,7 +3,9 @@
 Scope: Gunma cluster stage 1 (Issue #1208) — entity identity,
 the identity review of the top-level plan (Shin Gunma
 Comprehensive Plan, G VISION 2040), the FY2026 general-account
-initial budget, Governor Yamamoto Ichita's current term, and
+initial budget, Governor Yamamoto Ichita's current term,
+(stage-1 extension) the FY2022-FY2024 ordinary-account
+settlements, and
 Maebashi City's FY2026 city tax record and Mayor Ogawa Akira's
 two terms (the terms live in the shared executive registry; the
 Maebashi fiscal record itself is appended to the existing
@@ -15,11 +17,7 @@ so this package is a new registration standing on the
 prefecture's own published documents alone; nothing was
 replaced. FY2025 settlements are not registered at this
 stage: their certification in the prefectural assembly is
-checked at stage 4. The FY2022-FY2024 settlement cross-check
-(stage-1 extension) is likewise left for a later step, with
-the caveat recorded at stage 0 that both comparison systems
-rest on the same national settlement statistics, so the
-cross-check would not be an independent verification.
+checked at stage 4.
 
 - Municipality: 群馬県 (`jp-local-100005`, official code 100005).
 - FY2026 initial budget: general account 848,600,000 thousand
@@ -32,6 +30,21 @@ cross-check would not be an independent verification.
   items in Table 1 of the bill sum to the printed total, and
   the eight prefectural tax items sum to the printed tax
   figure.
+- FY2022-FY2024 settlements (stage-1 extension): 51
+  ordinary-account records (17 metrics x 3 years), each
+  cross-checked between the Ministry of Internal Affairs and
+  Communications' prefectural settlement cards (Gunma sheet)
+  and the prefecture's own fiscal situation collections as
+  published on the ministry's site; every metric agreed across
+  both systems for all three years, and the arithmetic checks
+  (revenue minus expenditure equals the formal balance, the
+  formal balance minus carryover resources equals the real
+  balance, and both breakdowns summing to total expenditure)
+  all pass. Both systems rest on the same national settlement
+  statistics, so the cross-check detects transcription and
+  aggregation errors but is not an independent verification of
+  the statistics themselves; this limitation is recorded in
+  every settlement evidence packet.
 - Governor: Yamamoto Ichita (山本一太), second term,
   2023-07-28 to 2027-07-27. The 2023-07-23 election result
   (363,559 votes; the three candidates summing to the
