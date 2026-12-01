@@ -128,7 +128,11 @@ export default async function AssemblyDetailPage({params}:PageProps){
       {slug==="mito-city" ? <p className={styles.attention}>水戸市議会の議決結果は件名と結論のみ公表され、議員別の賛否は公表されていません。議案72件・表決39件を登録し、表決方法は会議録未収録のため未確定（unknown）です。令和7年度決算2件は認定済みです。</p> : null}
       {slug==="tochigi-prefecture" ? <p className={styles.attention}>栃木県議会は会派別の採決態度のみ公表しています。議案40件・表決28件を登録し、表決方法は会議録未収録のため未確定（unknown）です。令和7年度決算7件は第416回通常会議（2026年11月30日）で認定済みです。</p> : null}
       {slug==="utsunomiya-city" ? <p className={styles.attention}>宇都宮市議会は議員別賛否を公式の賛否表で公表しています。議長を除く43人分を議案40件分登録し、会派別は議員別からの集計です。表決方法は会議録未収録のため未確定（unknown）です。令和7年度決算は認定済みです。</p> : null}
-      <p><Link href="/assemblies">59議会の一覧に戻る</Link></p>
+            {slug==="gunma-prefecture" ? <p className={styles.attention}>群馬県議会は議員別賛否を公式の議決結果一覧で公表しています。議長を除く45人分を議案37件分登録し、会派別賛否は議員別からの集計です。表決方法は会議録との突合が未了のため未確定（unknown）です。令和7年度決算19件は認定済みです。</p> : null}
+      {slug==="maebashi-city" ? <p className={styles.attention}>前橋市議会の議員別賛否は賛否が分かれた15件分のみ公表されています。議長を除く37人分を登録し、会派別は議員別からの集計です。全会一致の議案などは議員別賛否が公表されていないため復元しません。表決方法は未確定（unknown）です。令和7年度決算12件は認定済みです。</p> : null}
+      {slug==="tokyo-prefecture" ? <p className={styles.attention}>東京都議会は議員別・会派別の賛否を公表していません。議案235件分の議決結果のみ登録し、賛否は復元しません。表決方法は未確定（unknown）です。令和7年度決算は令和8年第3回定例会で継続審査中です。</p> : null}
+      {slug==="shinjuku-city" ? <p className={styles.attention}>新宿区議会は会派別の賛否のみ公表しています。議案78件分を登録し、議員別の賛否は公表されていないため復元しません。表決方法は会議録との突合が未了のため未確定（unknown）です。令和7年度決算4件は認定済みです。</p> : null}
+      <p><Link href="/assemblies">63議会の一覧に戻る</Link></p>
       <nav aria-label="ページ内のセクション">
         <a href="#basic">基本情報</a> ／ <a href="#proposals">会期と議案</a> ／ <a href="#votes">表決</a> ／ <a href="#expenses">政務活動費</a> ／ <a href="#trips">視察</a> ／ <a href="#disclosure">情報公開</a>
       </nav>

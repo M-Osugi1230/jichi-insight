@@ -100,6 +100,7 @@ export function municipalityDiscoveryAvailability(officialCode: string) {
     "tokushima-prefecture", "tokushima-city",
     "kochi-prefecture", "kochi-city",
     "ibaraki-prefecture", "tochigi-prefecture",
+    "gunma-prefecture", "tokyo-prefecture",
   ];
   for (const slug of tohokuSlugs) {
     const { municipality, records } = tohokuFinance[slug];
