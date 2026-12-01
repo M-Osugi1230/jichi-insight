@@ -1,0 +1,80 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "utsunomiya-city-election-schedule",
+     "utsunomiya-city-assembly-dayori-206"
+    ],
+    "statement": "市公式「今後執行される選挙」で市議会議員の任期満了日は令和9年（2027年）4月30日。市議会広報の臨時号で2023年5月1日から新たな市議会が始まったことが示されており、任期を2023年5月1日〜2027年4月30日として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "utsunomiya-city-assembly-dayori-206",
+     "utsunomiya-city-assembly-vote-table-2026-3"
+    ],
+    "statement": "定数は45人。令和8年第3回定例会時点の現員は44人で、欠員1人（菅原一浩議員が2026年6月の定例会前に死去）。賛否表の議員列は44列（うち議長1列は全件斜線）である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "speaker",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "utsunomiya-city-assembly-members",
+     "utsunomiya-city-assembly-dayori-206"
+    ],
+    "statement": "議長は岡本芳明議員（第78代、自由民主党議員会）、副議長は内藤良弘議員。賛否表で議長列は全件斜線（採決に加わらない）ため、議員別賛否の登録から議長を除外した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "utsunomiya-city-assembly-dayori-206",
+     "utsunomiya-city-assembly-vote-table-2026-3"
+    ],
+    "statement": "会期時点の会派構成は9会派44人（自由民主党議員会18人・市民連合8人・公明党議員会6人・清風クラブ3人・日本共産党宇都宮市議員団3人・うつのみや維新3人・未来への架け橋1人・緑の地球1人・参政党政治参加を促す会1人）。広報No.206の会派構成欄と賛否表の会派ラベルの双方で確認した。なお令和7年度の政務活動費の交付時点では自由民主党議員会は19人だった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "utsunomiya-city-assembly-committees",
+     "utsunomiya-city-assembly-dayori-206"
+    ],
+    "statement": "常任委員会は総務・厚生・子ども教育・環境経済・建設の5委員会。あわせて議会運営委員会を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "session",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "utsunomiya-city-assembly-results-2026-3",
+     "utsunomiya-city-assembly-dayori-206"
+    ],
+    "statement": "直近の完了定例会は令和8年第3回定例会で、会期は2026年8月27日から10月5日まで。会議結果ページと広報No.206で確認した。報告第8号〜第10号は報告事項で議決対象ではないため登録していない。"
+   }
+  ],
+  "id": "evidence-jp-local-092010-assembly-2023",
+  "open_questions": [
+   "登録時点（2026年12月1日）の議員名簿（個人）ページの掲載は42人で、会期中に在職した佐藤恭子議員・久保井永三議員が掲載されていない。会期後の異動の詳細は一次資料で追跡できておらず、名簿の時点差として記録する。",
+   "会議録検索システムの収録が令和8年第2回定例会分までと表示され、第3回定例会分の会議録が未収録のため、賛否表の性質（表決方法）の突合は未了。全表決の method は unknown とし、会議録収録後の追認を申し送る（Issue #706）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-092010-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
