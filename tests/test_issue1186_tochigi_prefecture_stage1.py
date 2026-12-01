@@ -89,6 +89,7 @@ def test_plan_review_records() -> None:
     assert roles == {
         "current_plan_identity",
         "policy_structure",
+        "implementation_layer",
         "progress_governance",
     }
     joined = " ".join(r["statement"] for r in review["records"])

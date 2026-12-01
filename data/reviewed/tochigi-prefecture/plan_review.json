@@ -1,44 +1,66 @@
 {
- "id": "phase25-tochigi-plan-review",
- "name_ja": "栃木県",
- "next_action": "Stage 2: register the five priority strategies of the Shin Tochigi Mirai Souzou Plan (2026-2030) as the registration unit, with their projects and the published outcome/activity indicators. Stage 3 covers the governor's promises and stage 4 the prefectural assembly. Update this review when the plan's annual progress reporting (evaluation council) publishes assessed values.",
- "official_code": "090000",
- "quality_boundary": "The prefecture's top-level plan is the Shin Tochigi Mirai Souzou Plan (新とちぎ未来創造プラン, FY2026-FY2030), which the prefecture positions as the basic guideline for prefectural administration (県政の基本指針) and also as the prefectural comprehensive strategy under the Town, People and Work Creation Act. This review fixes that identity, the vision, and the two-part structure with five priority strategies; it does not evaluate the plan's content or progress. A normalized plan record from the Phase 11 programme (data/catalog/phase11_tochigi_normalization.json) and the prefecture-coverage entry exist separately and are untouched; the project stage must avoid double registration against them. The priority strategies are the first candidate for the registration unit because the published outcome/activity indicator list is organised around the plan's strategy/project structure.",
- "records": [
-  {
-   "decision": "accepted",
-   "evidence_location": "栃木県公式サイト「『新とちぎ未来創造プラン』（令和8（2026）年度～令和12（2030）年度）」ページ（策定の記載）",
-   "evidence_role": "current_plan_identity",
-   "id": "tochigi-plan-current-identity",
-   "review_note": "計画名・計画期間・策定日・県政の基本指針としての位置付けは県公式の計画ページで確認した。",
-   "source_url": "https://www.pref.tochigi.lg.jp/a01/newplan/shinmiraisouzouplan.html",
-   "statement": "栃木県の最上位計画は「新とちぎ未来創造プラン」であり、県は「県政の基本指針」と位置づける。計画期間は2026（令和8）年度から2030（令和12）年度までの5年間で、2026年2月2日に策定された。まち・ひと・しごと創生法第9条第1項に規定する都道府県まち・ひと・しごと創生総合戦略としても位置付けられる。前計画は「とちぎ未来創造プラン」（2021〜2025年度）。",
-   "title": "現行計画（新とちぎ未来創造プラン）",
-   "value": "新とちぎ未来創造プラン（令和8年度〜令和12年度、2026年2月2日策定）"
-  },
-  {
-   "decision": "accepted",
-   "evidence_location": "同計画ページの本編構成（第1部・第2部の掲載資料）と概要版",
-   "evidence_role": "policy_structure",
-   "id": "tochigi-plan-policy-structure",
-   "review_note": "2部構成と重点戦略5項目は計画ページの本編目次と概要版で直接確認した。段階2の登録単位は、成果・取組指標が計画の戦略・プロジェクト構造に沿って設定される公式構造に合わせ「重点戦略」を第一候補とする。",
-   "source_url": "https://www.pref.tochigi.lg.jp/a01/newplan/documents/newplan_gaiyouban4.pdf",
-   "statement": "計画は第1部「めざすとちぎの姿」と第2部「将来像の実現に向けたとちぎづくり」で構成される。将来像は「共に創る 人も地域も輝く \"元気なとちぎ\"」。第2部は重点戦略5項目（1 人づくり戦略、2 産業成長戦略、3 健康長寿・共生戦略、4 安全・安心戦略、5 地域・環境戦略）を掲げ、各重点戦略の下にプロジェクトを置く。成果指標・取組指標の一覧が公表されている。",
-   "title": "計画の体系（第1部・第2部と重点戦略5）",
-   "value": "第1部（めざすとちぎの姿）／第2部（重点戦略5・プロジェクト・成果/取組指標）"
-  },
-  {
-   "decision": "accepted",
-   "evidence_location": "同計画ページの「進捗管理」の記載と新とちぎ未来創造プラン評価会議の開催状況（2026年7月21日開催）",
-   "evidence_role": "progress_governance",
-   "id": "tochigi-plan-progress-governance",
-   "review_note": "評価会議の第1回は開催済みだが、指標ごとの現状値・評価の一覧公表は段階3で確認するため、本段階では actual の登録と assessment の付与は行っていない。",
-   "source_url": "https://www.pref.tochigi.lg.jp/a01/newplan/shinmiraisouzouplan.html",
-   "statement": "県は計画の推進管理を、成果指標・取組指標と取組の進捗を把握・検証するPDCAサイクルにより行い、産業界・市町・国の関係行政機関・教育機関・金融機関・労働団体・報道機関等（産官学金労言）で構成する「新とちぎ未来創造プラン評価会議」で現状評価と課題解決に向けた取組への意見聴取を行う。評価会議は2026年7月21日に開催された。",
-   "title": "進捗管理（PDCAと評価会議）",
-   "value": "PDCAサイクル＋新とちぎ未来創造プラン評価会議（産官学金労言）"
-  }
- ],
- "review_status": "reviewed",
- "reviewed_at": "2026-12-01"
+  "id": "phase25-tochigi-plan-review",
+  "name_ja": "栃木県",
+  "next_action": "Stage 2 complete: the 15 projects of the Shin Tochigi Mirai Souzou Plan are registered as projects with all 155 published outcome/activity indicators as KPIs, and the plan_review now also covers the implementation layer. Next: stage 3 (governor promises, under the #1186 programme) and stage 4 (prefectural assembly). Update this registration when the prefecture publishes the first progress evaluation of the indicators through the plan evaluation council, and connect responsible departments at project level if such a list is published.",
+  "official_code": "090000",
+  "quality_boundary": "The prefecture's top-level plan is the Shin Tochigi Mirai Souzou Plan (新とちぎ未来創造プラン, FY2026-FY2030), adopted on 2 February 2026, which the prefecture positions as the basic guideline for prefectural administration (県政の基本指針) and also as the prefectural comprehensive strategy under the Town, People and Work Creation Act. This review fixes that identity, the plan's structure (Part 1 Future Vision; Part 2 with 5 priority strategies, 15 projects and 155 published outcome/activity indicators) and the evaluation-council governance for the indicators; it does not evaluate the plan's content or progress. The projects are the registration unit because the outcome/activity indicators are set per project in the plan's own published indicator list, which is organised by strategy and project; the strategies are kept as parent_policy. Stage 2 (Issue #1186) registered all 15 projects and 155 KPIs; no progress values are published yet, so no actuals were registered and all assessments are not_assessable. The strategy name for priority strategy 3 is 健康・共生戦略 as printed in the plan (corrected in stage 2 from the stage-1 review's 健康長寿・共生戦略).",
+  "records": [
+    {
+      "decision": "accepted",
+      "evidence_location": "栃木県公式サイト「『新とちぎ未来創造プラン』（令和8（2026）年度～令和12（2030）年度）」ページ（策定の記載）",
+      "evidence_role": "current_plan_identity",
+      "id": "tochigi-plan-current-identity",
+      "review_note": "計画名・計画期間・策定日・県政の基本指針としての位置付けは県公式の計画ページで確認した。",
+      "source_url": "https://www.pref.tochigi.lg.jp/a01/newplan/shinmiraisouzouplan.html",
+      "statement": "栃木県の最上位計画は「新とちぎ未来創造プラン」であり、県は「県政の基本指針」と位置づける。計画期間は2026（令和8）年度から2030（令和12）年度までの5年間で、2026年2月2日に策定された。まち・ひと・しごと創生法第9条第1項に規定する都道府県まち・ひと・しごと創生総合戦略としても位置付けられる。前計画は「とちぎ未来創造プラン」（2021〜2025年度）。",
+      "title": "現行計画（新とちぎ未来創造プラン）",
+      "value": "新とちぎ未来創造プラン（令和8年度〜令和12年度、2026年2月2日策定）"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "同計画ページの本編構成（第1部・第2部の掲載資料）と概要版",
+      "evidence_role": "policy_structure",
+      "id": "tochigi-plan-policy-structure",
+      "review_note": "重点戦略3の名称は、段階1の本レビューで「健康長寿・共生戦略」と記したが、計画書第2部・指標一覧の印字は「健康・共生戦略」であり、本更新で訂正した（「健康長寿」は重点戦略3のプロジェクト3-1「健康長寿いきいきプロジェクト」の名称の一部）。登録単位は、段階1で重点戦略を第一候補としたが、指標がプロジェクト単位で設定・公表されているため、プロジェクトを登録単位とし重点戦略は parent_policy に保持した。",
+      "source_url": "https://www.pref.tochigi.lg.jp/a01/newplan/documents/newplan_gaiyouban4.pdf",
+      "statement": "計画は第1部「めざすとちぎの姿」と第2部「将来像の実現に向けたとちぎづくり」で構成される。将来像は「共に創る 人も地域も輝く \"元気なとちぎ\"」。第2部は重点戦略5項目（1 人づくり戦略、2 産業成長戦略、3 健康・共生戦略、4 安全・安心戦略、5 地域・環境戦略）を掲げ、各重点戦略の下に3プロジェクト（計15プロジェクト、「とちぎ15（いちご）プロジェクト」）を置く。資料編に成果指標・取組指標の一覧（全155件）が重点戦略―プロジェクトの体系で公表されている。段階2ではプロジェクトを登録単位とし、全15プロジェクトと全155指標を登録した。",
+      "title": "計画の体系（第1部・第2部と重点戦略5）",
+      "value": "重点戦略5―プロジェクト15―成果指標・取組指標155（登録単位はプロジェクト）"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "同計画ページの「進捗管理」の記載と新とちぎ未来創造プラン評価会議の開催状況（2026年7月21日開催）",
+      "evidence_role": "progress_governance",
+      "id": "tochigi-plan-progress-governance",
+      "review_note": "評価会議の第1回は開催済みだが、指標ごとの現状値・評価の一覧公表は段階3で確認するため、本段階では actual の登録と assessment の付与は行っていない。",
+      "source_url": "https://www.pref.tochigi.lg.jp/a01/newplan/shinmiraisouzouplan.html",
+      "statement": "県は計画の推進管理を、成果指標・取組指標と取組の進捗を把握・検証するPDCAサイクルにより行い、産業界・市町・国の関係行政機関・教育機関・金融機関・労働団体・報道機関等（産官学金労言）で構成する「新とちぎ未来創造プラン評価会議」で現状評価と課題解決に向けた取組への意見聴取を行う。評価会議は2026年7月21日に開催された。計画初年度のため指標の進捗（実績値）の公表はまだなく、そのため段階2で登録した全155指標のassessmentはnot_assessableとし、actualは登録していない。",
+      "title": "進捗管理（PDCAと評価会議）",
+      "value": "成果指標・取組指標155件を評価会議による進行管理の対象とする（進捗は未公表）"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "計画書第2部・概要版のプロジェクトページ（プロジェクト単位の予算・担当部局の公表なし）、計画書資料編「成果指標・取組指標一覧」の出典欄",
+      "evidence_role": "implementation_layer",
+      "id": "tochigi-plan-implementation-layer",
+      "review_note": "プロジェクト単位の予算額は計画に公表がないため budget_records は amount_yen null と欠損理由を明示した（0補完しない）。指標一覧の出典欄は統計の出所であり担当部局の公表ではないため、project の responsible_department は null とした。",
+      "source_url": "https://www.pref.tochigi.lg.jp/a01/newplan/documents/09_shihyouitirann2.pdf",
+      "statement": "プロジェクト単位の予算額・決算額は公表されておらず、担当部局もプロジェクト単位では公表されていない（指標一覧の出典は統計の出所）。プロジェクト単位の公式評価もまだ公表されていない。",
+      "title": "実施レイヤー（予算・担当部局・公式評価）",
+      "value": "予算：プロジェクト単位は非公表／担当部局：プロジェクト単位は非公表／公式評価：未公表"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "計画書第2部・概要版のプロジェクトページ（プロジェクト単位の予算・担当部局の公表なし）、計画書資料編「成果指標・取組指標一覧」の出典欄",
+      "evidence_role": "implementation_layer",
+      "id": "tochigi-plan-implementation-layer",
+      "review_note": "プロジェクト単位の予算額は計画に公表がないため budget_records は amount_yen null と欠損理由を明示した（0補完しない）。指標一覧の出典欄は統計の出所であり担当部局の公表ではないため、project の responsible_department は null とした。",
+      "source_url": "https://www.pref.tochigi.lg.jp/a01/newplan/documents/09_shihyouitirann2.pdf",
+      "statement": "プロジェクト単位の予算額・決算額は公表されておらず、担当部局もプロジェクト単位では公表されていない（指標一覧の出典は統計の出所）。プロジェクト単位の公式評価もまだ公表されていない。",
+      "title": "実施レイヤー（予算・担当部局・公式評価）",
+      "value": "予算：プロジェクト単位は非公表／担当部局：プロジェクト単位は非公表／公式評価：未公表"
+    }
+  ],
+  "review_status": "reviewed",
+  "reviewed_at": "2026-12-01"
 }
