@@ -1,0 +1,85 @@
+{
+ "version": "0.1.0",
+ "updated_at": "2026-12-02",
+ "scope": "cluster26-gunma-deep-dive",
+ "records": [
+  {
+   "id": "gunma-pref-home",
+   "municipality_key": "gunma-prefecture",
+   "organization": "群馬県",
+   "category": "official_profile",
+   "title": "群馬県公式ホームページ",
+   "url": "https://www.pref.gunma.jp/",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "群馬県の公式サイト。法人番号7000020100005（団体コード100005を含む）を掲載する。知事プロフィール・財政・総合計画への導線を確認した（Issue #1208）。"
+  },
+  {
+   "id": "gunma-pref-budget-2026-bill",
+   "municipality_key": "gunma-prefecture",
+   "organization": "群馬県",
+   "category": "budget",
+   "title": "令和8年度当初予算関係議案書（令和8年2月16日提出）",
+   "url": "https://www.pref.gunma.jp/uploaded/attachment/690171.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "第1号議案「令和8年度群馬県一般会計予算」の議案書。第1条で一般会計の歳入歳出総額848,600,000千円、第1表で県税280,000,000千円を印字する。歳入15款の合計が総額と一致し、県税の項別内訳（11項）の合計が280,000,000千円と一致することを検算した（Issue #1208）。"
+  },
+  {
+   "id": "gunma-pref-budget-2026-page",
+   "municipality_key": "gunma-prefecture",
+   "organization": "群馬県財政課",
+   "category": "budget",
+   "title": "当初予算（財政課ページ）",
+   "url": "https://www.pref.gunma.jp/site/gunmazaisei/741862.html",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "令和8年度当初予算の概要を掲載し、一般会計予算額848,600,000千円・県税収入2,800億円を明記する。2026年3月18日更新（Issue #1208、2026-12-02確認）。"
+  },
+  {
+   "id": "gunma-pref-assembly-2026-bill-results",
+   "municipality_key": "gunma-prefecture",
+   "organization": "群馬県議会",
+   "category": "assembly",
+   "title": "令和8年第1回後期定例会 議決結果一覧（知事提出議案・令和8年3月18日議決分）",
+   "url": "https://www.pref.gunma.jp/uploaded/attachment/693553.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "第1号議案「令和8年度群馬県一般会計予算」の議決結果を「可決」と印字し、表決者44名・賛成42名・反対2名の議員個人別の表決結果を掲載する（Issue #1208）。"
+  },
+  {
+   "id": "gunma-pref-plan-page",
+   "municipality_key": "gunma-prefecture",
+   "organization": "群馬県",
+   "category": "comprehensive_plan",
+   "title": "G VISION 2040 デジタルブック（新・群馬県総合計画）",
+   "url": "https://gunma-v.jp/dbook/",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "新・群馬県総合計画（ビジョン・基本計画）のデジタルブック。県公式ホームページからリンクされる公式の計画公開ページ（Issue #1208、2026-12-02確認）。"
+  },
+  {
+   "id": "gunma-pref-plan-basic-plan",
+   "municipality_key": "gunma-prefecture",
+   "organization": "群馬県",
+   "category": "comprehensive_plan",
+   "title": "新・群馬県総合計画 基本計画（2021年度～2030年度）",
+   "url": "https://gunma-v.jp/dbook/books/pdf/gvision2040_kihonkeikaku.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "基本計画の全文。7つの政策の柱と柱ごとのKPI設定、進捗・達成状況の毎年度の把握、幸福度指標のダッシュボード化を印字する（Issue #1208）。"
+  }
+ ]
+}

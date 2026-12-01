@@ -1,0 +1,68 @@
+[
+ {
+  "id": "jp-local-100005-fiscal-2026-total-revenue",
+  "municipality_id": "jp-local-100005",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "amount_yen": 848600000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "令和8年度当初予算関係議案書（2026年2月16日提出）第1号議案「令和8年度群馬県一般会計予算」の印字値で、第1条が歳入歳出総額を848,600,000千円と定める。歳入15款の内訳（県税280,000,000千円・地方消費税清算金113,715,971千円・地方譲与税46,200,000千円・地方特例交付金11,300,000千円・地方交付税158,000,000千円・交通安全対策特別交付金600,000千円・分担金及び負担金3,815,677千円・使用料及び手数料11,565,954千円・国庫支出金97,145,875千円・財産収入1,479,918千円・寄附金577,914千円・繰入金64,507,651千円・繰越金10,000千円・諸収入13,489,040千円・県債46,192,000千円）の合計が印字総額848,600,000千円と一致する（検算済み）。議決は県議会令和8年第1回後期定例会の議決結果一覧で2026年3月18日「可決」（公式文言どおり）。財政課ページも一般会計予算額848,600,000千円を明記する。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "gunma-pref-budget-2026-bill",
+   "gunma-pref-budget-2026-page"
+  ]
+ },
+ {
+  "id": "jp-local-100005-fiscal-2026-local-tax",
+  "municipality_id": "jp-local-100005",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "amount_yen": 280000000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同議案書第1表歳入の第1款県税の印字値。県税の項別内訳（県民税94,580,452千円・事業税74,302,717千円・地方消費税60,101,781千円・不動産取得税6,512,344千円・県たばこ税2,337,548千円・ゴルフ場利用税981,083千円・軽油引取税8,625,462千円・自動車税32,540,504千円・鉱区税2,187千円・狩猟税15,904千円・旧法による税18千円）の合計が280,000,000千円と一致する（検算済み）。議決は2026年3月18日「可決」のため、成立値である。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "gunma-pref-budget-2026-bill",
+   "gunma-pref-assembly-2026-bill-results"
+  ]
+ },
+ {
+  "id": "jp-local-100005-fiscal-2026-total-expenditure",
+  "municipality_id": "jp-local-100005",
+  "fiscal_year": 2026,
+  "account_type": "general",
+  "stage": "initial_budget",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "amount_yen": 848600000000,
+  "value": null,
+  "unit": "yen",
+  "value_status": "available",
+  "period_start": "2026-04-01",
+  "period_end": "2027-03-31",
+  "note": "同議案書第1条の印字値で、歳入総額と同額である。議決は県議会の議決結果一覧で2026年3月18日「可決」。",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "gunma-pref-budget-2026-bill",
+   "gunma-pref-assembly-2026-bill-results"
+  ]
+ }
+]

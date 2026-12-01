@@ -2629,5 +2629,49 @@
       "高橋候補の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-gunma-pref-2023",
+    "subject_id": "manifesto-source-search-gunma-pref-2023",
+    "subject_type": "manifesto_source_search",
+    "claims": [
+      {
+        "field": "result_status",
+        "statement": "選挙公報は県選管の候補者情報ページに現存し、原典として登録した。",
+        "location_note": "候補者情報ページのリンク先PDF（uploaded/attachment/160801.pdf）。",
+        "source_ids": [
+          "gunma-pref-governor-election-2023-bulletin",
+          "gunma-pref-governor-election-2023-candidates"
+        ],
+        "decision": "accepted",
+        "review_note": "取得したPDFのSHA-256（b1b6aebd96f429dbb49f2dd8724a73643d10015f083d69ea35fe52a501aa82b36）を出典レコードに記録した。"
+      }
+    ],
+    "open_questions": [
+      "公報は候補者欄が画像形式のため、公約の抽出は後続段階で実施する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-maebashi-city-2026",
+    "subject_id": "manifesto-source-search-maebashi-city-2026",
+    "subject_type": "manifesto_source_search",
+    "claims": [
+      {
+        "field": "result_status",
+        "statement": "選挙公報は市の現行公式ページでは確認できておらず、本格探索を段階3で行うため follow_up_required とした。",
+        "location_note": "市長プロフィールページおよび広報まえばし令和8年2月号（選挙結果の掲載ページ）。",
+        "source_ids": [
+          "maebashi-city-mayor-profile",
+          "maebashi-city-mayor-election-2026-results"
+        ],
+        "decision": "accepted",
+        "review_note": "不存在の主張はしていない。"
+      }
+    ],
+    "open_questions": [
+      "2026年・2024年両選挙の選挙公報の所在は未確認であり、段階3で本格探索する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
