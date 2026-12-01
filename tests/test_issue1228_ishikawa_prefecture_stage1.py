@@ -28,8 +28,9 @@ against an official valid-vote total (open question). The
 official election bulletin survives on the commission's
 candidate-information page and is registered with its SHA-256
 digest; its candidate panels are image-only, so promise
-registration is stage 3. Settlement records are not registered
-in this stage.
+registration is stage 3. The FY2022-FY2024 settlements were
+registered by the stage-1 extension and are covered by the
+settlements test.
 """
 from __future__ import annotations
 
@@ -54,7 +55,7 @@ def test_municipality_identity() -> None:
     assert municipality["name_ja"] == "石川県"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["last_verified_at"] == "2026-12-02"
 
 
@@ -181,7 +182,7 @@ def test_finance_source_catalog_shape() -> None:
         ROOT / "data" / "catalog" / "ishikawa_prefecture_finance_sources.json"
     )
     assert catalog["scope"] == "cluster27-ishikawa-deep-dive"
-    assert len(catalog["records"]) == 8
+    assert len(catalog["records"]) == 15
     assert all(
         r["municipality_key"] == "ishikawa-prefecture" for r in catalog["records"]
     )

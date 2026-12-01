@@ -532,9 +532,9 @@ export const municipalityMeta: Record<
   },
   "ishikawa-prefecture": {
     name: "石川県", type: "都道府県",
-    summary: "石川県成長戦略（2023〜2032年度）、FY2026一般会計当初予算と山野之義知事の現任期を確認します。決算の登録は今後の段階で行います。",
+    summary: "石川県成長戦略（2023〜2032年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算と山野之義知事の現任期を確認します。",
     status: "財政データ公開", href: null,
-    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
   },
   "kanazawa-city": {
     name: "金沢市", type: "中核市",
