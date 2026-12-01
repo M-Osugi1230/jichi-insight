@@ -333,7 +333,7 @@ def test_bulletin_source_record_points_at_the_pdf() -> None:
     # stage 1 (Issue #954) then appended the three Okayama City
     # mayor records, bringing the combined catalog to
     # version 0.63.0 / 176 records.
-    assert catalog["version"] == "0.88.0"
+    assert catalog["version"] == "0.89.0"
     assert len(catalog["records"]) == 332
     # version 0.63.0 / 178 records.
     assert catalog["version"] == "0.89.0"

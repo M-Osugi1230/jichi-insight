@@ -30,7 +30,7 @@ def load_json(path: Path):
 
 def test_new_term_record() -> None:
     terms = load_json(EXECUTIVES / "executive_terms.json")
-    assert len(terms) == 67
+    assert len(terms) == 69
     by_id = {term["id"]: term for term in terms}
     term = by_id[TERM_ID]
     assert term["municipality_id"] == "jp-local-380008"
@@ -66,7 +66,7 @@ def test_new_term_record() -> None:
 
 def test_new_term_evidence_packet() -> None:
     packets = load_json(EXECUTIVES / "evidence_packets.json")
-    assert len(packets) == 67
+    assert len(packets) == 69
     packet = next(p for p in packets if p["subject_id"] == TERM_ID)
     assert packet["id"] == "evidence-ehime-pref-governor-term-2026"
     assert packet["subject_type"] == "executive_term"
