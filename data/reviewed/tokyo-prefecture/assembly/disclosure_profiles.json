@@ -1,0 +1,101 @@
+[
+  {
+    "as_of": "2026-12-02",
+    "assembly_id": "jp-local-130001-assembly-2025",
+    "confidence": "high",
+    "id": "jp-local-130001-assembly-2025-disclosure-2026",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "議員名簿が都議会公式サイトで公表されている。会派構成・会派略称一覧は令和8年11月4日現在で、定数127名・現員124名（欠員3名）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "会派構成は公式サイトの会派構成・会派略称一覧で公表されている（都民ファーストの会東京都議団31名・東京都議会自由民主党23名・東京都議会立憲民主党・ミライ会議・生活者ネットワーク・無所属の会20名・都議会公明党19名・日本共産党東京都議会議員団14名・国民民主党東京都議団9名・東京都議会参政党3名・地域政党 自由を守る会2名・無所属3名）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "委員会名簿が公式サイトで公表されている。常任委員会は9（総務・財政・文教・都市整備・厚生・経済・港湾・環境・建設・公営企業・警察・消防）で、議会運営委員会、予算特別委員会、各会計決算特別委員会・公営企業会計決算特別委員会がある。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "proposals_and_results",
+        "note": "会期ごとに「提出議案と議決結果」が公式サイトで公表されている。令和8年第1回定例会は知事提出議案131件・議員提出議案10件と、採択された請願・陳情の一覧が掲載されている。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "会派別の賛否表は公表されていない。本会議の採決は起立採決または異議なしの確認によって行われ（会議録第4号・第5号で確認）、議案ごとの議決結果のみが公表されるため、会派別の賛否は登録していない。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "議員別の賛否は公表されていないため、本登録では復元していない（議決結果のみを登録）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "political_activity_expense_reports",
+        "note": "政務活動費は会派に交付され（議員1人につき月額50万円×所属議員数）、会派別の収支報告書と年度一覧表が公表されている。令和7年度は改選をまたぎ17会派等が交付を受け、一覧表は令和8年11月27日訂正版が最新。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書等の写しは専用サイトでインターネット公表されている（令和7年度分は令和8年9月9日から公表開始）。議事堂2階の閲覧室でも閲覧できる。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "inspection_trip_reports",
+        "note": "委員会の視察報告は公式サイトで公表されているが、本登録では視察記録を収録していない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "本会議の会議録は公式サイトでHTML公表され、会議録検索システムでも検索できる。令和8年第1回定例会分は第1号から第6号まで公表済み。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "本会議のインターネット中継と本会議ネットリポートが公式サイトで提供されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "petition_results",
+        "note": "請願・陳情の審議状況は会期（付託回）ごとに公式サイトで公表され、受理・付託・審査・議決の日付と結果が不採択分も含めて全件掲載されている。",
+        "source_url": null
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "tokyo-pref-assembly-factions",
+      "tokyo-pref-assembly-bills-2026-1",
+      "tokyo-pref-assembly-petitions-2025-4",
+      "tokyo-pref-assembly-expense-list-fy2025"
+    ]
+  }
+]
