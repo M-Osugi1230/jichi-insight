@@ -25,9 +25,12 @@ the city's FY2026 initial-budget press materials; it
 cross-checks against the already-registered general account
 total 199,776,107 thousand yen (40.8 percent share, as
 printed) and against the previous year's figure (102.4
-percent). The 2025 election bulletin could not be located on
-the city's current official site, so the search record stays
-follow_up_required; the full search is stage 3.
+percent). At stage 1 the 2025 election bulletin could not be
+located from the city's current official site, so the search
+record stayed follow_up_required; at stage 3 the bulletin
+was found on the city's current official site and the search
+closed as source_registered
+(see test_issue1227_toyama_city_stage3.py).
 """
 from __future__ import annotations
 
@@ -95,8 +98,11 @@ def test_toyama_mayor_term() -> None:
     # 2025-02-20 record.
     assert term["term_end"] == "2029-04-23"
     assert term["election_date"] == "2025-04-20"
-    assert term["manifesto_source_ids"] == []
-    assert len(term["sources"]) == 4
+    # Stage 3 registered the 2025 bulletin and connected it.
+    assert term["manifesto_source_ids"] == [
+        "toyama-city-mayor-election-2025-bulletin"
+    ]
+    assert len(term["sources"]) == 5
 
     packets = load_json("data/entities/executives/evidence_packets.json")
     packet = next(p for p in packets if p["subject_id"] == TERM_ID)
@@ -112,11 +118,16 @@ def test_toyama_mayor_term() -> None:
 
 
 def test_toyama_mayor_manifesto_search() -> None:
+    # Stage 1 left the search follow_up_required; stage 3 found
+    # the 2025 bulletin on the city's current official site and
+    # closed the search as source_registered.
     searches = load_json(
         "data/entities/executives/manifesto_source_searches.json"
     )
     search = next(s for s in searches if s["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM_ID
-    assert search["result_status"] == "follow_up_required"
-    assert search["manifesto_source_ids_found"] == []
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "toyama-city-mayor-election-2025-bulletin"
+    ]
     assert search["nonexistence_claim"] is False

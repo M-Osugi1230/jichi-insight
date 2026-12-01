@@ -1,5 +1,5 @@
 {
-  "version": "0.89.0",
+  "version": "0.90.0",
   "updated_at": "2026-12-02",
   "scope": "pilot",
   "records": [
@@ -4650,6 +4650,20 @@
       "review_status": "reviewed",
       "notes": "市公式の臨時記者会見記録（就任挨拶）。市長本人が「私の任期は、4月24日から、2期目の任期がスタートいたします」と言明し、現任期の開始日（2025年4月24日）を公式に示す（Issue #1227、2026-12-02確認）。",
       "confidence": "high"
+    },
+    {
+      "id": "toyama-city-mayor-election-2025-bulletin",
+      "municipality_key": "toyama-city",
+      "organization": "富山市選挙管理委員会",
+      "category": "election",
+      "title": "令和7年富山市長選挙 選挙公報（富山市選挙管理委員会）",
+      "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/016/982/2025_mayor.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "2025年4月20日執行の富山市長選挙の選挙公報（候補者2名、候補者欄は画像形式、1ページ）。市の現行公式サイトに現存する公式PDF（2026年12月2日にHTTP 200で取得）。取得ファイルは863,574バイト、SHA-256: 0235bb3b3e8da34f5293473ad6cdb5814e1c42a939fe5238ce632af7adcbb782 で、選挙当日の2025年4月20日に Wayback Machine へ捕捉された同一URLのファイルとバイト単位で一致する。公約登録の原典（Issue #1227）。"
     }
   ]
 }

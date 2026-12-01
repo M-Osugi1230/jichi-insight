@@ -2416,5 +2416,48 @@
       "候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-toyama-city-2025-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-162019-2025",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "藤井ひろひさ候補欄は選挙公報（全1ページ）の上段に配置され、大見出しとリード文の下に「緊急政策」欄・「最重要政策」欄・実績表示・「3つの最重点政策」欄・プロフィール欄が置かれる。",
+        "source_ids": [
+          "toyama-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報（全1ページ）・上段の藤井ひろひさ候補欄全体。",
+        "decision": "accepted",
+        "review_note": "候補者欄の位置と構成は公報の描画画像で確認した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "各欄の政策項目1件を各1レコードとし、公約レコード9件を作成した。大見出し（標語）、リード文（市政運営の基本姿勢）、実績表示（第1期の成果）、各欄・各テーマの見出し（項目群の表題）、プロフィールは登録単位に含めていない。",
+        "source_ids": [
+          "toyama-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報（全1ページ）・上段の藤井ひろひさ候補欄全体。",
+        "decision": "accepted",
+        "review_note": "登録単位は前橋市の段階3の先例（箇条書き単位）に倣った。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は富山市選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは市の現行公式サイトに現存し（2026年12月2日にHTTP 200で取得、全1ページ、863,574バイト、SHA-256: 0235bb3b3e8da34f5293473ad6cdb5814e1c42a939fe5238ce632af7adcbb782）、選挙当日の2025年4月20日に Wayback Machine へ捕捉された同一URLのファイルとバイト単位で一致する（SHA-256が同一）。候補者欄は画像形式のため、登録文はPDFの描画画像（全体110dpi・候補者欄300dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "toyama-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報（全1ページ）・上段の藤井ひろひさ候補欄全体。",
+        "decision": "accepted",
+        "review_note": "原典性が担保できたため confidence は high とした。"
+      }
+    ],
+    "open_questions": [
+      "富山市の計画プロジェクトは未登録のため事業接続は行っていない。対応する事業が登録されれば接続を検討する。（第2次富山市総合計画のレビューは登録済みだが、事業単位のレコードはない。）",
+      "登録単位（政策項目1件単位）は前橋市の段階3の先例に倣った境界判断であり、資料上の項目境界の解釈が変われば見直す。",
+      "候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
