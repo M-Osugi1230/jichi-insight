@@ -3869,5 +3869,116 @@
       "選挙公報は候補者欄が画像形式のため、公約の抽出は段階3で行う。あわせて市公式サイト上の公報PDFの現行URLの再確認を段階3で行う。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-toyama-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-160008-executive-2024-11-09",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "富山県の現職知事が新田八朗（2期目）であることを県公式の知事プロフィールと総務省の選挙結果調で確認した。連合会知事一覧も就任回数2回を示す。",
+        "source_ids": [
+          "toyama-pref-governor-profile",
+          "toyama-pref-governor-election-2024-results",
+          "toyama-pref-governor-term-expiry-list"
+        ],
+        "location_note": "県公式「知事プロフィール」の経歴、および総務省『富山県知事選挙 選挙結果調』の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2024年10月27日に執行された富山県知事選挙であり、新田八朗が369,908票で当選した。総務省の選挙結果調で百塚怜85,115票をあわせて照合し、候補者別得票数の合計455,023票が有効投票数455,023票と一致することを検算した（無効投票13,076票、投票総数468,099票、投票率54.82%）。連合会知事一覧でも369,908票と選挙期日が一致する。",
+        "source_ids": [
+          "toyama-pref-governor-election-2024-results",
+          "toyama-pref-governor-term-expiry-list"
+        ],
+        "location_note": "総務省『富山県知事選挙 選挙結果調』（令和6年10月28日付け）の候補者別得票欄と投票総数・無効投票欄。",
+        "decision": "accepted",
+        "review_note": "得票の合計と有効投票数が一致することを検算した。県選管公式の開票結果ページは現行サイトで特定できなかったため、総務省の結果調を正本とした。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2024年11月9日。前任期の満了日（2024年11月8日）の翌日として、公職選挙法第259条ただし書により構成した値であり、開始日を直接印字した県公式文書の確認は未了である。2024年の知事選挙は前任期の満了前に執行された任期満了選挙であり、同ただし書の起算とも整合し、連合会知事一覧が明記する現任期の満了日（2028年11月8日）から逆算した4年の周期とも一致する。",
+        "source_ids": [
+          "toyama-pref-governor-term-expiry-list",
+          "toyama-pref-governor-profile"
+        ],
+        "location_note": "連合会知事一覧が示す現任期の満了日（令和10年11月8日）および任期4年の構成。知事プロフィールの経歴（令和6年11月の2期目就任）とも整合する。",
+        "decision": "accepted",
+        "review_note": "満了日の明示値から構成される開始日。就任日を直接示す公式文書が確認できれば出典を差し替える。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2028年11月8日である。",
+        "source_ids": [
+          "toyama-pref-governor-term-expiry-list"
+        ],
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」の富山県知事の任期満了日欄（令和10年11月8日）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2024-11-09）を直接印字した県公式文書の確認は未了であり、確認できれば出典を差し替える。",
+      "県選挙管理委員会公式の開票結果ページは現行サイトで特定できなかったため、得票は総務省の選挙結果調を正本とした。県選管の確定資料が特定できれば出典を差し替える。",
+      "選挙公報の所在は未確認であり、本格探索は段階3で行う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-toyama-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-162019-executive-2025-04-24",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "富山市の現職市長が藤井裕久（2期目）であることを市公式の市長プロフィールと市選挙管理委員会の候補者別得票数で確認した。",
+        "source_ids": [
+          "toyama-city-mayor-profile",
+          "toyama-city-mayor-election-2025-results"
+        ],
+        "location_note": "市公式「市長プロフィール」、および市選管『候補者別得票数』の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2025年4月20日に執行された富山市長選挙であり、藤井裕久が106,515票で当選した。市選挙管理委員会の候補者別得票数（開票率100%）で染谷明子34,536票をあわせて照合した（投票率42.96%）。",
+        "source_ids": [
+          "toyama-city-mayor-election-2025-results"
+        ],
+        "location_note": "市選管『令和7年4月20日執行 富山市長選挙 候補者別得票数』の候補者別得票欄。",
+        "decision": "accepted",
+        "review_note": "市選管の公式開票資料の印字値である。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2025年4月24日。市公式の臨時記者会見記録（2025年4月21日）で市長本人が「私の任期は、4月24日から、2期目の任期がスタートいたします」と言明しており、開始日は本人の公式言明に基づく明示値である。",
+        "source_ids": [
+          "toyama-city-mayor-press-conference-2025-04-21"
+        ],
+        "location_note": "市公式「臨時記者会見（令和7年4月21日）」の就任挨拶における市長本人の発言。",
+        "decision": "accepted",
+        "review_note": "開始日は市公式記録における本人の言明であり、構成値ではない。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2029年4月23日。前任期の満了日（2025年4月23日）は市公式の記者会見記録（2025年2月20日）における市長本人の言明「私の任期が4月23日に満了となる」で確認でき、2025年の市長選挙はその満了前に執行された任期満了選挙であるため、現任期の満了日は公職選挙法第259条ただし書の起算（開始日2025年4月24日の4年後の応当日の前日）により構成した値であり、前周期（2021年4月24日〜2025年4月23日）とも整合する。",
+        "source_ids": [
+          "toyama-city-mayor-press-conference-2025-02-20",
+          "toyama-city-mayor-press-conference-2025-04-21"
+        ],
+        "location_note": "市公式「記者会見（令和7年2月20日）」の市長本人の発言、および第259条ただし書の構成。",
+        "decision": "accepted",
+        "review_note": "満了日そのものを印字した公式の一覧資料との突合は未了であり、照合事項として残す。"
+      }
+    ],
+    "open_questions": [
+      "任期満了日（2029-04-23）を直接印字した公式の一覧資料（都道府県選挙管理委員会の任期満了一覧等）との突合は未了であり、公表されれば照合する。",
+      "選挙公報の所在は未確認であり、本格探索は段階3で行う。"
+    ],
+    "review_status": "reviewed"
   }
 ]

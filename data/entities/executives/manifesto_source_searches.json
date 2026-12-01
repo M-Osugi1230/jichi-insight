@@ -1971,5 +1971,55 @@
     ],
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-toyama-pref-2024",
+    "executive_term_id": "jp-local-160008-executive-2024-11-09",
+    "searched_at": "2026-12-02",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "follow_up_required",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "toyama-pref-governor-election-2024-results",
+      "toyama-pref-governor-profile",
+      "toyama-pref-governor-term-expiry-list"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2024年10月27日執行の富山県知事選挙の選挙公報は、発行自体は県報の選挙管理委員会告示（選挙公報掲載順序のくじの告示）で確認できるが、2024年の知事選の特設ページは県公式サイトの現行構成に残っておらず、公報PDFの所在を特定できなかった（同日に執行された衆議院議員選挙の選挙公報は県公式サイトに現存する）。県選管の選挙ページは現行の選挙が中心であり、過去選挙のアーカイブへの導線も確認できなかった。これは公報が存在しないという主張ではない。公約の抽出・登録は段階3（Issue #1227）で本格探索とあわせて行う。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "段階3で県選管の過去選挙資料・アーカイブを含めて選挙公報PDFを本格探索する",
+      "公報が特定できれば原典として登録し、新田八朗候補欄から公約を抽出する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-toyama-city-2025",
+    "executive_term_id": "jp-local-162019-executive-2025-04-24",
+    "searched_at": "2026-12-02",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "general_web_search"
+    ],
+    "result_status": "follow_up_required",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "toyama-city-mayor-election-2025-results",
+      "toyama-city-mayor-profile"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2025年4月20日執行の富山市長選挙の選挙公報は、市公式サイト内の検索およびWeb検索の範囲では掲載を確認できなかった。市選管の開票結果（候補者別得票数）は現行サイトに現存するが、公報への導線はない。これは公報が存在しないという主張ではない。公約の抽出・登録は段階3（Issue #1227）で本格探索とあわせて行う。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "段階3で市選管の選挙資料・アーカイブを含めて選挙公報を本格探索する",
+      "公報が特定できれば原典として登録し、藤井裕久候補欄から公約を抽出する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
   }
 ]

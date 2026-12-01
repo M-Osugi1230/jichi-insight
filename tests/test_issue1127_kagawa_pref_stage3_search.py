@@ -179,8 +179,8 @@ def test_search_evidence_packet_supports_the_closure() -> None:
 def test_new_sources_are_registered_in_the_catalog() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert catalog["version"] == "0.88.0"
-    assert len(catalog["records"]) == 325
-    assert len({record["id"] for record in catalog["records"]}) == 325
+    assert len(catalog["records"]) == 332
+    assert len({record["id"] for record in catalog["records"]}) == 332
     for source_id, url in NEW_SOURCE_URLS.items():
         record = next(r for r in catalog["records"] if r["id"] == source_id)
         assert record["url"] == url

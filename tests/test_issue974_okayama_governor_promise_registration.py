@@ -173,12 +173,12 @@ def test_election_report_source_is_registered_in_the_catalog() -> None:
     # The stage-3 registration of the election report is the only
     # catalog addition: version 0.63.0 / 176 records.
     assert catalog["version"] == "0.88.0"
-    assert len(catalog["records"]) == 325
-    assert len({record["id"] for record in catalog["records"]}) == 325
+    assert len(catalog["records"]) == 332
+    assert len({record["id"] for record in catalog["records"]}) == 332
     # catalog addition: version 0.63.0 / 178 records.
-    assert catalog["version"] == "0.88.0"
-    assert len(catalog["records"]) == 325
-    assert len({record["id"] for record in catalog["records"]}) == 325
+    assert catalog["version"] == "0.89.0"
+    assert len(catalog["records"]) == 332
+    assert len({record["id"] for record in catalog["records"]}) == 332
 
     matches = [r for r in catalog["records"] if r["id"] == REPORT_SOURCE_ID]
     assert len(matches) == 1

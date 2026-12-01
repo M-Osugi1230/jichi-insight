@@ -108,6 +108,12 @@ import maebashiCityFiscalRecords from "../../../data/reviewed/maebashi-city/fisc
 import maebashiCitySettlementRecords from "../../../data/reviewed/maebashi-city/settlement_records.json";
 import maebashiCityFiscalEvidence from "../../../data/reviewed/maebashi-city/evidence_packets.json";
 import maebashiCitySettlementEvidence from "../../../data/reviewed/maebashi-city/settlement_evidence_packets.json";
+import toyamaFiscalRecords from "../../../data/reviewed/toyama-prefecture/fiscal_records.json";
+import toyamaFiscalEvidence from "../../../data/reviewed/toyama-prefecture/evidence_packets.json";
+import toyamaCityFiscalRecords from "../../../data/reviewed/toyama-city/fiscal_records.json";
+import toyamaCitySettlementRecords from "../../../data/reviewed/toyama-city/settlement_records.json";
+import toyamaCityFiscalEvidence from "../../../data/reviewed/toyama-city/evidence_packets.json";
+import toyamaCitySettlementEvidence from "../../../data/reviewed/toyama-city/settlement_evidence_packets.json";
 import tokushimaFiscalRecords from "../../../data/reviewed/tokushima-prefecture/fiscal_records.json";
 import tokushimaSettlementRecords from "../../../data/reviewed/tokushima-prefecture/settlement_records.json";
 import tokushimaFiscalEvidence from "../../../data/reviewed/tokushima-prefecture/evidence_packets.json";
@@ -284,6 +290,8 @@ const municipalityNames: Record<MunicipalityKey, string> = {
   "maebashi-city": "前橋市",
   "ishikawa-prefecture": "石川県",
   "kanazawa-city": "金沢市",
+  "toyama-prefecture": "富山県",
+  "toyama-city": "富山市",
   "tokushima-prefecture": "徳島県",
   "ibaraki-prefecture": "茨城県",
   "mito-city": "水戸市",
@@ -352,6 +360,8 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "maebashi-city": [...maebashiCityFiscalRecords, ...maebashiCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "ishikawa-prefecture": ishikawaFiscalRecords as typeof fukuokaPrefectureFinance.records,
   "kanazawa-city": [...kanazawaCityFiscalRecords, ...kanazawaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "toyama-prefecture": [...toyamaFiscalRecords] as typeof fukuokaPrefectureFinance.records,
+  "toyama-city": [...toyamaCityFiscalRecords, ...toyamaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tokushima-prefecture": [...tokushimaFiscalRecords, ...tokushimaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "ibaraki-prefecture": [...ibarakiFiscalRecords, ...ibarakiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "mito-city": [...mitoCityFiscalRecords, ...mitoCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -419,6 +429,8 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "maebashi-city": [...maebashiCityFiscalEvidence, ...maebashiCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "ishikawa-prefecture": ishikawaFiscalEvidence as typeof fukuokaPrefectureFinance.evidencePackets,
   "kanazawa-city": [...kanazawaCityFiscalEvidence, ...kanazawaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "toyama-prefecture": [...toyamaFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "toyama-city": [...toyamaCityFiscalEvidence, ...toyamaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tokushima-prefecture": [...tokushimaFiscalEvidence, ...tokushimaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "ibaraki-prefecture": [...ibarakiFiscalEvidence, ...ibarakiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "mito-city": [...mitoCityFiscalEvidence, ...mitoCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
