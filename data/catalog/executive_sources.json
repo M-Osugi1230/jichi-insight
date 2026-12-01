@@ -1,5 +1,5 @@
 {
-  "version": "0.89.0",
+  "version": "0.90.0",
   "updated_at": "2026-12-02",
   "scope": "pilot",
   "records": [
@@ -4531,12 +4531,12 @@
       "organization": "金沢市選挙管理委員会",
       "category": "election",
       "title": "金沢市長選挙 選挙公報（令和8年3月8日執行）",
-      "url": "https://prod-cdn.go2senkyo.com/public/senkyo_koho/26436/20260308%E9%87%91%E6%B2%A2%E5%B8%82%E9%95%B7%E9%81%B8%E6%8C%99.pdf",
+      "url": "https://web.archive.org/web/20260302060541/https://www4.city.kanazawa.lg.jp/material/files/group/100/R8_senkyokoho_shichosen.pdf",
       "source_kind": "document",
       "availability": "published",
       "indexed_at": "2026-12-02",
       "review_status": "reviewed",
-      "notes": "金沢市選挙管理委員会が発行した選挙公報の原典PDF（2ページ、7,343,545バイト、SHA-256: ded55947173addc643a4f7634ba337ac96377e0145f23d4fab530974e8533071）。市公式の選挙期間中の公報ページは現行サイトで確認できなかったため、公報の公開アーカイブ（選挙ドットコムの選挙公報アーカイブ）から原典を取得し、紙面の体裁（金沢市長選挙公報・金沢市選挙管理委員会の表記）で真正性を確認した。候補者欄は画像形式であり、公約の抽出は段階3で行う（Issue #1228）。",
+      "notes": "金沢市選挙管理委員会が発行した選挙公報の原典PDF（全2ページ、7,343,545バイト、SHA-256: ded55947173addc643a4f7634ba337ac96377e0145f23d4fab530974e8533071）。段階1（2026年12月2日）では市の現行公式サイトで公報PDFへの導線を確認できず、公報の公開アーカイブ（選挙ドットコムの選挙公報アーカイブ）から複写を取得し、紙面の体裁（金沢市長選挙公報・金沢市選挙管理委員会の表記）で真正性を確認した。段階3（2026年12月2日）の再確認で、Wayback Machine の CDX 索引により市公式ドメインの添付ファイルを列挙し、市公式URL（https://www4.city.kanazawa.lg.jp/material/files/group/100/R8_senkyokoho_shichosen.pdf）を特定した。同URLの選挙期間中（2026年3月2日）の Wayback Machine 捕捉は、取得した複写とバイト単位で一致する（SHA-256が同一）。市公式URLは現在HTTP 404で掲載を終了しているため、本レコードのURLは市公式URLの Wayback Machine 捕捉とし、複写の取得元URL（https://prod-cdn.go2senkyo.com/public/senkyo_koho/26436/20260308%E9%87%91%E6%B2%A2%E5%B8%82%E9%95%B7%E9%81%B8%E6%8C%99.pdf）は本注記に保持する。候補者欄は画像形式であり、段階3で村山たかし候補欄の5つの政策枠組み・箇条書き12項目を公約レコード12件として登録した（Issue #1228）。",
       "confidence": "high"
     },
     {
@@ -4649,6 +4649,20 @@
       "indexed_at": "2026-12-02",
       "review_status": "reviewed",
       "notes": "市公式の臨時記者会見記録（就任挨拶）。市長本人が「私の任期は、4月24日から、2期目の任期がスタートいたします」と言明し、現任期の開始日（2025年4月24日）を公式に示す（Issue #1227、2026-12-02確認）。",
+      "confidence": "high"
+    },
+    {
+      "id": "toyama-pref-governor-election-2024-bulletin",
+      "municipality_key": "toyama-prefecture",
+      "organization": "富山県選挙管理委員会",
+      "category": "election",
+      "title": "令和6年10月27日執行 富山県知事選挙 選挙公報（富山県選挙管理委員会）",
+      "url": "https://www.pref.toyama.jp/documents/13804/2024_toyamakenchiji.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "2024年10月27日執行の富山県知事選挙の選挙公報（候補者2名、候補者欄は画像形式、2ページ）。県公式サイトの選管文書フォルダ（documents/13804）に現存する公式PDFで、2026年12月2日に直接取得した（1,350,858バイト、SHA-256: 907b8e581eb27f9746e708cfe851ce782733bc2f8af40d3b7acf15a62ba7ee39）。同一URLの2026年2月15日の Wayback Machine 捕捉ともバイト単位で一致する。段階1では現行サイトのページ構成から公報への導線を特定できなかったが、段階3の本格探索（Wayback Machine の CDX 索引で県公式ドメインの選挙関係ファイルを列挙）で所在を特定した。公約登録の原典（Issue #1227）。",
       "confidence": "high"
     }
   ]
