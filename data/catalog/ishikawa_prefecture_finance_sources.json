@@ -1,0 +1,111 @@
+{
+ "version": "0.1.0",
+ "updated_at": "2026-12-02",
+ "scope": "cluster27-ishikawa-deep-dive",
+ "records": [
+  {
+   "id": "ishikawa-pref-home",
+   "municipality_key": "ishikawa-prefecture",
+   "organization": "石川県",
+   "category": "official_profile",
+   "title": "石川県公式ホームページ",
+   "url": "https://www.pref.ishikawa.lg.jp/",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "石川県の公式サイト。法人番号2000020170003（団体コード170003を含む）を掲載する。知事プロフィール・財政・成長戦略への導線を確認した（Issue #1228）。"
+  },
+  {
+   "id": "ishikawa-pref-budget-2026-bill",
+   "municipality_key": "ishikawa-prefecture",
+   "organization": "石川県",
+   "category": "budget",
+   "title": "令和8年度当初予算関係議案書（議案その3・議案第5号）",
+   "url": "https://www.pref.ishikawa.lg.jp/zaisei/yosan/r7/documents/r8gian3.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "令和8年1月定例会の議案書（その3）。議案第5号「令和8年度石川県一般会計予算」（令和8年1月26日、石川県知事・馳浩が提出）の第1条で一般会計の歳入歳出総額888,910,000千円、第1表歳入で県税178,600,000千円を印字する。歳入15款の合計が総額と一致し、県税の項別内訳（11項）の合計が178,600,000千円と一致することを検算した（Issue #1228）。"
+  },
+  {
+   "id": "ishikawa-pref-budget-2026-summary",
+   "municipality_key": "ishikawa-prefecture",
+   "organization": "石川県",
+   "category": "budget",
+   "title": "令和8年度当初予算歳入歳出予算概要",
+   "url": "https://www.pref.ishikawa.lg.jp/zaisei/yosan/r7/documents/r8_5ten.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "令和8年1月20日公表の当初予算概要。一般会計の歳入表で総額888,910,000千円・県税178,600,000千円を印字し、議案書の印字値と一致する。県税に地方消費税清算金等を加えた「実質県税」225,600,000千円も併記されるが、別概念である（Issue #1228）。"
+  },
+  {
+   "id": "ishikawa-pref-budget-2026-page",
+   "municipality_key": "ishikawa-prefecture",
+   "organization": "石川県財政課",
+   "category": "budget",
+   "title": "令和8年度当初予算（財政課ページ）",
+   "url": "https://www.pref.ishikawa.lg.jp/zaisei/yosan/r7/r8tousyo.html",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "令和8年度当初予算の公表ページ。予算概要・議案書への導線を確認した（Issue #1228、2026-12-02確認）。"
+  },
+  {
+   "id": "ishikawa-pref-assembly-2026-bill-results",
+   "municipality_key": "ishikawa-prefecture",
+   "organization": "石川県議会",
+   "category": "assembly",
+   "title": "令和8年1月定例会 議決結果一覧",
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202601/documents/kekka202601.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "県議会令和8年1月定例会（会期2026年1月26日〜2月13日）の議決結果一覧。議案第5号「令和8年度石川県一般会計予算」が議決番号第10号として2026年2月13日に「原案可決」（備考：反対・共産）と印字される（Issue #1228）。"
+  },
+  {
+   "id": "ishikawa-pref-plan-page",
+   "municipality_key": "ishikawa-prefecture",
+   "organization": "石川県",
+   "category": "comprehensive_plan",
+   "title": "石川県成長戦略の策定について",
+   "url": "https://www.pref.ishikawa.lg.jp/kikaku/keikaku/seichosenryaku.html",
+   "source_kind": "landing_page",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "最上位計画「石川県成長戦略」（2023年9月策定、計画期間2023〜2032年度、基本目標『幸福度日本一に向けた石川の未来の創造』）の公式ページ。冊子本体・概要版・分割資料と年度ごとの実施状況（概要版・詳細版）への導線を掲載する（Issue #1228、2026-12-02確認）。"
+  },
+  {
+   "id": "ishikawa-pref-plan-book",
+   "municipality_key": "ishikawa-prefecture",
+   "organization": "石川県",
+   "category": "comprehensive_plan",
+   "title": "石川県成長戦略 冊子本体",
+   "url": "https://www.pref.ishikawa.lg.jp/kikaku/keikaku/documents/ishikawakenseichosenryaku_syousai_1.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "成長戦略の冊子本体PDF（9,894,008バイト）。第5章で6つの戦略と2つの横断的戦略を掲げ、主要目標とKPIの体系を示す（Issue #1228）。"
+  },
+  {
+   "id": "ishikawa-pref-plan-kpi",
+   "municipality_key": "ishikawa-prefecture",
+   "organization": "石川県",
+   "category": "comprehensive_plan",
+   "title": "石川県成長戦略 主要目標とKPI",
+   "url": "https://www.pref.ishikawa.lg.jp/kikaku/keikaku/documents/10_syuyoumokuhyou_kpi_1.pdf",
+   "source_kind": "document",
+   "availability": "published",
+   "indexed_at": "2026-12-02",
+   "review_status": "reviewed",
+   "notes": "成長戦略の分割公表資料。主要目標とKPIを戦略・施策ごとに、指標名・基準値・目標値（令和14年度）・出典とともに印字する（Issue #1228）。"
+  }
+ ]
+}

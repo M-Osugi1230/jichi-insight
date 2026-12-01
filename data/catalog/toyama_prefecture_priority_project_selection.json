@@ -1,0 +1,154 @@
+{
+ "issue": 1227,
+ "municipality_id": "jp-local-160008",
+ "municipality_key": "toyama-prefecture",
+ "population": {
+  "description": "富山県総合計画－幸せ人口1000万～ウェルビーイング先進地域、富山～を目指して（2025年12月決定、計画期間2025年度〜2029年度）の第2章の12の政策分野を母集団とする。計画の体系は2つの政策の柱―12の政策分野―主要施策であり、成果目標（政策指標）は政策分野ごとに〈現状〉〈目標〉として設定され、県は毎年、政策分野ごとに政策評価を行う。登録単位は政策分野とし（段階1の plan_review で方針を定め、段階2で確定）、母集団の全12分野を登録した。政策指標は計画書の印字44指標名のうち7指標名が構成要素を別行で印字しているため、これらを分けて51件とした。ウェルビーイング指標（計10指標）は主観的指標の別枠組みであり、政策指標には含めない。Phase 9で登録済みの現行計画の目標文1件は目標文の登録であり、本登録（分野と政策指標の構造化登録）とは重複しない。",
+  "fiscal_year": 2025,
+  "project_count": 12,
+  "source_ids": [
+   "toyama-pref-plan-portal",
+   "toyama-pref-plan-booklet",
+   "toyama-pref-plan-release"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "initial",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である計画の12の政策分野の全件を、計画の掲載順（分野1→12）に登録した。金額順・規模順では選んでいない。各分野の政策指標は、計画書の当該分野の「5年後の姿（成果目標）」に〈現状〉〈目標〉として印字された指標の全件とし、1つの指標名で複数の構成要素が別行で印字されている場合（普段の生活の中で幸せな気持ちになることがある割合の小学6年生・中学3年生、課題解決に取り組む割合の小学6年生・中学3年生、分かるまで教えてくれていると思う割合の小学6年生・中学3年生、健康寿命の男性・女性、がん死亡率の男性・女性、男女の地位の平等感の職場・地域、交通事故の発生件数・死者数）は構成要素ごとに分けて登録したため、政策指標は印字44指標名に対して51件となった。"
+ },
+ "selections": [
+  {
+   "area_number": 1,
+   "official_title": "こども・子育て",
+   "project_id": "jp-local-160008-project-2025-children-and-childcare",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野1（政策の柱1「未来に向けた人づくり」）で、計画の掲載順では第1位。政策指標は6件を登録した。",
+   "series_id": "jp-local-160008-project-series-children-and-childcare",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 2,
+   "official_title": "教育",
+   "project_id": "jp-local-160008-project-2025-education",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野2（政策の柱1「未来に向けた人づくり」）で、計画の掲載順では第2位。政策指標は5件を登録した。",
+   "series_id": "jp-local-160008-project-series-education",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 3,
+   "official_title": "文化・スポーツ",
+   "project_id": "jp-local-160008-project-2025-culture-and-sports",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野3（政策の柱1「未来に向けた人づくり」）で、計画の掲載順では第3位。政策指標は3件を登録した。",
+   "series_id": "jp-local-160008-project-series-culture-and-sports",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 4,
+   "official_title": "健康・医療・福祉",
+   "project_id": "jp-local-160008-project-2025-health-medical-welfare",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野4（政策の柱1「未来に向けた人づくり」）で、計画の掲載順では第4位。政策指標は7件を登録した。",
+   "series_id": "jp-local-160008-project-series-health-medical-welfare",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 5,
+   "official_title": "スタートアップ",
+   "project_id": "jp-local-160008-project-2025-startup",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野5（政策の柱1「未来に向けた人づくり」）で、計画の掲載順では第5位。政策指標は3件を登録した。",
+   "series_id": "jp-local-160008-project-series-startup",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 6,
+   "official_title": "人材活躍・共生",
+   "project_id": "jp-local-160008-project-2025-talent-and-coexistence",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野6（政策の柱1「未来に向けた人づくり」）で、計画の掲載順では第6位。政策指標は5件を登録した。",
+   "series_id": "jp-local-160008-project-series-talent-and-coexistence",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 7,
+   "official_title": "インフラ・県土強靭化",
+   "project_id": "jp-local-160008-project-2025-infrastructure-and-resilience",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野7（政策の柱2「新しい社会経済システムの構築」）で、計画の掲載順では第7位。政策指標は6件を登録した。",
+   "series_id": "jp-local-160008-project-series-infrastructure-and-resilience",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 8,
+   "official_title": "まちづくり・交通",
+   "project_id": "jp-local-160008-project-2025-community-and-transport",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野8（政策の柱2「新しい社会経済システムの構築」）で、計画の掲載順では第8位。政策指標は2件を登録した。",
+   "series_id": "jp-local-160008-project-series-community-and-transport",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 9,
+   "official_title": "農林水産",
+   "project_id": "jp-local-160008-project-2025-agriculture-forestry-fisheries",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野9（政策の柱2「新しい社会経済システムの構築」）で、計画の掲載順では第9位。政策指標は3件を登録した。",
+   "series_id": "jp-local-160008-project-series-agriculture-forestry-fisheries",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 10,
+   "official_title": "産業・GX",
+   "project_id": "jp-local-160008-project-2025-industry-and-gx",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野10（政策の柱2「新しい社会経済システムの構築」）で、計画の掲載順では第10位。政策指標は3件を登録した。",
+   "series_id": "jp-local-160008-project-series-industry-and-gx",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 11,
+   "official_title": "観光",
+   "project_id": "jp-local-160008-project-2025-tourism",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野11（政策の柱2「新しい社会経済システムの構築」）で、計画の掲載順では第11位。政策指標は3件を登録した。",
+   "series_id": "jp-local-160008-project-series-tourism",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  },
+  {
+   "area_number": 12,
+   "official_title": "環境",
+   "project_id": "jp-local-160008-project-2025-environment",
+   "selection_basis": "登録単位は総合計画の政策分野であり、母集団12分野の全てを登録対象とした。本分野は計画書第2章の政策分野12（政策の柱2「新しい社会経済システムの構築」）で、計画の掲載順では第12位。政策指標は5件を登録した。",
+   "series_id": "jp-local-160008-project-series-environment",
+   "source_ids": [
+    "toyama-pref-plan-portal",
+    "toyama-pref-plan-booklet"
+   ]
+  }
+ ]
+}
