@@ -1,0 +1,102 @@
+[
+ {
+  "as_of": "2026-12-01",
+  "assembly_id": "jp-local-082015-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-082015-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（現員28人、議長・副議長を含む）がWeb公表されている。",
+    "source_url": "https://www.city.mito.lg.jp/site/gikai/21048.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派等別名簿が令和8年9月30日現在の構成（8会派・計28人）をWeb公表している。",
+    "source_url": "https://www.city.mito.lg.jp/site/gikai/21294.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "委員会名簿に常任委員会・議会運営委員会の委員個人の所属が掲載されている。",
+    "source_url": "https://www.city.mito.lg.jp/site/gikai/2412.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "議案等一覧（議決結果）が件名と議決結果を会期単位で公表している。",
+    "source_url": "https://www.city.mito.lg.jp/uploaded/attachment/73793.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "none",
+    "item": "faction_votes",
+    "note": "会派別の賛否は公表されていない。議決結果一覧は議案ごとの結論のみを掲載する。",
+    "source_url": "https://www.city.mito.lg.jp/uploaded/attachment/73793.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "none",
+    "item": "member_votes",
+    "note": "議員別の賛否は公表されていない。議決結果一覧・議会報のいずれにも議員別・会派別の賛否表はなく、本登録では欠損を明示して登録した。",
+    "source_url": "https://www.city.mito.lg.jp/uploaded/attachment/73793.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "none",
+    "item": "political_activity_expense_reports",
+    "note": "収支報告書のWeb公表は確認できない。議会サイト内に政務活動費の収支報告を掲載するページはなく、本登録では金額レコードを作成しない。制度（会派交付・月額9万円/人・半期交付）は市政概要で確認した。",
+    "source_url": "https://www.city.mito.lg.jp/uploaded/attachment/73329.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "none",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等のWeb公表も確認できない。",
+    "source_url": "https://www.city.mito.lg.jp/uploaded/attachment/73329.pdf"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "議員派遣（姉妹都市・親善都市訪問）の議決はあるが、視察報告書のWeb公表は確認できなかった。",
+    "source_url": "https://www.city.mito.lg.jp/uploaded/attachment/74663.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録は公式の会議録検索システムで公表されている。令和8年第3回定例会分は登録時点で未収録。",
+    "source_url": "https://ssp.kaigiroku.net/tenant/mito/SpTop.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "議会中継・映像配信（スマートディスカッションビジョン）が公式サイトから提供されている。",
+    "source_url": "https://www.city.mito.lg.jp/site/gikai/"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願・陳情審査結果表が受理年月日・付託委員会・議決年月日・議決状況を公表している。",
+    "source_url": "https://www.city.mito.lg.jp/uploaded/attachment/73805.pdf"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "mito-city-assembly-results-2026-3",
+   "mito-city-assembly-members",
+   "mito-city-assembly-factions",
+   "mito-city-shisei-gaiyo-2026-gikai",
+   "mito-city-assembly-petition-results-2026-3"
+  ]
+ }
+]
