@@ -41,20 +41,22 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 315
-    assert len({record["id"] for record in catalog["records"]}) == 315
+    assert len(catalog["records"]) == 322
+    assert len({record["id"] for record in catalog["records"]}) == 322
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 65
+    assert len(terms) == 67
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-130001",
         "jp-local-131040",
         "jp-local-100005",
         "jp-local-102016",
+        "jp-local-160008",
+        "jp-local-162019",
         "jp-local-092010",
         "jp-local-090000",
         "jp-local-082015",
@@ -559,6 +561,24 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # snap election, so under Article 259-2 the term is the
         # residue of the 2024 cycle and is not reset.
         "jp-local-102016": "2028-02-27",
+        # Toyama Prefecture's end (2028-11-08) is stated directly
+        # in the federation of prefectural election commissions'
+        # governor list; its start (2024-11-09) is constructed
+        # from the previous term's expiry (2024-11-08) under the
+        # Article 259 proviso chain, because no prefectural
+        # document printing the start date itself could be
+        # found; the construction and limit are recorded in the
+        # evidence packet.
+        "jp-local-160008": "2028-11-08",
+        # Toyama City's start (2025-04-24) is stated directly by
+        # the mayor himself in the city's official press
+        # conference record of 2025-04-21, and the previous
+        # term's expiry (2025-04-23) is stated by the mayor in
+        # the record of 2025-02-20; its end (2029-04-23) follows
+        # the Article 259 proviso chain from that stated
+        # expiry, and the outstanding cross-check against a
+        # printed term-expiry list is recorded in the packet.
+        "jp-local-162019": "2029-04-23",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's end, and the fifth term's end is
@@ -676,6 +696,8 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # day was located, so the packet keeps that
         # confirmation as an open question.
         "jp-local-102016": "2026-01-13",
+        "jp-local-160008": "2024-11-09",
+        "jp-local-162019": "2025-04-24",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's start, and the fifth term's start is

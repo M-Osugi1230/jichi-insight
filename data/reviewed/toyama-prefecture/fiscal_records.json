@@ -1,0 +1,69 @@
+[
+ {
+  "account_type": "general",
+  "amount_yen": 633815375000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-160008-fiscal-2026-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "municipality_id": "jp-local-160008",
+  "note": "令和8年度当初予算関係議案書（2026年2月24日提出）議案第1号「令和8年度富山県一般会計予算」の印字値で、第1条が歳入歳出総額を633,815,375千円と定める。歳入16款の内訳（県税164,492,000千円・利子割精算金512,000千円・地方消費税清算金60,677,000千円・地方譲与税25,106,500千円・地方特例交付金6,696,000千円・地方交付税149,100,000千円・交通安全対策特別交付金182,000千円・分担金及び負担金2,759,016千円・使用料及び手数料8,841,686千円・国庫支出金63,402,076千円・財産収入1,437,583千円・寄附金323,080千円・繰入金26,059,903千円・繰越金1千円・諸収入77,503,730千円・県債46,722,800千円）の合計が印字総額633,815,375千円と一致する（検算済み）。議決は県議会の議案議決結果で議案第1号が2026年3月23日「原案可決」。当初予算案資料の予算規模表示（6,338億1,538万円）とも整合する。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "toyama-pref-budget-2026-bill",
+   "toyama-pref-assembly-2026-bill-results",
+   "toyama-pref-budget-2026-points"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 164492000000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-160008-fiscal-2026-local-tax",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "municipality_id": "jp-local-160008",
+  "note": "同議案書第1表歳入の第1款県税の印字値。県税の項別内訳（県民税52,409,000千円・事業税40,531,000千円・地方消費税46,462,000千円・不動産取得税2,236,000千円・県たばこ税1,120,000千円・ゴルフ場利用税252,000千円・軽油引取税5,560,000千円・自動車税15,889,000千円・鉱区税1,000千円・狩猟税5,000千円・旧法による税27,000千円）の合計が164,492,000千円と一致する（検算済み）。議決は2026年3月23日「原案可決」。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "toyama-pref-budget-2026-bill",
+   "toyama-pref-assembly-2026-bill-results"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 633815375000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-160008-fiscal-2026-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "municipality_id": "jp-local-160008",
+  "note": "同議案書第1条の印字値で、歳入総額と同額である。議決は県議会の議案議決結果で2026年3月23日「原案可決」。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "toyama-pref-budget-2026-bill",
+   "toyama-pref-assembly-2026-bill-results"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]

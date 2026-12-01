@@ -2762,5 +2762,70 @@
       "小川候補の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-toyama-pref-2024",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-toyama-pref-2024",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "2024年富山県知事選挙について、総務省の選挙結果調、県公式の知事プロフィール、連合会知事一覧を確認した。",
+        "source_ids": [
+          "toyama-pref-governor-election-2024-results",
+          "toyama-pref-governor-profile",
+          "toyama-pref-governor-term-expiry-list"
+        ],
+        "location_note": "総務省の結果調PDF、県公式サイトの知事プロフィール、連合会の知事一覧ページ。",
+        "decision": "accepted",
+        "review_note": "選挙結果と首長情報の一次資料として採用。"
+      },
+      {
+        "field": "result_status",
+        "statement": "県公式サイトの現行構成では2024年知事選の特設ページと選挙公報PDFへの導線を確認できなかったため、result_status は follow_up_required とし、段階3で本格探索を行う。資料不存在の主張ではない。",
+        "source_ids": [
+          "toyama-pref-governor-election-2024-results"
+        ],
+        "location_note": "県公式サイトの選挙ページ群とサイト内検索の確認範囲。",
+        "decision": "accepted",
+        "review_note": "確認範囲で未発見という判断であり、公報の発行自体は県報告示で確認できる。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報PDFの所在は未確認であり、段階3で本格探索を行う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-toyama-city-2025",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-toyama-city-2025",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "2025年富山市長選挙について、市選挙管理委員会の候補者別得票数と市公式の市長プロフィールを確認した。",
+        "source_ids": [
+          "toyama-city-mayor-election-2025-results",
+          "toyama-city-mayor-profile"
+        ],
+        "location_note": "市公式サイトの開票結果PDFと市長プロフィールページ。",
+        "decision": "accepted",
+        "review_note": "選挙結果と首長情報の一次資料として採用。"
+      },
+      {
+        "field": "result_status",
+        "statement": "市公式サイト内の検索およびWeb検索の範囲で選挙公報の掲載を確認できなかったため、result_status は follow_up_required とし、段階3で本格探索を行う。資料不存在の主張ではない。",
+        "source_ids": [
+          "toyama-city-mayor-election-2025-results"
+        ],
+        "location_note": "市公式サイトの選挙ページ群とサイト内検索の確認範囲。",
+        "decision": "accepted",
+        "review_note": "確認範囲で未発見という判断。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報の所在は未確認であり、段階3で本格探索を行う。"
+    ],
+    "review_status": "reviewed"
   }
 ]

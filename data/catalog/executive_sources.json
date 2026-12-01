@@ -1,5 +1,5 @@
 {
-  "version": "0.87.0",
+  "version": "0.88.0",
   "updated_at": "2026-12-02",
   "scope": "pilot",
   "records": [
@@ -4412,6 +4412,104 @@
       "review_status": "reviewed",
       "confidence": "high",
       "notes": "2026年1月12日執行の前橋市長選挙の選挙公報（候補者5名、候補者欄は画像形式、2ページ）。市の現行公式サイトに現存する公式PDF（2026年12月2日にHTTP 200で取得）。取得ファイルは3,341,808バイト、SHA-256: 0bec27e33e1ff6ba169b6c938a245ed0d163edd489ea7bad7e292da569ba508e で、選挙期間中の2026年1月7日に Wayback Machine へ捕捉された同一URLのファイルとバイト単位で一致する。公約登録の原典（Issue #1208）。"
+    },
+    {
+      "id": "toyama-pref-governor-profile",
+      "municipality_key": "toyama-prefecture",
+      "organization": "富山県",
+      "category": "executive",
+      "title": "知事プロフィール（富山県）",
+      "url": "https://www.pref.toyama.jp/1000/kensei/governor/kj00013363.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "現職知事・新田八朗の公式プロフィール。経歴に令和2年11月の知事就任と令和6年11月の2期目就任を示すが、就任日の日単位の明記はない。県の法人番号7000020160008も掲載する（Issue #1227、2026-12-02確認）。",
+      "confidence": "high"
+    },
+    {
+      "id": "toyama-pref-governor-election-2024-results",
+      "municipality_key": "toyama-prefecture",
+      "organization": "総務省",
+      "category": "election",
+      "title": "令和6年10月27日執行 富山県知事選挙 選挙結果調（総務省）",
+      "url": "https://www.soumu.go.jp/main_content/000974961.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "総務省が公表する選挙結果調（令和6年10月28日付け、県選挙管理委員会の報告に基づく）。新田はちろう369,908票・百塚怜85,115票を印字し、合計455,023票が有効投票数と一致することを検算した。無効投票13,076票、投票総数468,099票、投票率54.82%。県選管公式の開票結果ページは現行サイトで特定できなかったため、本結果調を正本とした（Issue #1227）。",
+      "confidence": "high"
+    },
+    {
+      "id": "toyama-pref-governor-term-expiry-list",
+      "municipality_key": "toyama-prefecture",
+      "organization": "都道府県選挙管理委員会連合会",
+      "category": "election",
+      "title": "知事一覧（都道府県選挙管理委員会連合会）",
+      "url": "https://todofuken-senkan.jp/pref/",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "富山県知事・新田八朗の任期満了日を令和10年11月8日と明記する。選挙期日（令和6年10月27日）・得票数369,908票・就任回数2回も同表で一致する（Issue #1227、2026-12-02確認）。",
+      "confidence": "high"
+    },
+    {
+      "id": "toyama-city-mayor-profile",
+      "municipality_key": "toyama-city",
+      "organization": "富山市",
+      "category": "executive",
+      "title": "市長プロフィール（富山市）",
+      "url": "https://www.city.toyama.lg.jp/shisei/mayor/1010721/1002549.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "現職市長・藤井裕久の公式プロフィール。任期の日付の明記はない。市の法人番号9000020162019も掲載する（Issue #1227、2026-12-02確認）。",
+      "confidence": "high"
+    },
+    {
+      "id": "toyama-city-mayor-election-2025-results",
+      "municipality_key": "toyama-city",
+      "organization": "富山市選挙管理委員会",
+      "category": "election",
+      "title": "令和7年4月20日執行 富山市長選挙 候補者別得票数",
+      "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/016/982/mayor_kaihyoukekka.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "市選管の候補者別得票数（開票率100%）。藤井裕久106,515票・染谷明子34,536票を印字する。投票率42.96%（Issue #1227）。",
+      "confidence": "high"
+    },
+    {
+      "id": "toyama-city-mayor-press-conference-2025-02-20",
+      "municipality_key": "toyama-city",
+      "organization": "富山市",
+      "category": "executive",
+      "title": "記者会見（令和7年2月20日）",
+      "url": "https://www.city.toyama.lg.jp/shisei/mayor/1010725/1015264/1016711.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "市公式の記者会見記録。市長本人が「私の任期が4月23日に満了となる」と言明し、前任期の満了日（2025年4月23日）を公式に示す（Issue #1227、2026-12-02確認）。",
+      "confidence": "high"
+    },
+    {
+      "id": "toyama-city-mayor-press-conference-2025-04-21",
+      "municipality_key": "toyama-city",
+      "organization": "富山市",
+      "category": "executive",
+      "title": "臨時記者会見（令和7年4月21日）",
+      "url": "https://www.city.toyama.lg.jp/shisei/mayor/1010725/1016816/1017078.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "市公式の臨時記者会見記録（就任挨拶）。市長本人が「私の任期は、4月24日から、2期目の任期がスタートいたします」と言明し、現任期の開始日（2025年4月24日）を公式に示す（Issue #1227、2026-12-02確認）。",
+      "confidence": "high"
     }
   ]
 }
