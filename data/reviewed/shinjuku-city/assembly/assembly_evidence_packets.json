@@ -1,0 +1,88 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shinjuku-city-assembly-yearbook-2025"
+    ],
+    "statement": "任期は2023年5月1日から2027年4月30日（令和5年4月23日選挙）。新宿区議会年報で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shinjuku-city-assembly-yearbook-2025"
+    ],
+    "statement": "定数は条例定数・現員とも38人（年報、令和7年12月31日現在）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "speaker",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shinjuku-city-assembly-yearbook-2025"
+    ],
+    "statement": "議長は渡辺清人、副議長は三沢ひで子（令和7年5月23日の本会議で選任、年報）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shinjuku-city-assembly-yearbook-2025",
+     "shinjuku-city-assembly-seimu-2025"
+    ],
+    "statement": "令和8年第1回定例会時点の会派構成は、自民・参政クラブ9人、新宿区議会公明党8人、日本共産党新宿区議会議員団7人、新宿未来の会6人、立憲民主党・無所属クラブ3人、日本維新の会・新宿区議団2人、現役世代に優しい新宿・減税の会2人、れいわ新選組 新宿1人の計38人（年報の議員名簿と政務活動費収支状況の人数・交付額の検算で確認）。議会レコードの factions にはこの構成を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "faction_changes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shinjuku-city-assembly-faction-changes-2026"
+    ],
+    "statement": "令和8年7月8日付で「れいわ新選組 新宿」が「いのちの党 新宿」へ名称変更し、大門さちえ議員が自民・参政クラブを離れてアップデート新宿を結成したため、第3回定例会時点の構成は9会派（自民・参政クラブ8人、公明党8人、共産党7人、新宿未来の会6人、立憲民主党・無所属クラブ3人、維新の会2人、現役世代に優しい新宿・減税の会2人、いのちの党 新宿1人、アップデート新宿1人、計38人）となった。第3回定例会分の会派別表決の member_count にはこの人数を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shinjuku-city-assembly-session-2026-1",
+     "shinjuku-city-assembly-session-2026-3"
+    ],
+    "statement": "常任委員会は総務区民・福祉健康・環境建設・文教子ども家庭の4委員会と議会運営委員会（各定例会ページの日程で確認）。このほか特別委員会（防災等安全対策、自治・議会・行財政改革等、文化観光産業等、本庁舎対策等）と予算・決算特別委員会が設置される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "sessions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shinjuku-city-assembly-session-2026-1",
+     "shinjuku-city-assembly-session-2026-3"
+    ],
+    "statement": "対象会期は令和8年第1回定例会（2026年2月17日〜3月24日、議案48件）と令和8年第3回定例会（2026年9月16日〜10月15日、議案30件）。第1回はFY2026当初予算の議決（2026年3月24日、段階1からの送り事項）を含み、第3回は直近の完了した定例会でFY2025決算4件の認定を含む。第4回定例会（2026年11月27日〜12月11日）は会期中のため対象外。"
+   }
+  ],
+  "id": "evidence-jp-local-131040-assembly-2023",
+  "open_questions": [
+   "会議録検索システムはJavaScript駆動で本文を直接取得できず、賛否表の性質（表決方法）の会議録との突合は未了。全表決の method は unknown とし、会議録での追認を申し送る（Issue #706）。",
+   "請願・陳情の審議結果は区議会だよりに掲載されるが、対象2会期分の掲載号PDFを取得できず、請願・陳情は未登録。取得でき次第の追加登録を申し送る（Issue #706）。",
+   "第1回定例会の議案ごとの議決日は公式の審議結果に印字がなく、会期日程上の本会議採決日は2月17日（先議議案）と3月24日（議案・追加議案）で、個別の帰属は確認できていない。本登録では段階1の第1号議案の記録と整合させ全件を2026年3月24日とし、会議録での個別確認を申し送る（Issue #706）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-131040-assembly-2023",
+  "subject_type": "assembly"
+ }
+]

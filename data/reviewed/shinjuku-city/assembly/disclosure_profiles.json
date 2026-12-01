@@ -1,0 +1,106 @@
+[
+ {
+  "as_of": "2026-12-02",
+  "assembly_id": "jp-local-131040-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-131040-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "not_published",
+    "granularity": "none",
+    "item": "member_votes",
+    "note": "区は議員別の賛否を公表していない。公式の「議案の概要と審議結果」は会派別の賛成・反対マークのみを掲載する。",
+    "source_url": "https://www.city.shinjuku.lg.jp/content/000468947.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "定例会ごとに「議案の概要と審議結果」（PDF）で議案ごとの会派別の賛成（•）・反対（×）マークを公表。第41号議案（令和8年第1回）では立憲民主党・無所属クラブ欄に「1人反対」の注記が印字された。",
+    "source_url": "https://www.city.shinjuku.lg.jp/content/000452334.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "新宿区議会年報に議席番号・氏名・会派略称を掲載（令和7年版は令和7年12月31日現在、38人）。区ホームページの議員紹介ページでも公表。",
+    "source_url": "https://www.city.shinjuku.lg.jp/content/000450691.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "年報の会派別構成と、区議会だよりの「区議会議員の変更箇所のお知らせ」で会派の名称・所属の変更履歴を公表。令和8年7月8日に「れいわ新選組 新宿」が「いのちの党 新宿」へ改称し、大門さちえ議員が自民・参政クラブからアップデート新宿へ移った。",
+    "source_url": "https://www.city.shinjuku.lg.jp/content/000431401.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "年報に常任委員会（総務区民・福祉健康・環境建設・文教子ども家庭）等の委員構成を掲載。定例会ページには予算・決算特別委員会の委員名簿も掲載される。",
+    "source_url": "https://www.city.shinjuku.lg.jp/content/000450691.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システムで本会議・委員会の会議録を公開。システムはJavaScript駆動で、本登録では本文の直接取得ができず、賛否表の性質（表決方法）の会議録との突合は未了（Issue #706 で追跡）。",
+    "source_url": "https://ssp.kaigiroku.net/tenant/shinjuku/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "議会中継ページで本会議のライブ中継と録画配信を公開。",
+    "source_url": "https://www.city.shinjuku.lg.jp/kusei/file08_00023.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "定例会ページで会期・日程と議案一覧を、「議案の概要と審議結果」（PDF）で議案の概要・議決結果・会派別賛否を公表。議案ごとの議決日は印字されない。",
+    "source_url": "https://www.city.shinjuku.lg.jp/kusei/gikai01_00123620210909_00008.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "「政務活動費の各会派収支状況」（PDF）で年度・会派別に交付額（議員1人あたり月額15万円）と9費目の支出内訳・支出合計を公表。残額は区へ返還される。",
+    "source_url": "https://www.city.shinjuku.lg.jp/content/000461737.pdf"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "収支状況一覧の公表は確認したが、領収書等の写しの公表方法（オンライン公表の有無）は本登録では確認できなかった。",
+    "source_url": "https://www.city.shinjuku.lg.jp/content/000461737.pdf"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "区議会だよりに行政視察の受入状況等が掲載されるが、委員会視察報告の個別公表は本登録では確認できず、個別の視察レコードは登録していない。",
+    "source_url": "https://www.city.shinjuku.lg.jp/kusei/gikai01_00123620210909_00008.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願・陳情の審議結果は区議会だより（各定例会号）に掲載される。本段階の対象2会期分は掲載号PDFを取得できなかったため、請願・陳情レコードは未登録（Issue #706 で追跡）。",
+    "source_url": "https://www.city.shinjuku.lg.jp/kusei/gikai01_00123620210909_00008.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "shinjuku-city-assembly-yearbook-2025",
+   "shinjuku-city-assembly-session-2026-1",
+   "shinjuku-city-assembly-results-2026-1",
+   "shinjuku-city-assembly-session-2026-3",
+   "shinjuku-city-assembly-results-2026-3",
+   "shinjuku-city-assembly-seimu-2025",
+   "shinjuku-city-assembly-faction-changes-2026",
+   "shinjuku-city-assembly-minutes",
+   "shinjuku-city-assembly-broadcast"
+  ]
+ }
+]
