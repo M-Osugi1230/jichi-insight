@@ -1,0 +1,71 @@
+[
+ {
+  "id": "evidence-tokyo-prefecture-2026-initial-budget-total-revenue",
+  "subject_id": "jp-local-130001-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳入総額は9,653,000,000千円。",
+    "location_note": "財務局『令和8年度予算概要』本編「2 一般会計（1）歳入予算款別内訳」表。",
+    "source_ids": [
+     "tokyo-pref-budget-2026-overview",
+     "tokyo-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "成立予算の公表資料である予算概要の千円単位表で、歳入14款の合計が印字総額と一致した。議決（2026年3月27日「原案可決」）は都議会の議案・議決結果一覧で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算書（議案本体・事項別明細書）の款項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-tokyo-prefecture-2026-initial-budget-local-tax",
+  "subject_id": "jp-local-130001-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の都税は7,385,632,321千円。",
+    "location_note": "同予算概要の歳入予算款別内訳表の第1款都税欄。",
+    "source_ids": [
+     "tokyo-pref-budget-2026-overview",
+     "tokyo-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "歳入表は千円単位で印字され、14款の合計が歳入合計と一致するため、都税の値も千円単位の確定値と判断した。"
+   }
+  ],
+  "open_questions": [
+   "予算書（議案本体・事項別明細書）の款項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-tokyo-prefecture-2026-initial-budget-total-expenditure",
+  "subject_id": "jp-local-130001-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳出総額は9,653,000,000千円で、歳入総額と同額。",
+    "location_note": "同予算概要の一般会計総額（歳入歳出予算）。",
+    "source_ids": [
+     "tokyo-pref-budget-2026-overview",
+     "tokyo-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "歳入総額と同額であることを同資料で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算書（議案本体・事項別明細書）の款項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ }
+]

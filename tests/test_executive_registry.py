@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 294
-    assert len({record["id"] for record in catalog["records"]}) == 294
+    assert len(catalog["records"]) == 304
+    assert len({record["id"] for record in catalog["records"]}) == 304
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 60
+    assert len(terms) == 62
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-130001",
+        "jp-local-131040",
         "jp-local-092010",
         "jp-local-090000",
         "jp-local-082015",
@@ -224,6 +226,21 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # upcoming-elections table, which prints the same expiry
         # for the Tochigi governorship.
         "jp-local-090000": "2028-12-08",
+        # Tokyo Metropolis's end (2028-07-30) is stated
+        # directly in the federation of prefectural election
+        # commissions' governor list (令和10年7月30日) and is
+        # cross-checked against the Tokyo Metropolitan Election
+        # Commission's own term-expiry list, which prints the
+        # same expiry for the Tokyo governorship.
+        "jp-local-130001": "2028-07-30",
+        # Shinjuku City's end (2030-11-23) is stated directly in
+        # the Tokyo Metropolitan Election Commission's official
+        # term-expiry list (令和12年11月23日); its start
+        # (2026-11-24) follows the four-year cycle from the
+        # first inauguration date (2014-11-24) printed in the
+        # ward's official mayoral profile, and the two values
+        # agree.
+        "jp-local-131040": "2030-11-23",
         # Matsuyama City's end (2030-11-27) is the statutory
         # four-year calculation from its start (2026-11-28); the
         # start follows the day after the previous mayor's expiry
@@ -561,6 +578,8 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
     expected_term_starts = {
         "jp-local-092010": "2024-11-28",
         "jp-local-090000": "2024-12-09",
+        "jp-local-130001": "2024-07-31",
+        "jp-local-131040": "2026-11-24",
         "jp-local-062014": "2023-09-28",
         "jp-local-400009": "2025-04-11",
         "jp-local-401307": "2022-12-07",

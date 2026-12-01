@@ -86,6 +86,12 @@ import tochigiFiscalRecords from "../../../data/reviewed/tochigi-prefecture/fisc
 import tochigiSettlementRecords from "../../../data/reviewed/tochigi-prefecture/settlement_records.json";
 import tochigiFiscalEvidence from "../../../data/reviewed/tochigi-prefecture/evidence_packets.json";
 import tochigiSettlementEvidence from "../../../data/reviewed/tochigi-prefecture/settlement_evidence_packets.json";
+import tokyoFiscalRecords from "../../../data/reviewed/tokyo-prefecture/fiscal_records.json";
+import tokyoFiscalEvidence from "../../../data/reviewed/tokyo-prefecture/evidence_packets.json";
+import shinjukuCityFiscalRecords from "../../../data/reviewed/shinjuku-city/fiscal_records.json";
+import shinjukuCitySettlementRecords from "../../../data/reviewed/shinjuku-city/settlement_records.json";
+import shinjukuCityFiscalEvidence from "../../../data/reviewed/shinjuku-city/evidence_packets.json";
+import shinjukuCitySettlementEvidence from "../../../data/reviewed/shinjuku-city/settlement_evidence_packets.json";
 import tokushimaFiscalRecords from "../../../data/reviewed/tokushima-prefecture/fiscal_records.json";
 import tokushimaSettlementRecords from "../../../data/reviewed/tokushima-prefecture/settlement_records.json";
 import tokushimaFiscalEvidence from "../../../data/reviewed/tokushima-prefecture/evidence_packets.json";
@@ -256,6 +262,8 @@ const municipalityNames: Record<MunicipalityKey, string> = {
   "matsuyama-city": "松山市",
   "utsunomiya-city": "宇都宮市",
   "tochigi-prefecture": "栃木県",
+  "tokyo-prefecture": "東京都",
+  "shinjuku-city": "新宿区",
   "tokushima-prefecture": "徳島県",
   "ibaraki-prefecture": "茨城県",
   "mito-city": "水戸市",
@@ -318,6 +326,8 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "matsuyama-city": [...matsuyamaCityFiscalRecords, ...matsuyamaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "utsunomiya-city": [...utsunomiyaCityFiscalRecords, ...utsunomiyaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tochigi-prefecture": [...tochigiFiscalRecords, ...tochigiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "tokyo-prefecture": [...tokyoFiscalRecords] as typeof fukuokaPrefectureFinance.records,
+  "shinjuku-city": [...shinjukuCityFiscalRecords, ...shinjukuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tokushima-prefecture": [...tokushimaFiscalRecords, ...tokushimaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "ibaraki-prefecture": [...ibarakiFiscalRecords, ...ibarakiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "mito-city": [...mitoCityFiscalRecords, ...mitoCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -379,6 +389,8 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "matsuyama-city": [...matsuyamaCityFiscalEvidence, ...matsuyamaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "utsunomiya-city": [...utsunomiyaCityFiscalEvidence, ...utsunomiyaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tochigi-prefecture": [...tochigiFiscalEvidence, ...tochigiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "tokyo-prefecture": [...tokyoFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "shinjuku-city": [...shinjukuCityFiscalEvidence, ...shinjukuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tokushima-prefecture": [...tokushimaFiscalEvidence, ...tokushimaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "ibaraki-prefecture": [...ibarakiFiscalEvidence, ...ibarakiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "mito-city": [...mitoCityFiscalEvidence, ...mitoCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

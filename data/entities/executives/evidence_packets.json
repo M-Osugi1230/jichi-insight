@@ -3462,5 +3462,117 @@
       "任期開始日（2023-05-29）を直接印字した市公式文書の確認は未了である。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-tokyo-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-130001-executive-2024-07-31",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "東京都の現職知事が小池百合子（3期目）であることを都公式の知事ページと都選管の開票結果で確認した。都道府県選挙管理委員会連合会の知事一覧も就任回数3を示す。",
+        "source_ids": [
+          "tokyo-governor-profile",
+          "tokyo-governor-election-2024-results",
+          "tokyo-governor-term-expiry-list"
+        ],
+        "location_note": "都公式「知事について」の知事プロフィール、および都選管『開票結果』の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と3期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2024年7月7日に執行された東京都知事選挙であり、小池ゆりこが2,918,015票で当選した（候補者56人）。総務省『選挙結果調』では有効投票6,823,242票・無効投票56,128票・投票総数6,879,370票・投票率60.62%。都選管の開票結果ページに印字された候補者別得票（小数第3位まで）の単純合計は6,823,241.929票となり、公式の有効投票数と0.071票差があるため、合計の一致は主張しない（印字値の丸めによる差異とみられる）。連合会知事一覧でも2,918,015票・投票率60.62%が一致する。",
+        "source_ids": [
+          "tokyo-governor-election-2024-results",
+          "tokyo-governor-term-expiry-list"
+        ],
+        "location_note": "都選管『東京都知事選挙（令和6年7月7日執行）開票結果』の候補者別得票欄。",
+        "decision": "accepted",
+        "review_note": "当選者の得票は開票結果ページの印字値どおりに保持し、候補者合計と有効投票数の0.071票差は丸め差異として記録する（検算一致は主張しない）。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2024年7月31日。前任期の満了日（2024年7月30日）の翌日として構成した値であり、開始日を直接印字した都公式文書の確認は未了である。前任期の満了日は、都選管が本選挙の実施事由を『任期満了（期日：2024年7月30日）』と公表していることで確認できる。",
+        "source_ids": [
+          "tokyo-governor-term-expiry-list",
+          "tokyo-governor-election-2024-index"
+        ],
+        "location_note": "連合会知事一覧が示す現任期の満了日（2028年7月30日）および都選管の選挙事由の公表（前任期の満了日2024年7月30日）と任期4年の構成。",
+        "decision": "accepted",
+        "review_note": "満了日から構成される開始日。就任日を直接示す公式文書が確認できれば出典を差し替える。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2028年7月30日である。",
+        "source_ids": [
+          "tokyo-governor-term-expiry-list"
+        ],
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」の東京都知事の任期満了日欄（令和10年7月30日）。都選管『任期満了日（定数）一覧』の国・都の選挙の表でも同日が明記される。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2024-07-31）を直接印字した都公式文書（就任の公表資料等）の確認は未了であり、確認できれば出典を差し替える。",
+      "選挙公報は画像形式のため、候補者欄の分割と公約の抽出は後続段階（段階3）で行う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-shinjuku-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-131040-executive-2026-11-24",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "新宿区の現職区長が吉住健一（4期目）であることを区公式プロフィール（区長の履歴書）と区選管の確定結果ページで確認した。区長の履歴書には平成26年11月の就任以降の各期の就任が明記される。",
+        "source_ids": [
+          "shinjuku-mayor-profile",
+          "shinjuku-mayor-election-2026-results",
+          "shinjuku-mayor-term-expiry-list"
+        ],
+        "location_note": "区公式「区長の履歴書」の職歴欄、および区選管『新宿区長選挙 開票結果』の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職区長の氏名と4期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する区長選挙は2026年11月15日に執行された新宿区長選挙であり、吉住健一が46,994.950票で当選した（4選、按分票を含む公式表記）。他候補は黒田あさひ13,973票・大門さちえ12,906票・山片けんいち2,443.049票で、候補者別得票の合計76,316.999票は有効投票76,317票と按分の端数処理の範囲で一致する。無効投票631票・投票総数76,948票・投票者総数76,949人・投票率28.89%（区選管の確定ページ、2026-11-15 22:45発表・開票率100%）。",
+        "source_ids": [
+          "shinjuku-mayor-election-2026-results"
+        ],
+        "location_note": "区選管『新宿区長選挙 開票結果』の候補者別得票欄。",
+        "decision": "accepted",
+        "review_note": "得票は按分を含む公式表記（46,994.950票）どおりに保持し、報道の概数（46,994票）は使わない。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年11月24日。初当選時の就任日（2014年11月24日）以来の4年周期（前任期は2022年11月24日〜2026年11月23日）から構成した値であり、開始日を直接印字した区公式文書の確認は未了である。前任期の term は登録しない: 本プログラムの段階1では現任期のみを登録する慣行（栃木県・宇都宮市等の先例）に従い、前任期（2022-11-13の選挙で52,140票）は本パケットへの言及に留める。",
+        "source_ids": [
+          "shinjuku-mayor-term-expiry-list",
+          "shinjuku-mayor-profile"
+        ],
+        "location_note": "都選管『任期満了日（定数）一覧』が示す現任期の満了日（2030年11月23日）および区長の履歴書の就任履歴と任期4年の構成。",
+        "decision": "accepted",
+        "review_note": "満了日から構成される開始日。就任日を直接示す公式文書が確認できれば出典を差し替える。前任期 term の不登録は段階0棚卸し（docs/research/tokyo/stage0-inventory-city-2026-12-02.md §2）の論点に対する段階1の判断である。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年11月23日である。",
+        "source_ids": [
+          "shinjuku-mayor-term-expiry-list"
+        ],
+        "location_note": "東京都選挙管理委員会『任期満了日（定数）一覧』の新宿区の行（長の任期満了日 令和12年11月23日、長の氏名 吉住健一）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2026-11-24）を直接印字した区公式文書（就任の公表資料等）の確認は未了であり、確認できれば出典を差し替える。",
+      "選挙公報は画像形式のため、候補者欄の分割と公約の抽出は後続段階（段階3）で行う。",
+      "FY2026当初予算の議決日（2026-03-24）は定例会日程からの特定であり、本会議録による最終確認は未実施（段階4で確定する）。"
+    ],
+    "review_status": "reviewed"
   }
 ]
