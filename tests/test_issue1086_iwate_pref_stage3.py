@@ -330,7 +330,7 @@ def test_search_and_review_records() -> None:
     searches = load_json(
         "data/entities/executives/manifesto_source_searches.json"
     )
-    assert len(searches) == 56
+    assert len(searches) == 58
     search = next(record for record in searches if record["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM_ID
     assert search["result_status"] == "source_registered"
