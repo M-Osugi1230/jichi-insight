@@ -1,0 +1,71 @@
+[
+ {
+  "id": "evidence-gunma-prefecture-2026-initial-budget-total-revenue",
+  "subject_id": "jp-local-100005-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳入総額は848,600,000千円。",
+    "location_note": "令和8年度当初予算関係議案書 第1号議案第1条および第1表歳入。",
+    "source_ids": [
+     "gunma-pref-budget-2026-bill",
+     "gunma-pref-budget-2026-page"
+    ],
+    "decision": "accepted",
+    "review_note": "議案書の印字値であり、歳入15款の合計が印字総額と一致した。議決（2026年3月18日「可決」）は県議会の議決結果一覧で確認し、財政課ページも一般会計予算額848,600,000千円を明記する。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-gunma-prefecture-2026-initial-budget-local-tax",
+  "subject_id": "jp-local-100005-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の県税は280,000,000千円。",
+    "location_note": "同議案書第1表歳入の第1款県税。",
+    "source_ids": [
+     "gunma-pref-budget-2026-bill",
+     "gunma-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "歳入表は千円単位で印字され、県税の項別内訳（11項）の合計が県税総額と一致するため、県税の値も千円単位の確定値と判断した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-gunma-prefecture-2026-initial-budget-total-expenditure",
+  "subject_id": "jp-local-100005-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳出総額は848,600,000千円で、歳入総額と同額。",
+    "location_note": "同議案書第1条および第1表歳出。",
+    "source_ids": [
+     "gunma-pref-budget-2026-bill",
+     "gunma-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "歳入総額と同額であることを第1条で確認した。議決は県議会の議決結果一覧で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ }
+]

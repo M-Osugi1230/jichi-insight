@@ -3462,5 +3462,167 @@
       "任期開始日（2023-05-29）を直接印字した市公式文書の確認は未了である。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-gunma-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-100005-executive-2023-07-28",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "群馬県の現職知事が山本一太（2期目）であることを県公式の知事プロフィールと県選管の開票調べで確認した。連合会知事一覧も就任回数2回を示す。",
+        "source_ids": [
+          "gunma-pref-governor-profile",
+          "gunma-pref-governor-election-2023-results",
+          "gunma-pref-governor-term-expiry-list"
+        ],
+        "location_note": "県公式「知事プロフィール」の経歴、および県選管『開票調べ（確定）』の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2023年7月23日に執行された群馬県知事選挙であり、山本一太が363,559票で当選した。県選管の開票調べ（確定）で石田清人77,198票・清水澄18,534票をあわせて照合し、候補者別得票数の合計459,291票が有効投票数459,291票と一致することを検算した（無効投票9,809票、投票総数469,100票、投票率29.65%）。連合会知事一覧でも363,559票・投票率29.65%が一致する。",
+        "source_ids": [
+          "gunma-pref-governor-election-2023-results",
+          "gunma-pref-governor-term-expiry-list"
+        ],
+        "location_note": "県選管『開票調べ（確定）』の候補者別得票欄と『開票調べその3（様式8）』の投票総数・無効投票欄。",
+        "decision": "accepted",
+        "review_note": "得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2023年7月28日。現任期の満了日（2027年7月27日、連合会知事一覧の明記値）と任期4年の周期から、前任期の満了日（2023年7月27日）の翌日として構成した値であり、開始日を直接印字した県公式文書の確認は未了である。2023年の知事選挙は前任期の満了前に執行された任期満了選挙であり、公職選挙法259条ただし書の起算とも整合する。",
+        "source_ids": [
+          "gunma-pref-governor-term-expiry-list"
+        ],
+        "location_note": "連合会知事一覧が示す現任期の満了日（令和9年7月27日）および任期4年の構成。知事プロフィールの経歴（令和5年の2期目就任挨拶）とも整合する。",
+        "decision": "accepted",
+        "review_note": "満了日から構成される開始日。就任日を直接示す公式文書が確認できれば出典を差し替える。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2027年7月27日である。",
+        "source_ids": [
+          "gunma-pref-governor-term-expiry-list"
+        ],
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」の群馬県知事の任期満了日欄（令和9年7月27日）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2023-07-28）を直接印字した県公式文書（就任の公表資料等）の確認は未了であり、確認できれば出典を差し替える。",
+      "選挙公報は候補者欄が画像形式のため、公約の抽出は後続段階で行う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-maebashi-city-first-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-102016-executive-2024-02-28",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "前橋市長が小川晶であることを市公式の市長プロフィールで確認した。プロフィールは「2024年2月から前橋市長（1期目）」と記載する。",
+        "source_ids": [
+          "maebashi-city-mayor-profile"
+        ],
+        "location_note": "市公式「市長の部屋（市長プロフィール）」の経歴欄。",
+        "decision": "accepted",
+        "review_note": "市長の氏名を保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "第1期に対応する市長選挙は2024年2月4日に執行された前橋市長選挙（任期満了に伴う選挙）であり、小川晶が初当選した。得票数は小川晶60,486票・山本龍46,387票と報道されている（投票率39.39%）。市選管の公式開票資料による得票数の確定は未了であり、本値は報道値として扱う。",
+        "source_ids": [
+          "maebashi-city-mayor-election-2024-results-asahi"
+        ],
+        "location_note": "朝日新聞の開票結果記事の候補者別得票欄。",
+        "decision": "accepted",
+        "review_note": "得票数は報道値。公式開票資料が確認できれば出典を差し替える。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2024年2月28日。2024年の市長選挙は前任者の任期満了日（2024年2月27日）より前に執行された任期満了選挙であり、前任者が満了日まで在職したため、公職選挙法259条ただし書により満了日の翌日から起算される。群馬県市長会名簿も就任日を令和6年2月28日と明記する。",
+        "source_ids": [
+          "maebashi-city-mayors-association-roster"
+        ],
+        "location_note": "群馬県市長会名簿の前橋市の就任日欄（R6.2.28）。",
+        "decision": "accepted",
+        "review_note": "開始日は名簿の明記値と法令の起算構成が一致する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "第1期は当初の任期満了日（2028年2月27日）を待たず、2025年11月27日に終了した。小川晶が辞職し、同日に退職したためであり、群馬県市長会名簿は「辞職（R7.11.27）による再選（R8.1.12）」と注記する。この term は辞職により終了した完了 term として登録する。",
+        "source_ids": [
+          "maebashi-city-mayors-association-roster"
+        ],
+        "location_note": "群馬県市長会名簿の前橋市の注記（※1）。",
+        "decision": "accepted",
+        "review_note": "終了日は辞職の日であり、満了日ではない。"
+      }
+    ],
+    "open_questions": [
+      "2024年市長選挙の得票数を印字した市選管の公式開票資料の確認は未了であり、確認できれば報道値の出典を差し替える。",
+      "第1期の選挙公報の所在は未確認であり、探索は後続段階で行う（現任期の探索レコードにあわせて記録）。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-maebashi-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-102016-executive-2026-01-14",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "前橋市の現職市長が小川晶であることを市公式の市長プロフィールで確認した。2025年11月27日の辞職の後、2026年1月12日の出直し選挙で再選されている。",
+        "source_ids": [
+          "maebashi-city-mayor-profile",
+          "maebashi-city-mayor-election-2026-results"
+        ],
+        "location_note": "市公式「市長の部屋（市長プロフィール）」および広報まえばし令和8年2月号の選挙結果欄。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名を保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2026年1月12日に執行された前橋市長選挙（市長の辞職に伴う出直し選挙）であり、小川晶が62,893.536票で再選した。市の公式広報「広報まえばし令和8年2月号」が候補者別得票を、丸山彬52,706.463票・店橋世津子8,150票・髙橋聡哉2,100票・海老根篤495票とあわせて印字し（按分票を含む小数第3位までの表記、合計126,345票）、投票者数128,155人・当日有権者数270,839人・投票率47.32%を示す。",
+        "source_ids": [
+          "maebashi-city-mayor-election-2026-results"
+        ],
+        "location_note": "広報まえばし令和8年2月号6-7ページの開票結果欄。",
+        "decision": "accepted",
+        "review_note": "得票は市の公式広報の印字どおり（按分の小数表記を含む）。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年1月14日として登録する構成値である。開始日を日単位で直接印字した市公式文書は確認できていない。市の公式広報は当選証書付与式が投開票の翌日（2026年1月13日）に行われたことを伝え、共同通信は市の説明として「任期は13日から」と報じた一方、報道各社は初登庁を2026年1月14日朝と伝えている。開始日の公式確定は未了であり、確認できれば値と出典を差し替える。",
+        "source_ids": [
+          "maebashi-city-mayor-election-2026-results",
+          "maebashi-city-mayors-association-roster"
+        ],
+        "location_note": "広報まえばし令和8年2月号の当選証書付与式の記事および群馬県市長会名簿の注記（1期目の任期を継続している）。",
+        "decision": "accepted",
+        "review_note": "開始日は構成値。市の説明として報じられた1月13日との差異を含め、公式文書での確定が未了である。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2028年2月27日である。市の公式広報「広報まえばし令和8年2月号」が「任期は令和10年2月27日まで」と明記し、群馬県市長会名簿も任期満了日を令和10年2月27日と示す。辞職に伴う出直し選挙で退職申立者本人が当選した場合、任期は公職選挙法259条の2により退職の申立て及び選挙がなかったものとみなして計算されるため、満了日は第1期の当初の満了日が維持される。",
+        "source_ids": [
+          "maebashi-city-mayor-election-2026-results",
+          "maebashi-city-mayors-association-roster"
+        ],
+        "location_note": "広報まえばし令和8年2月号の任期の記載および群馬県市長会名簿の任期満了日欄（R10.2.27）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "現任期の開始日を日単位で直接印字した市公式文書の確認は未了である。市の説明として「任期は13日から」と報じられている（共同通信）ため、公式文書が確認できれば開始日と出典を差し替える。",
+      "2026年・2024年両選挙の選挙公報の所在は未確認であり、本格探索は段階3で行う。"
+    ],
+    "review_status": "reviewed"
   }
 ]

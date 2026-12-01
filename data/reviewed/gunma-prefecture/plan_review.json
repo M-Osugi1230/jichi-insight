@@ -1,0 +1,55 @@
+{
+ "id": "phase26-gunma-plan-review",
+ "name_ja": "群馬県",
+ "next_action": "Stage 2: decide the registration unit for the Basic Plan's seven policy pillars (their individual measures and KPIs) without duplicating the Phase 9 target records, and confirm the status of the Vision's 2026 update and the Basic Plan's five-year review. Stage 3 covers the governor's promises and stage 4 the prefectural assembly. Update this review when the prefecture publishes assessed KPI progress for a fiscal year.",
+ "official_code": "100005",
+ "quality_boundary": "The prefecture's top-level plan is the Shin Gunma Comprehensive Plan (新・群馬県総合計画), a two-layer plan: the Vision (2021-2040), whose stated aim is a self-distributed society in which every resident can live the life they envision and feel happiness without anyone being left behind, and the Basic Plan (FY2021-FY2030) with seven policy pillars and per-pillar KPIs whose progress is reviewed every fiscal year; well-being indicators are presented as a dashboard. This review fixes that identity, the two-layer structure with the seven pillars, and the KPI-based progress governance; it does not evaluate the plan's content or progress. The Phase 9 programme already registered 182 target statements from the Basic Plan (data/reviewed/phase9/10.json, with a Phase 11 normalization) and the prefecture-coverage entry exists separately; both are untouched, and stage 2 must design the registration unit so it neither duplicates nor contradicts them. The Vision's '2026 update' was at the draft stage as of October 2026; how the update and the Basic Plan's five-year review are treated is a stage-2 question (stage-0 OQ-5).",
+ "records": [
+  {
+   "decision": "accepted",
+   "evidence_location": "群馬県公式の計画デジタルブック「G VISION 2040」（県公式ホームページからリンク）のビジョン・基本計画の掲載資料",
+   "evidence_role": "current_plan_identity",
+   "id": "gunma-plan-current-identity",
+   "review_note": "計画名・2層構成・計画期間・目指す姿は公式デジタルブックと基本計画で確認した。",
+   "source_url": "https://gunma-v.jp/dbook/",
+   "statement": "群馬県の最上位計画は「新・群馬県総合計画」であり、ビジョン（計画期間2021年〜2040年）と基本計画（計画期間2021年度〜2030年度）の2層で構成される。ビジョンの目指す姿は「すべての県民が、誰一人取り残されることなく、自ら思い描く人生を生き、幸福を実感できる自立分散型の社会」である。",
+   "title": "現行計画（新・群馬県総合計画）",
+   "value": "新・群馬県総合計画（ビジョン2021年〜2040年・基本計画2021年度〜2030年度、2020年策定）"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "基本計画第4章「政策の柱と個別施策」の目次・本文",
+   "evidence_role": "policy_structure",
+   "id": "gunma-plan-policy-structure",
+   "review_note": "7つの柱の名称と順序は基本計画の印字どおり。柱ごとの個別施策・KPIの登録は段階2で行う。",
+   "source_url": "https://gunma-v.jp/dbook/books/pdf/gvision2040_kihonkeikaku.pdf",
+   "statement": "基本計画の政策体系は、I 行政と教育のデジタルトランスフォーメーションの推進、II 災害レジリエンスNo.1の実現、III 医療提供体制の強化、IV 県民総活躍社会の実現、V 地域経済循環の形成、VI 官民共創コミュニティの育成、VII 教育イノベーションの推進と「始動人」の活躍、の7つの政策の柱で構成され、第4章で柱ごとの個別施策が整理される。",
+   "title": "政策体系（7つの政策の柱）",
+   "value": "7つの政策の柱（基本計画第4章）"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "基本計画の見直しの記載および県公式サイトの2026年アップデート原案の公表資料",
+   "evidence_role": "implementation_layer",
+   "id": "gunma-plan-implementation-layer",
+   "review_note": "2026年アップデートの正式決定と基本計画の見直しの扱いは段階2で確認する（段階0のOQ-5）。",
+   "source_url": "https://gunma-v.jp/dbook/books/pdf/gvision2040_kihonkeikaku.pdf",
+   "statement": "基本計画は5年経過時に見直しを行うこととされており、ビジョンについては2040年の社会を見据えた「2026年アップデート」が検討されている（2026年10月時点で原案の公表・意見募集の段階）。基本計画の個別施策は7つの政策の柱ごとに整理され、KPIとあわせて進捗管理の対象となる。",
+   "title": "実施層（見直しとアップデート）",
+   "value": "基本計画は5年経過時に見直し、ビジョンは2026年アップデートを検討中"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "基本計画のKPI・進捗管理の記載",
+   "evidence_role": "progress_governance",
+   "id": "gunma-plan-progress-governance",
+   "review_note": "年度別の進捗公表資料の個別登録は段階2以降で行う。",
+   "source_url": "https://gunma-v.jp/dbook/books/pdf/gvision2040_kihonkeikaku.pdf",
+   "statement": "基本計画は、7つの政策の柱ごとにKPIを設定し、その進捗状況・達成状況を毎年度把握することとしている。幸福度指標は分野別の指標をダッシュボード方式で示す。",
+   "title": "進捗管理（KPIと幸福度指標）",
+   "value": "柱ごとにKPIを設定し毎年度進捗を把握、幸福度指標はダッシュボード方式"
+  }
+ ],
+ "review_status": "reviewed",
+ "reviewed_at": "2026-12-02"
+}

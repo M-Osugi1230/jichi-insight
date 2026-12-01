@@ -1803,5 +1803,55 @@
     ],
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-gunma-pref-2023",
+    "executive_term_id": "jp-local-100005-executive-2023-07-28",
+    "searched_at": "2026-12-02",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search"
+    ],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "gunma-pref-governor-election-2023-bulletin"
+    ],
+    "checked_source_ids": [
+      "gunma-pref-governor-election-2023-candidates",
+      "gunma-pref-governor-election-2023-index",
+      "gunma-pref-governor-election-2023-results",
+      "gunma-pref-governor-election-2023-bulletin"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2023年7月23日執行の群馬県知事選挙の選挙公報は、県選挙管理委員会の候補者情報ページから現在も到達でき（2026年12月2日確認）、PDFを取得した（2ページ、2,618,670バイト、SHA-256: b1b6aebd96f429dbb49f2dd8724a73643d10015f083d69ea35fe52a501aa82b36）。候補者欄は画像形式である。公約の抽出・登録は後続段階で行う。選挙公報は候補者提出原稿をそのまま印刷した公式文書であり、県選管の公式サイトから直接取得できたため confidence は high とした。本出典は現任期（2023年7月28日〜2027年7月27日）の term の manifesto_source_ids へ接続済みである。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "公報の掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する",
+      "段階3で公報の候補者欄から公約を抽出・登録する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-maebashi-city-2026",
+    "executive_term_id": "jp-local-102016-executive-2026-01-14",
+    "searched_at": "2026-12-02",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search"
+    ],
+    "result_status": "follow_up_required",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "maebashi-city-mayor-profile",
+      "maebashi-city-mayor-election-2026-results"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2026年1月12日執行の前橋市長選挙（出直し選挙）の選挙公報は、市の現行公式ページでは現存を確認できていない。市の公式広報は選挙結果と任期満了日を伝えるが公報への導線はなく、市長プロフィールにも公報の掲載はない。本格探索（現行ページ→Webアーカイブ→選管の記録）は段階3で行うため、現時点では follow_up_required とし、公約は未登録とする。これは公報が存在しないという主張ではない。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "段階3で、市の選挙ページの過去版（Webアーカイブを含む）と選管の記録から2026年・2024年両選挙の選挙公報を探索する",
+      "公報が特定できれば原典として登録し、公約の抽出・登録を行う"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
   }
 ]
