@@ -1,0 +1,999 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "成長戦略冊子本体第5章「戦略と施策」の戦略構造、付属「主要目標とKPI」の戦略別構成、および令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の戦略単位の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（8戦略を projects、主要目標とKPIを indicators）を、冊子と実施状況の実物で再検証して確定した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "登録単位は石川県成長戦略の戦略（6つの戦略と2つの横断的戦略の計8戦略）とした。戦略の下の施策は、計画書では取組の束であり、独自のKPI・公式評価の単位ではない。一方KPIは戦略ごとに「主要目標とKPI」として設定され、県の実施状況も戦略単位の指標群で実績値と達成状況を公表しているため、戦略を登録単位とし、KPIを戦略にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の名称は計画書第5章の印字どおり「新たな時代を捉えて飛躍・成長する産業づくり」である（戦略1）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "成長戦略冊子本体第5章の8戦略の一覧と、付属「主要目標とKPI」（冊子pp.176-190）の印字行。",
+    "review_note": "抽出や間引きは行っていない。県立看護大学における国家試験の合格率は、実施状況が職種ごとに達成状況を示すため3件に分けて登録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "選定による抽出は行わず、母集団である8つの戦略の全件を登録した。本戦略のKPIは、計画書「主要目標とKPI」の当該戦略の印字行のうち、再掲を除く固有の指標25件である（再掲分は主たる配置の戦略に登録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の冒頭部。",
+    "review_note": "計画本文の記載範囲に限った。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の目的は、計画書第5章の当該戦略の冒頭の記載（現状認識と取組の方向）に基づき要約した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "成長戦略冊子本体・「主要目標とKPI」および令和7年度実施状況【詳細版】の記載範囲（戦略・KPI単位の担当部局の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "戦略単位の担当部局は計画・実施状況のいずれにも公表されていないため未接続（null）とした。計画の所管は企画振興部企画課だが、戦略・KPI別の担当部局の一覧は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "成長戦略冊子本体および令和7年度実施状況【詳細版】の記載範囲（戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略単位の予算額は計画・実施状況のいずれにも公表されていないため、金額は未接続（null）とし、その旨を注記した。県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の当該戦略の指標群。",
+    "review_note": "換算ルール（A=achieved、B=mostly_achieved、C=partially_achieved、D=not_achieved、ー=not_assessable）は各KPIの定義にも明記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "県の令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の県自身の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、当該戦略の主要目標とKPIについて集計して登録した。県自身の評価であり、本サイトの評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "成長戦略「主要目標とKPI」（冊子pp.176-190）と令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況で異なる値が示された指標はその旨を各KPIの定義に記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本戦略のKPI25件は、計画書「主要目標とKPI」の印字（基準値・目標値・指標の説明・出典・備考）と、令和7年度実施状況【詳細版】付属一覧の実績値・達成状況に基づく。未公表の実績値は not_published で明示し、推測で補完していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_revision_check",
+    "location_note": "県公式の計画ページ（2026年10月2日更新）、令和7年度実施状況、および令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）。",
+    "review_note": "知事交代後の改定・見直しは公表されていないことを確認し、現行戦略を登録単位の正本とした。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-fy2025-status",
+     "ishikawa-governor-assembly-address-20260528"
+    ],
+    "statement": "2026年3月の知事交代（山野之義知事の就任）後の成長戦略の改定・見直しの公表有無を県公式で確認した（確認日：2026年12月2日）。県公式の計画ページ（2026年10月2日更新）は現行計画として2023年9月策定の成長戦略を提示し続けており、改定の告知はない。令和7年度実施状況も同一の枠組み（8戦略・主要目標・KPI）で公表されている。山野知事は就任後初の議案説明要旨（令和8年第3回県議会定例会、2026年5月28日）で、成長戦略に基づく事業を「しっかりと引き継ぐ」と明言し、補正予算を「成長戦略の実現に向けた取組」と位置付けた。計画自身の中間評価は「策定から5年後を目途」とされており、未到来である。なお、同要旨で年内の改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体の改定ではない。よって、登録単位の正本は2023年策定の現行戦略とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "段階1の plan_review および本パケットの各 claim。",
+    "review_note": "レビューの委任経緯は plan_review の quality_boundary にも記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026年11月15日の委任）に基づき、一次資料（県公式の計画書・実施状況）との照合を経て reviewed としたものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-170003-project-2026-strategy-1-industry-growth",
+  "open_questions": [
+   "県内産業の付加価値率と事業者あたりの売上高は経済センサス（5年ごと）の公表値のため、令和7年度実施状況では実績値が示されていない（次回公表は令和9年とされる）。",
+   "戦略単位の予算額は計画・実施状況のいずれにも公表されていない（県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない）。",
+   "KPI単位の担当部局は計画・実施状況のいずれにも公表されていない（計画の所管は企画振興部企画課だが、戦略・KPI別の担当は未公表）。",
+   "計画の中間評価（策定から5年後を目途、2028年度頃）や「いしかわ創生人口ビジョン」の改定に伴い成長戦略が見直された場合は、登録を新しい構造に合わせて更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-170003-project-2026-strategy-1-industry-growth",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "成長戦略冊子本体第5章「戦略と施策」の戦略構造、付属「主要目標とKPI」の戦略別構成、および令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の戦略単位の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（8戦略を projects、主要目標とKPIを indicators）を、冊子と実施状況の実物で再検証して確定した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "登録単位は石川県成長戦略の戦略（6つの戦略と2つの横断的戦略の計8戦略）とした。戦略の下の施策は、計画書では取組の束であり、独自のKPI・公式評価の単位ではない。一方KPIは戦略ごとに「主要目標とKPI」として設定され、県の実施状況も戦略単位の指標群で実績値と達成状況を公表しているため、戦略を登録単位とし、KPIを戦略にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の名称は計画書第5章の印字どおり「収益力の高い農林水産業と次世代につなぐ農山漁村づくり」である（戦略2）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "成長戦略冊子本体第5章の8戦略の一覧と、付属「主要目標とKPI」（冊子pp.176-190）の印字行。",
+    "review_note": "抽出や間引きは行っていない。県立看護大学における国家試験の合格率は、実施状況が職種ごとに達成状況を示すため3件に分けて登録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "選定による抽出は行わず、母集団である8つの戦略の全件を登録した。本戦略のKPIは、計画書「主要目標とKPI」の当該戦略の印字行のうち、再掲を除く固有の指標19件である（再掲分は主たる配置の戦略に登録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の冒頭部。",
+    "review_note": "計画本文の記載範囲に限った。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の目的は、計画書第5章の当該戦略の冒頭の記載（現状認識と取組の方向）に基づき要約した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "成長戦略冊子本体・「主要目標とKPI」および令和7年度実施状況【詳細版】の記載範囲（戦略・KPI単位の担当部局の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "戦略単位の担当部局は計画・実施状況のいずれにも公表されていないため未接続（null）とした。計画の所管は企画振興部企画課だが、戦略・KPI別の担当部局の一覧は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "成長戦略冊子本体および令和7年度実施状況【詳細版】の記載範囲（戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略単位の予算額は計画・実施状況のいずれにも公表されていないため、金額は未接続（null）とし、その旨を注記した。県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の当該戦略の指標群。",
+    "review_note": "換算ルール（A=achieved、B=mostly_achieved、C=partially_achieved、D=not_achieved、ー=not_assessable）は各KPIの定義にも明記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "県の令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の県自身の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、当該戦略の主要目標とKPIについて集計して登録した。県自身の評価であり、本サイトの評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "成長戦略「主要目標とKPI」（冊子pp.176-190）と令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況で異なる値が示された指標はその旨を各KPIの定義に記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本戦略のKPI19件は、計画書「主要目標とKPI」の印字（基準値・目標値・指標の説明・出典・備考）と、令和7年度実施状況【詳細版】付属一覧の実績値・達成状況に基づく。未公表の実績値は not_published で明示し、推測で補完していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_revision_check",
+    "location_note": "県公式の計画ページ（2026年10月2日更新）、令和7年度実施状況、および令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）。",
+    "review_note": "知事交代後の改定・見直しは公表されていないことを確認し、現行戦略を登録単位の正本とした。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-fy2025-status",
+     "ishikawa-governor-assembly-address-20260528"
+    ],
+    "statement": "2026年3月の知事交代（山野之義知事の就任）後の成長戦略の改定・見直しの公表有無を県公式で確認した（確認日：2026年12月2日）。県公式の計画ページ（2026年10月2日更新）は現行計画として2023年9月策定の成長戦略を提示し続けており、改定の告知はない。令和7年度実施状況も同一の枠組み（8戦略・主要目標・KPI）で公表されている。山野知事は就任後初の議案説明要旨（令和8年第3回県議会定例会、2026年5月28日）で、成長戦略に基づく事業を「しっかりと引き継ぐ」と明言し、補正予算を「成長戦略の実現に向けた取組」と位置付けた。計画自身の中間評価は「策定から5年後を目途」とされており、未到来である。なお、同要旨で年内の改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体の改定ではない。よって、登録単位の正本は2023年策定の現行戦略とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "段階1の plan_review および本パケットの各 claim。",
+    "review_note": "レビューの委任経緯は plan_review の quality_boundary にも記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026年11月15日の委任）に基づき、一次資料（県公式の計画書・実施状況）との照合を経て reviewed としたものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-170003-project-2026-strategy-2-agriculture-forestry-fisheries",
+  "open_questions": [
+   "百万石の極み品目の販売額の目標値は、計画書では85億円だが、令和7年度実施状況では120億円とされており、県の評価（B）は120億円を基準とする。目標値が引き上げられた経緯の公表は確認できていない。",
+   "戦略単位の予算額は計画・実施状況のいずれにも公表されていない（県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない）。",
+   "KPI単位の担当部局は計画・実施状況のいずれにも公表されていない（計画の所管は企画振興部企画課だが、戦略・KPI別の担当は未公表）。",
+   "計画の中間評価（策定から5年後を目途、2028年度頃）や「いしかわ創生人口ビジョン」の改定に伴い成長戦略が見直された場合は、登録を新しい構造に合わせて更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-170003-project-2026-strategy-2-agriculture-forestry-fisheries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "成長戦略冊子本体第5章「戦略と施策」の戦略構造、付属「主要目標とKPI」の戦略別構成、および令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の戦略単位の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（8戦略を projects、主要目標とKPIを indicators）を、冊子と実施状況の実物で再検証して確定した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "登録単位は石川県成長戦略の戦略（6つの戦略と2つの横断的戦略の計8戦略）とした。戦略の下の施策は、計画書では取組の束であり、独自のKPI・公式評価の単位ではない。一方KPIは戦略ごとに「主要目標とKPI」として設定され、県の実施状況も戦略単位の指標群で実績値と達成状況を公表しているため、戦略を登録単位とし、KPIを戦略にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の名称は計画書第5章の印字どおり「個性と魅力にあふれる交流盛んな地域づくり」である（戦略3）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "成長戦略冊子本体第5章の8戦略の一覧と、付属「主要目標とKPI」（冊子pp.176-190）の印字行。",
+    "review_note": "抽出や間引きは行っていない。県立看護大学における国家試験の合格率は、実施状況が職種ごとに達成状況を示すため3件に分けて登録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "選定による抽出は行わず、母集団である8つの戦略の全件を登録した。本戦略のKPIは、計画書「主要目標とKPI」の当該戦略の印字行のうち、再掲を除く固有の指標51件である（再掲分は主たる配置の戦略に登録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の冒頭部。",
+    "review_note": "計画本文の記載範囲に限った。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の目的は、計画書第5章の当該戦略の冒頭の記載（現状認識と取組の方向）に基づき要約した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "成長戦略冊子本体・「主要目標とKPI」および令和7年度実施状況【詳細版】の記載範囲（戦略・KPI単位の担当部局の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "戦略単位の担当部局は計画・実施状況のいずれにも公表されていないため未接続（null）とした。計画の所管は企画振興部企画課だが、戦略・KPI別の担当部局の一覧は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "成長戦略冊子本体および令和7年度実施状況【詳細版】の記載範囲（戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略単位の予算額は計画・実施状況のいずれにも公表されていないため、金額は未接続（null）とし、その旨を注記した。県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の当該戦略の指標群。",
+    "review_note": "換算ルール（A=achieved、B=mostly_achieved、C=partially_achieved、D=not_achieved、ー=not_assessable）は各KPIの定義にも明記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "県の令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の県自身の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、当該戦略の主要目標とKPIについて集計して登録した。県自身の評価であり、本サイトの評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "成長戦略「主要目標とKPI」（冊子pp.176-190）と令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況で異なる値が示された指標はその旨を各KPIの定義に記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本戦略のKPI51件は、計画書「主要目標とKPI」の印字（基準値・目標値・指標の説明・出典・備考）と、令和7年度実施状況【詳細版】付属一覧の実績値・達成状況に基づく。未公表の実績値は not_published で明示し、推測で補完していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_revision_check",
+    "location_note": "県公式の計画ページ（2026年10月2日更新）、令和7年度実施状況、および令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）。",
+    "review_note": "知事交代後の改定・見直しは公表されていないことを確認し、現行戦略を登録単位の正本とした。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-fy2025-status",
+     "ishikawa-governor-assembly-address-20260528"
+    ],
+    "statement": "2026年3月の知事交代（山野之義知事の就任）後の成長戦略の改定・見直しの公表有無を県公式で確認した（確認日：2026年12月2日）。県公式の計画ページ（2026年10月2日更新）は現行計画として2023年9月策定の成長戦略を提示し続けており、改定の告知はない。令和7年度実施状況も同一の枠組み（8戦略・主要目標・KPI）で公表されている。山野知事は就任後初の議案説明要旨（令和8年第3回県議会定例会、2026年5月28日）で、成長戦略に基づく事業を「しっかりと引き継ぐ」と明言し、補正予算を「成長戦略の実現に向けた取組」と位置付けた。計画自身の中間評価は「策定から5年後を目途」とされており、未到来である。なお、同要旨で年内の改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体の改定ではない。よって、登録単位の正本は2023年策定の現行戦略とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "段階1の plan_review および本パケットの各 claim。",
+    "review_note": "レビューの委任経緯は plan_review の quality_boundary にも記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026年11月15日の委任）に基づき、一次資料（県公式の計画書・実施状況）との照合を経て reviewed としたものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-170003-project-2026-strategy-3-exchange-region",
+  "open_questions": [
+   "戦略単位の予算額は計画・実施状況のいずれにも公表されていない（県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない）。",
+   "KPI単位の担当部局は計画・実施状況のいずれにも公表されていない（計画の所管は企画振興部企画課だが、戦略・KPI別の担当は未公表）。",
+   "計画の中間評価（策定から5年後を目途、2028年度頃）や「いしかわ創生人口ビジョン」の改定に伴い成長戦略が見直された場合は、登録を新しい構造に合わせて更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-170003-project-2026-strategy-3-exchange-region",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "成長戦略冊子本体第5章「戦略と施策」の戦略構造、付属「主要目標とKPI」の戦略別構成、および令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の戦略単位の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（8戦略を projects、主要目標とKPIを indicators）を、冊子と実施状況の実物で再検証して確定した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "登録単位は石川県成長戦略の戦略（6つの戦略と2つの横断的戦略の計8戦略）とした。戦略の下の施策は、計画書では取組の束であり、独自のKPI・公式評価の単位ではない。一方KPIは戦略ごとに「主要目標とKPI」として設定され、県の実施状況も戦略単位の指標群で実績値と達成状況を公表しているため、戦略を登録単位とし、KPIを戦略にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の名称は計画書第5章の印字どおり「石川の未来を切り拓く人づくり」である（戦略4）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "成長戦略冊子本体第5章の8戦略の一覧と、付属「主要目標とKPI」（冊子pp.176-190）の印字行。",
+    "review_note": "抽出や間引きは行っていない。県立看護大学における国家試験の合格率は、実施状況が職種ごとに達成状況を示すため3件に分けて登録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "選定による抽出は行わず、母集団である8つの戦略の全件を登録した。本戦略のKPIは、計画書「主要目標とKPI」の当該戦略の印字行のうち、再掲を除く固有の指標15件である（再掲分は主たる配置の戦略に登録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の冒頭部。",
+    "review_note": "計画本文の記載範囲に限った。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の目的は、計画書第5章の当該戦略の冒頭の記載（現状認識と取組の方向）に基づき要約した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "成長戦略冊子本体・「主要目標とKPI」および令和7年度実施状況【詳細版】の記載範囲（戦略・KPI単位の担当部局の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "戦略単位の担当部局は計画・実施状況のいずれにも公表されていないため未接続（null）とした。計画の所管は企画振興部企画課だが、戦略・KPI別の担当部局の一覧は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "成長戦略冊子本体および令和7年度実施状況【詳細版】の記載範囲（戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略単位の予算額は計画・実施状況のいずれにも公表されていないため、金額は未接続（null）とし、その旨を注記した。県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の当該戦略の指標群。",
+    "review_note": "換算ルール（A=achieved、B=mostly_achieved、C=partially_achieved、D=not_achieved、ー=not_assessable）は各KPIの定義にも明記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "県の令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の県自身の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、当該戦略の主要目標とKPIについて集計して登録した。県自身の評価であり、本サイトの評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "成長戦略「主要目標とKPI」（冊子pp.176-190）と令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況で異なる値が示された指標はその旨を各KPIの定義に記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本戦略のKPI15件は、計画書「主要目標とKPI」の印字（基準値・目標値・指標の説明・出典・備考）と、令和7年度実施状況【詳細版】付属一覧の実績値・達成状況に基づく。未公表の実績値は not_published で明示し、推測で補完していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_revision_check",
+    "location_note": "県公式の計画ページ（2026年10月2日更新）、令和7年度実施状況、および令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）。",
+    "review_note": "知事交代後の改定・見直しは公表されていないことを確認し、現行戦略を登録単位の正本とした。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-fy2025-status",
+     "ishikawa-governor-assembly-address-20260528"
+    ],
+    "statement": "2026年3月の知事交代（山野之義知事の就任）後の成長戦略の改定・見直しの公表有無を県公式で確認した（確認日：2026年12月2日）。県公式の計画ページ（2026年10月2日更新）は現行計画として2023年9月策定の成長戦略を提示し続けており、改定の告知はない。令和7年度実施状況も同一の枠組み（8戦略・主要目標・KPI）で公表されている。山野知事は就任後初の議案説明要旨（令和8年第3回県議会定例会、2026年5月28日）で、成長戦略に基づく事業を「しっかりと引き継ぐ」と明言し、補正予算を「成長戦略の実現に向けた取組」と位置付けた。計画自身の中間評価は「策定から5年後を目途」とされており、未到来である。なお、同要旨で年内の改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体の改定ではない。よって、登録単位の正本は2023年策定の現行戦略とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "段階1の plan_review および本パケットの各 claim。",
+    "review_note": "レビューの委任経緯は plan_review の quality_boundary にも記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026年11月15日の委任）に基づき、一次資料（県公式の計画書・実施状況）との照合を経て reviewed としたものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-170003-project-2026-strategy-4-human-development",
+  "open_questions": [
+   "戦略単位の予算額は計画・実施状況のいずれにも公表されていない（県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない）。",
+   "KPI単位の担当部局は計画・実施状況のいずれにも公表されていない（計画の所管は企画振興部企画課だが、戦略・KPI別の担当は未公表）。",
+   "計画の中間評価（策定から5年後を目途、2028年度頃）や「いしかわ創生人口ビジョン」の改定に伴い成長戦略が見直された場合は、登録を新しい構造に合わせて更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-170003-project-2026-strategy-4-human-development",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "成長戦略冊子本体第5章「戦略と施策」の戦略構造、付属「主要目標とKPI」の戦略別構成、および令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の戦略単位の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（8戦略を projects、主要目標とKPIを indicators）を、冊子と実施状況の実物で再検証して確定した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "登録単位は石川県成長戦略の戦略（6つの戦略と2つの横断的戦略の計8戦略）とした。戦略の下の施策は、計画書では取組の束であり、独自のKPI・公式評価の単位ではない。一方KPIは戦略ごとに「主要目標とKPI」として設定され、県の実施状況も戦略単位の指標群で実績値と達成状況を公表しているため、戦略を登録単位とし、KPIを戦略にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の名称は計画書第5章の印字どおり「温もりのある社会づくり」である（戦略5）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "成長戦略冊子本体第5章の8戦略の一覧と、付属「主要目標とKPI」（冊子pp.176-190）の印字行。",
+    "review_note": "抽出や間引きは行っていない。県立看護大学における国家試験の合格率は、実施状況が職種ごとに達成状況を示すため3件に分けて登録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "選定による抽出は行わず、母集団である8つの戦略の全件を登録した。本戦略のKPIは、計画書「主要目標とKPI」の当該戦略の印字行のうち、再掲を除く固有の指標30件である（再掲分は主たる配置の戦略に登録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の冒頭部。",
+    "review_note": "計画本文の記載範囲に限った。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の目的は、計画書第5章の当該戦略の冒頭の記載（現状認識と取組の方向）に基づき要約した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "成長戦略冊子本体・「主要目標とKPI」および令和7年度実施状況【詳細版】の記載範囲（戦略・KPI単位の担当部局の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "戦略単位の担当部局は計画・実施状況のいずれにも公表されていないため未接続（null）とした。計画の所管は企画振興部企画課だが、戦略・KPI別の担当部局の一覧は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "成長戦略冊子本体および令和7年度実施状況【詳細版】の記載範囲（戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略単位の予算額は計画・実施状況のいずれにも公表されていないため、金額は未接続（null）とし、その旨を注記した。県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の当該戦略の指標群。",
+    "review_note": "換算ルール（A=achieved、B=mostly_achieved、C=partially_achieved、D=not_achieved、ー=not_assessable）は各KPIの定義にも明記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "県の令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の県自身の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、当該戦略の主要目標とKPIについて集計して登録した。県自身の評価であり、本サイトの評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "成長戦略「主要目標とKPI」（冊子pp.176-190）と令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況で異なる値が示された指標はその旨を各KPIの定義に記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本戦略のKPI30件は、計画書「主要目標とKPI」の印字（基準値・目標値・指標の説明・出典・備考）と、令和7年度実施状況【詳細版】付属一覧の実績値・達成状況に基づく。未公表の実績値は not_published で明示し、推測で補完していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_revision_check",
+    "location_note": "県公式の計画ページ（2026年10月2日更新）、令和7年度実施状況、および令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）。",
+    "review_note": "知事交代後の改定・見直しは公表されていないことを確認し、現行戦略を登録単位の正本とした。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-fy2025-status",
+     "ishikawa-governor-assembly-address-20260528"
+    ],
+    "statement": "2026年3月の知事交代（山野之義知事の就任）後の成長戦略の改定・見直しの公表有無を県公式で確認した（確認日：2026年12月2日）。県公式の計画ページ（2026年10月2日更新）は現行計画として2023年9月策定の成長戦略を提示し続けており、改定の告知はない。令和7年度実施状況も同一の枠組み（8戦略・主要目標・KPI）で公表されている。山野知事は就任後初の議案説明要旨（令和8年第3回県議会定例会、2026年5月28日）で、成長戦略に基づく事業を「しっかりと引き継ぐ」と明言し、補正予算を「成長戦略の実現に向けた取組」と位置付けた。計画自身の中間評価は「策定から5年後を目途」とされており、未到来である。なお、同要旨で年内の改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体の改定ではない。よって、登録単位の正本は2023年策定の現行戦略とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "段階1の plan_review および本パケットの各 claim。",
+    "review_note": "レビューの委任経緯は plan_review の quality_boundary にも記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026年11月15日の委任）に基づき、一次資料（県公式の計画書・実施状況）との照合を経て reviewed としたものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-170003-project-2026-strategy-5-warm-society",
+  "open_questions": [
+   "特定健康診査受診率・特定保健指導実施率・がん年齢調整死亡率・がん検診受診率・介護職員数の目標値は、関連計画の改定に伴い令和7年度実施状況で再設定された値が示されている（本登録の目標値は計画書の印字どおり）。がん検診受診率は再設定後の調査で実績値が未公表である。",
+   "戦略単位の予算額は計画・実施状況のいずれにも公表されていない（県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない）。",
+   "KPI単位の担当部局は計画・実施状況のいずれにも公表されていない（計画の所管は企画振興部企画課だが、戦略・KPI別の担当は未公表）。",
+   "計画の中間評価（策定から5年後を目途、2028年度頃）や「いしかわ創生人口ビジョン」の改定に伴い成長戦略が見直された場合は、登録を新しい構造に合わせて更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-170003-project-2026-strategy-5-warm-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "成長戦略冊子本体第5章「戦略と施策」の戦略構造、付属「主要目標とKPI」の戦略別構成、および令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の戦略単位の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（8戦略を projects、主要目標とKPIを indicators）を、冊子と実施状況の実物で再検証して確定した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "登録単位は石川県成長戦略の戦略（6つの戦略と2つの横断的戦略の計8戦略）とした。戦略の下の施策は、計画書では取組の束であり、独自のKPI・公式評価の単位ではない。一方KPIは戦略ごとに「主要目標とKPI」として設定され、県の実施状況も戦略単位の指標群で実績値と達成状況を公表しているため、戦略を登録単位とし、KPIを戦略にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の名称は計画書第5章の印字どおり「安全・安心かつ持続可能な地域づくり」である（戦略6）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "成長戦略冊子本体第5章の8戦略の一覧と、付属「主要目標とKPI」（冊子pp.176-190）の印字行。",
+    "review_note": "抽出や間引きは行っていない。県立看護大学における国家試験の合格率は、実施状況が職種ごとに達成状況を示すため3件に分けて登録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "選定による抽出は行わず、母集団である8つの戦略の全件を登録した。本戦略のKPIは、計画書「主要目標とKPI」の当該戦略の印字行のうち、再掲を除く固有の指標29件である（再掲分は主たる配置の戦略に登録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の冒頭部。",
+    "review_note": "計画本文の記載範囲に限った。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の目的は、計画書第5章の当該戦略の冒頭の記載（現状認識と取組の方向）に基づき要約した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "成長戦略冊子本体・「主要目標とKPI」および令和7年度実施状況【詳細版】の記載範囲（戦略・KPI単位の担当部局の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "戦略単位の担当部局は計画・実施状況のいずれにも公表されていないため未接続（null）とした。計画の所管は企画振興部企画課だが、戦略・KPI別の担当部局の一覧は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "成長戦略冊子本体および令和7年度実施状況【詳細版】の記載範囲（戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略単位の予算額は計画・実施状況のいずれにも公表されていないため、金額は未接続（null）とし、その旨を注記した。県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の当該戦略の指標群。",
+    "review_note": "換算ルール（A=achieved、B=mostly_achieved、C=partially_achieved、D=not_achieved、ー=not_assessable）は各KPIの定義にも明記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "県の令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の県自身の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、当該戦略の主要目標とKPIについて集計して登録した。県自身の評価であり、本サイトの評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "成長戦略「主要目標とKPI」（冊子pp.176-190）と令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況で異なる値が示された指標はその旨を各KPIの定義に記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本戦略のKPI29件は、計画書「主要目標とKPI」の印字（基準値・目標値・指標の説明・出典・備考）と、令和7年度実施状況【詳細版】付属一覧の実績値・達成状況に基づく。未公表の実績値は not_published で明示し、推測で補完していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_revision_check",
+    "location_note": "県公式の計画ページ（2026年10月2日更新）、令和7年度実施状況、および令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）。",
+    "review_note": "知事交代後の改定・見直しは公表されていないことを確認し、現行戦略を登録単位の正本とした。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-fy2025-status",
+     "ishikawa-governor-assembly-address-20260528"
+    ],
+    "statement": "2026年3月の知事交代（山野之義知事の就任）後の成長戦略の改定・見直しの公表有無を県公式で確認した（確認日：2026年12月2日）。県公式の計画ページ（2026年10月2日更新）は現行計画として2023年9月策定の成長戦略を提示し続けており、改定の告知はない。令和7年度実施状況も同一の枠組み（8戦略・主要目標・KPI）で公表されている。山野知事は就任後初の議案説明要旨（令和8年第3回県議会定例会、2026年5月28日）で、成長戦略に基づく事業を「しっかりと引き継ぐ」と明言し、補正予算を「成長戦略の実現に向けた取組」と位置付けた。計画自身の中間評価は「策定から5年後を目途」とされており、未到来である。なお、同要旨で年内の改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体の改定ではない。よって、登録単位の正本は2023年策定の現行戦略とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "段階1の plan_review および本パケットの各 claim。",
+    "review_note": "レビューの委任経緯は plan_review の quality_boundary にも記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026年11月15日の委任）に基づき、一次資料（県公式の計画書・実施状況）との照合を経て reviewed としたものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-170003-project-2026-strategy-6-safety-sustainability",
+  "open_questions": [
+   "温室効果ガス排出量の削減率（全体）は、計画書では正の値（23.1%→50%）で印字される一方、実施状況では▲表記で公表され、国の推計方法改定により過去年度値も変更されている。個別避難計画の作成割合は、計画書の基準値17.5%に対し、実施状況の策定時実績値は10.1%とされており、算定方法の変更の有無は未確認である。",
+   "戦略単位の予算額は計画・実施状況のいずれにも公表されていない（県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない）。",
+   "KPI単位の担当部局は計画・実施状況のいずれにも公表されていない（計画の所管は企画振興部企画課だが、戦略・KPI別の担当は未公表）。",
+   "計画の中間評価（策定から5年後を目途、2028年度頃）や「いしかわ創生人口ビジョン」の改定に伴い成長戦略が見直された場合は、登録を新しい構造に合わせて更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-170003-project-2026-strategy-6-safety-sustainability",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "成長戦略冊子本体第5章「戦略と施策」の戦略構造、付属「主要目標とKPI」の戦略別構成、および令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の戦略単位の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（8戦略を projects、主要目標とKPIを indicators）を、冊子と実施状況の実物で再検証して確定した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "登録単位は石川県成長戦略の戦略（6つの戦略と2つの横断的戦略の計8戦略）とした。戦略の下の施策は、計画書では取組の束であり、独自のKPI・公式評価の単位ではない。一方KPIは戦略ごとに「主要目標とKPI」として設定され、県の実施状況も戦略単位の指標群で実績値と達成状況を公表しているため、戦略を登録単位とし、KPIを戦略にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の名称は計画書第5章の印字どおり「デジタル活用の推進」である（横断的戦略1）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "成長戦略冊子本体第5章の8戦略の一覧と、付属「主要目標とKPI」（冊子pp.176-190）の印字行。",
+    "review_note": "抽出や間引きは行っていない。県立看護大学における国家試験の合格率は、実施状況が職種ごとに達成状況を示すため3件に分けて登録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "選定による抽出は行わず、母集団である8つの戦略の全件を登録した。本戦略のKPIは、計画書「主要目標とKPI」の当該戦略の印字行のうち、再掲を除く固有の指標7件である（再掲分は主たる配置の戦略に登録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の冒頭部。",
+    "review_note": "計画本文の記載範囲に限った。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の目的は、計画書第5章の当該戦略の冒頭の記載（現状認識と取組の方向）に基づき要約した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "成長戦略冊子本体・「主要目標とKPI」および令和7年度実施状況【詳細版】の記載範囲（戦略・KPI単位の担当部局の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "戦略単位の担当部局は計画・実施状況のいずれにも公表されていないため未接続（null）とした。計画の所管は企画振興部企画課だが、戦略・KPI別の担当部局の一覧は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "成長戦略冊子本体および令和7年度実施状況【詳細版】の記載範囲（戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略単位の予算額は計画・実施状況のいずれにも公表されていないため、金額は未接続（null）とし、その旨を注記した。県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の当該戦略の指標群。",
+    "review_note": "換算ルール（A=achieved、B=mostly_achieved、C=partially_achieved、D=not_achieved、ー=not_assessable）は各KPIの定義にも明記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "県の令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の県自身の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、当該戦略の主要目標とKPIについて集計して登録した。県自身の評価であり、本サイトの評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "成長戦略「主要目標とKPI」（冊子pp.176-190）と令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況で異なる値が示された指標はその旨を各KPIの定義に記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本戦略のKPI7件は、計画書「主要目標とKPI」の印字（基準値・目標値・指標の説明・出典・備考）と、令和7年度実施状況【詳細版】付属一覧の実績値・達成状況に基づく。未公表の実績値は not_published で明示し、推測で補完していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_revision_check",
+    "location_note": "県公式の計画ページ（2026年10月2日更新）、令和7年度実施状況、および令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）。",
+    "review_note": "知事交代後の改定・見直しは公表されていないことを確認し、現行戦略を登録単位の正本とした。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-fy2025-status",
+     "ishikawa-governor-assembly-address-20260528"
+    ],
+    "statement": "2026年3月の知事交代（山野之義知事の就任）後の成長戦略の改定・見直しの公表有無を県公式で確認した（確認日：2026年12月2日）。県公式の計画ページ（2026年10月2日更新）は現行計画として2023年9月策定の成長戦略を提示し続けており、改定の告知はない。令和7年度実施状況も同一の枠組み（8戦略・主要目標・KPI）で公表されている。山野知事は就任後初の議案説明要旨（令和8年第3回県議会定例会、2026年5月28日）で、成長戦略に基づく事業を「しっかりと引き継ぐ」と明言し、補正予算を「成長戦略の実現に向けた取組」と位置付けた。計画自身の中間評価は「策定から5年後を目途」とされており、未到来である。なお、同要旨で年内の改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体の改定ではない。よって、登録単位の正本は2023年策定の現行戦略とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "段階1の plan_review および本パケットの各 claim。",
+    "review_note": "レビューの委任経緯は plan_review の quality_boundary にも記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026年11月15日の委任）に基づき、一次資料（県公式の計画書・実施状況）との照合を経て reviewed としたものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-170003-project-2026-cross-strategy-1-digital",
+  "open_questions": [
+   "主要目標「オンライン化された手続の利用率」は、実施状況では「オンライン化された県条例等を根拠とする手続の利用率」として公表され、策定時の値も31.9%と計画書の基準値15.8%とは異なる。対象手続の範囲の定義が変更された可能性がある。",
+   "戦略単位の予算額は計画・実施状況のいずれにも公表されていない（県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない）。",
+   "KPI単位の担当部局は計画・実施状況のいずれにも公表されていない（計画の所管は企画振興部企画課だが、戦略・KPI別の担当は未公表）。",
+   "計画の中間評価（策定から5年後を目途、2028年度頃）や「いしかわ創生人口ビジョン」の改定に伴い成長戦略が見直された場合は、登録を新しい構造に合わせて更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-170003-project-2026-cross-strategy-1-digital",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "成長戦略冊子本体第5章「戦略と施策」の戦略構造、付属「主要目標とKPI」の戦略別構成、および令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の戦略単位の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（8戦略を projects、主要目標とKPIを indicators）を、冊子と実施状況の実物で再検証して確定した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "登録単位は石川県成長戦略の戦略（6つの戦略と2つの横断的戦略の計8戦略）とした。戦略の下の施策は、計画書では取組の束であり、独自のKPI・公式評価の単位ではない。一方KPIは戦略ごとに「主要目標とKPI」として設定され、県の実施状況も戦略単位の指標群で実績値と達成状況を公表しているため、戦略を登録単位とし、KPIを戦略にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の名称は計画書第5章の印字どおり「カーボンニュートラルの推進」である（横断的戦略2）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "成長戦略冊子本体第5章の8戦略の一覧と、付属「主要目標とKPI」（冊子pp.176-190）の印字行。",
+    "review_note": "抽出や間引きは行っていない。県立看護大学における国家試験の合格率は、実施状況が職種ごとに達成状況を示すため3件に分けて登録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "選定による抽出は行わず、母集団である8つの戦略の全件を登録した。本戦略のKPIは、計画書「主要目標とKPI」の当該戦略の印字行のうち、再掲を除く固有の指標0件である（再掲分は主たる配置の戦略に登録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "成長戦略冊子本体第5章の当該戦略の冒頭部。",
+    "review_note": "計画本文の記載範囲に限った。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略の目的は、計画書第5章の当該戦略の冒頭の記載（現状認識と取組の方向）に基づき要約した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "成長戦略冊子本体・「主要目標とKPI」および令和7年度実施状況【詳細版】の記載範囲（戦略・KPI単位の担当部局の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "戦略単位の担当部局は計画・実施状況のいずれにも公表されていないため未接続（null）とした。計画の所管は企画振興部企画課だが、戦略・KPI別の担当部局の一覧は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "成長戦略冊子本体および令和7年度実施状況【詳細版】の記載範囲（戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "ishikawa-growth-strategy-booklet"
+    ],
+    "statement": "戦略単位の予算額は計画・実施状況のいずれにも公表されていないため、金額は未接続（null）とし、その旨を注記した。県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の当該戦略の指標群。",
+    "review_note": "換算ルール（A=achieved、B=mostly_achieved、C=partially_achieved、D=not_achieved、ー=not_assessable）は各KPIの定義にも明記した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "県の令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の県自身の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、当該戦略の主要目標とKPIについて集計して登録した。県自身の評価であり、本サイトの評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "成長戦略「主要目標とKPI」（冊子pp.176-190）と令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況で異なる値が示された指標はその旨を各KPIの定義に記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本戦略のKPI0件は、計画書「主要目標とKPI」の印字（基準値・目標値・指標の説明・出典・備考）と、令和7年度実施状況【詳細版】付属一覧の実績値・達成状況に基づく。未公表の実績値は not_published で明示し、推測で補完していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_revision_check",
+    "location_note": "県公式の計画ページ（2026年10月2日更新）、令和7年度実施状況、および令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）。",
+    "review_note": "知事交代後の改定・見直しは公表されていないことを確認し、現行戦略を登録単位の正本とした。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-fy2025-status",
+     "ishikawa-governor-assembly-address-20260528"
+    ],
+    "statement": "2026年3月の知事交代（山野之義知事の就任）後の成長戦略の改定・見直しの公表有無を県公式で確認した（確認日：2026年12月2日）。県公式の計画ページ（2026年10月2日更新）は現行計画として2023年9月策定の成長戦略を提示し続けており、改定の告知はない。令和7年度実施状況も同一の枠組み（8戦略・主要目標・KPI）で公表されている。山野知事は就任後初の議案説明要旨（令和8年第3回県議会定例会、2026年5月28日）で、成長戦略に基づく事業を「しっかりと引き継ぐ」と明言し、補正予算を「成長戦略の実現に向けた取組」と位置付けた。計画自身の中間評価は「策定から5年後を目途」とされており、未到来である。なお、同要旨で年内の改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体の改定ではない。よって、登録単位の正本は2023年策定の現行戦略とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "段階1の plan_review および本パケットの各 claim。",
+    "review_note": "レビューの委任経緯は plan_review の quality_boundary にも記録した。",
+    "source_ids": [
+     "ishikawa-growth-strategy-portal",
+     "ishikawa-growth-strategy-booklet",
+     "ishikawa-growth-strategy-kpi-list",
+     "ishikawa-growth-strategy-fy2025-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026年11月15日の委任）に基づき、一次資料（県公式の計画書・実施状況）との照合を経て reviewed としたものであり、所有者本人のレビューではない。"
+   }
+  ],
+  "id": "evidence-jp-local-170003-project-2026-cross-strategy-2-carbon-neutral",
+  "open_questions": [
+   "戦略単位の予算額は計画・実施状況のいずれにも公表されていない（県の予算は事業単位で編成・公表されており、戦略との公式の対応表は確認できない）。",
+   "KPI単位の担当部局は計画・実施状況のいずれにも公表されていない（計画の所管は企画振興部企画課だが、戦略・KPI別の担当は未公表）。",
+   "計画の中間評価（策定から5年後を目途、2028年度頃）や「いしかわ創生人口ビジョン」の改定に伴い成長戦略が見直された場合は、登録を新しい構造に合わせて更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-170003-project-2026-cross-strategy-2-carbon-neutral",
+  "subject_type": "project"
+ }
+]
