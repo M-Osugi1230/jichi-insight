@@ -24,9 +24,11 @@ commissions' governor list; the term start is a construction
 from the previous term's expiry under the Article 259 proviso
 and stays an open question. The 2024 election bulletin could
 not be located on the current official site either, so the
-manifesto source search stays follow_up_required (no
-nonexistence claim) and the full search is stage 3. Settlement
-records are not registered in this stage.
+manifesto source search stayed follow_up_required at stage 1
+(no nonexistence claim); stage 3 later identified the
+bulletin's official URL via the Wayback CDX index and
+registered the promises. Settlement records are not
+registered in this stage.
 """
 from __future__ import annotations
 
@@ -114,10 +116,13 @@ def test_governor_term_registration() -> None:
     assert term["term_end"] == "2028-11-08"
     assert term["election_date"] == "2024-10-27"
     assert term["status"] == "current"
-    # The 2024 bulletin could not be located on the current
-    # official site, so nothing is connected yet.
-    assert term["manifesto_source_ids"] == []
-    assert len(term["sources"]) == 3
+    # The 2024 bulletin could not be located from the current
+    # official site structure at stage 1; stage 3 identified the
+    # official URL via the Wayback CDX index and connected it.
+    assert term["manifesto_source_ids"] == [
+        "toyama-pref-governor-election-2024-bulletin"
+    ]
+    assert len(term["sources"]) == 4
 
     packets = load_json(
         ROOT / "data" / "entities" / "executives" / "evidence_packets.json"
@@ -155,11 +160,14 @@ def test_manifesto_source_search_registration() -> None:
     )
     assert search["executive_term_id"] == TERM_ID
     # The bulletin was issued (prefectural gazette notice) but
-    # its PDF could not be located on the current site; the
-    # search stays open for the stage-3 full search and makes
-    # no nonexistence claim.
-    assert search["result_status"] == "follow_up_required"
-    assert search["manifesto_source_ids_found"] == []
+    # its PDF could not be located from the current site
+    # structure at stage 1, so the search stayed open; stage 3
+    # identified the official URL via the Wayback CDX index and
+    # registered the source (no nonexistence claim was made).
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "toyama-pref-governor-election-2024-bulletin"
+    ]
     assert search["nonexistence_claim"] is False
 
 
