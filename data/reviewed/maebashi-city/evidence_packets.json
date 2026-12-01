@@ -56,5 +56,24 @@
     ],
     "review_status": "reviewed",
     "open_questions": []
+  },
+  {
+    "id": "evidence-maebashi-city-2026-local-tax",
+    "subject_type": "fiscal_record",
+    "subject_id": "jp-local-102016-fiscal-2026-local-tax",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "令和8年度一般会計当初予算の市税は57,467,368千円であり、歳入22款の合計161,841,682千円が登録済みの一般会計総額と一致する。",
+        "source_ids": [
+          "maebashi-budget-2026"
+        ],
+        "location_note": "令和8年度当初予算資料PDF 第2表 一般会計歳入・歳出予算計上額款別一覧表（単位：千円）の1 市税の欄。",
+        "decision": "accepted",
+        "review_note": "当初予算資料の千円単位額を一次資料で直接確認し、款別合計による検算を通過した。市長説明の概数は採用していない。"
+      }
+    ],
+    "review_status": "reviewed",
+    "open_questions": []
   }
 ]

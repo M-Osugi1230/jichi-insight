@@ -41,18 +41,20 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 304
-    assert len({record["id"] for record in catalog["records"]}) == 304
+    assert len(catalog["records"]) == 314
+    assert len({record["id"] for record in catalog["records"]}) == 314
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 62
+    assert len(terms) == 65
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-130001",
         "jp-local-131040",
+        "jp-local-100005",
+        "jp-local-102016",
         "jp-local-092010",
         "jp-local-090000",
         "jp-local-082015",
@@ -115,11 +117,17 @@ def test_executive_registry_matches_shared_contracts() -> None:
     }
     for term in terms:
         assert validation_errors("schemas/executive_term.schema.json", term) == []
-        # The first completed term in the registry: Ehime's fourth
+        # The completed terms in the registry: Ehime's fourth
         # term ended 2026-11-30 and its successor started 2026-12-01
-        # (Issue #706). Every other term is still current, and each
-        # municipality+office has at most one current term.
-        if term["id"] == "jp-local-380008-executive-2022-12-01":
+        # (Issue #706), and Maebashi City's first term ended with
+        # the mayor's resignation on 2025-11-27 before her snap
+        # re-election (Issue #1208). Every other term is still
+        # current, and each municipality+office has at most one
+        # current term.
+        if term["id"] in (
+            "jp-local-380008-executive-2022-12-01",
+            "jp-local-102016-executive-2024-02-28",
+        ):
             assert term["status"] == "completed"
         else:
             assert term["status"] == "current"
@@ -534,6 +542,23 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # document stating the start day itself was located; the
         # evidence packet records the chain and the open question.
         "jp-local-032018": "2027-09-01",
+        # Gunma Prefecture's end (2027-07-27) is stated directly
+        # in the federation of prefectural election commissions'
+        # governor list; its start (2023-07-28) is constructed
+        # from that printed expiry and the four-year cycle under
+        # the Article 259 proviso chain, because no prefectural
+        # document printing the start date itself could be
+        # found; the construction and limit are recorded in the
+        # evidence packet.
+        "jp-local-100005": "2027-07-27",
+        # Maebashi City's current term end (2028-02-27) is
+        # stated directly in the city's official newsletter
+        # ("広報まえばし令和8年2月号") and agrees with the
+        # Gunma Mayors' Association roster. The mayor resigned
+        # on 2025-11-27 and was re-elected in the 2026-01-12
+        # snap election, so under Article 259-2 the term is the
+        # residue of the 2024 cycle and is not reset.
+        "jp-local-102016": "2028-02-27",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's end, and the fifth term's end is
@@ -541,8 +566,14 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
     # stated directly in the federation of prefectural election
     # commissions' governor list and agrees with the four-year
     # arithmetic from its start (2026-12-01).
+    # Maebashi City likewise has two terms: the dict above holds
+    # the current term's end, and the first term's end is looked
+    # up by term id. The first term ended on 2025-11-27, the day
+    # the mayor's resignation took effect, not at the original
+    # expiry.
     expected_term_ends_by_term = {
         "jp-local-380008-executive-2026-12-01": "2030-11-30",
+        "jp-local-102016-executive-2024-02-28": "2025-11-27",
     }
     for term in terms:
         assert term["term_end"] == expected_term_ends_by_term.get(
@@ -637,12 +668,25 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-080004": "2025-09-26",
         "jp-local-082015": "2023-05-29",
         "jp-local-032018": "2023-09-02",
+        "jp-local-100005": "2023-07-28",
+        # Maebashi City's current term start is 2026-01-13,
+        # following the city's own explanation (wire report)
+        # and the certificate ceremony date in the city's
+        # newsletter; no official document printing the start
+        # day was located, so the packet keeps that
+        # confirmation as an open question.
+        "jp-local-102016": "2026-01-13",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's start, and the fifth term's start is
-    # looked up by term id.
+    # looked up by term id. Maebashi City's dict entry above
+    # holds the current term's start; its first term's start
+    # (2024-02-28, stated in the Gunma Mayors' Association
+    # roster and fixed by the Article 259 proviso) is looked up
+    # by term id.
     expected_term_starts_by_term = {
         "jp-local-380008-executive-2026-12-01": "2026-12-01",
+        "jp-local-102016-executive-2024-02-28": "2024-02-28",
     }
     for term in terms:
         assert term["term_start"] == expected_term_starts_by_term.get(
@@ -654,6 +698,15 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
             # four-year arithmetic does not apply: the end is the
             # 2027-04-08 expiry published by the city election
             # commission (asserted in the term-ends test above).
+            continue
+        if term["municipality_id"] == "jp-local-102016":
+            # Maebashi City's two terms do not follow the four-year
+            # arithmetic either: the first term ended early with
+            # the mayor's resignation on 2025-11-27, and the
+            # current term is the residue of the 2024 cycle after
+            # the snap re-election, ending at the original
+            # 2028-02-27 expiry (asserted in the term-ends test
+            # above).
             continue
         start = date.fromisoformat(term["term_start"])
         expected_end = start.replace(year=start.year + 4) - timedelta(days=1)
@@ -891,6 +944,21 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     assert by_municipality["jp-local-380008"]["manifesto_source_ids"] == [
         "ehime-pref-governor-election-2026-bulletin",
     ]
+    # Gunma Prefecture registers the 2023 bulletin: it survives
+    # on the prefectural election commission's official
+    # candidate-information page and is registered with its
+    # SHA-256 digest (Issue #1208).
+    assert by_municipality["jp-local-100005"]["manifesto_source_ids"] == [
+        "gunma-pref-governor-election-2023-bulletin",
+    ]
+    # Maebashi City registers no manifesto source yet: the
+    # by_municipality lookup resolves to the current term (the
+    # list order puts it after the completed first term), and
+    # neither the 2026 snap-election bulletin nor the 2024
+    # bulletin could be located on the city's current official
+    # pages at the stage-1 initial search, so the search record
+    # stays follow_up_required until the full search at stage 3.
+    assert by_municipality["jp-local-102016"]["manifesto_source_ids"] == []
 
 
 def test_every_executive_has_evidence_and_known_sources() -> None:

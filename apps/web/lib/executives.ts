@@ -131,6 +131,8 @@ const municipalityIdToKey = {
   "jp-local-090000": "tochigi-prefecture",
   "jp-local-130001": "tokyo-prefecture",
   "jp-local-131040": "shinjuku-city",
+  "jp-local-100005": "gunma-prefecture",
+  "jp-local-102016": "maebashi-city",
   "jp-local-362018": "tokushima-city",
   "jp-local-080004": "ibaraki-prefecture",
   "jp-local-082015": "mito-city",
