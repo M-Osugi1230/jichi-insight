@@ -1,0 +1,101 @@
+[
+ {
+  "as_of": "2026-12-02",
+  "assembly_id": "jp-local-102016-assembly-2025",
+  "confidence": "high",
+  "id": "jp-local-102016-assembly-2025-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "賛否が分かれた議案・報告15件について、議案の議決結果（PDF）と議会だより令和8年11月号（No.178）11面に議員別の賛否表（〇賛成・●反対・／議長・―欠席）を公表。全会一致の25件と意見書案9件については議員別賛否を公表していない。",
+    "source_url": "https://www.city.maebashi.gunma.jp/material/files/group/85/r83kekka.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データの会派別表決は議員別賛否表からの集計である。",
+    "source_url": "https://www.city.maebashi.gunma.jp/material/files/group/85/7199.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（会派別・委員会別・議席番号順）を公表。令和8年10月26日現在の名簿は37人で、会期中に在職した入澤繭子議員（なないろ）が掲載されていない（時点差。欠員1）。",
+    "source_url": "https://www.city.maebashi.gunma.jp/gikai/1/13314.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議員名簿（会派別）と議会要覧令和8年版に会派別議員数を公表。会期時点は11会派38人。",
+    "source_url": "https://www.city.maebashi.gunma.jp/gikai/1/13314.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "議員名簿（委員会別）で常任委員会（総務・教育福祉・市民経済・建設水道）等の所属を公表。",
+    "source_url": "https://www.city.maebashi.gunma.jp/gikai/1/13315.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システムで本会議の会議録を公表。令和8年第3回定例会分は2026年11月25日に登載された（市議会お知らせ）。第4日（9月25日）の出席議員・欠席議員・議事日程は確認済みだが、採決数値の全文突合は未了のため Issue #706 で追跡する。",
+    "source_url": "https://www.city.maebashi.gunma.dbsr.jp/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "議会録画配信システムで本会議の録画を配信。",
+    "source_url": "https://www.maebashi-gikai.gijiroku.com/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "「議案等の審議結果」ページと議案の議決結果（PDF）で、提出議案の件名と議決結果を公表。",
+    "source_url": "https://www.city.maebashi.gunma.jp/gikai/9/33150.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費ページで会派別収支一覧表と会派別収支報告書を公表。交付は会派単位で議員1人あたり月額10万円。",
+    "source_url": "https://www.city.maebashi.gunma.jp/gikai/7/13374.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書と領収書は市議会ホームページで公開されている（議会だより令和8年11月号）。",
+    "source_url": "https://www.city.maebashi.gunma.jp/gikai/7/13374.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "「委員会行政視察報告書」ページで委員会の行政視察報告書を公表。本段階では個別の視察レコードは登録せず、公開状況のみを記録した。",
+    "source_url": "https://www.city.maebashi.gunma.jp/gikai/8/13371.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は本会議で結論を出し、結果は議案等の審議結果に掲載される制度。陳情は委員会で協議する（市議会について）。令和8年第3回定例会の議決結果に請願・陳情の案件は掲載がなかった。",
+    "source_url": "https://www.city.maebashi.gunma.jp/gikai/9/33150.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "maebashi-city-assembly-results-2026-3",
+   "maebashi-city-assembly-vote-table-2026-3",
+   "maebashi-city-assembly-about",
+   "maebashi-city-assembly-seimu"
+  ]
+ }
+]
