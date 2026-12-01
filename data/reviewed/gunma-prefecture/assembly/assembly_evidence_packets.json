@@ -1,0 +1,79 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term_and_seats",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "gunma-pref-assembly-roster"
+        ],
+        "statement": "群馬県議会の定数は50人、現職は46人（欠員4人）で、議員名簿（令和8年9月15日現在）に議員の任期が2023年4月30日から2027年4月29日までと印字されている。議長は金井康夫議員（自由民主党）、副議長は伊藤清議員（自由民主党）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "gunma-pref-assembly-roster"
+        ],
+        "statement": "会派は8会派（自由民主党30人・つる舞う4人・リベラル群馬4人・公明党3人・日本共産党2人・無所属の会1人・赤榛会1人・真心1人）で、合計46人が現職数と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "gunma-pref-assembly-committees",
+          "gunma-pref-assembly-r8-3-schedule"
+        ],
+        "statement": "常任委員会5（総務企画・健康福祉・環境農林・産経土木・文教警察）、特別委員会4（総合計画、「湯けむり国スポ・全スポぐんま」・多文化共生、食料・農業・農村、次世代産業）、議会運営委員会を委員会別ページで確認した。決算特別委員会は令和8年第3回定例会の議事予定で設置（10月8日）を確認した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "member_votes",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "gunma-pref-assembly-r8-3-governor-results",
+          "gunma-pref-assembly-r8-3-member-results"
+        ],
+        "statement": "群馬県議会は議員個人別の賛否を「議員ごとの賛否の状況」PDFで公表しており、本登録では印字どおりに議員別賛否を登録し、会派別賛否は議員別からの集計で作成した。反対（×）は全議案を通じて日本共産党の酒井宏明・大沢綾子の2議員のみだった。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-assembly-2023",
+    "open_questions": [
+      "令和8年第3回前期定例会の本会議会議録が会議録検索システムに収録されたら、賛否表の性質を突合して method を追認し、第120号の本郷高明議員の「－」の理由（欠席か棄権か）を確定する（Issue #706）。",
+      "令和8年第3回定例会の請願審査の状況が公表されたら、請願・陳情を登録する（Issue #706）。",
+      "視察・県外調査の報告書の公表が確認できたら視察レコードを追加する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session_dates",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "gunma-pref-assembly-r8-3-session-top",
+          "gunma-pref-assembly-r8-3-schedule"
+        ],
+        "statement": "令和8年第3回定例会の会期は2026年9月15日から12月11日までの88日間で、前期（9月15日から10月27日）と後期（11月20日から12月11日）に分かれる。本登録の対象は前期で、議決は9月18日・9月28日・10月8日・10月27日に行われた。県議会自身の賛否公表の単位も「第3回前期定例会」であるため、セッション名は「令和8年第3回前期定例会」とした。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-assembly-2023-session-2026-09",
+    "open_questions": [
+      "後期（2026年11月20日から12月11日）は本登録時点で会期中のため未登録。会期終了後に後期の議案・賛否を追加登録する（Issue #706）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-assembly-2023-session-2026-09",
+    "subject_type": "session"
+  }
+]

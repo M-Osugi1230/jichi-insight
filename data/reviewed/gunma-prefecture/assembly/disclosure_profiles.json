@@ -1,0 +1,104 @@
+[
+  {
+    "as_of": "2026-12-02",
+    "assembly_id": "jp-local-100005-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-100005-assembly-2023-disclosure-2026",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "議員ごとの賛否の状況（PDF）で、本会議で議決された全議案について議員46人分の記号（○＝賛成、×＝反対）が公表されている。議長・金井康夫議員の欄は「議」と印字され採決に加わらないため、議員別賛否には含めていない。第120号では本郷高明議員の欄が「－」と印字され表決者数に含まれていないが、欠席か棄権かは公表資料からは判別できないため unknown として登録した。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "会派別の賛否は県議会からは公表されていないため、議員別の賛否から集計して登録した（賛成・反対の双方があれば split、反対がなければ for、賛成がなければ against）。人数は議員別の集計値で、会派の所属人数には議長を含む。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "議員名簿（令和8年9月15日現在）が県議会公式サイトで公開されている。定数50人・現職46人（欠員4人）、任期は2023年4月30日から2027年4月29日までと印字されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "議員名簿に8会派の構成が掲載されている（自由民主党30人・つる舞う4人・リベラル群馬4人・公明党3人・日本共産党2人・無所属の会1人・赤榛会1人・真心1人）。令和7年度に政務活動費の交付を受けた群馬維新の会・安政会は現在の名簿にはない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "委員会別ページで、常任委員会5（総務企画・健康福祉・環境農林・産経土木・文教警察）、特別委員会4、議会運営委員会の構成を確認できる。決算特別委員会は令和8年第3回定例会で設置された。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "会議録検索システムで本会議会議録が公開されている。令和8年第3回前期定例会分の収録・突合は本登録時点でできなかったため、賛否表の性質（表決方法）の判定は後続確認事項とし、method は unknown とした（Issue #706 で追跡）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "本会議の議会中継（ライブ・録画）が県議会公式サイトから提供されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "proposals_and_results",
+        "note": "知事提出議案・議員・委員会提出議案の「賛否の状況」ページで、議案の一覧・議決の態様・表決者数・賛成者数・反対者数が公表されている。令和7年度決算は番号のない傘議案3件（一般会計・特別会計・公営企業会計）として提出され、会計別19件に議決されたため、会計別に登録し proposal_number は「決算認定」とした。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "political_activity_expense_reports",
+        "note": "政務活動費は会派に交付され（議員1人あたり月額30万円）、会派別の収支報告書が県議会公式サイトで公開されている。令和7年度分は7会派分が公開され、交付額164,100,000円・支出額149,221,430円・残余14,878,570円で、全会派・全科目の検算が一致した。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書等も収支報告書とあわせて県議会公式サイトでWeb公開されている。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "assembly",
+        "item": "inspection_trip_reports",
+        "note": "委員会の県外調査の実施は公表されるが、視察・調査の報告書を体系的に公表するページは確認できなかったため、視察レコードは登録していない。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "document",
+        "item": "petition_results",
+        "note": "請願審査の状況は定例会ごとに公表される形式だが（令和7年第3回定例会分は委員会別の審査結果つきで公表済み）、令和8年第3回定例会分は本登録時点で未公表であり、第3回定例会自体も会期中（後期は11月20日から12月11日）のため、請願・陳情は登録していない。公表後に登録する（Issue #706 で追跡）。",
+        "source_url": null
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "gunma-pref-assembly-roster",
+      "gunma-pref-assembly-committees",
+      "gunma-pref-assembly-r8-3-session-top",
+      "gunma-pref-assembly-r8-3-governor-results",
+      "gunma-pref-assembly-seimu-2025-index",
+      "gunma-pref-assembly-minutes-system",
+      "gunma-pref-assembly-petition-results-r7-3"
+    ]
+  }
+]
