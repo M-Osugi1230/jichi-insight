@@ -1,0 +1,2044 @@
+[
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 1340774026000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の千円単位の値を円換算し、茨城県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 1309533583000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 475095282000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 31240443000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 11243750000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 19996693000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 3.0,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 658567038000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 227806778000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 77636521000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 47245371000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 102924886000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 2134155931000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 1232385391000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 901770540000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 91.9,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 9.3,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 170.0,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.62125,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 2879808,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 1622628000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 78154437000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 203669832000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 112104921000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 2414814000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 49461769000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 154249211000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 144527268000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 61157846000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 270929255000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 412923000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 145311550000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 138405000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 2015143000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 1597770000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 70812637000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 1886454000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 13880000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 1205650000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 7847190000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2022",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（茨城県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 487799127000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 311539981000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 225596519000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 31294076000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 144965070000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 654939582000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 81690927000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 9009310000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 382796644000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 28005736000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 48497746000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 1060000000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 103879219000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 166794874000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 166385451000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 95944104000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 44160692000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 409423000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 1259006243000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の千円単位の値を円換算し、茨城県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 1220658113000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 480320332000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 38348130000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 16877735000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 21470395000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 3.2,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 670201892000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 228075264000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 68159718000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 51805553000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 108109993000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 2076686257000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 1217278714000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 859407543000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 93.3,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 9.3,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 166.0,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.61671,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 2865690,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 1633782000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 67640991000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 203503514000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 54913884000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 2591342000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 44819609000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 133911631000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 141051229000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 61500108000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 259550642000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 1403431000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 161259646000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 123978000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 2359921000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 2638002000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 70358425000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 1860141000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 89819000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 1348501000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 8099517000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2023",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（茨城県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 491459431000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 301494040000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 229425568000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 28971905000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 160993486000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 568071314000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 52910023000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 9106993000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 328166037000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 26288728000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 38444249000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 760000000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 112395284000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 161127368000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 159724542000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 88950385000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 44930098000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 1402826000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 1257450634000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の千円単位の値を円換算し、茨城県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 1228516378000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 493258909000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 28934256000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 13372709000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 15561547000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 2.3,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 685897219000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 232513124000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 73899936000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 47259028000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 111354160000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 2023985694000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 1212932476000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 811053218000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 95.1,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 9.6,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 157.9,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.63608,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 2848597,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）の値を、茨城県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 1630077000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 78916358000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 208356620000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 46726125000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 3566246000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 46398678000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 109804469000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 137158984000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 64360272000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 282018195000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 1042215000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 154060898000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 168585000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 3405367000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 4740781000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 74599214000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 1837332000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 1474705000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 8251257000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-080004",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ibaraki-prefecture-mic-settlement-card-fy2024",
+   "ibaraki-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-080004-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（茨城県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 506949417000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 324565770000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 238456320000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 28558575000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 153825072000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 558176432000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 50990021000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 9685559000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 325528822000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 24158219000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 47298623000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 2251083000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 98264105000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 163390529000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 162354954000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 80183854000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 51555862000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 1035575000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ }
+]
