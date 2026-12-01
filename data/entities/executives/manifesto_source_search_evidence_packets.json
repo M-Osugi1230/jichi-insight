@@ -2515,5 +2515,26 @@
    "公報は画像形式のため候補者欄の目視分割は段階3で実施する。"
   ],
   "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-manifesto-source-search-utsunomiya-city-2024",
+  "subject_id": "manifesto-source-search-utsunomiya-city-2024",
+  "subject_type": "manifesto_source_search",
+  "claims": [
+   {
+    "field": "result_status",
+    "statement": "選挙公報は市公式PDFの Wayback Machine 捕捉（3件のダイジェスト一致）で同一性を担保し、原典として登録した。",
+    "location_note": "市公式の選挙公報案内ページ（ページID 1025509、2024年11月11日更新）のリンク先PDFの捕捉分。",
+    "source_ids": [
+     "utsunomiya-city-mayor-election-2024-bulletin"
+    ],
+    "decision": "accepted",
+    "review_note": "取得したPDFのSHA-256（40fc4fda8e13cdaeed0356c565779279f4d86ac723c313ebafc196fd42438716）を出典レコードに記録した。現行サイトで公報PDFが404であることは、公報が存在しないという主張ではない（nonexistence_claim は false）。"
+   }
+  ],
+  "open_questions": [
+   "公報は画像形式のため候補者欄の目視分割は後続段階で実施する。"
+  ],
+  "review_status": "reviewed"
  }
 ]

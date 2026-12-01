@@ -41,16 +41,17 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 272
-    assert len({record["id"] for record in catalog["records"]}) == 272
+    assert len(catalog["records"]) == 277
+    assert len({record["id"] for record in catalog["records"]}) == 277
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 56
+    assert len(terms) == 57
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-092010",
         "jp-local-032018",
         "jp-local-022012",
         "jp-local-382019",
@@ -205,6 +206,14 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
     # (2026-02-08) stated in the election commission's 2025-05-16
     # press release, and the two values agree.
     expected_term_ends = {
+        # Utsunomiya City's end (2028-11-27) is stated
+        # directly in the city election commission's official
+        # upcoming-elections table (令和10年11月27日); its start
+        # (2024-11-28) follows the four-year cycle from the
+        # first inauguration date (2004-11-28) printed in the
+        # city's official list of past mayors, and the two
+        # values agree.
+        "jp-local-092010": "2028-11-27",
         # Matsuyama City's end (2030-11-27) is the statutory
         # four-year calculation from its start (2026-11-28); the
         # start follows the day after the previous mayor's expiry
@@ -532,6 +541,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
     # date plus four years and was corrected under Issue #676. The
     # record ID keeps the original date as an opaque identifier.
     expected_term_starts = {
+        "jp-local-092010": "2024-11-28",
         "jp-local-062014": "2023-09-28",
         "jp-local-400009": "2025-04-11",
         "jp-local-401307": "2022-12-07",

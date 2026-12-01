@@ -3245,5 +3245,59 @@
    "選挙公報は画像形式のため、候補者欄の分割と公約の抽出は段階3で行う。"
   ],
   "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-utsunomiya-city-current-mayor-term",
+  "subject_type": "executive_term",
+  "subject_id": "jp-local-092010-executive-2024-11-28",
+  "claims": [
+   {
+    "field": "person_name",
+    "statement": "宇都宮市の現職市長が佐藤栄一（6期目）であることを市公式の市長室ページと開票結果で確認した。",
+    "source_ids": [
+     "utsunomiya-city-mayor-profile",
+     "utsunomiya-city-mayor-election-2024-results"
+    ],
+    "location_note": "市公式「市長室から」および市選管『宇都宮市長選挙開票結果』の当選者欄。",
+    "decision": "accepted",
+    "review_note": "現職市長の氏名と6期目であることを保持する。"
+   },
+   {
+    "field": "election_date",
+    "statement": "現任期に対応する市長選挙は2024年11月17日に執行された宇都宮市長選挙であり、佐藤栄一が85,860票で当選した。市公式の開票結果で毛塚幹人59,009票・荒木大樹8,403票・上田憲一7,358票をあわせて照合し、候補者別得票数の合計は160,630票である（同ページは有効投票数を別掲しない）。投票率は38.31%（投票者数162,587人・当日有権者数424,357人、市公式の投票データで検算一致）。",
+    "source_ids": [
+     "utsunomiya-city-mayor-election-2024-results"
+    ],
+    "location_note": "市選管『宇都宮市長選挙開票結果』（2024年11月17日22時40分確定）の候補者別得票欄。現行サイトから削除済みのため Wayback Machine の2024年12月2日捕捉を用いた。",
+    "decision": "accepted",
+    "review_note": "得票数は市公式の開票結果の印字値であり、候補者別得票の合計を検算した。"
+   },
+   {
+    "field": "term_start",
+    "statement": "任期開始日は2024年11月28日。市公式「歴代市長」が示す佐藤栄一の初回就任日（2004年11月28日）から4年周期で構成した値であり、市選管が明示する現任期の満了日（2028年11月27日）と正確に整合する。",
+    "source_ids": [
+     "utsunomiya-city-mayors-list",
+     "utsunomiya-city-election-schedule"
+    ],
+    "location_note": "市公式「歴代市長」の佐藤栄一の在任期間欄、および市選管「今後執行される選挙」の任期満了日。",
+    "decision": "accepted",
+    "review_note": "初回就任日と満了日の2つの公式値から構成される開始日。現任期の開始日を直接印字した公式文書が確認できれば出典を差し替える。"
+   },
+   {
+    "field": "term_end",
+    "statement": "任期満了日は2028年11月27日である。",
+    "source_ids": [
+     "utsunomiya-city-election-schedule"
+    ],
+    "location_note": "市選管「今後執行される選挙」の宇都宮市長選挙の任期満了日欄（令和10年11月27日）。",
+    "decision": "accepted",
+    "review_note": "満了日は資料の明記値であり、計算値ではない。"
+   }
+  ],
+  "open_questions": [
+   "任期開始日（2024-11-28）を現任期について直接印字した市公式文書の確認は未了であり、確認できれば出典を差し替える。",
+   "選挙公報は画像形式のため、候補者欄の分割と公約の抽出は後続段階で行う。"
+  ],
+  "review_status": "reviewed"
  }
 ]
