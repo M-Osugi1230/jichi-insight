@@ -1,0 +1,83 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "maebashi-city-assembly-youran-2026",
+     "maebashi-city-election-term-list"
+    ],
+    "statement": "議員任期は令和11年（2029年）2月22日まで（議会要覧令和8年版・群馬県選挙管理委員会の任期満了日一覧）。任期は4年のため開始日を2025年2月23日として登録した（前回選挙は2025年2月9日執行）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "maebashi-city-assembly-youran-2026",
+     "maebashi-city-assembly-vote-table-2026-3"
+    ],
+    "statement": "条例定数38人・現員38人（議会要覧令和8年版、令和8年4月1日現在）。会期（2026年9月）時点の賛否表の議員列も38列（うち議長1列）で一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "maebashi-city-assembly-members",
+     "maebashi-city-assembly-youran-2026",
+     "maebashi-city-assembly-vote-table-2026-3"
+    ],
+    "statement": "会派構成は会期時点の11会派（前橋高志会10人・前橋令明9人・日本共産党前橋市議会議員団4人・公明党前橋市議会議員団4人・まえばし市民クラブ3人・前橋豊輪3人・七星1人・なないろ1人・無所属の会1人・暁鐘1人・無所属クラブ1人）で登録した。議会要覧（令和8年4月1日現在）の会派別議員数とも一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "maebashi-city-assembly-youran-2026",
+     "maebashi-city-assembly-committees"
+    ],
+    "statement": "常任委員会は総務・教育福祉・市民経済・建設水道の4委員会と議会運営委員会（議会要覧令和8年版・議員名簿（委員会別））。"
+   },
+   {
+    "decision": "accepted",
+    "field": "session",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "maebashi-city-assembly-dayori-178",
+     "maebashi-city-assembly-minutes"
+    ],
+    "statement": "令和8年第3回定例会は2026年9月1日〜9月25日。本会議は4日間（9月1日・8日・9日・25日）。第1日に市長提出議案35件（議案第105号〜第138号と報告第5号）を上程、第3日（9月9日）に付託省略の22件を採決、第4日（9月25日）に委員会付託の13件（決算12件と議案第124号）を採決し、追加議案5件（議案第139号〜第143号）と意見書案9件（意見書案第24号〜第32号）を上程・採決した（議会だより令和8年11月号・第4日会議録の議事日程）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_117",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "maebashi-city-assembly-vote-table-2026-3",
+     "maebashi-city-assembly-dayori-178",
+     "maebashi-city-assembly-minutes"
+    ],
+    "statement": "賛否表では議案第117号が2つの行（第105号等の行と第125号・第127号の行）に重複して掲載され、新井美加議員の記号が食い違う（前者は欠席、後者は賛成）。議会だよりの叙述では第117号は第3日（9月9日）に共産党の反対討論を受けて採決された22件に含まれ、第4日（9月25日）の会議録では新井議員は欠席と記録されているため、第117号の賛否は9月9日採決の行（賛成33・反対4・欠席0）を採用した。"
+   }
+  ],
+  "id": "evidence-jp-local-102016-assembly-2025",
+  "open_questions": [
+   "賛否表の性質（実際の表決記録か事前の態度表明か）は、会議録の採決数値との全文突合が未了のため確定できていない。表決の method は unknown とし、Issue #706 で追跡する。",
+   "賛否表における議案第117号の重複掲載（市の表の誤記とみられる）は原典が未訂正である。解釈は証拠パケットに記録したが、市の訂正があれば再確認する。",
+   "令和8年10月26日現在の議員名簿は37人で入澤繭子議員が掲載されていない。欠員となった時期・理由は確認した公式資料では確定できていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-102016-assembly-2025",
+  "subject_type": "assembly"
+ }
+]
