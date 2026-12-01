@@ -1,5 +1,5 @@
 {
-  "version": "0.89.0",
+  "version": "0.90.0",
   "updated_at": "2026-12-02",
   "scope": "pilot",
   "records": [
@@ -4649,6 +4649,20 @@
       "indexed_at": "2026-12-02",
       "review_status": "reviewed",
       "notes": "市公式の臨時記者会見記録（就任挨拶）。市長本人が「私の任期は、4月24日から、2期目の任期がスタートいたします」と言明し、現任期の開始日（2025年4月24日）を公式に示す（Issue #1227、2026-12-02確認）。",
+      "confidence": "high"
+    },
+    {
+      "id": "toyama-pref-governor-election-2024-bulletin",
+      "municipality_key": "toyama-prefecture",
+      "organization": "富山県選挙管理委員会",
+      "category": "election",
+      "title": "令和6年10月27日執行 富山県知事選挙 選挙公報（富山県選挙管理委員会）",
+      "url": "https://www.pref.toyama.jp/documents/13804/2024_toyamakenchiji.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "2024年10月27日執行の富山県知事選挙の選挙公報（候補者2名、候補者欄は画像形式、2ページ）。県公式サイトの選管文書フォルダ（documents/13804）に現存する公式PDFで、2026年12月2日に直接取得した（1,350,858バイト、SHA-256: 907b8e581eb27f9746e708cfe851ce782733bc2f8af40d3b7acf15a62ba7ee39）。同一URLの2026年2月15日の Wayback Machine 捕捉ともバイト単位で一致する。段階1では現行サイトのページ構成から公報への導線を特定できなかったが、段階3の本格探索（Wayback Machine の CDX 索引で県公式ドメインの選挙関係ファイルを列挙）で所在を特定した。公約登録の原典（Issue #1227）。",
       "confidence": "high"
     }
   ]
