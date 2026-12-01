@@ -2659,18 +2659,41 @@
     "claims": [
       {
         "field": "result_status",
-        "statement": "選挙公報（全体版）は区公式サイトに現存し、原典として登録した。",
+        "statement": "選挙公報（全体版）は区公式サイトに現存し、原典として登録した。段階3（2026年12月2日）で候補者欄の目視分割とレビューを行い、公約レコード3件を作成した。",
         "location_note": "『新宿区長選挙のご案内』ページのリンク先PDF（content/000470521.pdf）。",
         "source_ids": [
           "shinjuku-mayor-election-2026-bulletin",
           "shinjuku-mayor-election-2026-index"
         ],
         "decision": "accepted",
-        "review_note": "取得したPDFのSHA-256（14f45e58db29ea0b43c527eab845522d963a7a49210204b9279f4385417053a7）を出典レコードに記録した。"
+        "review_note": "取得したPDFのSHA-256（14f45e58db29ea0b43c527eab845522d963a7a49210204b9279f4385417053a7）を出典レコードに記録した。段階3の再取得でもダイジェストは一致した。"
+      },
+      {
+        "field": "checked_source_ids",
+        "statement": "段階1で『新宿区長選挙のご案内』ページ、開票結果ページ、選挙公報PDFを確認した。段階3（2026年12月2日）では選挙公報PDFを再取得し、ダイジェストが段階1の記録と一致することを確認した。",
+        "location_note": "各出典（段階1・段階3とも2026-12-02に確認）。",
+        "source_ids": [
+          "shinjuku-mayor-election-2026-index",
+          "shinjuku-mayor-election-2026-results",
+          "shinjuku-mayor-election-2026-bulletin"
+        ],
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報（全体版、候補者4名、全2ページ、1,408,237バイト）は区公式サイトに現存し、取得ファイルのSHA-256（14f45e58db29ea0b43c527eab845522d963a7a49210204b9279f4385417053a7）を出典レコードに記録した。吉住健一候補欄は1ページ目右段にあり、「吉住健一の3つの基本方策」の3つの柱（安全な新宿・安心な新宿・元気な新宿）を確認した。",
+        "location_note": "選挙公報PDF（全2ページ、区公式サイト掲載）。",
+        "source_ids": [
+          "shinjuku-mayor-election-2026-bulletin"
+        ],
+        "decision": "accepted",
+        "review_note": "区公式サイトから直接取得できたため、所在の確度は high とする。登録文は描画画像（全体150dpi・候補者欄300dpi）の照合で転記した。"
       }
     ],
     "open_questions": [
-      "公報は画像形式のため候補者欄の目視分割は後続段階（段階3）で実施する。"
+      "新宿区の計画プロジェクト（基本計画の33個別施策・第三次実行計画の65事業）は、plan_review の next_action が定める保留条件（安定したレコード単位の所在を持つ公式出典のレビュー）を満たしていないため未登録であり、公約と事業の接続は行っていない。対応する事業が登録されれば接続を検討する。",
+      "吉住候補の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
   },
