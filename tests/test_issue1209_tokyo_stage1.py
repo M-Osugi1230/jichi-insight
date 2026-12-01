@@ -26,8 +26,8 @@ expiry (2024-07-30, the expiry date the commission itself
 published as the reason for the 2024 election) and stays an
 open question. The municipality code 130001 is cross-checked
 against the corporate number 8000020130001, which embeds it.
-The FY2022-FY2024 settlements are the stage-1 extension and
-are not registered yet.
+The FY2022-FY2024 settlements were registered by the stage-1
+extension and are covered by the settlements test.
 """
 from __future__ import annotations
 
@@ -52,7 +52,7 @@ def test_municipality_identity() -> None:
     assert municipality["name_ja"] == "東京都"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["last_verified_at"] == "2026-12-02"
 
 
@@ -154,6 +154,6 @@ def test_manifesto_source_search_registration() -> None:
 def test_finance_source_catalog_shape() -> None:
     catalog = load_json(ROOT / "data" / "catalog" / "tokyo_prefecture_finance_sources.json")
     assert catalog["scope"] == "cluster26-tokyo-deep-dive"
-    assert len(catalog["records"]) == 5
+    assert len(catalog["records"]) == 15
     assert all(r["municipality_key"] == "tokyo-prefecture" for r in catalog["records"])
     assert all(r["review_status"] == "reviewed" for r in catalog["records"])
