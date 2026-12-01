@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-12-01",
   "scope": "phase15-core-capital-review",
   "records": [
     {
@@ -142,6 +142,19 @@
       "review_status": "reviewed",
       "confidence": "high",
       "notes": "総括表に普通会計の収支・主要財政指標・地方債現在高（臨時財政対策債除き）・基金現在高を千円単位で印字する市公式資料。総務省決算カードの照合先として使用した。"
+    },
+    {
+      "id": "utsunomiya-budget-2026-outline",
+      "municipality_key": "utsunomiya-city",
+      "organization": "宇都宮市",
+      "category": "budget",
+      "title": "令和8年度当初予算案の大綱（宇都宮市）",
+      "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/010/664/r8yosantaikou.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-01",
+      "review_status": "reviewed",
+      "notes": "市財政課の当初予算案の大綱（全73ページ）。歳入内訳表で市税103,793,000千円・歳入合計246,550,000千円を確認し、税目8項目の内訳の合計が市税と一致することを検算した。当初予算は議案第18号として2026年3月24日に原案可決。"
     }
   ]
 }

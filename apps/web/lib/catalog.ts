@@ -91,6 +91,7 @@ export type MunicipalityKey =
   | "matsuyama-city"
   | "tokushima-city"
   | "tokushima-prefecture"
+  | "utsunomiya-city"
   | "ibaraki-prefecture"
   | "mito-city"
   | "tochigi-prefecture";
@@ -443,6 +444,12 @@ export const municipalityMeta: Record<
     summary: "第7次松山市総合計画（基本構想2025〜2034年度・前期基本計画2025〜2029年度）、2026年度当初予算、2022〜2024年度の普通会計決算に加え、中野 泰誠市長の現任期を公式出典で確認します。選挙公報の所在は確認済みで、公約原文の登録は今後の段階で行います。自治体別ページは準備中です。",
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
+  "utsunomiya-city": {
+    name: "宇都宮市", type: "県庁所在地",
+    summary: "第7次総合計画（基本構想2023〜2032年度・後期基本計画2023〜2027年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、佐藤栄一市長の現任期を公式出典で確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 56項目（財政レコード5件・決算51件）",
   },
   "tochigi-prefecture": {
     name: "栃木県", type: "都道府県",
