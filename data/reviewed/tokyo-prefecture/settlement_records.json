@@ -1,0 +1,2132 @@
+[
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 9755045494000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の千円単位の値を円換算し、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表でも一致を確認。あわせて東京都財務局『令和4年度東京都年次財務報告書』の億円単位の公表値（歳入総額97,550億円）とも一致する。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 9188314158000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。あわせて東京都財務局『令和4年度東京都年次財務報告書』の億円単位の公表値（歳出総額91,883億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計都税",
+  "unit": "yen",
+  "amount_yen": 6186895771000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」と照合し、一致を確認した。あわせて東京都財務局『令和4年度東京都年次財務報告書』の億円単位の公表値（都税61,869億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 566731336000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表および東京都財務局『令和4年度東京都年次財務報告書』の億円単位の公表値（形式収支5,667億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 280004720000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。ただし東京都財務局『令和4年度東京都年次財務報告書』は翌年度に繰り越すべき財源を5,636億円と公表しており、決算統計の値（2,800億円）とは異なる。本記録は決算統計の値を採用し、差異は証拠パケットに記録した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 286726616000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。ただし東京都財務局『令和4年度東京都年次財務報告書』は実質収支を31億円と公表しており、決算統計の値（2,867億円）とは異なる。本記録は決算統計の値を採用し、差異は証拠パケットに記録した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 7.1,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和4年度東京都年次財務報告書』は実質収支比率を掲載していない。同報告書の実質収支額は決算統計の値と異なるため、比率の基礎となる実質収支の公表値は系統間で異なる（実質収支の記録を参照）。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 4028123502000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。両系統とも標準税収入額等と同額が印字されている。東京都財務局『令和4年度東京都年次財務報告書』に標準財政規模の掲載はない。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 2361531791000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の積立金現在高は、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表の財政調整基金・その他特定目的基金の合計と一致する（検算済み）。減債基金は、満期一括償還地方債の償還財源として積み立てた分が地方債残高と相殺される普通会計の取扱い（東京都財務局『令和4年度東京都年次財務報告書』の注記による）ため、両系統とも積立金現在高には計上されず「－」であり、区分に含めない。東京都財務局『令和4年度東京都年次財務報告書』の財政調整基金（6,498億円）・基金全体（23,615億円）の公表値とも一致する。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 649764469000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 1711767322000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 3817840341000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。内訳は、総括表に印字された「地方債現在高（臨時財政対策債除き）」が地方債現在高と同額であり臨時財政対策債の残高がないため、除き＝地方債現在高・臨時財政対策債＝0として収録した（両内訳の合計は地方債現在高と一致する）。東京都財務局『令和4年度東京都年次財務報告書』の都債残高（38,178億円）の公表値とも一致する。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 3817840341000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 0,
+    "parent_key": null,
+    "note": "財政状況資料集総括表に「地方債現在高（臨時財政対策債除き）」が地方債現在高と同額で印字されており、臨時財政対策債の残高はない。"
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 79.5,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和4年度東京都年次財務報告書』の公表値（79.5％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 1.2,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和4年度東京都年次財務報告書』の健全化判断比率の公表値（1.2％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 17.3,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和4年度東京都年次財務報告書』の健全化判断比率の公表値（17.3％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 1.06397,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和4年度東京都年次財務報告書』に財政力指数の掲載はない。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 13841665,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）の値（調査対象年度の翌年1月1日現在の住民基本台帳人口。決算カード注記4による）を、東京都『令和4年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）「目的別歳出の状況」の千円単位の値を円換算し、東京都『令和4年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」の目的別表でも全区分の一致を確認した。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金）は該当がないため区分に含めない。東京都財務局『令和4年度東京都年次財務報告書』の目的別表は都独自の集計（複数区分を「その他」に集約）だが、個別に印字された区分（総務費・民生費・衛生費・商工費・土木費・警察費・消防費・教育費・公債費・特別区財政調整交付金）は億円単位で一致する。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 5007912000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 1091434717000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 1244742759000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 1179203304000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 45596934000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 26452584000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 774876342000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 809559147000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 629478667000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "fire_service",
+    "label": "消防費",
+    "amount_yen": 234801616000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 1123813655000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 1864210000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 385258915000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "miscellaneous_expenditures",
+    "label": "諸支出金",
+    "amount_yen": 28988644000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 5099705000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 27167433000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 20897510000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 374143444000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 464005000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 955000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 5578291000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 13512916000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "special_ward_fiscal_adjustment_grant",
+    "label": "特別区財政調整交付金",
+    "amount_yen": 1160370493000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2022",
+   "tokyo-prefecture-fiscal-situation-collection-fy2022",
+   "tokyo-prefecture-annual-financial-report-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（東京都シート）「性質別歳出の状況」の千円単位の値を円換算し、東京都『令和4年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」の性質別表でも全区分の一致を確認した。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。東京都財務局『令和4年度東京都年次財務報告書』の性質別表は一般歳出・公債費・税連動経費等という都独自の区分のため項目単位の照合はできないが、人件費・投資的経費は億円単位で一致する。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 2132541618000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 1557624136000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 1139850968000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 191313453000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 383604029000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 6275215067000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 632009553000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 113039852000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 3837554416000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 91140208000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 950468347000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 370565186000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 280437505000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 780557473000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 778693263000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 187241962000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 561541591000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 1864210000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 8898726626000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の千円単位の値を円換算し、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表でも一致を確認。あわせて東京都財務局『令和5年度東京都年次財務報告書』の億円単位の公表値（歳入総額88,987億円）とも一致する。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 8353285707000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。あわせて東京都財務局『令和5年度東京都年次財務報告書』の億円単位の公表値（歳出総額83,533億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計都税",
+  "unit": "yen",
+  "amount_yen": 6345075503000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」と照合し、一致を確認した。あわせて東京都財務局『令和5年度東京都年次財務報告書』の億円単位の公表値（都税63,451億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 545440919000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表および東京都財務局『令和5年度東京都年次財務報告書』の億円単位の公表値（形式収支5,454億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 259781199000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。ただし東京都財務局『令和5年度東京都年次財務報告書』は翌年度に繰り越すべき財源を5,393億円と公表しており、決算統計の値（2,598億円）とは異なる。本記録は決算統計の値を採用し、差異は証拠パケットに記録した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 285659720000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。ただし東京都財務局『令和5年度東京都年次財務報告書』は実質収支を61億円と公表しており、決算統計の値（2,857億円）とは異なる。本記録は決算統計の値を採用し、差異は証拠パケットに記録した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 6.7,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和5年度東京都年次財務報告書』は実質収支比率を掲載していない。同報告書の実質収支額は決算統計の値と異なるため、比率の基礎となる実質収支の公表値は系統間で異なる（実質収支の記録を参照）。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 4232272381000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。両系統とも標準税収入額等と同額が印字されている。東京都財務局『令和5年度東京都年次財務報告書』に標準財政規模の掲載はない。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 2593793379000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の積立金現在高は、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表の財政調整基金・その他特定目的基金の合計と一致する（検算済み）。減債基金は、満期一括償還地方債の償還財源として積み立てた分が地方債残高と相殺される普通会計の取扱い（東京都財務局『令和5年度東京都年次財務報告書』の注記による）ため、両系統とも積立金現在高には計上されず「－」であり、区分に含めない。東京都財務局『令和5年度東京都年次財務報告書』の財政調整基金（6,322億円）・基金全体（25,938億円）の公表値とも一致する。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 632240776000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 1961552603000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 3709474184000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。内訳は、総括表に印字された「地方債現在高（臨時財政対策債除き）」が地方債現在高と同額であり臨時財政対策債の残高がないため、除き＝地方債現在高・臨時財政対策債＝0として収録した（両内訳の合計は地方債現在高と一致する）。東京都財務局『令和5年度東京都年次財務報告書』の都債残高（37,095億円）の公表値とも一致する。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 3709474184000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 0,
+    "parent_key": null,
+    "note": "財政状況資料集総括表に「地方債現在高（臨時財政対策債除き）」が地方債現在高と同額で印字されており、臨時財政対策債の残高はない。"
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 81.3,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和5年度東京都年次財務報告書』の公表値（81.3％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 1.3,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和5年度東京都年次財務報告書』の健全化判断比率の公表値（1.3％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 9.7,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和5年度東京都年次財務報告書』の健全化判断比率の公表値（9.7％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 1.10065,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和5年度東京都年次財務報告書』に財政力指数の掲載はない。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 13911902,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）の値（調査対象年度の翌年1月1日現在の住民基本台帳人口。決算カード注記4による）を、東京都『令和5年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）「目的別歳出の状況」の千円単位の値を円換算し、東京都『令和5年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」の目的別表でも全区分の一致を確認した。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金）は該当がないため区分に含めない。東京都財務局『令和5年度東京都年次財務報告書』の目的別表は都独自の集計（複数区分を「その他」に集約）だが、個別に印字された区分（総務費・民生費・衛生費・商工費・土木費・警察費・消防費・教育費・公債費・特別区財政調整交付金）は億円単位で一致する。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 4683557000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 877418956000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 1387467681000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 637813214000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 59979347000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 27934326000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 482506391000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 817112045000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 634387121000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "fire_service",
+    "label": "消防費",
+    "amount_yen": 245266086000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 1086033279000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 1691654000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 380771329000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "miscellaneous_expenditures",
+    "label": "諸支出金",
+    "amount_yen": 33080337000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 5987278000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 31868093000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 34266322000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 371743682000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 462457000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 163653000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 6123309000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 16976627000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "special_ward_fiscal_adjustment_grant",
+    "label": "特別区財政調整交付金",
+    "amount_yen": 1209548963000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2023",
+   "tokyo-prefecture-fiscal-situation-collection-fy2023",
+   "tokyo-prefecture-annual-financial-report-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（東京都シート）「性質別歳出の状況」の千円単位の値を円換算し、東京都『令和5年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」の性質別表でも全区分の一致を確認した。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。東京都財務局『令和5年度東京都年次財務報告書』の性質別表は一般歳出・公債費・税連動経費等という都独自の区分のため項目単位の照合はできないが、人件費・投資的経費は億円単位で一致する。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 2190609266000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 1537515650000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 1158747145000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 273696065000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 379397551000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 5372671033000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 469984103000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 116807431000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 3696461810000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 91282376000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 436364943000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 278123747000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 283646623000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 790005408000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 788313754000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 178465658000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 576488032000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 1691654000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 9533664698000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の千円単位の値を円換算し、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表でも一致を確認。あわせて東京都財務局『令和6年度東京都年次財務報告書』の億円単位の公表値（歳入総額95,337億円）とも一致する。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 8888808019000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。あわせて東京都財務局『令和6年度東京都年次財務報告書』の億円単位の公表値（歳出総額88,888億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計都税",
+  "unit": "yen",
+  "amount_yen": 6884829311000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」と照合し、一致を確認した。あわせて東京都財務局『令和6年度東京都年次財務報告書』の億円単位の公表値（都税68,848億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 644856679000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表および東京都財務局『令和6年度東京都年次財務報告書』の億円単位の公表値（形式収支6,449億円）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 226657904000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。ただし東京都財務局『令和6年度東京都年次財務報告書』は翌年度に繰り越すべき財源を6,423億円と公表しており、決算統計の値（2,267億円）とは異なる。本記録は決算統計の値を採用し、差異は証拠パケットに記録した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 418198775000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。ただし東京都財務局『令和6年度東京都年次財務報告書』は実質収支を26億円と公表しており、決算統計の値（4,182億円）とは異なる。本記録は決算統計の値を採用し、差異は証拠パケットに記録した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 9.4,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和6年度東京都年次財務報告書』は実質収支比率を掲載していない。同報告書の実質収支額は決算統計の値と異なるため、比率の基礎となる実質収支の公表値は系統間で異なる（実質収支の記録を参照）。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 4461185035000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。両系統とも標準税収入額等と同額が印字されている。東京都財務局『令和6年度東京都年次財務報告書』に標準財政規模の掲載はない。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 2528117913000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の積立金現在高は、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表の財政調整基金・その他特定目的基金の合計と一致する（検算済み）。減債基金は、満期一括償還地方債の償還財源として積み立てた分が地方債残高と相殺される普通会計の取扱い（東京都財務局『令和6年度東京都年次財務報告書』の注記による）ため、両系統とも積立金現在高には計上されず「－」であり、区分に含めない。東京都財務局『令和6年度東京都年次財務報告書』の財政調整基金（7,158億円）・基金全体（25,281億円）の公表値とも一致する。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 715774330000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 1812343583000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 3467550417000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。内訳は、総括表に印字された「地方債現在高（臨時財政対策債除き）」が地方債現在高と同額であり臨時財政対策債の残高がないため、除き＝地方債現在高・臨時財政対策債＝0として収録した（両内訳の合計は地方債現在高と一致する）。東京都財務局『令和6年度東京都年次財務報告書』の都債残高（34,676億円）の公表値とも一致する。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 3467550417000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 0,
+    "parent_key": null,
+    "note": "財政状況資料集総括表に「地方債現在高（臨時財政対策債除き）」が地方債現在高と同額で印字されており、臨時財政対策債の残高はない。"
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 80.3,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和6年度東京都年次財務報告書』の公表値（80.3％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 1.2,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和6年度東京都年次財務報告書』の健全化判断比率の公表値（1.2％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 13.6,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和6年度東京都年次財務報告書』の健全化判断比率の公表値（13.6％）とも一致する。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 1.21132,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。東京都財務局『令和6年度東京都年次財務報告書』に財政力指数の掲載はない。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 14002534,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）の値（調査対象年度の翌年1月1日現在の住民基本台帳人口。決算カード注記4による）を、東京都『令和6年度財政状況資料集』（総務省サイト掲載）総括表と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "普通会計目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）「目的別歳出の状況」の千円単位の値を円換算し、東京都『令和6年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」の目的別表でも全区分の一致を確認した。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金）は該当がないため区分に含めない。東京都財務局『令和6年度東京都年次財務報告書』の目的別表は都独自の集計（複数区分を「その他」に集約）だが、個別に印字された区分（総務費・民生費・衛生費・商工費・土木費・警察費・消防費・教育費・公債費・特別区財政調整交付金）は億円単位で一致する。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 4802994000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 934693341000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 1388989447000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 483119142000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 52875641000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 26391580000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 497783576000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 1056896364000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 650271565000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "fire_service",
+    "label": "消防費",
+    "amount_yen": 262356909000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 1268599959000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 1385183000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 441039073000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "miscellaneous_expenditures",
+    "label": "諸支出金",
+    "amount_yen": 29260604000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 8315120000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 42895864000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 62693334000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 389891694000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 442973000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 75643000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 8157153000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 17938667000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "special_ward_fiscal_adjustment_grant",
+    "label": "特別区財政調整交付金",
+    "amount_yen": 1259932193000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-130001",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "tokyo-prefecture-mic-settlement-card-fy2024",
+   "tokyo-prefecture-fiscal-situation-collection-fy2024",
+   "tokyo-prefecture-annual-financial-report-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-130001-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "普通会計性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（東京都シート）「性質別歳出の状況」の千円単位の値を円換算し、東京都『令和6年度財政状況資料集』（総務省サイト掲載）「普通会計の状況」の性質別表でも全区分の一致を確認した。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。東京都財務局『令和6年度東京都年次財務報告書』の性質別表は一般歳出・公債費・税連動経費等という都独自の区分のため項目単位の照合はできないが、人件費・投資的経費は億円単位で一致する。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 2381426920000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 1670503132000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 1216287005000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 271947696000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 438976092000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 5619168747000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 507479782000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 129773305000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 3835898611000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 89411411000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 299653201000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 441246457000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 315705980000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 888212352000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 886827169000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 179269775000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 676751707000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 1385183000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ }
+]
