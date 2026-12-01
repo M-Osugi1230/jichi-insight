@@ -129,6 +129,7 @@ const municipalityIdToKey = {
   "jp-local-360007": "tokushima-prefecture",
   "jp-local-362018": "tokushima-city",
   "jp-local-080004": "ibaraki-prefecture",
+  "jp-local-082015": "mito-city",
   "jp-local-030007": "iwate-prefecture",
   "jp-local-370002": "kagawa-prefecture",
   "jp-local-060003": "yamagata-prefecture",

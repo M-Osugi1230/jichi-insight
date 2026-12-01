@@ -1,5 +1,5 @@
 {
-  "version": "0.79.0",
+  "version": "0.80.0",
   "updated_at": "2026-12-01",
   "scope": "pilot",
   "records": [
@@ -3880,6 +3880,62 @@
       "review_status": "reviewed",
       "confidence": "high",
       "notes": "茨城県知事の任期満了日を令和11年9月25日と明示する（得票数447,833票・就任回数3回・投票率33.52%も併記され、開票結果と一致）。"
+    },
+    {
+      "id": "mito-mayor-term-expiry-list",
+      "municipality_key": "mito-city",
+      "organization": "茨城県",
+      "category": "election",
+      "title": "市町村の長・副市町村長及び正副議長一覧（令和8年11月1日現在）（茨城県市町村課）",
+      "url": "https://www.pref.ibaraki.jp/somu/shichoson/gyosei/documents/r81101.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-01",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "茨城県市町村課の公式一覧。水戸市長・高橋靖の任期満了日を令和9年5月28日（2027年5月28日）と明示し、就任回数4回を併記する。水戸市議会の議員任期（2023年5月29日〜2027年5月28日）も掲載される。段階1（2026-12-01）に直接確認した。"
+    },
+    {
+      "id": "mito-city-mayor-election-2023-results-tokyo-np",
+      "municipality_key": "mito-city",
+      "organization": "東京新聞",
+      "category": "election",
+      "title": "茨城 水戸市長選：統一地方選2023 開票結果（東京新聞）",
+      "url": "https://www.tokyo-np.co.jp/local23/result/L08001",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-12-01",
+      "review_status": "reviewed",
+      "confidence": "medium",
+      "notes": "報道資料（一次資料ではない）。2023-04-23執行の水戸市長選挙の開票結果として、高橋靖67,194票（当選）・大内久美子24,788票、投票率42.58%、当日有権者数221,413人を掲載する。朝日新聞の報道（mito-city-mayor-election-2023-results-asahi）と数値が一致する。水戸市選挙管理委員会の公式な開票結果資料は市の現行公式サイトでは確認できておらず、得票数の公式確定は市選管の公式文書（令和5年度選挙管理委員会事務報告書等）による照合を残作業とする。"
+    },
+    {
+      "id": "mito-city-mayor-election-2023-results-asahi",
+      "municipality_key": "mito-city",
+      "organization": "朝日新聞",
+      "category": "election",
+      "title": "水戸市長選と日立市長選、現職が当選 取手市長選は新顔が初当選（朝日新聞）",
+      "url": "https://www.asahi.com/articles/ASR4S0NYPR4NUJHB002.html",
+      "source_kind": "landing_page",
+      "availability": "published",
+      "indexed_at": "2026-12-01",
+      "review_status": "reviewed",
+      "confidence": "medium",
+      "notes": "報道資料（一次資料ではない）。水戸市長選挙で高橋靖氏が4選したことと得票数を報じ、東京新聞の開票結果と数値が一致する。得票数の公式確定は市選管の公式文書による照合を残作業とする。"
+    },
+    {
+      "id": "mito-city-election-commission-annual-report-fy2024",
+      "municipality_key": "mito-city",
+      "organization": "水戸市選挙管理委員会",
+      "category": "election",
+      "title": "令和6年度 選挙管理委員会事務報告書（水戸市選挙管理委員会事務局）",
+      "url": "https://www.city.mito.lg.jp/uploaded/attachment/58566.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-01",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "市選挙管理委員会事務局の年度報告書で、市公式サイトに掲載される。令和6年10月27日執行の衆議院議員総選挙の結果等を収録する（2026-12-01に直接確認）。市選管には年度報告書に選挙結果を収録して公式サイトで公表する慣行があり、令和5年度分には令和5年4月23日執行の市長選挙の結果が収録される見込みである。段階3で令和5年度分を取得し、市長選の得票数の公式確定と選挙公報の転載の有無を確認する。"
     }
   ]
 }

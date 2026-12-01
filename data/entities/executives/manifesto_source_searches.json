@@ -1713,5 +1713,34 @@
  ],
  "review_status": "reviewed",
  "confidence": "high"
+},
+{
+ "id": "manifesto-source-search-mito-city-2023",
+ "executive_term_id": "jp-local-082015-executive-2023-05-29",
+ "searched_at": "2026-12-01",
+ "search_scopes": [
+  "official_election_result_page",
+  "official_site_search",
+  "official_document_archive",
+  "candidate_publication_search",
+  "general_web_search"
+ ],
+ "result_status": "follow_up_required",
+ "manifesto_source_ids_found": [],
+ "checked_source_ids": [
+  "mito-city-election-commission-annual-report-fy2024",
+  "mito-mayor-term-expiry-list",
+  "mito-city-mayor-election-2023-results-tokyo-np",
+  "mito-city-mayor-election-2023-results-asahi"
+ ],
+ "nonexistence_claim": false,
+ "review_note": "段階1の初期探索（2026-12-01）。令和5年4月23日執行の水戸市長選挙の選挙公報は、市の現行公式サイトでは所在を確認できなかった（国政選挙の選挙公報の掲載は確認できたが、市長選挙の公報への導線は確認できていない）。一方、市選挙管理委員会は年度ごとの事務報告書を市公式サイトに掲載しており（令和6年度分を直接確認）、令和5年度分には市長選挙の結果が収録される見込みで、公報の転載の有無も含めて段階3で本格探索する。あわせて Wayback Machine の保存も段階3で列挙する。原典が確保できない場合は公約を作成しない。本段階では所在は未確認であり、選挙公報が存在しないという主張はしない（nonexistence_claim は false）。初期探索のみのため confidence は medium とした。本レビューは所有者が2026-11-15にClaudeへ委任した判断に基づくもので、所有者本人のレビューではない。",
+ "next_actions": [
+  "段階3で市選挙管理委員会の令和5年度事務報告書を取得し、市長選の開票結果の公式確定と選挙公報の転載の有無を確認する",
+  "Wayback Machine で市公式URL（選管ページ・公報PDF）の保存を列挙し、保存があれば原典として判定する",
+  "公報の原典が確保できた場合は出典登録と公約登録を行う。確保できない場合は公約を作成しない"
+ ],
+ "review_status": "reviewed",
+ "confidence": "medium"
 }
 ]
