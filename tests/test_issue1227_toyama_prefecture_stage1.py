@@ -52,7 +52,7 @@ def test_municipality_identity() -> None:
     assert municipality["name_ja"] == "富山県"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["last_verified_at"] == "2026-12-02"
 
 
@@ -168,7 +168,7 @@ def test_finance_source_catalog_shape() -> None:
         ROOT / "data" / "catalog" / "toyama_prefecture_finance_sources.json"
     )
     assert catalog["scope"] == "cluster27-toyama-deep-dive"
-    assert len(catalog["records"]) == 7
+    assert len(catalog["records"]) == 13
     assert all(
         r["municipality_key"] == "toyama-prefecture" for r in catalog["records"]
     )

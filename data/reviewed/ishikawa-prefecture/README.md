@@ -8,14 +8,41 @@ Kanazawa City's FY2026 city tax record and Mayor Murayama
 Takashi's current term (the term lives in the shared executive
 registry; the Kanazawa fiscal record itself is appended to the
 existing Phase 15 package under data/reviewed/kanazawa-city/).
-Ishikawa Prefecture had no earlier reviewed deep-dive package
+Stage-1 extension: the FY2022-FY2024 ordinary-account
+settlements (51 records), cross-checked between the Ministry
+of Internal Affairs and Communications' prefectural settlement
+cards (Ishikawa sheet) and Ishikawa Prefecture's fiscal
+situation collections as published on the ministry's site;
+every metric and every breakdown category agreed across both
+systems for all three years. Ishikawa Prefecture had no earlier reviewed deep-dive package
 in this repository (the Phase 9/11 plan-target records and the
 prefecture-coverage entry exist separately and are untouched),
 so this package is a new registration standing on the
 prefecture's own published documents alone; nothing was
-replaced. Settlements are not registered at this stage: the
-FY2022-FY2024 cross-check is a stage-1 extension, and the
-FY2025 settlements' certification is checked at stage 4.
+replaced. The FY2025 settlements' certification is checked at
+stage 4.
+
+- Settlements (stage-1 extension): FY2022-FY2024 ordinary
+  accounts, 17 metrics x 3 years. Headline values (thousand
+  yen): FY2022 revenue 649,453,271 / expenditure 623,877,954 /
+  real balance 1,865,360; FY2023 revenue 693,732,898 /
+  expenditure 652,501,500 / real balance 2,735,650; FY2024
+  revenue 1,045,970,686 / expenditure 1,012,339,392 / real
+  balance 2,238,370. FY2024 expenditure includes disaster
+  recovery works of 131,799,351 thousand yen (13.0% of
+  expenditure by purpose), against 12,217,482 thousand yen in
+  FY2023. Fund balances are the three printed funds (fiscal
+  adjustment, debt redemption, other specific-purpose); the
+  fixed-amount operating fund and the land development fund
+  are printed separately in both systems and are not part of
+  the reserve total. The bond-balance split uses the
+  collection summary's balance excluding temporary fiscal
+  measures bonds, with the remainder as those bonds. Both
+  systems rest on the same national settlement statistics, so
+  the cross-check detects transcription and aggregation
+  errors but is not an independent verification of the
+  statistics themselves; that limitation is recorded in every
+  settlement evidence packet.
 
 - Municipality: 石川県 (`jp-local-170003`, official code 170003,
   corporate number 2000020170003).
