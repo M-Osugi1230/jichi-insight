@@ -52,6 +52,23 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "10", area: "群馬県・前橋市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "新・群馬県総合計画と第七次前橋市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["群馬県", "前橋市", "計画・財政・議会"],
+    href: "/municipalities/gunma-prefecture", action: "群馬クラスターを見る",
+  },
+  {
+    code: "13", area: "東京都・新宿区", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "2050東京戦略と新宿区総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["東京都", "新宿区", "計画・財政・議会"],
+    href: "/municipalities/tokyo-prefecture", action: "東京クラスターを見る",
+  },
+
+  {
     code: "08", area: "茨城県・水戸市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "第3次茨城県総合計画と水戸市第7次総合計画。",
