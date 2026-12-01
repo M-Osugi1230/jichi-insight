@@ -1,0 +1,106 @@
+{
+  "issue": 1208,
+  "municipality_id": "jp-local-100005",
+  "municipality_key": "gunma-prefecture",
+  "population": {
+    "description": "新・群馬県総合計画（ビジョン2021年〜2040年・基本計画2021年度〜2030年度、2020年策定）の基本計画第3章の7つの政策の柱を母集団とする。計画の体系はビジョン―基本計画（7つの政策の柱―柱ごとの個別施策）であり、KPIは柱ごとに設定され（基本計画資料編「KPI一覧」の印字55行）、県は5年間総括検証でKPIを59件に番号付けして柱単位に評価した。登録単位は柱とし（段階0棚卸しと plan_review で方針を定め、段階2で確定）、母集団の全7柱を登録した。Phase 9で登録済みの基本計画の目標記述182件は目標文の登録であり、本登録（柱とKPIの構造化登録）とは重複しない。",
+    "fiscal_year": 2026,
+    "project_count": 7,
+    "source_ids": [
+      "gunma-pref-plan-portal",
+      "gunma-pref-plan-booklet",
+      "gunma-pref-five-year-review"
+    ]
+  },
+  "review_status": "reviewed",
+  "scope": "initial",
+  "selection_rule": {
+    "description": "選定による抽出は行わず、母集団である基本計画の7つの政策の柱の全件を、計画の掲載順（柱I→VII）に登録した。金額順・規模順では選んでいない。各柱のKPIは、基本計画資料編「KPI一覧」に当該柱の指標として公表された指標の全件とし、県の総括評価（詳細）が構成要素を分けて番号を付けた4行（ICT活用授業の小学校・中学校、健康寿命の男性・女性、再生利用率の一般廃棄物・産業廃棄物、課題解決の小6・中3）はその番号に従って分けて登録したため、KPIは印字55行に対して59件となった。幸福度指標（ダッシュボード方式）は柱のKPIではないため登録していない。"
+  },
+  "selections": [
+    {
+      "area_number": 1,
+      "official_title": "行政と教育のデジタルトランスフォーメーションの推進",
+      "project_id": "jp-local-100005-project-2026-digital-transformation",
+      "selection_basis": "登録単位は総合計画の政策の柱であり、母集団7柱の全てを登録対象とした。本柱は基本計画第3章の柱Iで、計画の掲載順では第1位。KPIは6件を登録した。",
+      "series_id": "jp-local-100005-project-series-digital-transformation",
+      "source_ids": [
+        "gunma-pref-plan-portal",
+        "gunma-pref-plan-booklet",
+        "gunma-pref-five-year-review"
+      ]
+    },
+    {
+      "area_number": 2,
+      "official_title": "災害レジリエンスNo.1の実現",
+      "project_id": "jp-local-100005-project-2026-disaster-resilience",
+      "selection_basis": "登録単位は総合計画の政策の柱であり、母集団7柱の全てを登録対象とした。本柱は基本計画第3章の柱IIで、計画の掲載順では第2位。KPIは4件を登録した。",
+      "series_id": "jp-local-100005-project-series-disaster-resilience",
+      "source_ids": [
+        "gunma-pref-plan-portal",
+        "gunma-pref-plan-booklet",
+        "gunma-pref-five-year-review"
+      ]
+    },
+    {
+      "area_number": 3,
+      "official_title": "医療提供体制の強化",
+      "project_id": "jp-local-100005-project-2026-medical-care-system",
+      "selection_basis": "登録単位は総合計画の政策の柱であり、母集団7柱の全てを登録対象とした。本柱は基本計画第3章の柱IIIで、計画の掲載順では第3位。KPIは4件を登録した。",
+      "series_id": "jp-local-100005-project-series-medical-care-system",
+      "source_ids": [
+        "gunma-pref-plan-portal",
+        "gunma-pref-plan-booklet",
+        "gunma-pref-five-year-review"
+      ]
+    },
+    {
+      "area_number": 4,
+      "official_title": "県民総活躍社会の実現",
+      "project_id": "jp-local-100005-project-2026-citizen-activity-society",
+      "selection_basis": "登録単位は総合計画の政策の柱であり、母集団7柱の全てを登録対象とした。本柱は基本計画第3章の柱IVで、計画の掲載順では第4位。KPIは12件を登録した。",
+      "series_id": "jp-local-100005-project-series-citizen-activity-society",
+      "source_ids": [
+        "gunma-pref-plan-portal",
+        "gunma-pref-plan-booklet",
+        "gunma-pref-five-year-review"
+      ]
+    },
+    {
+      "area_number": 5,
+      "official_title": "地域経済循環の形成",
+      "project_id": "jp-local-100005-project-2026-regional-economic-circulation",
+      "selection_basis": "登録単位は総合計画の政策の柱であり、母集団7柱の全てを登録対象とした。本柱は基本計画第3章の柱Vで、計画の掲載順では第5位。KPIは18件を登録した。",
+      "series_id": "jp-local-100005-project-series-regional-economic-circulation",
+      "source_ids": [
+        "gunma-pref-plan-portal",
+        "gunma-pref-plan-booklet",
+        "gunma-pref-five-year-review"
+      ]
+    },
+    {
+      "area_number": 6,
+      "official_title": "官民共創コミュニティの育成",
+      "project_id": "jp-local-100005-project-2026-co-creation-community",
+      "selection_basis": "登録単位は総合計画の政策の柱であり、母集団7柱の全てを登録対象とした。本柱は基本計画第3章の柱VIで、計画の掲載順では第6位。KPIは11件を登録した。",
+      "series_id": "jp-local-100005-project-series-co-creation-community",
+      "source_ids": [
+        "gunma-pref-plan-portal",
+        "gunma-pref-plan-booklet",
+        "gunma-pref-five-year-review"
+      ]
+    },
+    {
+      "area_number": 7,
+      "official_title": "教育イノベーションの推進と「始動人」の活躍",
+      "project_id": "jp-local-100005-project-2026-education-innovation",
+      "selection_basis": "登録単位は総合計画の政策の柱であり、母集団7柱の全てを登録対象とした。本柱は基本計画第3章の柱VIIで、計画の掲載順では第7位。KPIは4件を登録した。",
+      "series_id": "jp-local-100005-project-series-education-innovation",
+      "source_ids": [
+        "gunma-pref-plan-portal",
+        "gunma-pref-plan-booklet",
+        "gunma-pref-five-year-review"
+      ]
+    }
+  ]
+}

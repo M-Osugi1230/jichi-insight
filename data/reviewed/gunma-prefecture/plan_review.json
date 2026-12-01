@@ -1,9 +1,9 @@
 {
  "id": "phase26-gunma-plan-review",
  "name_ja": "群馬県",
- "next_action": "Stage 2: decide the registration unit for the Basic Plan's seven policy pillars (their individual measures and KPIs) without duplicating the Phase 9 target records, and confirm the status of the Vision's 2026 update and the Basic Plan's five-year review. Stage 3 covers the governor's promises and stage 4 the prefectural assembly. Update this review when the prefecture publishes assessed KPI progress for a fiscal year.",
+ "next_action": "Stage 2 complete: the Basic Plan's seven policy pillars are registered as projects with all 59 KPIs (the prefecture's own numbering in its five-year review of the plan), including the published baseline and target values from the plan book's KPI list and the actual values and achievement ratings from the five-year review. Next: stage 3 (governor promises, under the #1208 programme) and stage 4 (prefectural assembly). Update this registration when the Vision/Basic Plan update is formally adopted, and when the prefecture publishes the next KPI progress evaluation.",
  "official_code": "100005",
- "quality_boundary": "The prefecture's top-level plan is the Shin Gunma Comprehensive Plan (新・群馬県総合計画), a two-layer plan: the Vision (2021-2040), whose stated aim is a self-distributed society in which every resident can live the life they envision and feel happiness without anyone being left behind, and the Basic Plan (FY2021-FY2030) with seven policy pillars and per-pillar KPIs whose progress is reviewed every fiscal year; well-being indicators are presented as a dashboard. This review fixes that identity, the two-layer structure with the seven pillars, and the KPI-based progress governance; it does not evaluate the plan's content or progress. The Phase 9 programme already registered 182 target statements from the Basic Plan (data/reviewed/phase9/10.json, with a Phase 11 normalization) and the prefecture-coverage entry exists separately; both are untouched, and stage 2 must design the registration unit so it neither duplicates nor contradicts them. The Vision's '2026 update' was at the draft stage as of October 2026; how the update and the Basic Plan's five-year review are treated is a stage-2 question (stage-0 OQ-5).",
+ "quality_boundary": "The prefecture's top-level plan is the Shin Gunma Comprehensive Plan (新・群馬県総合計画), a two-layer plan: the Vision (2021-2040), whose stated aim is a self-distributed society in which every resident can live the life they envision and feel happiness without anyone being left behind, and the Basic Plan (FY2021-FY2030) with seven policy pillars and per-pillar KPIs whose progress is reviewed every fiscal year; well-being indicators are presented as a dashboard. This review fixes that identity, the two-layer structure with the seven pillars, and the KPI-based progress governance; it does not evaluate the plan's content or progress. The Phase 9 programme already registered 182 target statements from the Basic Plan (data/reviewed/phase9/10.json, with a Phase 11 normalization) and the prefecture-coverage entry exists separately; both are untouched, and the stage-2 registration (pillars and KPIs) neither duplicates nor contradicts them. Stage 2 (Issue #1208) registered the seven pillars as the registration unit — the KPIs are set per pillar and the prefecture's five-year review evaluates per pillar — with all 59 KPIs under the prefecture's own numbering (the plan book's KPI list prints 55 rows; the review splits four rows into their components). Actual values and the prefecture's achievement ratings (達成/8割以上達成/7割以上達成/7割未満/後退) come from the five-year review (2021-2025, published 2026) and were converted to assessments by a stated rule; baselines the plan book left as （集計中）, － or a planned first survey were taken from the review's published baseline values and are documented per KPI. The Vision's '2026 update' remained a draft (原案, as of 5 October 2026) with no formal adoption confirmed on official pages as of 2 December 2026, so the current plan (adopted 2020) is registered as canonical and the draft's existence is recorded in the source catalog and evidence packets.",
  "records": [
   {
    "decision": "accepted",
@@ -18,23 +18,23 @@
   },
   {
    "decision": "accepted",
-   "evidence_location": "基本計画第4章「政策の柱と個別施策」の目次・本文",
+   "evidence_location": "基本計画第3章「ビジョン実現に向けた7つの政策の柱」の目次・本文および資料編「KPI一覧」",
    "evidence_role": "policy_structure",
    "id": "gunma-plan-policy-structure",
-   "review_note": "7つの柱の名称と順序は基本計画の印字どおり。柱ごとの個別施策・KPIの登録は段階2で行う。",
+   "review_note": "段階1では柱の記載箇所を「第4章」としていたが、計画書の目次・本文では柱は第3章（第4章は分野別・SDGs別重点施策）であるため、段階2で訂正した。7つの柱の名称と順序は基本計画の印字どおり。",
    "source_url": "https://gunma-v.jp/dbook/books/pdf/gvision2040_kihonkeikaku.pdf",
-   "statement": "基本計画の政策体系は、I 行政と教育のデジタルトランスフォーメーションの推進、II 災害レジリエンスNo.1の実現、III 医療提供体制の強化、IV 県民総活躍社会の実現、V 地域経済循環の形成、VI 官民共創コミュニティの育成、VII 教育イノベーションの推進と「始動人」の活躍、の7つの政策の柱で構成され、第4章で柱ごとの個別施策が整理される。",
+   "statement": "基本計画の政策体系は、I 行政と教育のデジタルトランスフォーメーションの推進、II 災害レジリエンスNo.1の実現、III 医療提供体制の強化、IV 県民総活躍社会の実現、V 地域経済循環の形成、VI 官民共創コミュニティの育成、VII 教育イノベーションの推進と「始動人」の活躍、の7つの政策の柱で構成され、第3章で柱ごとの個別施策とKPIが整理される（第4章は分野別・SDGs別重点施策）。段階2ではこの7柱を登録単位として全件登録した。",
    "title": "政策体系（7つの政策の柱）",
-   "value": "7つの政策の柱（基本計画第4章）"
+   "value": "7つの政策の柱（基本計画第3章）"
   },
   {
    "decision": "accepted",
    "evidence_location": "基本計画の見直しの記載および県公式サイトの2026年アップデート原案の公表資料",
    "evidence_role": "implementation_layer",
    "id": "gunma-plan-implementation-layer",
-   "review_note": "2026年アップデートの正式決定と基本計画の見直しの扱いは段階2で確認する（段階0のOQ-5）。",
+   "review_note": "2026年アップデートの正式決定の有無は2026年12月2日に県公式ページ・ポータルで確認した（段階0のOQ-5は、未決定のため現行計画を正本とする扱いで段階2にて解消）。正式決定が公表された場合は登録を更新する。",
    "source_url": "https://gunma-v.jp/dbook/books/pdf/gvision2040_kihonkeikaku.pdf",
-   "statement": "基本計画は5年経過時に見直しを行うこととされており、ビジョンについては2040年の社会を見据えた「2026年アップデート」が検討されている（2026年10月時点で原案の公表・意見募集の段階）。基本計画の個別施策は7つの政策の柱ごとに整理され、KPIとあわせて進捗管理の対象となる。",
+   "statement": "基本計画は5年経過時に見直しを行うこととされており、県は2026年7月21日に5年間（2021年度～2025年度）の総括検証結果を公表した。ビジョンの「2026年アップデート」は、2026年10月5日時点で検討案（原案）が公表され意見募集が行われたが、2026年12月2日時点で正式決定は県公式ページで確認できなかった。このため段階2では現行計画（2020年策定）を正本として登録し、検討案の存在を出典カタログと証拠パケットに記録した。基本計画の個別施策は7つの政策の柱ごとに整理され、KPIとあわせて進捗管理の対象となる。",
    "title": "実施層（見直しとアップデート）",
    "value": "基本計画は5年経過時に見直し、ビジョンは2026年アップデートを検討中"
   },
@@ -43,9 +43,9 @@
    "evidence_location": "基本計画のKPI・進捗管理の記載",
    "evidence_role": "progress_governance",
    "id": "gunma-plan-progress-governance",
-   "review_note": "年度別の進捗公表資料の個別登録は段階2以降で行う。",
+   "review_note": "年度別の進捗公表資料（年次評価）はポータルで公表されているが、段階2では5年間総括検証結果（詳細）を単一の進捗出典とした。",
    "source_url": "https://gunma-v.jp/dbook/books/pdf/gvision2040_kihonkeikaku.pdf",
-   "statement": "基本計画は、7つの政策の柱ごとにKPIを設定し、その進捗状況・達成状況を毎年度把握することとしている。幸福度指標は分野別の指標をダッシュボード方式で示す。",
+   "statement": "基本計画は、7つの政策の柱ごとにKPIを設定し、その進捗状況・達成状況を毎年度把握することとしている。県は5年経過時点で総括検証結果（詳細）を公表し、KPI59件（基本計画資料編「KPI一覧」の印字55行のうち4行は構成要素を分けて番号付け）について、基準値（策定時）・2023年度および2025年度の目標値・2025年度実績値（2026年4月時点）・達成状況（達成／8割以上達成／7割以上達成／7割未満／後退）を公表した。段階2ではこの総括検証を進捗の正本として実績値を登録し、達成状況は換算規則（達成=achieved、8割以上達成=mostly_achieved、7割以上達成=partially_achieved、7割未満・後退=not_achieved）で登録した。幸福度指標は分野別の指標をダッシュボード方式で示すもので、柱のKPIではないため登録していない。",
    "title": "進捗管理（KPIと幸福度指標）",
    "value": "柱ごとにKPIを設定し毎年度進捗を把握、幸福度指標はダッシュボード方式"
   }
