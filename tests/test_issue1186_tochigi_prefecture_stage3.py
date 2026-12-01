@@ -27,9 +27,14 @@ method, so every record is a directional commitment. The
 term started on 2024-12-09, but no official progress
 evaluation of the individual bulletin items has been
 published, so every record is not_assessable (the Takamatsu
-mayor / Kochi governor precedents). Tochigi's stage 2 (plan
-item registration) has not been carried out yet, so no
-project links are made. The panel is image-only, so the
+mayor / Kochi governor precedents). At the stage-3
+registration itself no project links were made because
+Tochigi's stage 2 (plan item registration) was still
+outstanding; after stage 2 registered the plan's fifteen
+projects, a follow-up change linked every project to one of
+the five promises bidirectionally, as inferred links from the
+pillar / strategy wording (the Ibaraki stage-3 pattern). The
+panel is image-only, so the
 texts were transcribed from renderings (full page at 200 dpi,
 the panel at 400 dpi) with collation. The review and
 promotion judgement rests on the owner's 2026-11-15
@@ -173,12 +178,80 @@ def test_progress_not_assessable_without_official_evaluation() -> None:
         assert record["progress_state"] == "not_assessable"
 
 
-def test_no_project_links_until_stage2_is_registered() -> None:
-    # Tochigi's stage 2 (registration of the 新とちぎ未来創造
-    # プラン items) has not been carried out, so no promise is
-    # linked to a project yet.
-    for record in records():
-        assert record["related_project_ids"] == []
+EXPECTED_PROJECT_LINKS: list[tuple[list[str], list[str]]] = [
+    (
+        ["kodomo-gyutto-tochigi", "future-talent-education"],
+        ["重点戦略1「人づくり戦略」", "重点戦略1「人づくり戦略」"],
+    ),
+    (
+        ["women-youth-activity"],
+        ["重点戦略1「人づくり戦略」"],
+    ),
+    (
+        [
+            "healthy-longevity",
+            "medical-care-community",
+            "inclusive-community",
+            "crisis-disaster-management",
+            "safe-land-infrastructure",
+            "community-safety",
+        ],
+        [
+            "重点戦略3「健康・共生戦略」",
+            "重点戦略3「健康・共生戦略」",
+            "重点戦略3「健康・共生戦略」",
+            "重点戦略4「安全・安心戦略」",
+            "重点戦略4「安全・安心戦略」",
+            "重点戦略4「安全・安心戦略」",
+        ],
+    ),
+    (
+        [
+            "industry-creation-growth",
+            "agriculture-forestry-vitality",
+            "tourism-international-strategy",
+        ],
+        ["重点戦略2「産業成長戦略」"] * 3,
+    ),
+    (
+        [
+            "hometown-charm-creation",
+            "smart-livable-town",
+            "environment-next-generation",
+        ],
+        ["重点戦略5「地域・環境戦略」"] * 3,
+    ),
+]
+
+PROJECT_PREFIX = "jp-local-090000-project-2026-"
+
+
+def test_project_links_follow_the_plan_strategies_bidirectionally() -> None:
+    # Stage 2 (PR #1199) registered the 新とちぎ未来創造プラン
+    # projects after stage 3, so the links were added as a
+    # follow-up: every one of the fifteen projects is linked
+    # from exactly one promise, inferred from the pillar and
+    # strategy wording (the Ibaraki stage-3 pattern). No
+    # official promise<->project mapping has been published.
+    items = records()
+    projects = {
+        project["id"]: project
+        for project in load_json("data/reviewed/tochigi-prefecture/projects.json")
+    }
+    assert len(projects) == 15
+    linked: list[str] = []
+    for record, (slugs, strategies) in zip(
+        items, EXPECTED_PROJECT_LINKS, strict=True
+    ):
+        expected_ids = [PROJECT_PREFIX + slug for slug in slugs]
+        assert record["related_project_ids"] == expected_ids
+        assert "推定して接続した" in record["extraction_note"]
+        assert "接続は推定である" in record["extraction_note"]
+        for project_id, strategy in zip(expected_ids, strategies, strict=True):
+            assert projects[project_id]["related_promise_ids"] == [record["id"]]
+            assert projects[project_id]["parent_policy"] == strategy
+            linked.append(project_id)
+    assert sorted(linked) == sorted(projects)
 
 
 def test_evidence_packets_cover_every_promise() -> None:
@@ -240,7 +313,12 @@ def test_search_review_and_term_connection() -> None:
         "source_location",
         "segmentation_status",
         "source_provenance",
+        "related_project_ids",
     }
+    # The stage-2 open question was resolved by the follow-up
+    # bidirectional linking of all fifteen projects.
+    assert all("段階2" not in question for question in packet["open_questions"])
+    assert "双方向接続を追加した" in review["review_note"]
 
     # The term was registered in stage 1 with the bulletin
     # already connected as its manifesto source.
