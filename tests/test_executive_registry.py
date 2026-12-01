@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 315
-    assert len({record["id"] for record in catalog["records"]}) == 315
+    assert len(catalog["records"]) == 325
+    assert len({record["id"] for record in catalog["records"]}) == 325
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 65
+    assert len(terms) == 67
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-170003",
+        "jp-local-172014",
         "jp-local-130001",
         "jp-local-131040",
         "jp-local-100005",
@@ -559,6 +561,24 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # snap election, so under Article 259-2 the term is the
         # residue of the 2024 cycle and is not reset.
         "jp-local-102016": "2028-02-27",
+        # Ishikawa Prefecture's end (2030-03-26) is stated
+        # directly in the prefectural election commission's
+        # official term-expiry list (令和12年3月26日) and agrees
+        # with the federation of prefectural election
+        # commissions' governor list; its start (2026-03-27) is
+        # printed directly in the governor's official profile
+        # ("令和8年3月27日 石川県知事に就任"), so neither
+        # endpoint is a construction.
+        "jp-local-170003": "2030-03-26",
+        # Kanazawa City's end (2030-03-12) is stated directly
+        # in the Ishikawa Prefectural Election Commission's
+        # official term-expiry list (令和12年3月12日); its start
+        # (2026-03-13) is constructed as the day after the
+        # first term's expiry under the Article 259 proviso
+        # chain, because no city document printing the start
+        # day itself could be found; the construction and
+        # limit are recorded in the evidence packet.
+        "jp-local-172014": "2030-03-12",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's end, and the fifth term's end is
@@ -676,6 +696,17 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # day was located, so the packet keeps that
         # confirmation as an open question.
         "jp-local-102016": "2026-01-13",
+        # Ishikawa Prefecture's start (2026-03-27) is printed
+        # directly in the governor's official profile as the
+        # inauguration date, and is also the day after the
+        # previous term's expiry under the Article 259 proviso.
+        "jp-local-170003": "2026-03-27",
+        # Kanazawa City's start (2026-03-13) is the day after
+        # the first term's expiry (2026-03-12) under the
+        # Article 259 proviso; no city document printing the
+        # start day itself was located, so the packet keeps
+        # that confirmation as an open question.
+        "jp-local-172014": "2026-03-13",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's start, and the fifth term's start is

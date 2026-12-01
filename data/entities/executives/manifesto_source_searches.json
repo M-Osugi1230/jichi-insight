@@ -1918,5 +1918,58 @@
     ],
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-ishikawa-pref-2026",
+    "executive_term_id": "jp-local-170003-executive-2026-03-27",
+    "searched_at": "2026-12-02",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search"
+    ],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "ishikawa-pref-governor-election-2026-bulletin"
+    ],
+    "checked_source_ids": [
+      "ishikawa-pref-governor-election-2026-index",
+      "ishikawa-pref-governor-election-2026-candidates",
+      "ishikawa-pref-governor-election-2026-bulletin"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2026年3月8日執行の石川県知事選挙の選挙公報は、県選挙管理委員会の候補者情報ページから現在も到達でき（2026年12月2日確認）、PDFを取得した（4ページ、5,546,230バイト、SHA-256: d8a5da64f10e96c8b425eddf7d259a7d35dc2b9d355a93b1f5046dcae4a65f43）。候補者欄は画像形式である。公約の抽出・登録は段階3で行う。選挙公報は候補者提出原稿をそのまま印刷した公式文書であり、県選管の公式サイトから直接取得できたため confidence は high とした。本出典は現任期（2026年3月27日〜2030年3月26日）の term の manifesto_source_ids へ接続済みである。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "公報の掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する",
+      "候補者が公表した詳細な政策資料の安定した一次資料が確認できれば、登録済みの公約文と照合する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-kanazawa-city-2026",
+    "executive_term_id": "jp-local-172014-executive-2026-03-13",
+    "searched_at": "2026-12-02",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "general_web_search"
+    ],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "kanazawa-city-mayor-election-2026-bulletin"
+    ],
+    "checked_source_ids": [
+      "kanazawa-city-mayor-election-2026-results-page",
+      "kanazawa-city-mayor-election-2026-results",
+      "kanazawa-city-mayor-election-2026-bulletin"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2026年3月8日執行の金沢市長選挙の選挙公報（金沢市選挙管理委員会発行、全2ページ）は発行が確認でき、市選管の公式結果ページも現存するが、公報PDFそのものへの導線は市の現行公式サイトでは確認できなかった（2026年12月2日確認）。公報の公開アーカイブ（選挙ドットコム）から原典PDFを取得し（7,343,545バイト、SHA-256: ded55947173addc643a4f7634ba337ac96377e0145f23d4fab530974e8533071）、紙面の表記（金沢市長選挙公報・金沢市選挙管理委員会）で金沢市選挙管理委員会発行の公報であることを確認した。村山たかし候補欄（1ページ目下段）に5つの政策枠組みを確認した。候補者欄は画像形式であり、公約の抽出・登録は段階3で行う。本出典は現任期（2026年3月13日〜2030年3月12日）の term の manifesto_source_ids へ接続済みである。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "市公式サイト上の公報PDFの現行URLが確認できれば、出典URLを市公式へ差し替える（段階3）",
+      "公報の掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
   }
 ]

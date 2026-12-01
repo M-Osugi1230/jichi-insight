@@ -1,0 +1,72 @@
+[
+ {
+  "id": "evidence-ishikawa-prefecture-2026-initial-budget-total-revenue",
+  "subject_id": "jp-local-170003-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳入総額は888,910,000千円。",
+    "location_note": "令和8年度石川県一般会計予算（議案第5号）第1条および第1表歳入。県公式『令和8年度当初予算歳入歳出予算概要』の歳入表も同額を印字する。",
+    "source_ids": [
+     "ishikawa-pref-budget-2026-bill",
+     "ishikawa-pref-budget-2026-summary",
+     "ishikawa-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "議案書の印字値であり、歳入15款の合計が印字総額と一致した。議決（2026年2月13日「原案可決」、議決番号第10号）は県議会の議決結果一覧で確認した。本予算は前知事・馳浩が2026年1月26日に提出したもので、議決は山野之義知事の就任（2026年3月27日）前である。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-ishikawa-prefecture-2026-initial-budget-local-tax",
+  "subject_id": "jp-local-170003-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計県税は178,600,000千円。",
+    "location_note": "同議案書第1表歳入の第1款県税および項別内訳。",
+    "source_ids": [
+     "ishikawa-pref-budget-2026-bill",
+     "ishikawa-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "議案書の印字値であり、県税11項の合計が印字値と一致した。「実質県税」225,600,000千円は地方消費税清算金等を含む別概念であり、混同していない。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-ishikawa-prefecture-2026-initial-budget-total-expenditure",
+  "subject_id": "jp-local-170003-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳出総額は888,910,000千円。",
+    "location_note": "同議案書第1条（歳入歳出総額の定め）。",
+    "source_ids": [
+     "ishikawa-pref-budget-2026-bill",
+     "ishikawa-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "議案書の印字値で、歳入総額と同額である。議決（2026年2月13日「原案可決」）は県議会の議決結果一覧で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ }
+]

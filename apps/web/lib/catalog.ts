@@ -31,6 +31,7 @@ import ibarakiFinanceCatalog from "../../../data/catalog/ibaraki_prefecture_fina
 import tochigiFinanceCatalog from "../../../data/catalog/tochigi_prefecture_finance_sources.json";
 import tokyoFinanceCatalog from "../../../data/catalog/tokyo_prefecture_finance_sources.json";
 import gunmaFinanceCatalog from "../../../data/catalog/gunma_prefecture_finance_sources.json";
+import ishikawaFinanceCatalog from "../../../data/catalog/ishikawa_prefecture_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -100,7 +101,9 @@ export type MunicipalityKey =
   | "tokyo-prefecture"
   | "shinjuku-city"
   | "gunma-prefecture"
-  | "maebashi-city";
+  | "maebashi-city"
+  | "ishikawa-prefecture"
+  | "kanazawa-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -523,6 +526,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "ishikawa-prefecture": {
+    name: "石川県", type: "都道府県",
+    summary: "石川県成長戦略（2023〜2032年度）、FY2026一般会計当初予算と山野之義知事の現任期を確認します。決算の登録は今後の段階で行います。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+  },
+  "kanazawa-city": {
+    name: "金沢市", type: "中核市",
+    summary: "未来共創計画（2024〜2033年度）、FY2026一般会計当初予算、2024年度決算に加え、村山卓市長の現任期（2026年3月の市長選挙で再選）を公式出典で確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -559,6 +574,7 @@ export const sourceCatalog = [
   ...(tochigiFinanceCatalog.records as SourceRecord[]),
   ...(tokyoFinanceCatalog.records as SourceRecord[]),
   ...(gunmaFinanceCatalog.records as SourceRecord[]),
+  ...(ishikawaFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),

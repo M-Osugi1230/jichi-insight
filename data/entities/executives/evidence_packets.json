@@ -3736,5 +3736,138 @@
       "2026年・2024年両選挙の選挙公報の所在は未確認であり、本格探索は段階3で行う。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ishikawa-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-170003-executive-2026-03-27",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "石川県の現職知事が山野之義（1期目）であることを県公式の知事プロフィールで確認した。同プロフィールは略歴に『令和8年3月27日 石川県知事に就任』と明記する。都道府県選挙管理委員会連合会の知事一覧も就任回数1回を示す。",
+        "source_ids": [
+          "ishikawa-pref-governor-profile",
+          "ishikawa-governor-federation-list"
+        ],
+        "location_note": "県公式「知事プロフィール」の略歴、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と1期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2026年3月8日に執行された石川県知事選挙（任期満了に伴う選挙、告示2月19日）であり、山野之義が初当選した。候補者別得票は山野之義245,674票・馳浩239,564票・黒梅明9,540票（合計494,778票、投票率54.68%）で、連合会の知事一覧（山野之義245,674票・投票率54.68%）と報道の確定値が一致する。ただし県選管が公表する県全体の確定集計表（有効投票数・無効投票数を含む）は本段階では取得できておらず、得票合計と有効投票数の検算は未了である。金沢市開票区については金沢市選挙管理委員会の公式結果ページで確定値（山野之義109,854票・馳浩75,876票・黒梅明4,319票、有効投票190,049票）を確認した。",
+        "source_ids": [
+          "ishikawa-governor-federation-list",
+          "kanazawa-city-governor-election-2026-results",
+          "ishikawa-pref-governor-election-2026-index"
+        ],
+        "location_note": "連合会「知事一覧」の石川県知事欄、金沢市選管の知事選挙結果ページ（金沢市開票区）、県選管の知事選挙案内ページ（告示日・投票日）。",
+        "decision": "accepted",
+        "review_note": "得票数は連合会一覧と報道で一致する値を保持するが、県選管の確定集計表による検算が未了のため、得票を県公式の確定値としては扱わない（OQ-2は部分的に継続）。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年3月27日。県公式の知事プロフィールが『令和8年3月27日 石川県知事に就任』と明記する（段階0のOQ-1は本出典で解消）。前任期の満了日（2026年3月26日）の翌日であり、任期満了選挙における公職選挙法259条ただし書の起算とも整合する。",
+        "source_ids": [
+          "ishikawa-pref-governor-profile"
+        ],
+        "location_note": "県公式「知事プロフィール」の略歴（令和8年3月27日 石川県知事に就任）。",
+        "decision": "accepted",
+        "review_note": "開始日は県公式文書の明記値であり、構成値ではない。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年3月26日である。県選挙管理委員会の『任期満了日一覧』が知事の任期満了日を令和12年3月26日と明記し、連合会の知事一覧も一致する。",
+        "source_ids": [
+          "ishikawa-pref-term-expiry-list",
+          "ishikawa-governor-federation-list"
+        ],
+        "location_note": "県選管「任期満了日一覧」の知事欄および連合会「知事一覧」の任期満了日欄（令和12年3月26日）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      },
+      {
+        "field": "manifesto_source_ids",
+        "statement": "2026年石川県知事選挙の選挙公報が県選管の候補者情報ページに現存し、原典PDFを取得した（4ページ、5,546,230バイト、SHA-256: d8a5da64f10e96c8b425eddf7d259a7d35dc2b9d355a93b1f5046dcae4a65f43）。1ページ目の山野ゆきよし候補欄は『まっすぐ県民目線』を掲げ、能登の復興支援・豊かな暮らし・未来のために・まちづくり・物価高対策の政策群を掲載する。候補者欄は画像形式であり、公約の抽出・登録は段階3で行う。",
+        "source_ids": [
+          "ishikawa-pref-governor-election-2026-bulletin",
+          "ishikawa-pref-governor-election-2026-candidates"
+        ],
+        "location_note": "選挙公報1ページ目の山野ゆきよし候補欄。",
+        "decision": "accepted",
+        "review_note": "選挙公報は出典優先順位の最上位であり、県選管の公式サイトから直接取得できた。"
+      }
+    ],
+    "open_questions": [
+      "県選管の県全体の確定集計表（有効投票数・無効投票数）は未取得であり、候補者別得票の合計494,778票と有効投票数の検算は未了である（段階0のOQ-2の継続）。取得できれば出典を差し替える。",
+      "選挙公報は候補者欄が画像形式のため、公約の抽出は段階3で行う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kanazawa-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-172014-executive-2026-03-13",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "金沢市の現職市長が村山卓（2期目）であることを市選挙管理委員会の公式結果ページ・開票結果で確認した。市公式の市長プロフィール専用ページは本段階では特定できなかったため、本人確認は選管の公式結果資料による。",
+        "source_ids": [
+          "kanazawa-city-mayor-election-2026-results-page",
+          "kanazawa-city-mayor-election-2026-results"
+        ],
+        "location_note": "市選管「金沢市長選挙（令和8年3月8日執行）」の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2026年3月8日に執行された金沢市長選挙（任期満了に伴う選挙、告示3月1日）であり、村山卓が118,174票で再選した。市選管の公式開票結果で田中敬人36,441票・中内晃子13,074票・徳野英治5,038票をあわせて照合し、候補者別得票の合計172,727票が有効投票数172,727票と一致することを検算した（無効投票5,996票、投票総数178,723票、不足6票、投票者数178,729人、当日有権者数367,808人、投票率48.59%。法定得票数43,181.750票は有効投票数の4分の1と一致する）。段階0で報道値とされていた得票は、本段階で市の公式値に差し替えた（OQ-2解消）。",
+        "source_ids": [
+          "kanazawa-city-mayor-election-2026-results",
+          "kanazawa-city-mayor-election-2026-results-page"
+        ],
+        "location_note": "市選管の開票結果PDFの候補者別得票欄・投票総数欄。",
+        "decision": "accepted",
+        "review_note": "得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年3月13日。第1期の任期満了日（2026年3月12日）の翌日として構成した値であり、開始日を直接印字した市公式文書の確認は未了である。本選挙は任期満了に伴う選挙であり、公職選挙法259条ただし書の起算とも整合する。県選管の任期満了日一覧が現任期の満了日を令和12年3月12日と明記することからも、4年の任期の開始日は2026年3月13日で整合する。",
+        "source_ids": [
+          "ishikawa-pref-term-expiry-list",
+          "kanazawa-city-mayor-election-2026-results-page"
+        ],
+        "location_note": "県選管「任期満了日一覧」の金沢市長欄（令和12年3月12日）および任期4年の構成。",
+        "decision": "accepted",
+        "review_note": "満了日の公式明記から構成される開始日。就任日を直接示す公式文書が確認できれば出典を差し替える。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年3月12日である。県選挙管理委員会の『任期満了日一覧』が金沢市長の任期満了日を令和12年3月12日と明記する。",
+        "source_ids": [
+          "ishikawa-pref-term-expiry-list"
+        ],
+        "location_note": "県選管「任期満了日一覧」の金沢市長欄。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      },
+      {
+        "field": "manifesto_source_ids",
+        "statement": "2026年金沢市長選挙の選挙公報（金沢市選挙管理委員会発行、全2ページ）を取得し、村山たかし候補欄（1ページ目下段）に『新しく、金沢らしく。』を掲げ、文化が暮らしに根付くまち・北陸随一のにぎわいのまち・地域コミュニティが活発なまち・子どもの笑顔があふれるまち・災害から命と暮らしを守るまちの5つの政策枠組みを確認した。市公式の選挙期間中の公報ページは現行サイトで確認できなかったため、公報の公開アーカイブから取得した原典PDF（7,343,545バイト、SHA-256: ded55947173addc643a4f7634ba337ac96377e0145f23d4fab530974e8533071）で登録した。候補者欄は画像形式であり、公約の抽出・登録は段階3で行う。",
+        "source_ids": [
+          "kanazawa-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報1ページ目下段の村山たかし候補欄。",
+        "decision": "accepted",
+        "review_note": "公報そのものは選管発行の公式文書であり、取得経路（公開アーカイブ）は出典レコードに明記した。"
+      }
+    ],
+    "open_questions": [
+      "現任期の開始日（2026-03-13）を直接印字した市公式文書の確認は未了であり、確認できれば出典を差し替える。",
+      "第1期（2022-03-13〜2026-03-12、段階0棚卸しの記録）の term は登録しない。新宿区長の先例（再選された現職は現任期のみを登録）およびプログラムの慣行（前任期は原則として登録せず、理由を記録する）と整合させた判断であり、第1期は任期満了まで全うされ、辞職等の特記すべき終了事由もない。",
+      "選挙公報は候補者欄が画像形式のため、公約の抽出は段階3で行う。あわせて市公式サイト上の公報PDFの現行URLの再確認を段階3で行う。"
+    ],
+    "review_status": "reviewed"
   }
 ]
