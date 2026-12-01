@@ -143,7 +143,34 @@ def test_projects_register_all_8_strategies() -> None:
         assert "令和7年度実施状況" in evaluation["note"]
         assert p["responsible_department"] is None
         assert p["target_population"] is None
-        assert p["related_promise_ids"] == []
+        # Stage 3 (governor promises, Issue #1228) linked six
+        # strategies to bulletin items bidirectionally; strategy 2
+        # and cross-strategy 2 have no bulletin counterpart and
+        # stay unlinked.
+        term = "jp-local-170003-executive-2026-03-27"
+        expected_links = {
+            "strategy-1-industry-growth": [
+                f"{term}-promise-002",
+                f"{term}-promise-005",
+            ],
+            "strategy-3-exchange-region": [
+                f"{term}-promise-001",
+                f"{term}-promise-002",
+                f"{term}-promise-004",
+            ],
+            "strategy-4-human-development": [f"{term}-promise-003"],
+            "strategy-5-warm-society": [
+                f"{term}-promise-001",
+                f"{term}-promise-003",
+                f"{term}-promise-005",
+            ],
+            "strategy-6-safety-sustainability": [
+                f"{term}-promise-001",
+                f"{term}-promise-004",
+            ],
+            "cross-strategy-1-digital": [f"{term}-promise-002"],
+        }
+        assert p["related_promise_ids"] == expected_links.get(EXPECTED[i][0], [])
     # The cross-cutting carbon-neutral strategy has only re-listed
     # indicators, so it carries no KPIs of its own.
     cross2 = items[7]

@@ -2418,6 +2418,62 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-ishikawa-pref-2026-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-170003-2026",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "山野ゆきよし候補欄は選挙公報（全4ページ）の1ページ目全体を占め、上部の見出し「まっすぐ県民目線」と導入文、右端の候補者名「山野ゆきよし」の見出しと顔写真、「63年ぶりの地元知事を！」のバッジ、アイコン付き見出しと「まっすぐ」のラベルを持つ4つの政策グループ（各見出し＋丸印項目3件。「能登の復興支援に」の先頭項目は星印の強調表示）、右端の縦書き帯「物価高対策」（見出し＋丸印項目3件）、下部の「行政と民間の経験を武器に、石川に新しい風を吹き込みます」の帯（金沢市長時代の実績・民間実績・強み・プロフィール）で構成されている。2ページ目は馳浩候補欄、3ページ目は黒梅あきら候補欄、4ページ目は投票日の案内のみで、山野候補欄はない。",
+        "source_ids": [
+          "ishikawa-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全4ページ）の1ページ目全体の山野ゆきよし候補欄。",
+        "decision": "accepted",
+        "review_note": "2026年12月2日に描画画像（全体110dpi・候補者欄300dpi）で候補者欄の構成を確認し、複数解像度で照合した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "4つの政策グループと縦書き帯「物価高対策」を見出し以下の構成要素と一体で各1レコードとし、計5レコードを作成した。導入文（政治姿勢の表明）、実績の列挙（金沢市長時代の実績・民間実績）、候補者名の見出し・写真・バッジ・強みの箱・プロフィール・公式LINE等の案内は公約として分割しなかった。",
+        "source_ids": [
+          "ishikawa-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "候補者欄の政策グループ・縦書き帯・実績の帯とその他の構成要素。",
+        "decision": "accepted",
+        "review_note": "登録単位は、茨城県知事（番号付きボックス）・東京都知事（ラベル付きブロック）の先例に倣った境界判断であり、open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は石川県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは県選管の候補者情報ページに現在も掲載されており、同ページから直接取得した（全4ページ、5,546,230バイト、SHA-256: d8a5da64f10e96c8b425eddf7d259a7d35dc2b9d355a93b1f5046dcae4a65f43）。段階3の着手時（2026年12月2日）に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体110dpi・候補者欄300dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ishikawa-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報の表頭と県選管の候補者情報ページ上の掲載URL、段階1の出典レコードの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で石川県成長戦略の8戦略がプロジェクトとして登録されているため、公約5件すべてと戦略6件を双方向に計12組接続した。対応付けは、「能登の復興支援に」→戦略6「安全・安心かつ持続可能な地域づくり」・戦略3「個性と魅力にあふれる交流盛んな地域づくり」・戦略5「温もりのある社会づくり」、「豊かな暮らしに」→戦略1「新たな時代を捉えて飛躍・成長する産業づくり」・横断的戦略1「デジタル活用の推進」・戦略3、「未来のために」→戦略5・戦略4「石川の未来を切り拓く人づくり」、「まちづくりに」→戦略3・戦略6、「物価高対策」→戦略5・戦略1である。戦略2「収益力の高い農林水産業と次世代につなぐ農山漁村づくり」と横断的戦略2「カーボンニュートラルの推進」には対応する公報項目がなく、「能登・加賀・金沢のバランスを意識した県施設の配置」の項目部分には対応する戦略がない。",
+        "source_ids": [
+          "ishikawa-growth-strategy-portal",
+          "ishikawa-growth-strategy-booklet",
+          "ishikawa-growth-strategy-kpi-list",
+          "ishikawa-growth-strategy-fy2025-status"
+        ],
+        "location_note": "公約レコードの related_project_ids と、data/reviewed/ishikawa-prefecture/projects.json の各プロジェクトの related_promise_ids（双方向）。",
+        "decision": "accepted",
+        "review_note": "接続は公約の項目と計画の戦略の文言・内容に基づく推定であり、公式な対応付けの公表は未確認である。"
+      }
+    ],
+    "open_questions": [
+      "登録単位（政策グループ・縦書き帯の単位）は既存の段階3の先例に倣った境界判断であり、資料上の項目境界の解釈が変われば見直す。",
+      "戦略2（農林水産業）・横断的戦略2（カーボンニュートラル）と、「県施設の配置」の項目部分は未接続のままである。県が公約と計画の公式な対応付けを公表すれば、それに基づいて見直す。",
+      "候補欄が案内する「まっすぐ政策」の詳細等の政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-toyama-pref-2024-manifesto-review",
     "subject_type": "manifesto_review",
     "subject_id": "manifesto-review-jp-local-160008-2024",
