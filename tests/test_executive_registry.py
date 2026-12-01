@@ -49,7 +49,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 55
+    assert len(terms) == 56
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-032018",
         "jp-local-022012",
@@ -109,9 +109,22 @@ def test_executive_registry_matches_shared_contracts() -> None:
     }
     for term in terms:
         assert validation_errors("schemas/executive_term.schema.json", term) == []
-        assert term["status"] == "current"
+        # The first completed term in the registry: Ehime's fourth
+        # term ended 2026-11-30 and its successor started 2026-12-01
+        # (Issue #706). Every other term is still current, and each
+        # municipality+office has at most one current term.
+        if term["id"] == "jp-local-380008-executive-2022-12-01":
+            assert term["status"] == "completed"
+        else:
+            assert term["status"] == "current"
         assert term["review_status"] == "reviewed"
         assert term["confidence"] == "high"
+    current_keys = [
+        (term["municipality_id"], term["office"])
+        for term in terms
+        if term["status"] == "current"
+    ]
+    assert len(current_keys) == len(set(current_keys))
     for packet in packets:
         assert validation_errors("schemas/evidence_packet.schema.json", packet) == []
 
@@ -439,9 +452,9 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # term-expiry list is still outstanding and is recorded
         # as an open question in the evidence packet.
         "jp-local-372013": "2027-05-01",
-        # Ehime Prefecture's end (2026-11-30) is stated directly in
-        # the prefectural election commission's official 2026
-        # election schedule (令和8年中の県選挙日程); its start
+        # Ehime Prefecture's fourth term end (2026-11-30) is stated
+        # directly in the prefectural election commission's official
+        # 2026 election schedule (令和8年中の県選挙日程); its start
         # (2022-12-01) follows the Article 259 proviso chain,
         # anchored by the previous term's expiry (2022-11-30) in
         # the same four-year cycle, and the two values agree.
@@ -478,8 +491,19 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # evidence packet records the chain and the open question.
         "jp-local-032018": "2027-09-01",
     }
+    # Ehime has two terms for the same office now: the dict above
+    # holds the fourth term's end, and the fifth term's end is
+    # looked up by term id. The fifth term's end (2030-11-30) is
+    # stated directly in the federation of prefectural election
+    # commissions' governor list and agrees with the four-year
+    # arithmetic from its start (2026-12-01).
+    expected_term_ends_by_term = {
+        "jp-local-380008-executive-2026-12-01": "2030-11-30",
+    }
     for term in terms:
-        assert term["term_end"] == expected_term_ends[term["municipality_id"]]
+        assert term["term_end"] == expected_term_ends_by_term.get(
+            term["id"], expected_term_ends[term["municipality_id"]]
+        )
 
     packets_by_subject = {packet["subject_id"]: packet for packet in packets}
     for term in terms:
@@ -564,8 +588,16 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-360007": "2023-05-18",
         "jp-local-032018": "2023-09-02",
     }
+    # Ehime has two terms for the same office now: the dict above
+    # holds the fourth term's start, and the fifth term's start is
+    # looked up by term id.
+    expected_term_starts_by_term = {
+        "jp-local-380008-executive-2026-12-01": "2026-12-01",
+    }
     for term in terms:
-        assert term["term_start"] == expected_term_starts[term["municipality_id"]]
+        assert term["term_start"] == expected_term_starts_by_term.get(
+            term["id"], expected_term_starts[term["municipality_id"]]
+        )
         if term["municipality_id"] == "jp-local-271004":
             # Osaka City's current term is the residue of the 2023
             # cycle after a resignation and snap re-election, so the
@@ -783,6 +815,15 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     # results page and is registered with its SHA-256 digest.
     assert by_municipality["jp-local-360007"]["manifesto_source_ids"] == [
         "tokushima-pref-governor-election-2023-bulletin"
+    ]
+    # Ehime Prefecture registers the 2026 bulletin on the fifth
+    # term, which started 2026-12-01 (Issue #706). The list order
+    # puts the fifth term after the fourth, so the
+    # by_municipality lookup above resolves to the fifth term;
+    # the fourth term keeps no manifesto source because it rests
+    # on the 2022 election.
+    assert by_municipality["jp-local-380008"]["manifesto_source_ids"] == [
+        "ehime-pref-governor-election-2026-bulletin",
     ]
 
 

@@ -62,7 +62,7 @@ nothing was replaced.
   He won the 2022-11-20 term-expiry election with 341,064
   votes — the figure printed in the prefectural election
   commission's official 「知事選挙の歩み」 (turnout 33.95%).
-  The current term's expiry (2026-11-30) is stated directly
+  The fourth term's expiry (2026-11-30) is stated directly
   in the commission's official 2026 election schedule; the
   start date follows the Article 259 proviso chain from the
   previous term's expiry, and no official document printing
@@ -71,15 +71,13 @@ nothing was replaced.
   re-elected on 2026-11-15 with 382,623 votes (the three
   candidates sum to the valid-vote total of 451,417; turnout
   42.63%), both from the commission's official ballot and
-  turnout results. The new term (2026-12-01 to 2030-11-30)
-  has not started at registration (2026-11-29), so, following
-  the Kumamoto City precedent, the term record itself is not
-  registered yet; it will be added under the Issue #706 cycle
-  once the term starts. The 2026 election bulletin survives
-  on the election commission's previous-election bulletin page
-  and is registered as a manifesto source in a search record
-  that forward-references the new term's ID; promise
-  extraction is deferred to stage 3.
+  turnout results. The new term (2026-12-01 to 2030-11-30,
+  fifth term) started on 2026-12-01 and is registered under
+  the Issue #706 cycle, with the 2026 election bulletin
+  connected as its manifesto source and the 8 promises from
+  the bulletin registered at stage 3; the fourth term is kept
+  with status completed. The 2026 election bulletin survives
+  on the election commission's previous-election bulletin page.
 - Review delegation: the review and promotion judgements in
   this package were made by Muse under the repository
   owner's delegation of 2026-11-15; they are not recorded as

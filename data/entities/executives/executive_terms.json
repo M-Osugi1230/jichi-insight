@@ -985,13 +985,34 @@
   "term_start": "2022-12-01",
   "term_end": "2026-11-30",
   "election_date": "2022-11-20",
-  "status": "current",
+  "status": "completed",
   "manifesto_source_ids": [],
   "review_status": "reviewed",
   "confidence": "high",
   "sources": [
    "ehime-pref-governor-profile",
    "ehime-pref-governor-election-history",
+   "ehime-pref-election-schedule-2026",
+   "ehime-governors-term-list"
+  ]
+ },
+ {
+  "id": "jp-local-380008-executive-2026-12-01",
+  "municipality_id": "jp-local-380008",
+  "office": "governor",
+  "person_name": "中村 時広",
+  "term_start": "2026-12-01",
+  "term_end": "2030-11-30",
+  "election_date": "2026-11-15",
+  "status": "current",
+  "manifesto_source_ids": [
+   "ehime-pref-governor-election-2026-bulletin"
+  ],
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "ehime-pref-governor-election-2026-ballot-results",
+   "ehime-pref-governor-election-2026-turnout",
    "ehime-pref-election-schedule-2026",
    "ehime-governors-term-list"
   ]

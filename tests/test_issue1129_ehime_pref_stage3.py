@@ -297,15 +297,17 @@ def test_search_review_and_term_connection() -> None:
         "source_provenance",
     }
 
-    # The current term is based on the 2022 election, so its
-    # manifesto_source_ids stay empty; the new term record is
-    # registered only once it starts (Issue #706).
+    # The fourth term is based on the 2022 election, so its
+    # manifesto_source_ids stay empty; the fifth term started
+    # 2026-12-01 and is registered with the 2026 bulletin
+    # connected (Issue #706).
     terms = {
         record["id"]: record
         for record in load_json("data/entities/executives/executive_terms.json")
     }
     assert terms[CURRENT_TERM_ID]["manifesto_source_ids"] == []
-    assert TERM_ID not in terms
+    assert terms[TERM_ID]["manifesto_source_ids"] == [BULLETIN_ID]
+    assert terms[TERM_ID]["status"] == "current"
 
 
 def test_bulletin_source_record_points_at_the_official_pdf() -> None:
