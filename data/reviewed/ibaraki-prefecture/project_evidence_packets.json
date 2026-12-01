@@ -1,0 +1,2182 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅠ 新しい豊かさの政策1である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策1の正式名称は「質の高い雇用の創出」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第1位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は3件（（1）戦略的な企業誘致、（2）新たな産業用地の確保及び企業立地の加速化、（3）産業を支える人材の育成・確保）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は3施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は6件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「本社・本社機能の立地件数」：現状値 2022～2024年度累計 128件、目標値 2026～2029年度累計 172件、担当部局 立地推進部／No.2「新規立地企業における雇用創出数（正規雇用）」：現状値 2022～2024年度累計 4,696人、目標値 2026～2029年度累計 4,807人、担当部局 立地推進部／No.3「外資系企業と県内企業等とのマッチング等による県内での拠点設立や協業連携等の実現数」：現状値 2024年度 5件、目標値 2024～2029年度累計 30件、担当部局 営業戦略部／No.4「工場の立地件数」：現状値 2022～2024年度累計 208件、目標値 2026～2029年度累計 252件、担当部局 立地推進部／No.5「新規開発による産業用地の面積」：現状値 2022～2024年度累計 192ha、目標値 2026～2029年度累計 200以上ha、担当部局 立地推進部／No.6「情報処理技術者試験の茨城県合格者数」：現状値 2024年度 3,329人（全国順位等：17位）、目標値 2024～2029年度累計 23,420人、担当部局 産業戦略部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-quality-employment",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-quality-employment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅠ 新しい豊かさの政策2である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策2の正式名称は「新産業育成と中小企業等の成長」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第2位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）新たな産業の創出・育成と特色ある産業集積づくり、（2）活力ある中小企業・小規模事業者の育成）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は2件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.7「県の支援による県内企業の宇宙ビジネス分野における製品・サービス等の成約件数」：現状値 2024年度 12件、目標値 2026～2029年度累計 72件、担当部局 産業戦略部／No.8「県の支援により新製品等の開発や新ビジネスを創出した件数」：現状値 2022～2024年度累計 133件、目標値 2026～2029年度累計 200件、担当部局 産業戦略部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-new-industry-sme-growth",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-new-industry-sme-growth",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅠ 新しい豊かさの政策3である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策3の正式名称は「強い農林水産業」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第3位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）農林水産業の成長産業化と未来の担い手づくり、（2）県食材の国内外への販路拡大）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は4件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.9「生産農業所得（農業経営体当たり）」：現状値 2023年実績 415万円（全国順位等：9位）、目標値 2028年 800万円、担当部局 農林水産部／No.10「林業経営体の事業総利益率」：現状値 2024年度 21%、目標値 2029年度 26%、担当部局 農林水産部／No.11「ブランド水産物の販売金額」：現状値 2024年度 650百万円、目標値 2029年度 1,300百万円、担当部局 農林水産部／No.12「県産農産物のうち重点品目の販売金額」：現状値 2024年度 174億円、目標値 2029年度 212億円、担当部局 営業戦略部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-strong-agriculture-forestry-fisheries",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-strong-agriculture-forestry-fisheries",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅠ 新しい豊かさの政策4である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策4の正式名称は「世界に飛躍する茨城」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第4位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）世界に広がるIBARAKIブランド、（2）世界に挑戦するベンチャー企業の創出）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は3件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.13「農産物・加工食品の輸出額」：現状値 2024年度 73億円、目標値 2029年度 186億円、担当部局 営業戦略部／No.14「県の支援による工業製品の海外輸出成約額」：現状値 2024年度 5.1億円、目標値 2029年度 16.5億円、担当部局 産業戦略部／No.15「県内ベンチャー企業が行った資金調達額」：現状値 2021～2024年度累計 120億円、目標値 2026～2029年度累計 130億円、担当部局 産業戦略部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-ibaraki-to-the-world",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-ibaraki-to-the-world",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅠ 新しい豊かさの政策5である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策5の正式名称は「自然環境の保全・再生」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第5位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）循環型社会の形成、（2）湖沼の水質浄化と身近な自然環境の保全）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は2件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.16「再生可能エネルギーの導入率」：現状値 2023年度 30.8%、目標値 2028年度 34.5%、担当部局 県民生活環境部／No.17「湖沼に流入する汚濁負荷量（COD）」：現状値 2024年度 （霞ヶ浦）8,765 （涸沼）1,656 （牛久沼）412t／年、目標値 2029年度 （霞ヶ浦）8,410 （涸沼）1,575 （牛久沼）384t／年、担当部局 県民生活環境部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-nature-conservation",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-nature-conservation",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅡ 新しい安心安全の政策6である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策6の正式名称は「県民の命を守る地域保健・医療・福祉」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第6位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は4件（（1）地域における保健・医療・介護提供体制の充実、（2）医療人材・福祉人材確保対策、（3）精神保健対策・自殺対策、（4）健康危機への対応力の強化）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は4施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は5件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.18「救急要請から医療機関への搬送までに要した時間」：現状値 2023年度 47.7分（全国順位等：42位）、目標値 2029年度 全国平均以下分、担当部局 保健医療部／No.19「医師不足地域に勤務する３年目以降の修学生医師数」：現状値 2024年度 88人、目標値 2029年度 148人、担当部局 保健医療部／No.20「介護サービスが充足していると感じる利用者の割合」：現状値 2025年度 56.3%、目標値 2029年度 80%、担当部局 福祉部／No.21「自殺者数（20歳未満）」：現状値 2024年度 21人、目標値 2029年度 10人、担当部局 福祉部・教育庁／No.22「県内保健所職員のDHEAT隊員登録率」：現状値 2024年度 45.8%、目標値 2029年度 100%、担当部局 保健医療部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-community-health-medical-welfare",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-community-health-medical-welfare",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅡ 新しい安心安全の政策7である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策7の正式名称は「健康長寿日本一」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第7位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は3件（（1）人生百年時代を見据えた健康づくり、（2）認知症対策の強化、（3）がん対策）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は3施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は3件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.23「通いの場への高齢者の参加率」：現状値 2023年度 5.1%（全国順位等：39位）、目標値 2028年度 11%、担当部局 福祉部／No.24「チームオレンジが活動する市町村数」：現状値 2024年度 16市町村、目標値 2029年度 44市町村、担当部局 福祉部／No.25「がん検診受診率（市町村国保加入者に係るもの）」：現状値 2023年度 15.7%、目標値 2028年度 20%、担当部局 保健医療部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-healthy-longevity",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-healthy-longevity",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅡ 新しい安心安全の政策8である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策8の正式名称は「障害のある人も暮らしやすい社会」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第8位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）障害者の自立と社会参加の促進、（2）障害者の就労機会の拡大）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は3件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.26「就労選択支援事業所の設置市町村数」：現状値は未公表（印字なし）、目標値 2029年度 44市町村、担当部局 福祉部／No.27「就労継続支援B型事業所における平均工賃（月額）」：現状値 2023年度 19,882円、目標値 2028年度 27,710円、担当部局 福祉部／No.28「民間企業における障害者雇用率」：現状値 2024年度 2.33%（全国順位等：45位）、目標値 2029年度 2.7%、担当部局 産業戦略部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-disability-inclusive-society",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-disability-inclusive-society",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅡ 新しい安心安全の政策9である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策9の正式名称は「安心して暮らせる社会」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第9位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は3件（（1）地域の日常生活の維持確保とコミュニティ力の向上、（2）安心な暮らしの確保、（3）犯罪や交通事故の起きにくい社会づくり）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は3施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は9件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.29「地域の足を支える公共交通の利用者数」：現状値 2024年度 3,567万人、目標値 2029年度 3,756万人、担当部局 政策企画部／No.30「県内の地域活動団体数」：現状値 2021～2024年度累計 329件、目標値 2021～2029年度計 454件、担当部局 県民生活環境部／No.31「大口径下水道管路の要対策箇所における対策完了率」：現状値は未公表（印字なし）、目標値 2029年度 80%、担当部局 土木部／No.32「下水道管路の耐震化完了率」：現状値 2024年度 36.3%、目標値 2029年度 39.8%、担当部局 土木部／No.33「住宅侵入窃盗・自動車盗の認知件数」：現状値 2024年度 1,560件、目標値 2029年度 1,220件、担当部局 警察本部／No.34「金属盗の認知件数」：現状値 2024年度 3,628件、目標値 2029年度 2,900件、担当部局 警察本部／No.35「農作物盗難の認知件数」：現状値 2024年度 116件、目標値 2029年度 80件、担当部局 警察本部／No.36「交通事故死者数」：現状値 2024年度 94人（全国順位等：ワースト9位）、目標値 2029年度 70人、担当部局 警察本部／No.37「不法投棄発生件数」：現状値 2024年度 112件（全国順位等：9位）、目標値 2029年度 80以下件、担当部局 県民生活環境部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-safe-daily-life",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-safe-daily-life",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅡ 新しい安心安全の政策10である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策10の正式名称は「災害・危機に強い県づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第10位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は3件（（1）災害・危機に備えた県土整備や危機管理体制の充実強化、（2）原子力安全対策の徹底、（3）健康危機への対応力の強化）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は3施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は4件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.38「市町村における避難行動要支援者に係る個別避難計画の作成率」：現状値 2024年度 30%（全国順位等：9位）、目標値 2029年度 100%、担当部局 福祉部・防災・危機管理部／No.39「河川改修率」：現状値 2024年度 58.8%、目標値 2029年度 59.7%、担当部局 土木部／No.40「事故・故障等の発生をゼロに抑えた原子力事業所の割合」：現状値 2024年度 76.5%、目標値 2029年度 100%、担当部局 防災・危機管理部／No.41「県内保健所職員のDHEAT隊員登録率」：現状値 2024年度 45.8%、目標値 2029年度 100%、担当部局 保健医療部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-disaster-resilient",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-disaster-resilient",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅢ 新しい人財育成の政策11である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策11の正式名称は「次世代を担う「人財」」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第11位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は3件（（1）「生きる力」をはぐくむ教育の推進、（2）新しい時代に求められる能力の育成、（3）地域力を高める「人財」育成）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は3施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は4件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.42「児童生徒の学力の全国順位」：現状値 2024年度 23位、目標値 2029年度 1位、担当部局 教育庁／No.43「全国レベルの中高生向けプログラミング・コンテストの入賞組数」：現状値 2024年度 7組（全国順位等：9位）、目標値 2029年度 12組、担当部局 教育庁／No.44「大学進学率」：現状値 2023年度 54.9%（全国順位等：17位）、目標値 2028年度 60.5%、担当部局 教育庁／No.45「生涯学習ボランティア活動人数」：現状値 2024年度 6,746人、目標値 2029年度 9,000人、担当部局 教育庁"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-next-generation-talent",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-next-generation-talent",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅢ 新しい人財育成の政策12である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策12の正式名称は「魅力ある教育環境」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第12位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）魅力と特色ある学校づくり、（2）次世代を担う「人財」の育成と自立を支える社会づくり）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は2件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.46「学校間の遠隔授業の受信により単位認定を行っている県立高校数」：現状値は未公表（印字なし）、目標値 2029年度 25校、担当部局 教育庁／No.47「不登校児童生徒への対策が必要な小中義務教育学校において校内フリースクールを設置している割合」：現状値 2024年度 24.5%、目標値 2029年度 100%、担当部局 教育庁"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-attractive-education",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-attractive-education",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅢ 新しい人財育成の政策13である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策13の正式名称は「日本一、子どもを産み育てやすい県」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第13位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は3件（（1）結婚・妊娠・出産の希望がかなう社会づくり、（2）安心して子どもを育てられる社会づくり、（3）児童虐待対策の推進と困難を抱える子どもへの支援）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は3施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は5件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.48「県の結婚支援事業による成婚数」：現状値 2006～2024年度累計 2,974組、目標値 2006～2029年度累計 3,924組、担当部局 福祉部／No.49「妊娠・出産について満足している者の割合」：現状値 2023年度 88.9%（全国順位等：19位）、目標値 2028年度 93.5%、担当部局 福祉部／No.50「手厚い保育を提供している施設の割合」：現状値 2024年度 53.8%、目標値 2029年度 100%、担当部局 福祉部／No.51「放課後児童クラブの待機児童数」：現状値 2024年度 214人、目標値 2029年度 0人、担当部局 福祉部／No.52「里親等委託率」：現状値 2024年度 25.6%（全国順位等：未公表）、目標値 2029年度 50%、担当部局 福祉部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-childrearing",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-childrearing",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅢ 新しい人財育成の政策14である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策14の正式名称は「多様性を認め合い、誰もが活躍できる社会」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第14位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は3件（（1）多様性を認め合い、一人ひとりが尊重される社会の実現、（2）女性が輝く社会の実現、（3）働きがいを実感できる環境の実現）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は3施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は3件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.53「いばらきダイバーシティ宣言県内企業数」：現状値 2021～2024年度累計 235社（団体）、目標値 2021～2029年度計 410社（団体）、担当部局 県民生活環境部／No.54「法令により設置する県審議会等の女性委員の割合」：現状値 2024年度 46.2%、目標値 2029年度 50%、担当部局 県民生活環境部／No.55「茨城県働き方改革優良（推進）企業認定数」：現状値 2019～2024年度累計 235社（団体）、目標値 2019～2029年度累計 425社（団体）、担当部局 産業戦略部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-diversity",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-diversity",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅢ 新しい人財育成の政策15である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策15の正式名称は「外国「人財」に選ばれ、共に成長する秩序ある共生社会」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第15位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）外国「人財」が共に活躍できる就労環境の充実、（2）外国「人財」が共に安心して生活できる環境の充実）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は3件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.56「外国人受入優良企業等認定制度の認定企業数」：現状値は未公表（印字なし）、目標値 2025～2029年度累計 30社、担当部局 産業戦略部／No.57「IBARAKIネイティブコミュニケーションサポーターの認定数」：現状値 2023～2024年度累計 70人、目標値 2023～2029年度累計 150人、担当部局 県民生活環境部／No.58「小中義務教育学校において「特別の教育課程」による日本語指導を受けている外国人児童生徒の割合」：現状値 2024年度 75.6%、目標値 2029年度 100%、担当部局 教育庁"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-foreign-talent-coexistence",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-foreign-talent-coexistence",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅣ 新しい夢・希望の政策16である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策16の正式名称は「魅力発信No.1プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第16位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）「茨城の魅力」発信戦略、（2）県民総「茨城大好き！」計画）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は3件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.59「本県情報のメディアへの掲載による広告換算額」：現状値 2024年度 206億円、目標値 2029年度 250億円、担当部局 営業戦略部／No.60「茨城県に「愛着を持つ」県民の割合」：現状値 2025年度 93%、目標値 2029年度 95%、担当部局 総務部／No.61「茨城県へのふるさと納税寄附件数」：現状値 2024年度 7,133件（全国順位等：16位）、目標値 2029年度 35,000件、担当部局 営業戦略部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-charm-dissemination",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-charm-dissemination",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅣ 新しい夢・希望の政策17である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策17の正式名称は「ビジット茨城 ～新観光創生～」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第17位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）稼げる観光地域の創出、（2）インバウンド誘客の促進）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は4件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.62「観光消費額」：現状値 2024年度 4,447億円、目標値 2029年度 6,600億円、担当部局 営業戦略部／No.63「本県サイクルルート利用者数」：現状値 2024年度 170千人、目標値 2029年度 220千人、担当部局 政策企画部／No.64「外国人延べ宿泊者数」：現状値 2024年度 277,530人泊（全国順位等：34位）、目標値 2029年度 380,000人泊、担当部局 営業戦略部／No.65「茨城港における外国クルーズ船の寄港回数」：現状値 2023～2024年度累計 9回、目標値 2026～2029年度累計 40回、担当部局 土木部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-visit-ibaraki-tourism",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-visit-ibaraki-tourism",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅣ 新しい夢・希望の政策18である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策18の正式名称は「若者が集い、「楽しさ」あふれる茨城」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第18位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は4件（（1）若者に魅力ある働く場づくり、（2）若者を呼び込む茨城づくり、（3）生涯にわたる学びと心豊かにする文化・芸術、（4）スポーツの振興と遊びのある生活スタイル）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は4施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は5件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.66「大学・高校卒業者の県内企業等への就職者数」：現状値 2024年度 7,199人、目標値 2026～2029年度累計 27,530人、担当部局 産業戦略部／No.67「関係人口数（地域に関心を持ち、多様に関わる「関係人口数」）」：現状値 2018～2024年度累計 9,810人、目標値 2018～2029年度累計 20,410人、担当部局 政策企画部／No.68「県立美術館・博物館の利用者数」：現状値 2024年度 1,126千人、目標値 2025～2029年度累計 5,500千人、担当部局 教育庁／No.69「全国高校総合体育大会等での優勝数」：現状値 2024年度 11種目（全国順位等：16位）、目標値 2029年度 11種目、担当部局 教育庁／No.70「県内施設・大会等でスポーツをする人、観る人の数」：現状値 2024年度 104万人、目標値 2029年度 144万人、担当部局 政策企画部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-youth-lively-ibaraki",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-youth-lively-ibaraki",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅣ 新しい夢・希望の政策19である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策19の正式名称は「デジタルトランスフォーメーション（DX）の推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第19位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）AIをはじめとするデジタル技術による社会変革の促進、（2）スマート自治体の実現に向けた取組の推進）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は4件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.71「県土木部発注工事において、建設DXによる生産性の向上に取り組む工事件数の割合」：現状値 2024年度 2.5%、目標値 2029年度 25%、担当部局 土木部／No.72「水稲経営におけるスマート農業技術を活用した経営面積の割合」：現状値 2024年度 20%、目標値 2029年度 40%、担当部局 農林水産部／No.73「施設野菜経営における環境制御技術を導入した経営体の割合」：現状値 2024年度 3.2%、目標値 2029年度 20%、担当部局 農林水産部／No.74「県庁業務のすべての手続に係るオンライン申請の利用率」：現状値 2024年度 19.3%、目標値 2029年度 80%、担当部局 政策企画部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-dx-promotion",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-dx-promotion",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書冊子p.21（基本計画の体系：4つのチャレンジ―政策20―施策51―主要指標77）、計画ページの計画体系、および段階1の plan_review。",
+        "review_note": "計画自身の政策単位であり、主要指標は政策ごとに設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。段階0棚卸しで登録単位の第一候補として確定し、本段階で固定した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "登録単位は第3次茨城県総合計画の政策とし、本件はチャレンジⅣ 新しい夢・希望の政策20である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書冊子の体系図（第2部冒頭）および政策ページ見出し。",
+        "review_note": "政策名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策20の正式名称は「活力を生むインフラと住み続けたくなるまち」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/ibaraki_prefecture_priority_project_selection.json（母集団は政策20件の全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全政策を登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は母集団20政策のうち掲載順第20位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書冊子の政策ページ（政策の構成・施策・主な担当部局）。",
+        "review_note": "施策は2件（（1）未来の交通ネットワークの整備、（2）人にやさしい、魅力あるまちづくり）。施策と主要指標の対応は巻末「主要指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策は2施策で構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書冊子巻末「主要指標一覧」の担当部局欄、および政策ページの「主な担当部局」。",
+        "review_note": "担当部局は施策単位の公表であり政策単位では公表されないため null とし、部局は主要指標ごとに記録した。推測で補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書冊子および県の予算公表資料。",
+        "review_note": "政策単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書冊子p.21（主要指標の位置付け）。",
+        "review_note": "計画初年度であり、政策単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "政策単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書冊子巻末「主要指標一覧」（冊子pp.110〜117）。",
+        "review_note": "主要指標の名称・指標が示すもの・単位・現状値・目標値・設定の考え方・担当部局を印字どおりに転記した。現状値が「―」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本政策の主要指標は3件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.75「茨城空港の旅客数」：現状値 2024年度 776千人、目標値 2029年度 927千人、担当部局 営業戦略部／No.76「重要港湾（茨城港・鹿島港）のコンテナ取扱貨物量」：現状値 2024年度 63,433TEU、目標値 2029年度 64,194TEU、担当部局 土木部／No.77「県管理道路における通学路の歩道整備率」：現状値 2024年度 76.9%、目標値 2029年度 79.9%、担当部局 土木部"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で作成）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "ibaraki-pref-plan-page",
+          "ibaraki-pref-plan-booklet"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページと計画書冊子）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-080004-project-2026-infrastructure-livable-towns",
+    "open_questions": [
+      "主要指標の実績値（進捗）は計画初年度のため未公表。県の年次評価の公表後に actuals と assessment を更新する。",
+      "政策単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "政策単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本政策と公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-080004-project-2026-infrastructure-livable-towns",
+    "subject_type": "project"
+  }
+]
