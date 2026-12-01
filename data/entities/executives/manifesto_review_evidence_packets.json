@@ -2416,5 +2416,49 @@
       "候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kanazawa-city-2026-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-172014-2026",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "村山たかし候補欄は選挙公報1ページ目の下段に配置され、大見出しと導入文の下に5つの政策枠組み（各枠組みに箇条書き2〜3項目）が置かれる。2ページ目は他の候補者2名の欄であり、村山候補の記載はない。",
+        "source_ids": [
+          "kanazawa-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・1ページ目・下段の村山たかし候補欄全体。",
+        "decision": "accepted",
+        "review_note": "候補者欄の位置と構成は公報の描画画像で確認した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "5つの政策枠組みの箇条書き1項目を各1レコードとし、公約レコード12件を作成した。枠組み見出し、大見出し（標語）、導入文（決意表明）、QRコード案内、プロフィール、選挙事務所の所在地は登録単位に含めていない。",
+        "source_ids": [
+          "kanazawa-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・1ページ目・下段の村山たかし候補欄全体。",
+        "decision": "accepted",
+        "review_note": "登録単位は徳島市の段階3の先例（箇条書き単位）に倣い、枠組み見出しの扱いは福岡県知事選挙の先例に倣った。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は金沢市選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。段階1では市の現行公式サイトで公報PDFへの導線を確認できず、選挙ドットコムの公報アーカイブの複写を取得し、紙面の表記（金沢市長選挙公報・金沢市選挙管理委員会）で真正性を確認した。段階3（2026年12月2日）の再確認では、Wayback Machine の CDX 索引で市公式ドメインの添付ファイルを列挙し、市公式URL（https://www4.city.kanazawa.lg.jp/material/files/group/100/R8_senkyokoho_shichosen.pdf）が本公報であることを特定した。同URLは選挙期間中の2026年3月2日に Wayback Machine へ捕捉されており（HTTP 200）、その捕捉ファイル（全2ページ、7,343,545バイト、SHA-256: ded55947173addc643a4f7634ba337ac96377e0145f23d4fab530974e8533071）は段階1で取得した複写とバイト単位で一致する。市公式URLは現在（2026年12月2日確認）HTTP 404で掲載を終了している。以上により原典性は検証基準の経路(2)（公式URLの Wayback Machine 保存コピーとのダイジェスト一致）で担保されるため、公約レコードの confidence は high とした。候補者欄は画像形式（テキスト層なし）のため、登録文はPDFの描画画像（全体150dpi・候補者欄300dpi）の目視転記を正とし、複数解像度で照合した。",
+        "source_ids": [
+          "kanazawa-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・1ページ目・下段の村山たかし候補欄全体。",
+        "decision": "accepted",
+        "review_note": "原典性が検証基準の経路(2)で担保できたため confidence は high とした。"
+      }
+    ],
+    "open_questions": [
+      "金沢市の計画プロジェクト（未来共創計画の施策・主要事業）は未登録のため事業接続は行っていない。対応する事業が登録されれば接続を検討する。（未来共創計画のレビューは登録済みだが、施策単位のレコードはない。）",
+      "市公式URLは現在HTTP 404であり、公報の安定した所在は Wayback Machine の選挙期間中の捕捉である。市が再掲載すれば現行URLを再確認する。",
+      "登録単位（箇条書き1項目単位）は徳島市・福岡県の段階3の先例に倣った境界判断であり、資料上の項目境界の解釈が変われば見直す。",
+      "候補者の公式サイト等に掲載された詳細な政策資料（QRコードの案内先を含む）が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
