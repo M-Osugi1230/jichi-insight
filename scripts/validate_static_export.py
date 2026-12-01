@@ -2248,7 +2248,7 @@ def validate_tohoku_cluster_export() -> list[str]:
         promise for promise in promises
         if promise["review_status"] in ("reviewed", "verified")
     ]
-    if len(terms) != 69 or len(reviewed) != 696:
+    if len(terms) != 69 or len(reviewed) != 708:
         failures.append(
             f"Unexpected executive registry counts: {len(terms)} terms, "
             f"{len(reviewed)} reviewed promises"
