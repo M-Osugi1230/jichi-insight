@@ -57,5 +57,26 @@
     ],
     "review_status": "reviewed",
     "open_questions": []
+  },
+{
+ "id": "evidence-mito-city-2026-local-tax",
+ "subject_type": "fiscal_record",
+ "subject_id": "jp-local-082015-fiscal-2026-local-tax",
+ "claims": [
+  {
+   "field": "amount_yen",
+   "statement": "令和8年度一般会計当初予算の市税は46,137,000千円（46,137,000,000円）であり、議案第26号として令和8年第1回水戸市議会定例会で原案可決された成立当初予算の値である。",
+   "source_ids": [
+    "mito-budget-2026"
+   ],
+   "location_note": "水戸市公式Webサイト『令和8年度予算の概要』ページからリンクされる『令和8年度当初予算の概要』PDF『2 予算の規模等 (2) 一般会計歳入内訳』表（単位 千円）の市税欄と『市税の内訳』表。議案第26号の原案可決（令和8年3月18日）は既登録の当初予算総額レコードの証拠パケットで確認済み",
+   "decision": "accepted",
+   "review_note": "市税内訳7項目の合計が印字された市税額46,137,000千円と一致することを検算し、歳入合計が登録済みの当初予算総額130,814,000千円と一致することもあわせて確認した。"
   }
+ ],
+ "review_status": "reviewed",
+ "open_questions": [
+  "予算に関する説明書（事項別明細書）の市税欄との最終突合は未了であり、今後の照合課題とする。"
+ ]
+}
 ]

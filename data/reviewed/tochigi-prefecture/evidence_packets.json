@@ -1,0 +1,71 @@
+[
+ {
+  "id": "evidence-tochigi-prefecture-2026-initial-budget-total-revenue",
+  "subject_id": "jp-local-090000-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳入総額は960,680,000千円。",
+    "location_note": "栃木県公報第691号（2026-03-27）告示第156号の歳入歳出予算表。",
+    "source_ids": [
+     "tochigi-pref-budget-2026-gazette",
+     "tochigi-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "公報は成立した予算そのものの公示であり、歳入15款の合計が印字総額と一致した。議決（2026年3月19日「可決」）は県議会の議案議決結果一覧で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-tochigi-prefecture-2026-initial-budget-local-tax",
+  "subject_id": "jp-local-090000-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の県税は280,000,000千円。",
+    "location_note": "同公報の歳入内訳表の県税欄。",
+    "source_ids": [
+     "tochigi-pref-budget-2026-gazette",
+     "tochigi-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "歳入表は千円単位で印字され、15款の合計が歳入合計と一致するため、県税の値も千円単位の確定値と判断した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ },
+ {
+  "id": "evidence-tochigi-prefecture-2026-initial-budget-total-expenditure",
+  "subject_id": "jp-local-090000-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record",
+  "claims": [
+   {
+    "field": "amount_yen",
+    "statement": "2026年度当初予算の一般会計歳出総額は960,680,000千円で、歳入総額と同額。",
+    "location_note": "同公報の歳入歳出予算表。",
+    "source_ids": [
+     "tochigi-pref-budget-2026-gazette",
+     "tochigi-pref-assembly-2026-bill-results"
+    ],
+    "decision": "accepted",
+    "review_note": "歳入総額と同額であることを同表で確認した。"
+   }
+  ],
+  "open_questions": [
+   "予算説明書（事項別明細書）の項別内訳との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed"
+ }
+]

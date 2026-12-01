@@ -148,7 +148,7 @@ def test_utsunomiya_progress_keeps_evaluation_and_linkage_explicit():
 
 def test_utsunomiya_fiscal_records_validate_and_keep_exact_states():
     records = load(FISCAL)
-    assert len(records) == 3
+    assert len(records) == 5
 
     for record in records:
         assert validate(FISCAL_SCHEMA, record) == []
@@ -166,6 +166,21 @@ def test_utsunomiya_fiscal_records_validate_and_keep_exact_states():
         "utsunomiya-budget-2026-enactment",
     ]
 
+    # Stage 1 of the Tochigi cluster (Issue #1186) added the
+    # FY2026 total revenue and local tax from the official
+    # budget outline; the eight tax items sum to the printed
+    # city-tax figure.
+    fy2026_revenue = by_id["jp-local-092010-fiscal-2026-total-revenue"]
+    assert fy2026_revenue["stage"] == "initial_budget"
+    assert fy2026_revenue["amount_yen"] == 246_550_000_000
+    fy2026_tax = by_id["jp-local-092010-fiscal-2026-local-tax"]
+    assert fy2026_tax["stage"] == "initial_budget"
+    assert fy2026_tax["amount_yen"] == 103_793_000_000
+    assert fy2026_tax["sources"] == [
+        "utsunomiya-budget-2026-outline",
+        "utsunomiya-budget-2026-enactment",
+    ]
+
     revenue = by_id["jp-local-092010-fiscal-2024-total-revenue"]
     expenditure = by_id["jp-local-092010-fiscal-2024-total-expenditure"]
     assert revenue["stage"] == expenditure["stage"] == "settlement"
@@ -178,7 +193,7 @@ def test_utsunomiya_evidence_packets_validate_and_match_fiscal_records():
     packets = load(EVIDENCE)
     fiscal_ids = {record["id"] for record in load(FISCAL)}
 
-    assert len(packets) == 3
+    assert len(packets) == 5
     for packet in packets:
         assert validate(EVIDENCE_SCHEMA, packet) == []
         assert packet["subject_id"] in fiscal_ids

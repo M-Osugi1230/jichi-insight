@@ -1,0 +1,241 @@
+{
+  "issue": 1188,
+  "municipality_id": "jp-local-080004",
+  "municipality_key": "ibaraki-prefecture",
+  "population": {
+    "description": "第3次茨城県総合計画 ～「新しい茨城」への挑戦～（令和8年3月27日決定、計画期間2026〜2029年度）の政策20件（Ⅰ新しい豊かさ：政策1〜5、Ⅱ新しい安心安全：政策6〜10、Ⅲ新しい人財育成：政策11〜15、Ⅳ新しい夢・希望：政策16〜20）を母集団とする。計画の体系は4つのチャレンジ―政策20―施策51―主要指標77であり、各政策には主要指標が設定され、県は主要指標を政策・施策の成果等を毎年度分析・評価する基準と位置付けている。登録単位は計画自身の政策単位とし（段階0棚卸しと plan_review で確定）、母集団の全20政策を登録した。",
+    "fiscal_year": 2026,
+    "project_count": 20,
+    "source_ids": [
+      "ibaraki-pref-plan-page",
+      "ibaraki-pref-plan-booklet"
+    ]
+  },
+  "review_status": "reviewed",
+  "scope": "initial",
+  "selection_rule": {
+    "description": "選定による抽出は行わず、母集団である総合計画の20政策の全件を、計画の掲載順（政策1→20）に登録した。金額順・規模順では選んでいない。各政策のKPIは、計画書冊子巻末「主要指標一覧」に当該政策の主要指標として公表された指標の全件（計77件。No.41はNo.22と同一指標の重複掲載を含む）とし、いばらき幸福度指標と行財政運営の数値目標は政策の主要指標ではないため登録していない。"
+  },
+  "selections": [
+    {
+      "area_number": 1,
+      "official_title": "質の高い雇用の創出",
+      "project_id": "jp-local-080004-project-2026-quality-employment",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅠ 新しい豊かさの政策1で、計画の掲載順では第1位。主要指標は6件を登録した。",
+      "series_id": "jp-local-080004-project-series-quality-employment",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 2,
+      "official_title": "新産業育成と中小企業等の成長",
+      "project_id": "jp-local-080004-project-2026-new-industry-sme-growth",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅠ 新しい豊かさの政策2で、計画の掲載順では第2位。主要指標は2件を登録した。",
+      "series_id": "jp-local-080004-project-series-new-industry-sme-growth",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 3,
+      "official_title": "強い農林水産業",
+      "project_id": "jp-local-080004-project-2026-strong-agriculture-forestry-fisheries",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅠ 新しい豊かさの政策3で、計画の掲載順では第3位。主要指標は4件を登録した。",
+      "series_id": "jp-local-080004-project-series-strong-agriculture-forestry-fisheries",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 4,
+      "official_title": "世界に飛躍する茨城",
+      "project_id": "jp-local-080004-project-2026-ibaraki-to-the-world",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅠ 新しい豊かさの政策4で、計画の掲載順では第4位。主要指標は3件を登録した。",
+      "series_id": "jp-local-080004-project-series-ibaraki-to-the-world",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 5,
+      "official_title": "自然環境の保全・再生",
+      "project_id": "jp-local-080004-project-2026-nature-conservation",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅠ 新しい豊かさの政策5で、計画の掲載順では第5位。主要指標は2件を登録した。",
+      "series_id": "jp-local-080004-project-series-nature-conservation",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 6,
+      "official_title": "県民の命を守る地域保健・医療・福祉",
+      "project_id": "jp-local-080004-project-2026-community-health-medical-welfare",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅡ 新しい安心安全の政策6で、計画の掲載順では第6位。主要指標は5件を登録した。",
+      "series_id": "jp-local-080004-project-series-community-health-medical-welfare",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 7,
+      "official_title": "健康長寿日本一",
+      "project_id": "jp-local-080004-project-2026-healthy-longevity",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅡ 新しい安心安全の政策7で、計画の掲載順では第7位。主要指標は3件を登録した。",
+      "series_id": "jp-local-080004-project-series-healthy-longevity",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 8,
+      "official_title": "障害のある人も暮らしやすい社会",
+      "project_id": "jp-local-080004-project-2026-disability-inclusive-society",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅡ 新しい安心安全の政策8で、計画の掲載順では第8位。主要指標は3件を登録した。",
+      "series_id": "jp-local-080004-project-series-disability-inclusive-society",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 9,
+      "official_title": "安心して暮らせる社会",
+      "project_id": "jp-local-080004-project-2026-safe-daily-life",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅡ 新しい安心安全の政策9で、計画の掲載順では第9位。主要指標は9件を登録した。",
+      "series_id": "jp-local-080004-project-series-safe-daily-life",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 10,
+      "official_title": "災害・危機に強い県づくり",
+      "project_id": "jp-local-080004-project-2026-disaster-resilient",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅡ 新しい安心安全の政策10で、計画の掲載順では第10位。主要指標は4件を登録した。",
+      "series_id": "jp-local-080004-project-series-disaster-resilient",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 11,
+      "official_title": "次世代を担う「人財」",
+      "project_id": "jp-local-080004-project-2026-next-generation-talent",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅢ 新しい人財育成の政策11で、計画の掲載順では第11位。主要指標は4件を登録した。",
+      "series_id": "jp-local-080004-project-series-next-generation-talent",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 12,
+      "official_title": "魅力ある教育環境",
+      "project_id": "jp-local-080004-project-2026-attractive-education",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅢ 新しい人財育成の政策12で、計画の掲載順では第12位。主要指標は2件を登録した。",
+      "series_id": "jp-local-080004-project-series-attractive-education",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 13,
+      "official_title": "日本一、子どもを産み育てやすい県",
+      "project_id": "jp-local-080004-project-2026-childrearing",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅢ 新しい人財育成の政策13で、計画の掲載順では第13位。主要指標は5件を登録した。",
+      "series_id": "jp-local-080004-project-series-childrearing",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 14,
+      "official_title": "多様性を認め合い、誰もが活躍できる社会",
+      "project_id": "jp-local-080004-project-2026-diversity",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅢ 新しい人財育成の政策14で、計画の掲載順では第14位。主要指標は3件を登録した。",
+      "series_id": "jp-local-080004-project-series-diversity",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 15,
+      "official_title": "外国「人財」に選ばれ、共に成長する秩序ある共生社会",
+      "project_id": "jp-local-080004-project-2026-foreign-talent-coexistence",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅢ 新しい人財育成の政策15で、計画の掲載順では第15位。主要指標は3件を登録した。",
+      "series_id": "jp-local-080004-project-series-foreign-talent-coexistence",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 16,
+      "official_title": "魅力発信No.1プロジェクト",
+      "project_id": "jp-local-080004-project-2026-charm-dissemination",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅣ 新しい夢・希望の政策16で、計画の掲載順では第16位。主要指標は3件を登録した。",
+      "series_id": "jp-local-080004-project-series-charm-dissemination",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 17,
+      "official_title": "ビジット茨城 ～新観光創生～",
+      "project_id": "jp-local-080004-project-2026-visit-ibaraki-tourism",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅣ 新しい夢・希望の政策17で、計画の掲載順では第17位。主要指標は4件を登録した。",
+      "series_id": "jp-local-080004-project-series-visit-ibaraki-tourism",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 18,
+      "official_title": "若者が集い、「楽しさ」あふれる茨城",
+      "project_id": "jp-local-080004-project-2026-youth-lively-ibaraki",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅣ 新しい夢・希望の政策18で、計画の掲載順では第18位。主要指標は5件を登録した。",
+      "series_id": "jp-local-080004-project-series-youth-lively-ibaraki",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 19,
+      "official_title": "デジタルトランスフォーメーション（DX）の推進",
+      "project_id": "jp-local-080004-project-2026-dx-promotion",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅣ 新しい夢・希望の政策19で、計画の掲載順では第19位。主要指標は4件を登録した。",
+      "series_id": "jp-local-080004-project-series-dx-promotion",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    },
+    {
+      "area_number": 20,
+      "official_title": "活力を生むインフラと住み続けたくなるまち",
+      "project_id": "jp-local-080004-project-2026-infrastructure-livable-towns",
+      "selection_basis": "登録単位は総合計画の政策であり、母集団20政策の全てを登録対象とした。本政策はチャレンジⅣ 新しい夢・希望の政策20で、計画の掲載順では第20位。主要指標は3件を登録した。",
+      "series_id": "jp-local-080004-project-series-infrastructure-livable-towns",
+      "source_ids": [
+        "ibaraki-pref-plan-page",
+        "ibaraki-pref-plan-booklet"
+      ]
+    }
+  ]
+}

@@ -41,16 +41,19 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 277
-    assert len({record["id"] for record in catalog["records"]}) == 277
+    assert len(catalog["records"]) == 291
+    assert len({record["id"] for record in catalog["records"]}) == 291
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 57
+    assert len(terms) == 60
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-092010",
+        "jp-local-090000",
+        "jp-local-082015",
         "jp-local-080004",
         "jp-local-032018",
         "jp-local-022012",
@@ -206,6 +209,21 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
     # (2026-02-08) stated in the election commission's 2025-05-16
     # press release, and the two values agree.
     expected_term_ends = {
+        # Utsunomiya City's end (2028-11-27) is stated
+        # directly in the city election commission's official
+        # upcoming-elections table (令和10年11月27日); its start
+        # (2024-11-28) follows the four-year cycle from the
+        # first inauguration date (2004-11-28) printed in the
+        # city's official list of past mayors, and the two
+        # values agree.
+        "jp-local-092010": "2028-11-27",
+        # Tochigi Prefecture's end (2028-12-08) is stated
+        # directly in the federation of prefectural election
+        # commissions' governor list (令和10年12月8日) and is
+        # cross-checked against Utsunomiya City's official
+        # upcoming-elections table, which prints the same expiry
+        # for the Tochigi governorship.
+        "jp-local-090000": "2028-12-08",
         # Matsuyama City's end (2030-11-27) is the statutory
         # four-year calculation from its start (2026-11-28); the
         # start follows the day after the previous mayor's expiry
@@ -484,6 +502,10 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # directly in the federation of prefectural election
         # commissions' governor list.
         "jp-local-080004": "2029-09-25",
+        # Mito City's end (2027-05-28) is stated directly in
+        # the Ibaraki Prefectural Government's official list of
+        # municipal executives (as of 2026-11-01).
+        "jp-local-082015": "2027-05-28",
         "jp-local-030007": "2027-09-10",
         # Morioka City's end (2027-09-01) is stated directly in the
         # Iwate Prefectural Election Commission's official
@@ -537,6 +559,8 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
     # date plus four years and was corrected under Issue #676. The
     # record ID keeps the original date as an opaque identifier.
     expected_term_starts = {
+        "jp-local-092010": "2024-11-28",
+        "jp-local-090000": "2024-12-09",
         "jp-local-062014": "2023-09-28",
         "jp-local-400009": "2025-04-11",
         "jp-local-401307": "2022-12-07",
@@ -592,6 +616,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-392014": "2023-11-30",
         "jp-local-360007": "2023-05-18",
         "jp-local-080004": "2025-09-26",
+        "jp-local-082015": "2023-05-29",
         "jp-local-032018": "2023-09-02",
     }
     # Ehime has two terms for the same office now: the dict above
@@ -829,6 +854,12 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     assert by_municipality["jp-local-080004"]["manifesto_source_ids"] == [
         "ibaraki-pref-governor-election-2025-bulletin"
     ]
+    # Mito City: the 2023 bulletin could not be located on the
+    # city's current official pages at the stage-1 initial
+    # search, so no source is connected yet; the full search
+    # (including the election commission's FY2023 annual
+    # report) is stage 3.
+    assert by_municipality["jp-local-082015"]["manifesto_source_ids"] == []
     # Ehime Prefecture registers the 2026 bulletin on the fifth
     # term, which started 2026-12-01 (Issue #706). The list order
     # puts the fifth term after the fourth, so the

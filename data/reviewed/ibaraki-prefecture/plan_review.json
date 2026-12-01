@@ -1,0 +1,55 @@
+{
+  "id": "phase25-ibaraki-plan-review",
+  "name_ja": "茨城県",
+  "next_action": "Stage 2 complete: the 20 policies of the 3rd Ibaraki Comprehensive Plan are registered as projects with all 77 major indicators as KPIs, and the plan_review now also covers the implementation layer and progress governance. Next: stage 3 (governor promises, under the #1188 programme) and stage 4 (prefectural assembly). Update this registration when the prefecture publishes the first annual progress evaluation of the major indicators, and connect responsible departments at policy level if such a list is published.",
+  "official_code": "080004",
+  "quality_boundary": "The prefecture's top-level plan is the 3rd Ibaraki Prefecture Comprehensive Plan (第3次茨城県総合計画 ～「新しい茨城」への挑戦～, FY2026-FY2029), decided on 27 March 2026. This review fixes that identity, the plan's structure (Part 1 Future Vision; Part 2 Basic Plan with 4 challenges, 20 policies, 51 measures and 77 major indicators) and the annual evaluation practice for the major indicators; it does not evaluate the plan's content or progress. The policies are the registration unit because the major indicators are set per policy in the plan's own structure and the prefecture positions them as the basis for annual analysis and evaluation. Stage 2 (Issue #1188) registered all 20 policies and 77 KPIs; no progress values are published yet, so no actuals were registered and all assessments are not_assessable. The Ibaraki happiness indicators (43 standardised-score indicators for national ranking) are not linked to policies and are not registered as KPIs, and the numerical targets for administrative and fiscal management are not policy KPIs either.",
+  "records": [
+    {
+      "decision": "accepted",
+      "evidence_location": "茨城県公式サイト「第3次茨城県総合計画」ページ（計画の決定日・期間・基本理念の欄）および計画書冊子表紙・奥付",
+      "evidence_role": "current_plan_identity",
+      "id": "ibaraki-plan-current-identity",
+      "review_note": "計画名・決定日（令和8年3月27日）・計画期間・基本理念は県公式の計画ページで確認し、計画書冊子（全68ページ）でも照合した。前計画は第2次茨城県総合計画（2022〜2025年度）。",
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/seisaku/kikaku1-sogo/shinkeikaku/sokeishin/r8sogokeikaku.html",
+      "statement": "茨城県の最上位計画は「第3次茨城県総合計画 ～「新しい茨城」への挑戦～」であり、令和8年（2026年）3月27日に決定された。計画期間は2026年度から2029年度までの4年間で、基本理念は「活力があり、県民が日本一幸せな県」である。",
+      "title": "現行計画（第3次茨城県総合計画）",
+      "value": "第3次茨城県総合計画 ～「新しい茨城」への挑戦～（2026年度〜2029年度）"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "計画書冊子p.21（基本計画の体系）および第2部冒頭の体系図、巻末「主要指標一覧」（冊子pp.110〜117）",
+      "evidence_role": "policy_structure",
+      "id": "ibaraki-plan-policy-structure",
+      "review_note": "4つのチャレンジ・政策20・施策51・主要指標77の体系は計画書p.21の明記と体系図で直接確認した。登録単位は、主要指標が政策ごとに設定される公式構造に合わせ「政策」を第一候補とし、本段階で固定した。主要指標No.41はNo.22と同一指標の重複掲載であり印字どおり両政策に登録した。いばらき幸福度指標（43指標）は全国順位算定用の標準化スコアで政策に紐付かないためKPI化していない。行財政運営の数値目標（計画書p.51）は政策のKPIではないため登録していない。",
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/seisaku/kikaku1-sogo/shinkeikaku/sokeishin/documents/3nd_sogokeikaku_sassi.pdf",
+      "statement": "計画は第1部「将来構想」と第2部「基本計画」で構成される。基本計画は4つのチャレンジ（Ⅰ新しい豊かさ、Ⅱ新しい安心安全、Ⅲ新しい人財育成、Ⅳ新しい夢・希望）の下に政策20件・施策51件・主要指標77件を持ち、主要指標は「政策・施策の成果等を毎年度分析・評価する基準」と位置付けられている。",
+      "title": "計画の体系（第1部将来構想・第2部基本計画と政策20・施策51・主要指標77）",
+      "value": "第1部（将来構想）／第2部（基本計画：4チャレンジ・政策20・施策51・主要指標77）"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "計画書冊子の政策ページ（主な担当部局）および巻末「主要指標一覧」の担当部局欄",
+      "evidence_role": "implementation_layer",
+      "id": "ibaraki-plan-implementation-layer",
+      "review_note": "政策単位の予算額は計画に公表がないため budget_records は amount_yen null と欠損理由を明示した（0補完しない）。担当部局は施策単位（主な担当部局）の公表のため、project の responsible_department は null とし、部局はKPIのdefinitionと証拠パケットに指標単位で記録した。",
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/seisaku/kikaku1-sogo/shinkeikaku/sokeishin/documents/3nd_sogokeikaku_sassi.pdf",
+      "statement": "政策単位の予算額・決算額は公表されておらず、担当部局は施策単位（主な担当部局）で公表されている。政策単位の公式評価もまだ公表されていない。",
+      "title": "実施レイヤー（予算・担当部局・公式評価）",
+      "value": "予算：政策単位は非公表／担当部局：施策単位で公表／公式評価：未公表"
+    },
+    {
+      "decision": "accepted",
+      "evidence_location": "計画書冊子p.21（主要指標の位置付け）",
+      "evidence_role": "progress_governance",
+      "id": "ibaraki-plan-progress-governance",
+      "review_note": "計画初年度であり進捗（実績値）の公表はまだないため、全KPIはactuals空・assessment not_assessableとした。現状値が「―」の指標（No.26・31・46・56）はbaselineをnot_publishedとし値を登録していない。次回確認は2027年度の進捗公表時。",
+      "source_url": "https://www.pref.ibaraki.jp/kikaku/kikaku/seisaku/kikaku1-sogo/shinkeikaku/sokeishin/documents/3nd_sogokeikaku_sassi.pdf",
+      "statement": "主要指標は政策・施策の成果等を毎年度分析・評価する基準とされ、県は年次の分析・評価を行う。計画初年度のため進捗の公表はまだなく、そのため全KPIのassessmentはnot_assessableとし、actualは登録していない。",
+      "title": "進捗管理（主要指標の年次評価）",
+      "value": "主要指標77件を年次評価の基準とする（進捗は未公表）"
+    }
+  ],
+  "review_status": "reviewed",
+  "reviewed_at": "2026-12-01"
+}
