@@ -18,6 +18,14 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "ibaraki-prefecture":
+    "令和7年度決算は令和8年第4回定例会で認定済みです。" +
+    " 議員別の賛否は公表されておらず、会派別の採決態度のみ登録します。" +
+    " 採決態度表は本会議の表決そのものの記録ではないため、表決方法は未確定（unknown）です。",
+  "tochigi-prefecture":
+    "令和7年度決算7件は第416回通常会議（2026年11月30日）で認定済みです。" +
+    " 議員別の賛否は公表されておらず、会派別の採決態度のみ登録します。" +
+    " 会議録が未収録のため表決方法は未確定（unknown）です。",
   "tokushima-prefecture":
     "令和7年度決算は令和8年9月定例会の対象ではなく、11月定例会で審議されます。" +
     " 会議録が未公表のため登録済み表決の方法は未確定（unknown）です。",

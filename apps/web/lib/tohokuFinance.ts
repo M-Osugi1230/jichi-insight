@@ -70,6 +70,20 @@ import aomoriCitySettlement from "../../../data/reviewed/aomori-city/settlement_
 import aomoriCityBudgetEvidence from "../../../data/reviewed/aomori-city/evidence_packets.json";
 import aomoriCitySettlementEvidence from "../../../data/reviewed/aomori-city/settlement_evidence_packets.json";
 import aomoriCitySources from "../../../data/catalog/aomori_city_finance_sources.json";
+import ibarakiPrefectureMunicipality from "../../../data/reviewed/ibaraki-prefecture/municipality.json";
+import ibarakiPrefecturePlan from "../../../data/reviewed/ibaraki-prefecture/plan_review.json";
+import ibarakiPrefectureFiscal from "../../../data/reviewed/ibaraki-prefecture/fiscal_records.json";
+import ibarakiPrefectureSettlement from "../../../data/reviewed/ibaraki-prefecture/settlement_records.json";
+import ibarakiPrefectureBudgetEvidence from "../../../data/reviewed/ibaraki-prefecture/evidence_packets.json";
+import ibarakiPrefectureSettlementEvidence from "../../../data/reviewed/ibaraki-prefecture/settlement_evidence_packets.json";
+import ibarakiPrefectureSources from "../../../data/catalog/ibaraki_prefecture_finance_sources.json";
+import tochigiPrefectureMunicipality from "../../../data/reviewed/tochigi-prefecture/municipality.json";
+import tochigiPrefecturePlan from "../../../data/reviewed/tochigi-prefecture/plan_review.json";
+import tochigiPrefectureFiscal from "../../../data/reviewed/tochigi-prefecture/fiscal_records.json";
+import tochigiPrefectureSettlement from "../../../data/reviewed/tochigi-prefecture/settlement_records.json";
+import tochigiPrefectureBudgetEvidence from "../../../data/reviewed/tochigi-prefecture/evidence_packets.json";
+import tochigiPrefectureSettlementEvidence from "../../../data/reviewed/tochigi-prefecture/settlement_evidence_packets.json";
+import tochigiPrefectureSources from "../../../data/catalog/tochigi_prefecture_finance_sources.json";
 import tokushimaPrefectureMunicipality from "../../../data/reviewed/tokushima-prefecture/municipality.json";
 import tokushimaPrefecturePlan from "../../../data/reviewed/tokushima-prefecture/plan_review.json";
 import tokushimaPrefectureFiscal from "../../../data/reviewed/tokushima-prefecture/fiscal_records.json";
@@ -126,9 +140,35 @@ import matsuyamaCitySettlement from "../../../data/reviewed/matsuyama-city/settl
 import matsuyamaCityBudgetEvidence from "../../../data/reviewed/matsuyama-city/evidence_packets.json";
 import matsuyamaCitySettlementEvidence from "../../../data/reviewed/matsuyama-city/settlement_evidence_packets.json";
 import matsuyamaCitySources from "../../../data/catalog/matsuyama_city_finance_sources.json";
-export type TohokuSlug = "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
+export type TohokuSlug = "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
 export type TohokuFinance = { municipality: {id:string; official_code:string;name_ja:string;last_verified_at:string;data_status:string}; records: FiscalRecord[]; evidencePackets: EvidencePacket[]; sources: SourceRecord[]; plan: {records: Array<{id:string;title:string;statement:string;decision:string;source_url?:string;evidence_location?:string}>; reviewed_at?:string; quality_boundary?:string} };
 export const tohokuFinance: Record<TohokuSlug, TohokuFinance> = {
+  "ibaraki-prefecture": {
+    municipality: ibarakiPrefectureMunicipality,
+    plan: ibarakiPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(ibarakiPrefectureFiscal as FiscalRecord[]),
+      ...(ibarakiPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(ibarakiPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(ibarakiPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: ibarakiPrefectureSources.records as SourceRecord[],
+  },
+  "tochigi-prefecture": {
+    municipality: tochigiPrefectureMunicipality,
+    plan: tochigiPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(tochigiPrefectureFiscal as FiscalRecord[]),
+      ...(tochigiPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(tochigiPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(tochigiPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: tochigiPrefectureSources.records as SourceRecord[],
+  },
   "tokushima-prefecture": {
     municipality: tokushimaPrefectureMunicipality,
     plan: tokushimaPrefecturePlan as TohokuFinance["plan"],

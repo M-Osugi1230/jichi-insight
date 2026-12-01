@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "08", area: "茨城県・水戸市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "第3次茨城県総合計画と水戸市第7次総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["茨城県", "水戸市", "計画・財政・議会"],
+    href: "/municipalities/ibaraki-prefecture", action: "茨城クラスターを見る",
+  },
+  {
+    code: "09", area: "栃木県・宇都宮市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "新とちぎ未来創造プランと第6次宇都宮市総合計画。",
+    text: "予算と決算、重点事業、首長の公約・任期、議員別表決を原資料に沿って確認します。",
+    facts: ["栃木県", "宇都宮市", "計画・財政・議会"],
+    href: "/municipalities/tochigi-prefecture", action: "栃木クラスターを見る",
+  },
+  {
     code: "36", area: "徳島県・徳島市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "徳島新未来創生総合計画と徳島市総合計画2025。",
