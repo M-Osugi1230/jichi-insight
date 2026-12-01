@@ -42,7 +42,11 @@ the work order for this stage forbids treating the reported
 67,194 votes as an officially confirmed value, so the count
 stays only where stage 1 already carried it (the newspaper
 source records and the term evidence packet, as a reported
-figure). The panel is image-only, so the texts were
+figure). A later follow-up change (2026-12-02) rechecked the
+city's official results page directly and upgraded the term
+evidence packet to treat the count as officially confirmed;
+that upgrade is outside this stage's records and
+assertions. The panel is image-only, so the texts were
 transcribed from renderings (full page at 200 dpi, the panel
 at 300 and 400 dpi) with collation. The review and promotion
 judgement rests on the owner's 2026-11-15 delegation to Muse
