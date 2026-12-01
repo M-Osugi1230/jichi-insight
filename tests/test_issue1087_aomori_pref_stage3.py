@@ -310,7 +310,7 @@ def test_review_search_and_term_reflect_the_registration() -> None:
     assert review_packet["open_questions"]
 
     searches = load_json("data/entities/executives/manifesto_source_searches.json")
-    assert len(searches) == 59
+    assert len(searches) == 61
     search = next(record for record in searches if record["id"] == SEARCH_ID)
     assert_valid("schemas/manifesto_source_search.schema.json", search)
     assert search["result_status"] == "source_registered"
