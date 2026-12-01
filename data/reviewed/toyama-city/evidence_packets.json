@@ -59,5 +59,26 @@
     ],
     "review_status": "reviewed",
     "open_questions": []
+  },
+  {
+    "id": "evidence-toyama-city-2026-local-tax",
+    "subject_type": "fiscal_record",
+    "subject_id": "jp-local-162019-fiscal-2026-local-tax",
+    "claims": [
+      {
+        "field": "amount_yen",
+        "statement": "令和8年度の市税は81,555,167千円（81,555,167,000円）。",
+        "source_ids": [
+          "toyama-budget-2026"
+        ],
+        "location_note": "富山市公式『令和8年度当初予算』ページの記者会見資料1「一般会計歳入予算の概要」「市税の概要」（単位 千円）。",
+        "decision": "accepted",
+        "review_note": "一般会計総額199,776,107千円に対する構成比40.8%が資料の印字値と一致し、前年度79,678,102千円の102.4%とも整合することを検算した。市税を含む一般会計予算は議案第1号として2026年3月24日に原案可決された成立予算の一部である。"
+      }
+    ],
+    "review_status": "reviewed",
+    "open_questions": [
+      "予算書（事項別明細書）の税目別内訳との最終突合は未了であり、今後の照合課題とする。"
+    ]
   }
 ]

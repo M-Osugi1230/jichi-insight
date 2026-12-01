@@ -31,6 +31,8 @@ import ibarakiFinanceCatalog from "../../../data/catalog/ibaraki_prefecture_fina
 import tochigiFinanceCatalog from "../../../data/catalog/tochigi_prefecture_finance_sources.json";
 import tokyoFinanceCatalog from "../../../data/catalog/tokyo_prefecture_finance_sources.json";
 import gunmaFinanceCatalog from "../../../data/catalog/gunma_prefecture_finance_sources.json";
+import toyamaFinanceCatalog from "../../../data/catalog/toyama_prefecture_finance_sources.json";
+import toyamaCityFinanceCatalog from "../../../data/catalog/toyama_city_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -100,7 +102,9 @@ export type MunicipalityKey =
   | "tokyo-prefecture"
   | "shinjuku-city"
   | "gunma-prefecture"
-  | "maebashi-city";
+  | "maebashi-city"
+  | "toyama-prefecture"
+  | "toyama-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -523,6 +527,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "toyama-prefecture": {
+    name: "富山県", type: "都道府県",
+    summary: "富山県総合計画（2025〜2029年度）、FY2026一般会計当初予算と新田八朗知事の現任期を確認します。決算の登録は今後の段階で行います。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+  },
+  "toyama-city": {
+    name: "富山市", type: "中核市",
+    summary: "第2次富山市総合計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、藤井裕久市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -559,6 +575,8 @@ export const sourceCatalog = [
   ...(tochigiFinanceCatalog.records as SourceRecord[]),
   ...(tokyoFinanceCatalog.records as SourceRecord[]),
   ...(gunmaFinanceCatalog.records as SourceRecord[]),
+  ...(toyamaFinanceCatalog.records as SourceRecord[]),
+  ...(toyamaCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),
