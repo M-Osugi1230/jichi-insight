@@ -59,6 +59,26 @@ EXPECTED = [
 ]
 
 
+TERM_PREFIX = "jp-local-160008-executive-2024-11-09-promise-"
+# Stage 3 (governor promises from the 2024 election bulletin)
+# linked six promises to eight policy fields bidirectionally;
+# the remaining four fields have no bulletin counterpart.
+EXPECTED_PROMISE_LINKS = {
+    "children-and-childcare": [TERM_PREFIX + "001"],
+    "education": [TERM_PREFIX + "002"],
+    "culture-and-sports": [],
+    "health-medical-welfare": [TERM_PREFIX + "003"],
+    "startup": [],
+    "talent-and-coexistence": [TERM_PREFIX + "003"],
+    "infrastructure-and-resilience": [TERM_PREFIX + "004"],
+    "community-and-transport": [TERM_PREFIX + "005"],
+    "agriculture-forestry-fisheries": [TERM_PREFIX + "006"],
+    "industry-and-gx": [],
+    "tourism": [],
+    "environment": [TERM_PREFIX + "006"],
+}
+
+
 def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -148,8 +168,9 @@ def test_projects_register_all_12_policy_fields() -> None:
         assert p["official_evaluation"] is None
         assert p["responsible_department"] is None
         assert p["target_population"] is None
-        # Governor promises are registered at stage 3.
-        assert p["related_promise_ids"] == []
+        # Governor promises were registered at stage 3 and linked
+        # bidirectionally (see the stage-3 test).
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS[EXPECTED[i][0]]
 
 
 def test_kpis_register_all_51_printed_outcome_goals() -> None:

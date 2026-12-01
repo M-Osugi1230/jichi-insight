@@ -2792,28 +2792,28 @@
     "claims": [
       {
         "field": "checked_source_ids",
-        "statement": "市選管の公式結果ページと開票結果PDFを確認した。公報PDFへの導線は市の現行公式サイトでは確認できなかった。",
+        "statement": "市選管の公式結果ページと開票結果PDFを確認した。公報PDFへの導線は市の現行公式サイトでは確認できなかった。段階3では Wayback Machine の CDX 索引で市公式ドメインの添付ファイルを列挙し、市公式URLを特定した（次項のとおり）。",
         "location_note": "各出典（2026-12-02に確認）。",
         "source_ids": [
           "kanazawa-city-mayor-election-2026-results-page",
           "kanazawa-city-mayor-election-2026-results"
         ],
         "decision": "accepted",
-        "review_note": "確認した出典は checked_source_ids に列挙した。"
+        "review_note": "確認した出典は checked_source_ids に列挙した。段階3の再確認の経路（公式ドメインの文書アーカイブ列挙）を search_scopes に追加した。"
       },
       {
         "field": "manifesto_source_ids_found",
-        "statement": "金沢市選挙管理委員会発行の選挙公報（全2ページ）の原典PDFを公報の公開アーカイブから取得し、紙面の表記で真正性を確認した（7,343,545バイト、SHA-256: ded55947173addc643a4f7634ba337ac96377e0145f23d4fab530974e8533071）。村山たかし候補欄は1ページ目下段にあり、『新しく、金沢らしく。』を掲げる5つの政策枠組みを確認した。",
+        "statement": "金沢市選挙管理委員会発行の選挙公報（全2ページ）の原典PDFを公報の公開アーカイブから取得し、紙面の表記で真正性を確認した（7,343,545バイト、SHA-256: ded55947173addc643a4f7634ba337ac96377e0145f23d4fab530974e8533071）。村山たかし候補欄は1ページ目下段にあり、『新しく、金沢らしく。』を掲げる5つの政策枠組みを確認した。段階3の再確認で、市公式URL（https://www4.city.kanazawa.lg.jp/material/files/group/100/R8_senkyokoho_shichosen.pdf）を Wayback Machine の CDX 索引により特定し、選挙期間中（2026年3月2日）の同URLの捕捉が取得済みの複写とバイト単位で一致することを確認した。市公式URLは現在HTTP 404で掲載を終了している。",
         "location_note": "選挙公報PDF（全2ページ）。",
         "source_ids": [
           "kanazawa-city-mayor-election-2026-bulletin"
         ],
         "decision": "accepted",
-        "review_note": "公報そのものは選管発行の公式文書だが、取得経路は市公式サイトではないため、その旨を出典レコードと本パケットに明記した。市公式URLが確認できれば差し替える。"
+        "review_note": "公報そのものは選管発行の公式文書であり、段階3で公式URLの選挙期間中の保存コピーとのダイジェスト一致を確認したため、原典性は検証基準の経路(2)で担保される。出典レコードのURLは市公式URLの Wayback Machine 捕捉へ差し替えた。"
       },
       {
         "field": "result_status",
-        "statement": "選挙公報を原典として登録し term へ接続したため、result_status を source_registered とした。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "statement": "選挙公報を原典として登録し term へ接続したため、result_status を source_registered とした。段階3で村山たかし候補欄の箇条書き12項目を公約レコード12件として登録した。候補者の詳細な政策資料が存在しないとは判定しない。",
         "location_note": "本探索レコード全体。",
         "source_ids": [
           "kanazawa-city-mayor-election-2026-bulletin"
@@ -2823,8 +2823,8 @@
       }
     ],
     "open_questions": [
-      "市公式サイト上の公報PDFの現行URLは未確認である（段階3で再確認する）。",
-      "公報は候補者欄が画像形式のため、公約の抽出は段階3で実施する。"
+      "市公式URLは掲載を終了しており（HTTP 404）、公報の安定した所在は Wayback Machine の選挙期間中の捕捉である。市が再掲載すれば現行URLを再確認する。",
+      "金沢市の計画プロジェクト（未来共創計画の施策・主要事業）は未登録のため、公約の事業接続は行っていない。対応する事業が登録されれば接続を検討する。"
     ],
     "review_status": "reviewed"
   },
@@ -2835,29 +2835,41 @@
     "claims": [
       {
         "field": "checked_source_ids",
-        "statement": "2024年富山県知事選挙について、総務省の選挙結果調、県公式の知事プロフィール、連合会知事一覧を確認した。",
+        "statement": "段階1で総務省の選挙結果調、県公式の知事プロフィール、連合会の知事一覧を確認した。段階3（2026年12月2日）では、Wayback Machine の CDX 索引で県公式ドメインの選挙関係ファイルを列挙し、選挙公報の県公式URLを特定した。",
         "source_ids": [
           "toyama-pref-governor-election-2024-results",
           "toyama-pref-governor-profile",
-          "toyama-pref-governor-term-expiry-list"
+          "toyama-pref-governor-term-expiry-list",
+          "toyama-pref-governor-election-2024-bulletin"
         ],
-        "location_note": "総務省の結果調PDF、県公式サイトの知事プロフィール、連合会の知事一覧ページ。",
+        "location_note": "各出典（段階1・段階3とも2026-12-02に確認）。",
         "decision": "accepted",
-        "review_note": "選挙結果と首長情報の一次資料として採用。"
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "県公式URL（documents/13804/2024_toyamakenchiji.pdf）が2024年10月27日執行の富山県知事選挙の選挙公報（全2ページ、候補者2名）であることを特定した。同PDFは県公式サイトに現存し（2026年12月2日に直接取得、1,350,858バイト）、同一URLの2026年2月15日の Wayback Machine 捕捉とバイト単位で一致する（SHA-256: 907b8e581eb27f9746e708cfe851ce782733bc2f8af40d3b7acf15a62ba7ee39）。新田八朗候補欄は1ページ目左半分にあり、「2期目の政策」として富山県成長戦略アクションプラン「2つの富山八策」の2群を確認した。",
+        "source_ids": [
+          "toyama-pref-governor-election-2024-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ、県公式URL・現行サイトに現存）。",
+        "decision": "accepted",
+        "review_note": "公式URLが現行サイトに現存し、Wayback Machine 捕捉とダイジェストが一致するため、所在の確度は high とする。登録文は描画画像（全体150dpi・候補者欄300dpi）の照合で転記した。"
       },
       {
         "field": "result_status",
-        "statement": "県公式サイトの現行構成では2024年知事選の特設ページと選挙公報PDFへの導線を確認できなかったため、result_status は follow_up_required とし、段階3で本格探索を行う。資料不存在の主張ではない。",
+        "statement": "選挙公報を登録し、分割レビューを経て公約レコード6件を作成し、term へ接続したため、result_status を source_registered とした。候補者の詳細な政策資料が存在しないとは判定しない。",
         "source_ids": [
-          "toyama-pref-governor-election-2024-results"
+          "toyama-pref-governor-election-2024-bulletin"
         ],
-        "location_note": "県公式サイトの選挙ページ群とサイト内検索の確認範囲。",
+        "location_note": "本探索レコード全体。",
         "decision": "accepted",
-        "review_note": "確認範囲で未発見という判断であり、公報の発行自体は県報告示で確認できる。"
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
       }
     ],
     "open_questions": [
-      "選挙公報PDFの所在は未確認であり、段階3で本格探索を行う。"
+      "公約6件と富山県総合計画の政策分野との接続は文言に基づく推定であり、県が公式な対応付けを公表すれば見直す。",
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
   },
