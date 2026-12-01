@@ -133,6 +133,8 @@ const municipalityIdToKey = {
   "jp-local-131040": "shinjuku-city",
   "jp-local-100005": "gunma-prefecture",
   "jp-local-102016": "maebashi-city",
+  "jp-local-170003": "ishikawa-prefecture",
+  "jp-local-172014": "kanazawa-city",
   "jp-local-160008": "toyama-prefecture",
   "jp-local-162019": "toyama-city",
   "jp-local-362018": "tokushima-city",
