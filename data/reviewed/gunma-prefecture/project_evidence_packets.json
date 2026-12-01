@@ -1,0 +1,765 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "基本計画第3章の柱の構造、資料編「KPI一覧」の柱別構成、および総括検証結果（詳細）第2部・第3部の柱単位の評価構造。",
+        "review_note": "個別施策は独自のKPI・公式評価を持たないため登録単位としない判断は、段階0棚卸しの第一候補（柱）とも一致する。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "登録単位は基本計画第3章の「政策の柱」とした。柱の下の個別施策は、計画書ではロードマップ形式の取組項目であり、独自のKPIも県の公式評価も設定されていない。一方KPIは柱ごとに設定され、県の総括評価（詳細）も柱単位で総括しKPI番号1〜59を柱に割り当てているため、柱を登録単位とし、KPIを柱にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "基本計画第3章の当該柱の見出し（冊子pp.21-62）。",
+        "review_note": "計画書の印字どおりに転記した。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱の名称は基本計画第3章の印字どおり「行政と教育のデジタルトランスフォーメーションの推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "基本計画第3章の7つの柱の一覧と、資料編「KPI一覧」（冊子pp.126-129）および総括検証結果（詳細）第3部のKPI一覧（番号1〜59）。",
+        "review_note": "抽出や間引きは行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "選定による抽出は行わず、母集団である7つの政策の柱の全件を登録した。本柱のKPIは、基本計画資料編「KPI一覧」の当該柱の印字行を母集団とし、県の総括評価（詳細）が構成要素を分けて番号を付けた場合はその番号に従って分けて登録した（全59件）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "基本計画第3章の当該柱の記載と、総括検証結果（詳細）第2部の当該柱の概要。",
+        "review_note": "計画本文の図版部分で判読できない箇所は目的文に含めていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱の目的は基本計画第3章の当該柱の記載と、総括評価（詳細）第2部の当該柱の概要に基づく。計画本文の図版部分は計画書PDFのテキスト層から判読できない箇所があるため、目的は段階1の plan_review に登録済みの柱の説明と総括評価の概要で裏付けた範囲に限った。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "総括検証結果（詳細）第3部のKPIごとの「担当所属」欄（柱単位の一覧は公表なし）。",
+        "review_note": "推測で部局を割り当てていない。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱単位の担当部局は基本計画・総括評価のいずれにも公表されていないため未接続（null）とした。KPI単位の担当所属は総括評価（詳細）に公表されており、各KPIの定義に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "基本計画および総括検証結果（詳細）の記載範囲（柱単位の金額の公表なし）。",
+        "review_note": "金額の推測・按分は行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "総括検証結果（詳細）第2部「政策評価」の当該柱の総括。",
+        "review_note": "本サイト独自の評価には換算していない（KPI単位の換算規則のみ適用）。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "県の総括検証結果（詳細）第2部は柱ごとにKPIの達成状況の総括を公表しており、その印字を official_evaluation に登録した。これは県自身の評価であり、本サイトの評価ではない。各KPIの実績値と達成状況は第3部の印字どおりで、達成状況は換算規則（達成=achieved、8割以上達成=mostly_achieved、7割以上達成=partially_achieved、7割未満・後退=not_achieved）で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "基本計画資料編「KPI一覧」（冊子pp.126-129）と総括検証結果（詳細）第3部のKPIごとの評価表。",
+        "review_note": "基本計画で数値が印字されていない基準値は、総括評価の公表値を出典を明示して登録した。0補完はしていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "本柱のKPIは6件（総括評価の番号1〜6番）。基準値・目標値は基本計画資料編「KPI一覧」の印字を正本とし、総括評価（詳細）の基準値（策定時）・目標値と突合した。基本計画で現状値が「（集計中）」「－」または初回調査予定とされ数値が印字されていない指標の基準値は、総括評価（詳細）が公表した基準値を登録し、その旨を各KPIの定義に明記した。実績値は総括評価（詳細）の2025年度実績値（2026年4月時点、指標により直近の公表年次の値）である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "県公式ポータル「G VISION 2040」、基本計画、総括検証結果（詳細）、およびビジョン原案の県公式ページ（2026年12月2日確認）。",
+        "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+        "source_ids": [
+          "gunma-pref-plan-portal",
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review",
+          "gunma-pref-vision-update-draft"
+        ],
+        "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくMuseの確認であり、所有者本人のレビューではない。ビジョンの「2026年アップデート」は2026年12月2日時点で検討案（原案、2026年10月5日時点）の段階にあり正式決定は県公式ページで確認できなかったため、現行計画（2020年策定）を正本として登録し、検討案の存在は出典カタログと本パケットに記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-project-2026-digital-transformation",
+    "open_questions": [
+      "ビジョンの「2026年アップデート」と基本計画のアップデートは2026年12月2日時点で検討案（原案）の段階にあり、正式決定が公表された場合は計画・KPIの登録を新しい計画に合わせて更新する。",
+      "柱単位の担当部局一覧は公表されていない（KPI単位の担当所属は総括評価（詳細）に公表されており、各KPIの定義に記録した）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-project-2026-digital-transformation",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "基本計画第3章の柱の構造、資料編「KPI一覧」の柱別構成、および総括検証結果（詳細）第2部・第3部の柱単位の評価構造。",
+        "review_note": "個別施策は独自のKPI・公式評価を持たないため登録単位としない判断は、段階0棚卸しの第一候補（柱）とも一致する。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "登録単位は基本計画第3章の「政策の柱」とした。柱の下の個別施策は、計画書ではロードマップ形式の取組項目であり、独自のKPIも県の公式評価も設定されていない。一方KPIは柱ごとに設定され、県の総括評価（詳細）も柱単位で総括しKPI番号1〜59を柱に割り当てているため、柱を登録単位とし、KPIを柱にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "基本計画第3章の当該柱の見出し（冊子pp.21-62）。",
+        "review_note": "計画書の印字どおりに転記した。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱の名称は基本計画第3章の印字どおり「災害レジリエンスNo.1の実現」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "基本計画第3章の7つの柱の一覧と、資料編「KPI一覧」（冊子pp.126-129）および総括検証結果（詳細）第3部のKPI一覧（番号1〜59）。",
+        "review_note": "抽出や間引きは行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "選定による抽出は行わず、母集団である7つの政策の柱の全件を登録した。本柱のKPIは、基本計画資料編「KPI一覧」の当該柱の印字行を母集団とし、県の総括評価（詳細）が構成要素を分けて番号を付けた場合はその番号に従って分けて登録した（全59件）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "基本計画第3章の当該柱の記載と、総括検証結果（詳細）第2部の当該柱の概要。",
+        "review_note": "計画本文の図版部分で判読できない箇所は目的文に含めていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱の目的は基本計画第3章の当該柱の記載と、総括評価（詳細）第2部の当該柱の概要に基づく。計画本文の図版部分は計画書PDFのテキスト層から判読できない箇所があるため、目的は段階1の plan_review に登録済みの柱の説明と総括評価の概要で裏付けた範囲に限った。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "総括検証結果（詳細）第3部のKPIごとの「担当所属」欄（柱単位の一覧は公表なし）。",
+        "review_note": "推測で部局を割り当てていない。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱単位の担当部局は基本計画・総括評価のいずれにも公表されていないため未接続（null）とした。KPI単位の担当所属は総括評価（詳細）に公表されており、各KPIの定義に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "基本計画および総括検証結果（詳細）の記載範囲（柱単位の金額の公表なし）。",
+        "review_note": "金額の推測・按分は行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "総括検証結果（詳細）第2部「政策評価」の当該柱の総括。",
+        "review_note": "本サイト独自の評価には換算していない（KPI単位の換算規則のみ適用）。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "県の総括検証結果（詳細）第2部は柱ごとにKPIの達成状況の総括を公表しており、その印字を official_evaluation に登録した。これは県自身の評価であり、本サイトの評価ではない。各KPIの実績値と達成状況は第3部の印字どおりで、達成状況は換算規則（達成=achieved、8割以上達成=mostly_achieved、7割以上達成=partially_achieved、7割未満・後退=not_achieved）で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "基本計画資料編「KPI一覧」（冊子pp.126-129）と総括検証結果（詳細）第3部のKPIごとの評価表。",
+        "review_note": "基本計画で数値が印字されていない基準値は、総括評価の公表値を出典を明示して登録した。0補完はしていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "本柱のKPIは4件（総括評価の番号7〜10番）。基準値・目標値は基本計画資料編「KPI一覧」の印字を正本とし、総括評価（詳細）の基準値（策定時）・目標値と突合した。基本計画で現状値が「（集計中）」「－」または初回調査予定とされ数値が印字されていない指標の基準値は、総括評価（詳細）が公表した基準値を登録し、その旨を各KPIの定義に明記した。実績値は総括評価（詳細）の2025年度実績値（2026年4月時点、指標により直近の公表年次の値）である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "県公式ポータル「G VISION 2040」、基本計画、総括検証結果（詳細）、およびビジョン原案の県公式ページ（2026年12月2日確認）。",
+        "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+        "source_ids": [
+          "gunma-pref-plan-portal",
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review",
+          "gunma-pref-vision-update-draft"
+        ],
+        "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくMuseの確認であり、所有者本人のレビューではない。ビジョンの「2026年アップデート」は2026年12月2日時点で検討案（原案、2026年10月5日時点）の段階にあり正式決定は県公式ページで確認できなかったため、現行計画（2020年策定）を正本として登録し、検討案の存在は出典カタログと本パケットに記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-project-2026-disaster-resilience",
+    "open_questions": [
+      "ビジョンの「2026年アップデート」と基本計画のアップデートは2026年12月2日時点で検討案（原案）の段階にあり、正式決定が公表された場合は計画・KPIの登録を新しい計画に合わせて更新する。",
+      "基本計画の設定の考え方にある2029年度末の最終目標（水害リスクが軽減される人家戸数35,400戸等）に対する進捗は、県の次回評価で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-project-2026-disaster-resilience",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "基本計画第3章の柱の構造、資料編「KPI一覧」の柱別構成、および総括検証結果（詳細）第2部・第3部の柱単位の評価構造。",
+        "review_note": "個別施策は独自のKPI・公式評価を持たないため登録単位としない判断は、段階0棚卸しの第一候補（柱）とも一致する。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "登録単位は基本計画第3章の「政策の柱」とした。柱の下の個別施策は、計画書ではロードマップ形式の取組項目であり、独自のKPIも県の公式評価も設定されていない。一方KPIは柱ごとに設定され、県の総括評価（詳細）も柱単位で総括しKPI番号1〜59を柱に割り当てているため、柱を登録単位とし、KPIを柱にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "基本計画第3章の当該柱の見出し（冊子pp.21-62）。",
+        "review_note": "計画書の印字どおりに転記した。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱の名称は基本計画第3章の印字どおり「医療提供体制の強化」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "基本計画第3章の7つの柱の一覧と、資料編「KPI一覧」（冊子pp.126-129）および総括検証結果（詳細）第3部のKPI一覧（番号1〜59）。",
+        "review_note": "抽出や間引きは行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "選定による抽出は行わず、母集団である7つの政策の柱の全件を登録した。本柱のKPIは、基本計画資料編「KPI一覧」の当該柱の印字行を母集団とし、県の総括評価（詳細）が構成要素を分けて番号を付けた場合はその番号に従って分けて登録した（全59件）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "基本計画第3章の当該柱の記載と、総括検証結果（詳細）第2部の当該柱の概要。",
+        "review_note": "計画本文の図版部分で判読できない箇所は目的文に含めていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱の目的は基本計画第3章の当該柱の記載と、総括評価（詳細）第2部の当該柱の概要に基づく。計画本文の図版部分は計画書PDFのテキスト層から判読できない箇所があるため、目的は段階1の plan_review に登録済みの柱の説明と総括評価の概要で裏付けた範囲に限った。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "総括検証結果（詳細）第3部のKPIごとの「担当所属」欄（柱単位の一覧は公表なし）。",
+        "review_note": "推測で部局を割り当てていない。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱単位の担当部局は基本計画・総括評価のいずれにも公表されていないため未接続（null）とした。KPI単位の担当所属は総括評価（詳細）に公表されており、各KPIの定義に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "基本計画および総括検証結果（詳細）の記載範囲（柱単位の金額の公表なし）。",
+        "review_note": "金額の推測・按分は行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "総括検証結果（詳細）第2部「政策評価」の当該柱の総括。",
+        "review_note": "本サイト独自の評価には換算していない（KPI単位の換算規則のみ適用）。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "県の総括検証結果（詳細）第2部は柱ごとにKPIの達成状況の総括を公表しており、その印字を official_evaluation に登録した。これは県自身の評価であり、本サイトの評価ではない。各KPIの実績値と達成状況は第3部の印字どおりで、達成状況は換算規則（達成=achieved、8割以上達成=mostly_achieved、7割以上達成=partially_achieved、7割未満・後退=not_achieved）で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "基本計画資料編「KPI一覧」（冊子pp.126-129）と総括検証結果（詳細）第3部のKPIごとの評価表。",
+        "review_note": "基本計画で数値が印字されていない基準値は、総括評価の公表値を出典を明示して登録した。0補完はしていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "本柱のKPIは4件（総括評価の番号11〜14番）。基準値・目標値は基本計画資料編「KPI一覧」の印字を正本とし、総括評価（詳細）の基準値（策定時）・目標値と突合した。基本計画で現状値が「（集計中）」「－」または初回調査予定とされ数値が印字されていない指標の基準値は、総括評価（詳細）が公表した基準値を登録し、その旨を各KPIの定義に明記した。実績値は総括評価（詳細）の2025年度実績値（2026年4月時点、指標により直近の公表年次の値）である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "県公式ポータル「G VISION 2040」、基本計画、総括検証結果（詳細）、およびビジョン原案の県公式ページ（2026年12月2日確認）。",
+        "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+        "source_ids": [
+          "gunma-pref-plan-portal",
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review",
+          "gunma-pref-vision-update-draft"
+        ],
+        "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくMuseの確認であり、所有者本人のレビューではない。ビジョンの「2026年アップデート」は2026年12月2日時点で検討案（原案、2026年10月5日時点）の段階にあり正式決定は県公式ページで確認できなかったため、現行計画（2020年策定）を正本として登録し、検討案の存在は出典カタログと本パケットに記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-project-2026-medical-care-system",
+    "open_questions": [
+      "ビジョンの「2026年アップデート」と基本計画のアップデートは2026年12月2日時点で検討案（原案）の段階にあり、正式決定が公表された場合は計画・KPIの登録を新しい計画に合わせて更新する。",
+      "回復期病床数・医療施設従事医師数・訪問診療を行う病院・診療所の数の実績値は2024年度時点の値であり、2025年度値の公表後に更新する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-project-2026-medical-care-system",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "基本計画第3章の柱の構造、資料編「KPI一覧」の柱別構成、および総括検証結果（詳細）第2部・第3部の柱単位の評価構造。",
+        "review_note": "個別施策は独自のKPI・公式評価を持たないため登録単位としない判断は、段階0棚卸しの第一候補（柱）とも一致する。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "登録単位は基本計画第3章の「政策の柱」とした。柱の下の個別施策は、計画書ではロードマップ形式の取組項目であり、独自のKPIも県の公式評価も設定されていない。一方KPIは柱ごとに設定され、県の総括評価（詳細）も柱単位で総括しKPI番号1〜59を柱に割り当てているため、柱を登録単位とし、KPIを柱にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "基本計画第3章の当該柱の見出し（冊子pp.21-62）。",
+        "review_note": "計画書の印字どおりに転記した。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱の名称は基本計画第3章の印字どおり「県民総活躍社会の実現」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "基本計画第3章の7つの柱の一覧と、資料編「KPI一覧」（冊子pp.126-129）および総括検証結果（詳細）第3部のKPI一覧（番号1〜59）。",
+        "review_note": "抽出や間引きは行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "選定による抽出は行わず、母集団である7つの政策の柱の全件を登録した。本柱のKPIは、基本計画資料編「KPI一覧」の当該柱の印字行を母集団とし、県の総括評価（詳細）が構成要素を分けて番号を付けた場合はその番号に従って分けて登録した（全59件）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "基本計画第3章の当該柱の記載と、総括検証結果（詳細）第2部の当該柱の概要。",
+        "review_note": "計画本文の図版部分で判読できない箇所は目的文に含めていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱の目的は基本計画第3章の当該柱の記載と、総括評価（詳細）第2部の当該柱の概要に基づく。計画本文の図版部分は計画書PDFのテキスト層から判読できない箇所があるため、目的は段階1の plan_review に登録済みの柱の説明と総括評価の概要で裏付けた範囲に限った。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "総括検証結果（詳細）第3部のKPIごとの「担当所属」欄（柱単位の一覧は公表なし）。",
+        "review_note": "推測で部局を割り当てていない。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱単位の担当部局は基本計画・総括評価のいずれにも公表されていないため未接続（null）とした。KPI単位の担当所属は総括評価（詳細）に公表されており、各KPIの定義に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "基本計画および総括検証結果（詳細）の記載範囲（柱単位の金額の公表なし）。",
+        "review_note": "金額の推測・按分は行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "総括検証結果（詳細）第2部「政策評価」の当該柱の総括。",
+        "review_note": "本サイト独自の評価には換算していない（KPI単位の換算規則のみ適用）。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "県の総括検証結果（詳細）第2部は柱ごとにKPIの達成状況の総括を公表しており、その印字を official_evaluation に登録した。これは県自身の評価であり、本サイトの評価ではない。各KPIの実績値と達成状況は第3部の印字どおりで、達成状況は換算規則（達成=achieved、8割以上達成=mostly_achieved、7割以上達成=partially_achieved、7割未満・後退=not_achieved）で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "基本計画資料編「KPI一覧」（冊子pp.126-129）と総括検証結果（詳細）第3部のKPIごとの評価表。",
+        "review_note": "基本計画で数値が印字されていない基準値は、総括評価の公表値を出典を明示して登録した。0補完はしていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "本柱のKPIは12件（総括評価の番号15〜26番）。基準値・目標値は基本計画資料編「KPI一覧」の印字を正本とし、総括評価（詳細）の基準値（策定時）・目標値と突合した。基本計画で現状値が「（集計中）」「－」または初回調査予定とされ数値が印字されていない指標の基準値は、総括評価（詳細）が公表した基準値を登録し、その旨を各KPIの定義に明記した。実績値は総括評価（詳細）の2025年度実績値（2026年4月時点、指標により直近の公表年次の値）である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "県公式ポータル「G VISION 2040」、基本計画、総括検証結果（詳細）、およびビジョン原案の県公式ページ（2026年12月2日確認）。",
+        "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+        "source_ids": [
+          "gunma-pref-plan-portal",
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review",
+          "gunma-pref-vision-update-draft"
+        ],
+        "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくMuseの確認であり、所有者本人のレビューではない。ビジョンの「2026年アップデート」は2026年12月2日時点で検討案（原案、2026年10月5日時点）の段階にあり正式決定は県公式ページで確認できなかったため、現行計画（2020年策定）を正本として登録し、検討案の存在は出典カタログと本パケットに記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-project-2026-citizen-activity-society",
+    "open_questions": [
+      "ビジョンの「2026年アップデート」と基本計画のアップデートは2026年12月2日時点で検討案（原案）の段階にあり、正式決定が公表された場合は計画・KPIの登録を新しい計画に合わせて更新する。",
+      "健康寿命は厚生労働省の算出が不定期であり、実績値は2022年度算出の値である。次回算出の公表後に更新する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-project-2026-citizen-activity-society",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "基本計画第3章の柱の構造、資料編「KPI一覧」の柱別構成、および総括検証結果（詳細）第2部・第3部の柱単位の評価構造。",
+        "review_note": "個別施策は独自のKPI・公式評価を持たないため登録単位としない判断は、段階0棚卸しの第一候補（柱）とも一致する。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "登録単位は基本計画第3章の「政策の柱」とした。柱の下の個別施策は、計画書ではロードマップ形式の取組項目であり、独自のKPIも県の公式評価も設定されていない。一方KPIは柱ごとに設定され、県の総括評価（詳細）も柱単位で総括しKPI番号1〜59を柱に割り当てているため、柱を登録単位とし、KPIを柱にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "基本計画第3章の当該柱の見出し（冊子pp.21-62）。",
+        "review_note": "計画書の印字どおりに転記した。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱の名称は基本計画第3章の印字どおり「地域経済循環の形成」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "基本計画第3章の7つの柱の一覧と、資料編「KPI一覧」（冊子pp.126-129）および総括検証結果（詳細）第3部のKPI一覧（番号1〜59）。",
+        "review_note": "抽出や間引きは行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "選定による抽出は行わず、母集団である7つの政策の柱の全件を登録した。本柱のKPIは、基本計画資料編「KPI一覧」の当該柱の印字行を母集団とし、県の総括評価（詳細）が構成要素を分けて番号を付けた場合はその番号に従って分けて登録した（全59件）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "基本計画第3章の当該柱の記載と、総括検証結果（詳細）第2部の当該柱の概要。",
+        "review_note": "計画本文の図版部分で判読できない箇所は目的文に含めていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱の目的は基本計画第3章の当該柱の記載と、総括評価（詳細）第2部の当該柱の概要に基づく。計画本文の図版部分は計画書PDFのテキスト層から判読できない箇所があるため、目的は段階1の plan_review に登録済みの柱の説明と総括評価の概要で裏付けた範囲に限った。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "総括検証結果（詳細）第3部のKPIごとの「担当所属」欄（柱単位の一覧は公表なし）。",
+        "review_note": "推測で部局を割り当てていない。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱単位の担当部局は基本計画・総括評価のいずれにも公表されていないため未接続（null）とした。KPI単位の担当所属は総括評価（詳細）に公表されており、各KPIの定義に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "基本計画および総括検証結果（詳細）の記載範囲（柱単位の金額の公表なし）。",
+        "review_note": "金額の推測・按分は行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "総括検証結果（詳細）第2部「政策評価」の当該柱の総括。",
+        "review_note": "本サイト独自の評価には換算していない（KPI単位の換算規則のみ適用）。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "県の総括検証結果（詳細）第2部は柱ごとにKPIの達成状況の総括を公表しており、その印字を official_evaluation に登録した。これは県自身の評価であり、本サイトの評価ではない。各KPIの実績値と達成状況は第3部の印字どおりで、達成状況は換算規則（達成=achieved、8割以上達成=mostly_achieved、7割以上達成=partially_achieved、7割未満・後退=not_achieved）で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "基本計画資料編「KPI一覧」（冊子pp.126-129）と総括検証結果（詳細）第3部のKPIごとの評価表。",
+        "review_note": "基本計画で数値が印字されていない基準値は、総括評価の公表値を出典を明示して登録した。0補完はしていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "本柱のKPIは18件（総括評価の番号27〜44番）。基準値・目標値は基本計画資料編「KPI一覧」の印字を正本とし、総括評価（詳細）の基準値（策定時）・目標値と突合した。基本計画で現状値が「（集計中）」「－」または初回調査予定とされ数値が印字されていない指標の基準値は、総括評価（詳細）が公表した基準値を登録し、その旨を各KPIの定義に明記した。実績値は総括評価（詳細）の2025年度実績値（2026年4月時点、指標により直近の公表年次の値）である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "県公式ポータル「G VISION 2040」、基本計画、総括検証結果（詳細）、およびビジョン原案の県公式ページ（2026年12月2日確認）。",
+        "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+        "source_ids": [
+          "gunma-pref-plan-portal",
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review",
+          "gunma-pref-vision-update-draft"
+        ],
+        "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくMuseの確認であり、所有者本人のレビューではない。ビジョンの「2026年アップデート」は2026年12月2日時点で検討案（原案、2026年10月5日時点）の段階にあり正式決定は県公式ページで確認できなかったため、現行計画（2020年策定）を正本として登録し、検討案の存在は出典カタログと本パケットに記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-project-2026-regional-economic-circulation",
+    "open_questions": [
+      "ビジョンの「2026年アップデート」と基本計画のアップデートは2026年12月2日時点で検討案（原案）の段階にあり、正式決定が公表された場合は計画・KPIの登録を新しい計画に合わせて更新する。",
+      "県内総生産・1人あたり県民所得は県民経済計算の公表が遅れる指標であり、総括評価の実績値は2026年4月時点の最新値である。確定値の公表後に更新する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-project-2026-regional-economic-circulation",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "基本計画第3章の柱の構造、資料編「KPI一覧」の柱別構成、および総括検証結果（詳細）第2部・第3部の柱単位の評価構造。",
+        "review_note": "個別施策は独自のKPI・公式評価を持たないため登録単位としない判断は、段階0棚卸しの第一候補（柱）とも一致する。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "登録単位は基本計画第3章の「政策の柱」とした。柱の下の個別施策は、計画書ではロードマップ形式の取組項目であり、独自のKPIも県の公式評価も設定されていない。一方KPIは柱ごとに設定され、県の総括評価（詳細）も柱単位で総括しKPI番号1〜59を柱に割り当てているため、柱を登録単位とし、KPIを柱にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "基本計画第3章の当該柱の見出し（冊子pp.21-62）。",
+        "review_note": "計画書の印字どおりに転記した。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱の名称は基本計画第3章の印字どおり「官民共創コミュニティの育成」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "基本計画第3章の7つの柱の一覧と、資料編「KPI一覧」（冊子pp.126-129）および総括検証結果（詳細）第3部のKPI一覧（番号1〜59）。",
+        "review_note": "抽出や間引きは行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "選定による抽出は行わず、母集団である7つの政策の柱の全件を登録した。本柱のKPIは、基本計画資料編「KPI一覧」の当該柱の印字行を母集団とし、県の総括評価（詳細）が構成要素を分けて番号を付けた場合はその番号に従って分けて登録した（全59件）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "基本計画第3章の当該柱の記載と、総括検証結果（詳細）第2部の当該柱の概要。",
+        "review_note": "計画本文の図版部分で判読できない箇所は目的文に含めていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱の目的は基本計画第3章の当該柱の記載と、総括評価（詳細）第2部の当該柱の概要に基づく。計画本文の図版部分は計画書PDFのテキスト層から判読できない箇所があるため、目的は段階1の plan_review に登録済みの柱の説明と総括評価の概要で裏付けた範囲に限った。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "総括検証結果（詳細）第3部のKPIごとの「担当所属」欄（柱単位の一覧は公表なし）。",
+        "review_note": "推測で部局を割り当てていない。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱単位の担当部局は基本計画・総括評価のいずれにも公表されていないため未接続（null）とした。KPI単位の担当所属は総括評価（詳細）に公表されており、各KPIの定義に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "基本計画および総括検証結果（詳細）の記載範囲（柱単位の金額の公表なし）。",
+        "review_note": "金額の推測・按分は行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "総括検証結果（詳細）第2部「政策評価」の当該柱の総括。",
+        "review_note": "本サイト独自の評価には換算していない（KPI単位の換算規則のみ適用）。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "県の総括検証結果（詳細）第2部は柱ごとにKPIの達成状況の総括を公表しており、その印字を official_evaluation に登録した。これは県自身の評価であり、本サイトの評価ではない。各KPIの実績値と達成状況は第3部の印字どおりで、達成状況は換算規則（達成=achieved、8割以上達成=mostly_achieved、7割以上達成=partially_achieved、7割未満・後退=not_achieved）で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "基本計画資料編「KPI一覧」（冊子pp.126-129）と総括検証結果（詳細）第3部のKPIごとの評価表。",
+        "review_note": "基本計画で数値が印字されていない基準値は、総括評価の公表値を出典を明示して登録した。0補完はしていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "本柱のKPIは11件（総括評価の番号45〜55番）。基準値・目標値は基本計画資料編「KPI一覧」の印字を正本とし、総括評価（詳細）の基準値（策定時）・目標値と突合した。基本計画で現状値が「（集計中）」「－」または初回調査予定とされ数値が印字されていない指標の基準値は、総括評価（詳細）が公表した基準値を登録し、その旨を各KPIの定義に明記した。実績値は総括評価（詳細）の2025年度実績値（2026年4月時点、指標により直近の公表年次の値）である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "県公式ポータル「G VISION 2040」、基本計画、総括検証結果（詳細）、およびビジョン原案の県公式ページ（2026年12月2日確認）。",
+        "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+        "source_ids": [
+          "gunma-pref-plan-portal",
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review",
+          "gunma-pref-vision-update-draft"
+        ],
+        "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくMuseの確認であり、所有者本人のレビューではない。ビジョンの「2026年アップデート」は2026年12月2日時点で検討案（原案、2026年10月5日時点）の段階にあり正式決定は県公式ページで確認できなかったため、現行計画（2020年策定）を正本として登録し、検討案の存在は出典カタログと本パケットに記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-project-2026-co-creation-community",
+    "open_questions": [
+      "ビジョンの「2026年アップデート」と基本計画のアップデートは2026年12月2日時点で検討案（原案）の段階にあり、正式決定が公表された場合は計画・KPIの登録を新しい計画に合わせて更新する。",
+      "汚水処理人口普及率は2027年度末の目標91.7%に向けた中間評価であり、次回評価で進捗を確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-project-2026-co-creation-community",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "基本計画第3章の柱の構造、資料編「KPI一覧」の柱別構成、および総括検証結果（詳細）第2部・第3部の柱単位の評価構造。",
+        "review_note": "個別施策は独自のKPI・公式評価を持たないため登録単位としない判断は、段階0棚卸しの第一候補（柱）とも一致する。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "登録単位は基本計画第3章の「政策の柱」とした。柱の下の個別施策は、計画書ではロードマップ形式の取組項目であり、独自のKPIも県の公式評価も設定されていない。一方KPIは柱ごとに設定され、県の総括評価（詳細）も柱単位で総括しKPI番号1〜59を柱に割り当てているため、柱を登録単位とし、KPIを柱にぶら下げる構造が計画自身の進捗管理構造と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "基本計画第3章の当該柱の見出し（冊子pp.21-62）。",
+        "review_note": "計画書の印字どおりに転記した。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱の名称は基本計画第3章の印字どおり「教育イノベーションの推進と「始動人」の活躍」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "基本計画第3章の7つの柱の一覧と、資料編「KPI一覧」（冊子pp.126-129）および総括検証結果（詳細）第3部のKPI一覧（番号1〜59）。",
+        "review_note": "抽出や間引きは行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "選定による抽出は行わず、母集団である7つの政策の柱の全件を登録した。本柱のKPIは、基本計画資料編「KPI一覧」の当該柱の印字行を母集団とし、県の総括評価（詳細）が構成要素を分けて番号を付けた場合はその番号に従って分けて登録した（全59件）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "基本計画第3章の当該柱の記載と、総括検証結果（詳細）第2部の当該柱の概要。",
+        "review_note": "計画本文の図版部分で判読できない箇所は目的文に含めていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱の目的は基本計画第3章の当該柱の記載と、総括評価（詳細）第2部の当該柱の概要に基づく。計画本文の図版部分は計画書PDFのテキスト層から判読できない箇所があるため、目的は段階1の plan_review に登録済みの柱の説明と総括評価の概要で裏付けた範囲に限った。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "総括検証結果（詳細）第3部のKPIごとの「担当所属」欄（柱単位の一覧は公表なし）。",
+        "review_note": "推測で部局を割り当てていない。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "柱単位の担当部局は基本計画・総括評価のいずれにも公表されていないため未接続（null）とした。KPI単位の担当所属は総括評価（詳細）に公表されており、各KPIの定義に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "基本計画および総括検証結果（詳細）の記載範囲（柱単位の金額の公表なし）。",
+        "review_note": "金額の推測・按分は行っていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet"
+        ],
+        "statement": "柱単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "総括検証結果（詳細）第2部「政策評価」の当該柱の総括。",
+        "review_note": "本サイト独自の評価には換算していない（KPI単位の換算規則のみ適用）。",
+        "source_ids": [
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "県の総括検証結果（詳細）第2部は柱ごとにKPIの達成状況の総括を公表しており、その印字を official_evaluation に登録した。これは県自身の評価であり、本サイトの評価ではない。各KPIの実績値と達成状況は第3部の印字どおりで、達成状況は換算規則（達成=achieved、8割以上達成=mostly_achieved、7割以上達成=partially_achieved、7割未満・後退=not_achieved）で登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "基本計画資料編「KPI一覧」（冊子pp.126-129）と総括検証結果（詳細）第3部のKPIごとの評価表。",
+        "review_note": "基本計画で数値が印字されていない基準値は、総括評価の公表値を出典を明示して登録した。0補完はしていない。",
+        "source_ids": [
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review"
+        ],
+        "statement": "本柱のKPIは4件（総括評価の番号56〜59番）。基準値・目標値は基本計画資料編「KPI一覧」の印字を正本とし、総括評価（詳細）の基準値（策定時）・目標値と突合した。基本計画で現状値が「（集計中）」「－」または初回調査予定とされ数値が印字されていない指標の基準値は、総括評価（詳細）が公表した基準値を登録し、その旨を各KPIの定義に明記した。実績値は総括評価（詳細）の2025年度実績値（2026年4月時点、指標により直近の公表年次の値）である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "県公式ポータル「G VISION 2040」、基本計画、総括検証結果（詳細）、およびビジョン原案の県公式ページ（2026年12月2日確認）。",
+        "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+        "source_ids": [
+          "gunma-pref-plan-portal",
+          "gunma-pref-plan-booklet",
+          "gunma-pref-five-year-review",
+          "gunma-pref-vision-update-draft"
+        ],
+        "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくMuseの確認であり、所有者本人のレビューではない。ビジョンの「2026年アップデート」は2026年12月2日時点で検討案（原案、2026年10月5日時点）の段階にあり正式決定は県公式ページで確認できなかったため、現行計画（2020年策定）を正本として登録し、検討案の存在は出典カタログと本パケットに記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-100005-project-2026-education-innovation",
+    "open_questions": [
+      "ビジョンの「2026年アップデート」と基本計画のアップデートは2026年12月2日時点で検討案（原案）の段階にあり、正式決定が公表された場合は計画・KPIの登録を新しい計画に合わせて更新する。",
+      "県教育ビジョン（2024年策定）と本柱のKPIの関係は、県の次回評価資料で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-100005-project-2026-education-innovation",
+    "subject_type": "project"
+  }
+]
