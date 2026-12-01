@@ -2,18 +2,18 @@
 
 Scope: Tochigi cluster stage 1 (Issue #1186) — entity identity,
 the identity review of the top-level plan (Shin Tochigi Mirai
-Souzou Plan), the FY2026 general-account initial budget, and
-Governor Fukuda Tomikazu's current term. Tochigi Prefecture had
-no earlier reviewed deep-dive package in this repository (the
-Phase 10/11 catalog records and the prefecture-coverage entry
-exist separately and are untouched), so this package is a new
-registration standing on the prefecture's own published
-documents alone; nothing was replaced. Settlement records are
-not registered in this stage: FY2025 settlements were still
-before the settlement special committee when this stage was
-prepared, and earlier years' settlement registration requires
-the two-system cross-check (MIC settlement cards and the fiscal
-situation collections) as a separate step.
+Souzou Plan), the FY2026 general-account initial budget,
+Governor Fukuda Tomikazu's current term, and (stage-1
+extension) the FY2022-FY2024 ordinary-account settlements.
+Tochigi Prefecture had no earlier reviewed deep-dive package
+in this repository (the Phase 10/11 catalog records and the
+prefecture-coverage entry exist separately and are untouched),
+so this package is a new registration standing on the
+prefecture's own published documents alone; nothing was
+replaced. FY2025 settlements are not registered: they were
+still before the settlement special committee when this stage
+was prepared, and their registration is pending the
+committee's conclusion.
 
 - Municipality: 栃木県 (`jp-local-090000`, official code 090000).
 - FY2026 initial budget: general account 960,680,000 thousand
@@ -27,6 +27,21 @@ situation collections) as a separate step.
   total, which also fixes the prefectural tax figure at
   thousand-yen precision. The bill text itself states the same
   total.
+- FY2022-FY2024 settlements (stage-1 extension): 51
+  ordinary-account records (17 metrics x 3 years), each
+  cross-checked between the Ministry of Internal Affairs and
+  Communications' prefectural settlement cards (Tochigi sheet)
+  and the prefecture's own fiscal situation collections as
+  published on the ministry's site; every metric agreed across
+  both systems for all three years, and the arithmetic checks
+  (revenue minus expenditure equals the formal balance, the
+  formal balance minus carryover resources equals the real
+  balance, and both breakdowns summing to total expenditure)
+  all pass. Both systems rest on the same national settlement
+  statistics, so the cross-check detects transcription and
+  aggregation errors but is not an independent verification of
+  the statistics themselves; this limitation is recorded in
+  every settlement evidence packet.
 - Governor: Fukuda Tomikazu （福田富一）, sixth term,
   2024-12-09 to 2028-12-08. The 2024-11-17 election result
   (413,985 votes; the two candidates summing to the valid-vote
