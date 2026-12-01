@@ -124,7 +124,11 @@ export default async function AssemblyDetailPage({params}:PageProps){
       {slug==="tokushima-city" ? <p className={styles.attention}>徳島市議会の賛否は公式の議決結果一覧の議員別記号を議決34件分登録しています（議長を除く29人分）。令和7年度決算14件は継続審査中（pending）です。表決方法は未確定（unknown）です。</p> : null}
       {slug==="kochi-prefecture" ? <p className={styles.attention}>高知県議会は議員別賛否を議決24件分登録しています。議長は賛否表で「議」と印字され表決数に含めていません。令和7年度決算25件は継続審査中（pending）です。表決方法は未確定（unknown）です。</p> : null}
       {slug==="kochi-city" ? <p className={styles.attention}>高知市議会の議員別賛否は賛否が割れた9件分のみ公表されています。令和7年度決算3件は認定済みです。表決方法は会議録未公表のため未確定（unknown）です。</p> : null}
-      <p><Link href="/assemblies">55議会の一覧に戻る</Link></p>
+      {slug==="ibaraki-prefecture" ? <p className={styles.attention}>茨城県議会は会派別の採決態度を議案83件分登録しています。議員別の賛否は公表されていないため復元しません。採決態度表は本会議の表決そのものの記録ではないため、表決方法は未確定（unknown）です。令和7年度決算は令和8年第4回定例会で認定済みです。</p> : null}
+      {slug==="mito-city" ? <p className={styles.attention}>水戸市議会の議決結果は件名と結論のみ公表され、議員別の賛否は公表されていません。議案72件・表決39件を登録し、表決方法は会議録未収録のため未確定（unknown）です。令和7年度決算2件は認定済みです。</p> : null}
+      {slug==="tochigi-prefecture" ? <p className={styles.attention}>栃木県議会は会派別の採決態度のみ公表しています。議案40件・表決28件を登録し、表決方法は会議録未収録のため未確定（unknown）です。令和7年度決算7件は第416回通常会議（2026年11月30日）で認定済みです。</p> : null}
+      {slug==="utsunomiya-city" ? <p className={styles.attention}>宇都宮市議会は議員別賛否を公式の賛否表で公表しています。議長を除く43人分を議案40件分登録し、会派別は議員別からの集計です。表決方法は会議録未収録のため未確定（unknown）です。令和7年度決算は認定済みです。</p> : null}
+      <p><Link href="/assemblies">59議会の一覧に戻る</Link></p>
       <nav aria-label="ページ内のセクション">
         <a href="#basic">基本情報</a> ／ <a href="#proposals">会期と議案</a> ／ <a href="#votes">表決</a> ／ <a href="#expenses">政務活動費</a> ／ <a href="#trips">視察</a> ／ <a href="#disclosure">情報公開</a>
       </nav>

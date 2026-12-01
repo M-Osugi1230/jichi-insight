@@ -1,3 +1,5 @@
+import ibarakiPrefectureMunicipality from "../../../data/reviewed/ibaraki-prefecture/municipality.json";
+import tochigiPrefectureMunicipality from "../../../data/reviewed/tochigi-prefecture/municipality.json";
 import tokushimaPrefectureMunicipality from "../../../data/reviewed/tokushima-prefecture/municipality.json";
 import tokushimaCityMunicipality from "../../../data/reviewed/tokushima-city/municipality.json";
 import kochiPrefectureMunicipality from "../../../data/reviewed/kochi-prefecture/municipality.json";
@@ -120,6 +122,8 @@ const staticRoutes = [
   "/municipalities/aomori-prefecture",
   "/municipalities/kagawa-prefecture",
   "/municipalities/ehime-prefecture",
+  "/municipalities/ibaraki-prefecture",
+  "/municipalities/tochigi-prefecture",
   "/municipalities/tokushima-prefecture",
   "/municipalities/kochi-prefecture",
   "/municipalities/hiroshima-prefecture",
@@ -185,6 +189,8 @@ lastModifiedByRoute.set("/municipalities/iwate-prefecture", iwatePrefectureMunic
 lastModifiedByRoute.set("/municipalities/morioka-city", moriokaCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-prefecture", aomoriPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-city", aomoriCityMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/ibaraki-prefecture", ibarakiPrefectureMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/tochigi-prefecture", tochigiPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/tokushima-prefecture", tokushimaPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/tokushima-city", tokushimaCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/kochi-prefecture", kochiPrefectureMunicipality.last_verified_at);
