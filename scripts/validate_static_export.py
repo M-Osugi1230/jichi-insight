@@ -2256,7 +2256,7 @@ def validate_tohoku_cluster_export() -> list[str]:
     promises_page = EXPORT_ROOT / "promises/index.html"
     if promises_page.is_file():
         html = normalized_html(promises_page)
-        for marker in ("696件", "69件"):
+        for marker in ("708件", "69件"):
             if marker not in html:
                 failures.append(f"Promises page missing updated count: {marker}")
     return failures
