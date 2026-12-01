@@ -1,0 +1,99 @@
+[
+  {
+    "as_of": "2026-12-01",
+    "assembly_id": "jp-local-080004-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-080004-assembly-2023-disclosure-profile",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "議員名簿（選挙区別、令和8年9月1日現在）に全議員を選挙区・会派・当選回数付きで掲載。定数62人・現員59人と明記されている。",
+        "source_url": "https://www.pref.ibaraki.jp/gikai/meibo/meibo_1.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "議員名簿から会派別人数が読み取れる（令和8年9月1日現在: いばらき自民党41、公明党4、国民民主党4、茨城無所属・政策の会4、日本共産党1、市民ネットワーク1、日本維新の会1、無所属3の計59人）。",
+        "source_url": "https://www.pref.ibaraki.jp/gikai/meibo/meibo_1.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "常任委員会6、特別委員会3、議会運営委員会、情報委員会の委員名簿が掲載されている。",
+        "source_url": "https://www.pref.ibaraki.jp/gikai/meibo/meibo_2.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "proposals_and_results",
+        "note": "定例会ごとに概要ページが設けられ、議案の議事日程（会議録）と結果（可決された意見書・採択した請願・採決態度へのリンク）が掲載される。",
+        "source_url": "https://www.pref.ibaraki.jp/gikai/outline/r8/teireikai1.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "会期ごとに「議案等に対する各会派等の採決態度」をPDFで公表し、会派等（無所属は議員個人）の態度（○賛成・×反対）と議決結果を掲載する。ただし本会議の表決自体は会議録上、挙手または異議なしにより行われており、同表は投票記録そのものではない。",
+        "source_url": "https://www.pref.ibaraki.jp/gikai/outline/r8/saiketsutaido1.pdf"
+      },
+      {
+        "availability": "not_published",
+        "granularity": "none",
+        "item": "member_votes",
+        "note": "会派所属議員の個人別の賛否は公表されていない。採決態度表で個人名の列があるのは無所属議員のみで、議員別表決の公表制度はない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "political_activity_expense_reports",
+        "note": "政務活動費のページに年度ごとの収支報告書（会派単位。1人会派を含む）と成果報告書へのリンクを掲載。令和7年度は12単位分を確認した。",
+        "source_url": "https://www.pref.ibaraki.jp/gikai/seikatu/index.htm"
+      },
+      {
+        "availability": "not_published",
+        "granularity": "none",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書の写しのオンライン公表は確認できなかった（公表ページに掲載されるのは収支報告書と成果報告書）。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "none",
+        "item": "inspection_trip_reports",
+        "note": "議員派遣・委員会視察の結果一覧の公式公表は確認できなかった（常任委員会の県内調査は映像配信があるが、派遣結果の報告書一覧はない）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "会議録検索システムで本会議・委員会の会議録を検索・閲覧できる。",
+        "source_url": "https://www.pref.ibaraki.dbsr.jp/"
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "session_broadcast",
+        "note": "本会議および予算特別委員会の状況は議会中継で配信される（定例会概要ページに案内がある）。",
+        "source_url": "https://www.pref.ibaraki.jp/gikai/outline/r8/teireikai1.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "petition_results",
+        "note": "請願一覧・陳情一覧のページがあり、採択した請願は定例会概要ページに掲載される。令和8年第1回定例会で議決された請願はなく、令和8年請願第1号・第2号は第2回定例会で採択された。",
+        "source_url": "https://www.pref.ibaraki.jp/gikai/kensaku/seigan.htm"
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "ibaraki-pref-assembly-top",
+      "ibaraki-pref-assembly-roster"
+    ]
+  }
+]

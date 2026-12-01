@@ -1,0 +1,104 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "mito-city-assembly-structure",
+     "mito-city-assembly-members"
+    ],
+    "statement": "任期は2023年5月29日から2027年5月28日。市議会のしくみ・議員名簿で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "mito-city-assembly-structure",
+     "mito-city-shisei-gaiyo-2026-gikai"
+    ],
+    "statement": "定数は条例定数・現員とも28人。市議会のしくみと令和8年度版市政概要（議会）の「条例定数28人」で確認した。棚卸し段階で伝えられた45人は水戸市の数ではなく、本登録では28人を採用した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "mito-city-assembly-factions"
+    ],
+    "statement": "会派構成は会派等別名簿（令和8年9月30日現在）により、NEXT310が9人、魁，水戸が6人、公明党水戸市議会が5人、日本共産党水戸市議団が3人、立憲みとが2人、国民民主党みと・水政会・みと元気プロジェクトが各1人の計28人として登録した。議長の袴塚孝雄は魁，水戸、副議長の鈴木宣子は公明党水戸市議会に含まれる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "mito-city-assembly-structure",
+     "mito-city-assembly-committees"
+    ],
+    "statement": "常任委員会は総務環境・文教福祉・産業消防・建設企業の4委員会（各7人）と議会運営委員会。市議会のしくみと委員会名簿で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_method",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "mito-city-assembly-results-2026-3",
+     "mito-city-assembly-results-index",
+     "mito-city-assembly-dayori-257",
+     "mito-city-assembly-minutes-search"
+    ],
+    "statement": "水戸市議会は議案ごとの議員別賛否を公表していない。議決結果一覧（令和8年第3回定例会・令和8年第1回定例会とも）は件名と議決結果のみの一覧で、議会報第257号にも賛否表はない。そのため全39件の表決は member_vote_availability=not_published、totals=null とし、賛否表の性質の判定材料（会議録）も令和8年第3回定例会分が未収録のため、method は unknown とした。未公表の賛否は復元していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expenses_scope",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "mito-city-shisei-gaiyo-2026-gikai"
+    ],
+    "statement": "政務活動費は会派（所属議員が3人未満の会派を含む）に対し、所属議員1人当たり月額9万円を半期ごと（4月・10月）に交付する（令和8年度版市政概要・議会）。収支報告書のWeb公表は確認できなかったため、金額レコードは作成せず、開示プロファイルに未公表として記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "membership_changes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "mito-city-assembly-speech-notice-2026-3",
+     "mito-city-assembly-factions"
+    ],
+    "statement": "発言通告書の発言順序（代表質問・一般質問、9月14〜16日）では、NEXT310の所属議員が政和維新・水戸みらい・自民党の各会派表記で掲載されている。9月30日現在の会派等別名簿ではこれらがNEXT310（9人）に統合されており、会期中に会派の再編があったことがうかがえるが、再編の正確な日付は公表資料では確定できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "petition_system",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "mito-city-assembly-petition-guide",
+     "mito-city-assembly-petition-results-2026-3",
+     "mito-city-assembly-petition-status"
+    ],
+    "statement": "水戸市では請願・陳情のいずれも、要件を満たせば本会議の議題となり、委員会審査を経て本会議が採択・不採択等の結論を出す（「請願・陳情について」）。そのため陳情も請願と同じく kind=petition で登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-082015-assembly-2023",
+  "open_questions": [
+   "議決結果一覧の性質（起立採決等の方法）は、令和8年第3回定例会の会議録が会議録検索システムに収録された後に突合して確定する（Issue #706 で追跡）。現時点では全voteのmethodをunknownとしている。",
+   "会派構成の変動時期：発言通告書（質問日9月14〜16日）では政和維新・水戸みらい・自民党の表記が使われ、9月30日現在の会派等別名簿ではNEXT310（9人）となっている。合流・結成の正確な日付は公表資料で確定できていない（Issue #706 で追跡）。",
+   "継続審査となった請願2件・陳情3件の結論は後続の会期で更新する（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-082015-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
