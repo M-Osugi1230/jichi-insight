@@ -18,9 +18,10 @@ because the file is large, and digest capture is left to
 stage 3. The term end is stated directly in the federation of
 prefectural election commissions' governor list; the term start
 is a construction from the previous term's expiry and stays an
-open question. The FY2022-FY2024 settlements and the plan
-review are out of this stage's scope and are left to a later
-stage-1 extension.
+open question. The FY2022-FY2024 settlements were registered
+afterwards in the stage-1 extension (see
+test_issue1188_ibaraki_prefecture_stage1_settlements.py); the
+plan review is stage 2.
 """
 from __future__ import annotations
 
@@ -45,7 +46,7 @@ def test_municipality_identity() -> None:
     assert municipality["name_ja"] == "茨城県"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["last_verified_at"] == "2026-12-01"
 
 
@@ -124,14 +125,15 @@ def test_manifesto_source_search_registration() -> None:
 
     catalog = load_json(ROOT / "data" / "catalog" / "executive_sources.json")
     record = next(r for r in catalog["records"] if r["id"] == BULLETIN)
-    # The bulletin PDF is large and its SHA-256 is not yet
-    # recorded; stage 3 captures it.
-    assert "SHA-256は未取得" in record["notes"]
+    # The bulletin PDF is large and its SHA-256 was not
+    # recorded at stage 1; stage 3 (Issue #1188) captured it
+    # (7,411,594 bytes; stage-0 open question OQ-3).
+    assert "2cc1b552bbeab6a5afebffdd5f0cde4e9b8e3ae236637937c8cd2f18d9909e2e" in record["notes"]
 
 
 def test_finance_source_catalog_shape() -> None:
     catalog = load_json(ROOT / "data" / "catalog" / "ibaraki_prefecture_finance_sources.json")
     assert catalog["scope"] == "cluster25-ibaraki-deep-dive"
-    assert len(catalog["records"]) == 4
+    assert len(catalog["records"]) == 11
     assert all(r["municipality_key"] == "ibaraki-prefecture" for r in catalog["records"])
     assert all(r["review_status"] == "reviewed" for r in catalog["records"])

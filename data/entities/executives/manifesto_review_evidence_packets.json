@@ -2038,5 +2038,90 @@
       "選挙公報の掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-ibaraki-pref-2025-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-080004-2025",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "大井川かずひこ候補欄は選挙公報（全2ページ）の1ページ目中段に配置され、大見出し「活力があり県民が日本一幸せな県を目指して。」、番号付きの4つのボックス（01 新しい豊かさ・02 新しい安心安全・03 新しい人財育成・04 新しい夢・希望）、下部の「主な実績」4ブロックと、右端の候補者名の見出し・顔写真・プロフィールで構成されている。",
+        "source_ids": [
+          "ibaraki-pref-governor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ）の1ページ目中段の大井川かずひこ候補欄。",
+        "decision": "accepted",
+        "review_note": "2026年12月1日に描画画像（全体200dpi・候補者欄400dpi）で候補者欄の構成を確認し、複数解像度で照合した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "番号付きの4つのボックスは見出しと○項目を一体で各1レコードとし、計4レコードを作成した。大見出し（標語）、「主な実績」4ブロック（過去の実績の提示）、候補者名の見出し・写真・プロフィールは公約として分割しなかった。",
+        "source_ids": [
+          "ibaraki-pref-governor-election-2025-bulletin"
+        ],
+        "location_note": "候補者欄の大見出し・4つのボックス・実績欄とその他の構成要素。",
+        "decision": "accepted",
+        "review_note": "登録単位は、高知県知事（番号付きの柱）・岩手県知事（主題ブロック）の先例に倣った境界判断であり、open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は茨城県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは県選管の候補者情報ページに現在も掲載されており、同ページから直接取得した（全2ページ、7,411,594バイト、SHA-256: 2cc1b552bbeab6a5afebffdd5f0cde4e9b8e3ae236637937c8cd2f18d9909e2e）。段階1ではファイルが大きく取得が完了せずダイジェストは未記録であったため、段階3の着手時（2026年12月1日）に取得を完了し、SHA-256を出典レコードに記録した（段階0の OQ-3 の解消）。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "ibaraki-pref-governor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報の表頭と県選管の候補者情報ページ上の掲載URL、段階1の出典レコードに基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      }
+    ],
+    "open_questions": [
+      "登録単位（番号付きボックスのボックス単位）は既存の段階3の先例に倣った境界判断であり、資料上の項目境界の解釈が変われば見直す。",
+      "候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-tochigi-pref-2024-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-090000-2024",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "福田とみかず候補欄は選挙公報（全2ページ）の1ページ目上段に配置され、大見出し「未来への投資」〜共に創る とちぎの明日〜、候補者名「福田とみかず」の見出しと顔写真（無所属、昭和28年5月21日生）、番号付きの5つの柱（見出し＋本文1段落、縦書き）と、下部の選挙事務所の連絡先で構成されている。",
+        "source_ids": [
+          "tochigi-pref-governor-election-2024-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ）の1ページ目上段の福田とみかず候補欄。",
+        "decision": "accepted",
+        "review_note": "2026年12月1日に描画画像（全体200dpi・候補者欄400dpi）で候補者欄の構成を確認し、複数解像度で照合した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "番号付きの5つの柱は見出しと本文を一体で各1レコードとし、計5レコードを作成した。大見出し（標語）、候補者名の見出し・写真・プロフィール、選挙事務所の連絡先は公約として分割しなかった。",
+        "source_ids": [
+          "tochigi-pref-governor-election-2024-bulletin"
+        ],
+        "location_note": "候補者欄の大見出し・5つの柱・連絡先欄とその他の構成要素。",
+        "decision": "accepted",
+        "review_note": "登録単位は、高知県知事（番号付きの柱）・岩手県知事（主題ブロック）の先例に倣った境界判断であり、open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は栃木県選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは県選管の知事選挙特設サイトに現在も掲載されており、同サイトから直接取得した（全2ページ、3,556,528バイト、SHA-256: a9278043346394a8031e5fe5d241f87ee31a63ed2571c0e11ddcc35a9157e5a8）。段階3の着手時（2026年12月1日）に再取得したファイルのハッシュが、段階1で登録した出典レコードの取得記録と一致することを確認した。候補者欄は画像形式のため、登録文はPDFの描画画像（全体200dpi・候補者欄400dpi）の目視転記を正とし、複数解像度で照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "tochigi-pref-governor-election-2024-bulletin"
+        ],
+        "location_note": "選挙公報の表頭と県選管の特設サイト上の掲載URL、段階1の出典レコードの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+      }
+    ],
+    "open_questions": [
+      "登録単位（番号付きの柱の柱単位）は既存の段階3の先例に倣った境界判断であり、資料上の項目境界の解釈が変われば見直す。",
+      "栃木県の段階2（計画項目の登録）が未実施のため事業接続は行っていない。対応する事業が登録されれば接続を検討する。",
+      "候補者の公式サイト等に掲載された詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
