@@ -125,9 +125,10 @@ def test_manifesto_source_search_registration() -> None:
 
     catalog = load_json(ROOT / "data" / "catalog" / "executive_sources.json")
     record = next(r for r in catalog["records"] if r["id"] == BULLETIN)
-    # The bulletin PDF is large and its SHA-256 is not yet
-    # recorded; stage 3 captures it.
-    assert "SHA-256は未取得" in record["notes"]
+    # The bulletin PDF is large and its SHA-256 was not
+    # recorded at stage 1; stage 3 (Issue #1188) captured it
+    # (7,411,594 bytes; stage-0 open question OQ-3).
+    assert "2cc1b552bbeab6a5afebffdd5f0cde4e9b8e3ae236637937c8cd2f18d9909e2e" in record["notes"]
 
 
 def test_finance_source_catalog_shape() -> None:
