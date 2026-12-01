@@ -11,12 +11,14 @@ directly in the Ibaraki Prefectural Government's official list
 of municipal executives (as of 2026-11-01); the term start
 (2023-05-29) is constructed as the day after the previous
 term's expiry. The vote count (Takahashi 67,194, Ouchi 24,788)
-is carried only as the agreeing figure of two major newspaper
-reports: the city election commission's own results document
-could not be located on the city's current official site, so
-the count is NOT treated as officially confirmed and the
-official confirmation (the commission's FY2023 annual report)
-is left as an open question. The 2023 election bulletin could
+was initially carried only as the agreeing figure of two major
+newspaper reports, because the city election commission's own
+results document could not be located at stage 1. A 2026-12-02
+recheck located the city's official results page (the
+投・開票状況 page, still live), whose final count table prints
+the same figures plus 2,294 invalid ballots; the evidence
+packet now treats the count as officially confirmed with that
+page as the primary source. The 2023 election bulletin could
 not be located on the current official pages either, so the
 manifesto search is recorded as follow_up_required for the
 full stage-3 search and no promises are created.
@@ -126,13 +128,17 @@ def test_mito_mayor_term_and_votes() -> None:
     packet = next(p for p in packets if p["subject_id"] == term["id"])
     claims = {claim["field"]: claim for claim in packet["claims"]}
     # The vote count has no field on the term record; it is kept
-    # in the evidence packet as the agreeing figure of two
-    # newspaper reports (67,194 votes), explicitly NOT as an
-    # officially confirmed value: the commission's own results
-    # document has not been located, so the valid-vote checksum
-    # is still open.
+    # in the evidence packet. Stage 1 carried it as the agreeing
+    # figure of two newspaper reports; the 2026-12-02 recheck
+    # located the city's official results page, so the packet
+    # now records it as officially confirmed (the valid-vote
+    # checksum against the candidate figures passes; the printed
+    # turnout differs by one ballot, as recorded in the packet).
     assert "67,194票" in claims["election_date"]["statement"]
-    assert "報道値" in claims["election_date"]["statement"]
+    assert "公式確定値" in claims["election_date"]["statement"]
+    assert claims["election_date"]["source_ids"][0] == (
+        "mito-city-mayor-election-2023-results"
+    )
     assert claims["term_end"]["source_ids"] == ["mito-mayor-term-expiry-list"]
     assert packet["open_questions"]
 
