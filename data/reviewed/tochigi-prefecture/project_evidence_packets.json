@@ -1,0 +1,1697 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略1「人づくり戦略」のプロジェクト1-1である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト1-1の正式名称は「こどもぎゅーっとちぎ実現プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第1位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標6件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "本プロジェクトの目標は「結婚、妊娠・出産の希望をかなえ、喜びのある子育てを支援し、家庭や保育所、学校等に加え、社会全体でこどもたちを育てる環境づくりを推進します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は9件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「婚姻率（人口千人対）」（成果指標）：現状値 2024年 3.6、目標値 2030年 現状値より増加、出典 厚生労働省「人口動態統計」／No.2「とちぎ結婚支援センターの会員同士の成婚数」（取組指標）：現状値 2024年 298組、目標値 2030年 600組、出典 栃木県生活文化スポーツ部集計／No.3「結婚サポーターの登録数」（取組指標）：現状値 2024年 未公表（－）、目標値 2030年 10,000人、出典 栃木県生活文化スポーツ部集計／No.4「合計特殊出生率」（成果指標）：現状値 2024年 1.15、目標値 2030年 1.35、出典 厚生労働省「人口動態統計」／No.5「産後ケア利用率」（取組指標）：現状値 2024年 22.1%、目標値 2030年 30%、出典 栃木県保健福祉部集計／No.6「待機児童数（保育所等・放課後児童クラブ）」（取組指標）：現状値 2025年（保育所）／2024年（放課後） （保育所）3人 （放課後）76人（全国14位）、目標値 2030年（保育所）／2029年（放課後） （保育所）0人 （放課後）0人、出典 こども家庭庁「保育所等利用待機児童数調査」「放課後児童健全育成事業実施状況」／No.7「児童虐待死者数」（成果指標）：現状値 2024年 0人、目標値 2030年 0人、出典 栃木県保健福祉部集計／No.8「ヤングケアラーＬＩＮＥ相談登録件数」（取組指標）：現状値 2024年 未公表（－）、目標値 2030年 330件、出典 栃木県保健福祉部集計／No.9「要支援児童の居場所事業実施市町数」（取組指標）：現状値 2024年 7市町、目標値 2030年 25市町、出典 栃木県保健福祉部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-kodomo-gyutto-tochigi",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-kodomo-gyutto-tochigi",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略1「人づくり戦略」のプロジェクト1-2である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト1-2の正式名称は「女性・若者活躍応援プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第2位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標8件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "本プロジェクトの目標は「働きやすさや働きがいの向上、アンコンシャス・バイアス（無意識の思い込み）やジェンダー・ギャップの解消、若者の活動支援等により、女性や若者に選ばれる地域づくりを推進します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は11件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「総労働時間」（成果指標）：現状値 2024年 1,673時間、目標値 2030年 1,650時間、出典 栃木県「毎月勤労統計調査」／No.2「男性の育児休業取得率」（取組指標）：現状値 2024年 50%、目標値 2030年 85%、出典 栃木県「労働環境等調査」／No.3「男女生き活き企業認定企業数」（取組指標）：現状値 2024年 342社、目標値 2030年 650社、出典 栃木県生活文化スポーツ部集計／No.4「社会全体における男女の地位が平等と感じる人の割合」（成果指標）：現状値 2025年 12.1%、目標値 2030年 現状値より増加、出典 栃木県「県政世論調査」／No.5「固定的な性別役割分担意識（「男は外で働き、女は家庭を守るべき」との考え方に「賛成」と回答した人等）の割合」（取組指標）：現状値 2025年 21.6%、目標値 2030年 現状値より減少、出典 栃木県「県政世論調査」／No.6「女性管理職を登用している企業の割合」（取組指標）：現状値 2024年 45.6%、目標値 2030年 58%、出典 栃木県「労働環境等調査」／No.7「女性の平均勤続年数」（取組指標）：現状値 2024年 10.9年、目標値 2030年 11.5年、出典 栃木県「労働環境等調査」／No.8「若者（20歳～29歳）（日本人）の社会増減数（県外からの転入者数－県外への転出者数）」（成果指標）：現状値 2024年 -2,309人、目標値 2030年 -1,150人、出典 総務省「住民基本台帳人口移動報告」／No.9「県内大学生・短大生の県内就職率」（取組指標）：現状値 2024年 41.7%、目標値 2030年 50%、出典 大学コンソーシアムとちぎ「県内・県外別就職者数」／No.10「社会貢献活動（ボランティアなど）に参加しているこども・若者の割合」（取組指標）：現状値 2025年 55.3%、目標値 2030年 60%、出典 栃木県保健福祉部集計／No.11「とちぎ若者応援団登録企業・団体等数」（取組指標）：現状値 2024年 19者、目標値 2030年 40者、出典 栃木県生活文化スポーツ部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-women-youth-activity",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-women-youth-activity",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略1「人づくり戦略」のプロジェクト1-3である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト1-3の正式名称は「未来を拓く人材育成プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第3位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標9件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "本プロジェクトの目標は「こどもたちを取り巻く環境が多様化・複雑化する中、こどもたちがそれぞれの豊かな可能性を開花させ、幸せや生きがいを感じながら人生を送るとともに、多様な人々と協働しながら未来を描く力を育む教育の充実を図ります。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は12件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「「授業では、課題の解決に向けて、自分で考え、自分から取り組んでいた」の質問に肯定的に回答した児童生徒の割合」（成果指標）：現状値 2025年 小82.2% 中80.9%、目標値 2030年 小85.0% 中85.0%、出典 文部科学省「全国学力・学習状況調査」／No.2「「総合的な探究の時間」を通じて、探究的な力が身に付いたと回答した生徒の割合」（取組指標）：現状値 2025年 未公表（－）、目標値 2030年 高85.0%、出典 栃木県教育委員会集計／No.3「「自分には、よいところがあると思う」の質問に肯定的に回答した児童生徒の割合」（取組指標）：現状値 2025年 小88.4% 中88.0%、目標値 2030年 小90.0% 中90.0%、出典 文部科学省「全国学力・学習状況調査」／No.4「「ICT機器を活用することで、自分の考えや意見を分かりやすく伝えることができるか」の質問に肯定的に回答した児童生徒の割合」（取組指標）：現状値 2025年 小79.9% 中80.8%、目標値 2030年 小85.0% 中86.0%、出典 ～2025年：文部科学省「全国学力・学習状況調査」2026年～：栃木県教育委員会集計／No.5「「授業にICTを活用して指導することができるか」の質問に肯定的に回答した教員の割合」（取組指標）：現状値 2024年 小85.3% 中79.6% 高77.1% 特75.1%、目標値 2030年 小95.0% 中90.0% 高85.0% 特85.0%、出典 文部科学省「学校における教育の情報化の実態等に関する調査」／No.6「英検３級相当以上（中３）、英検準２級相当以上（高３）の生徒の割合」（取組指標）：現状値 2024年 中41.9% 高50.1%、目標値 2030年 中55.0% 高60.0%、出典 文部科学省「英語教育実施状況調査」／No.7「学校内外の機関等で専門的な相談・指導等を受けていない不登校児童生徒の割合」（成果指標）：現状値 2024年 小42.3% 中46.2% 高35.2%、目標値 2030年 小20.0% 中20.0% 高20.0%、出典 文部科学省「児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査」／No.8「高等学校において、個別の教育支援計画を作成する必要があると判断した生徒のうち、実際に作成されている人数の割合」（取組指標）：現状値 2024年 高69.4%、目標値 2030年 高90.0%、出典 栃木県教育委員会「高等学校における特別支援教育に関する実態調査」／No.9「｢困りごとや不安がある時に、先生や学校にいる大人にいつでも相談できる｣の質問に対して、｢当てはまる｣と回答した児童生徒の割合」（取組指標）：現状値 2025年 小35.8% 中33.9% 高－%、目標値 2030年 小53.0% 中51.0% 高50.0%、出典 小・中学校：文部科学省「全国学力・学習状況調査」高等学校：栃木県教育委員会集計／No.10「「仕事と仕事以外の生活のバランスに満足しているか」の質問に肯定的に回答した教職員の割合」（成果指標）：現状値 2025年 小66.7% 中56.4% 高66.6% 特73.1%、目標値 2030年 小80.0% 中80.0% 高80.0% 特80.0%、出典 栃木県教育委員会集計／No.11「１箇月時間外在校等時間が45時間以下の教職員の割合」（取組指標）：現状値 2025年 小51.5% 中34.9% 高67.0% 特86.8%、目標値 2030年 小100.0% 中100.0% 高100.0% 特100.0%、出典 栃木県教育委員会集計／No.12「教材研究や授業準備、児童・生徒指導に充てる時間を十分確保できていると感じている教員の割合」（取組指標）：現状値 2025年 未公表（－）、目標値 2030年 小80.0% 中80.0% 高80.0% 特80.0%、出典 栃木県教育委員会集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-future-talent-education",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-future-talent-education",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略2「産業成長戦略」のプロジェクト2-1である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト2-1の正式名称は「未来を築く産業創出・成長プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第4位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標8件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "本プロジェクトの目標は「本県産業の持続的な発展に向けて、新たな技術・サービスを提供する次世代産業の創出、ものづくり産業の更なる振興や中小企業・小規模事業者の支援、戦略的な企業誘致の推進及び産業人材の確保・育成等により、本県経済の活性化を図ります。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は11件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「製造品出荷額等」（成果指標）：現状値 2023年 98,895億円、目標値 2029年 118,085億円、出典 総務省「経済構造実態調査」資／No.2「付加価値創出に取り組むものづくり企業等の数（スマートファクトリー化や製造工程脱炭素化などに取り組む企業）」（取組指標）：現状値 2024年 676者、目標値 2030年 850者、出典 料栃木県産業労働観光部集計編／No.3「企業立地件数（累計）」（取組指標）：現状値 2020－2024年 153件、目標値 2026－2030年 170件、出典 経済産業省「工場立地動向調査」／No.4「事業承継診断数」（取組指標）：現状値 2024年 4,196件、目標値 2030年 4,800件、出典 栃木県事業承継・引継ぎ支援センター集計／No.5「特定創業支援等事業による証明書発行件数」（取組指標）：現状値 2024年 86件、目標値 2030年 105件、出典 栃木県産業労働観光部集計／No.6「従業員一人当たり売上高」（成果指標）：現状値 2023年 35,243千円、目標値 2029年 52,890千円、出典 経済産業省「企業活動基本調査」／No.7「AI又はIoTを導入する事業所の割合」（取組指標）：現状値 2024年 27.6%、目標値 2030年 50%、出典 栃木県産業労働観光部集計／No.8「地域経済牽引事業計画承認件数（累計）」（取組指標）：現状値 2020－2024年 31件、目標値 2026－2030年 52件、出典 栃木県産業労働観光部集計／No.9「就業率（15歳以上人口）」（成果指標）：現状値 2024年 62.4%、目標値 2030年 65.5%、出典 総務省「労働力調査」／No.10「とちぎUIターン就職促進協定締結校における本県へのUIターン率」（取組指標）：現状値 2024年 31.9%、目標値 2030年 35.5%、出典 栃木県産業労働観光部集計／No.11「産業技術専門校におけるリスキリング関係講座（在職者訓練）の受講者数（累計）」（取組指標）：現状値 2020－2024年 3,293人、目標値 2026－2030年 4,300人、出典 栃木県産業労働観光部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-industry-creation-growth",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-industry-creation-growth",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略2「産業成長戦略」のプロジェクト2-2である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト2-2の正式名称は「元気に輝く農林業実現プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第5位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標4件・取組指標9件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "本プロジェクトの目標は「多様な人材が集い、いきいきと活躍できる環境の実現をはじめ、先端技術を活用した次世代農業やスマート林業の展開、気候変動への適応技術の確立による生産者の稼ぐ力の向上などを通じて、農林業の力強い持続的な成長を目指します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は13件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「農業経営体当たりの農業産出額」（成果指標）：現状値 2023年 1,038万円、目標値 2029年 1,500万円、出典 農林水産省「農業産出額及び生産農業所得」／No.2「園芸産出額」（取組指標）：現状値 2023年 908億円、目標値 2029年 1,250億円、出典 農林水産省「農業産出額及び生産農業所得」／No.3「いちご産出額」（取組指標）：現状値 2023年 277億円、目標値 2029年 350億円、出典 農林水産省「農業産出額及び生産農業所得」／No.4「１ha以上の水田整備面積」（取組指標）：現状値 2024年 1,902ha、目標値 2030年 2,800ha、出典 栃木県農政部集計／No.5「林業産出額」（成果指標）：現状値 2023年 114億円、目標値 2029年 131億円、出典 農林水産省「農林水産統計」／No.6「スマート林業技術導入事業体数」（取組指標）：現状値 2024年 8社、目標値 2030年 30社、出典 栃木県環境森林部集計／No.7「素材生産量（民有林）」（取組指標）：現状値 2024年 537千㎥、目標値 2030年 650千㎥、出典 農林水産省「木材統計」／No.8「新規就農者数（累計）」（成果指標）：現状値 2020－2024年 1,740人、目標値 2026－2030年 2,500人、出典 栃木県農政部集計／No.9「新規雇用就農者数（累計）」（取組指標）：現状値 2020－2024年 637人、目標値 2026－2030年 900人、出典 栃木県農政部集計／No.10「法人経営体数」（取組指標）：現状値 2023年 546経営体、目標値 2029年 750経営体、出典 栃木県農政部集計／No.11「新規林業就業者数（累計）」（成果指標）：現状値 2020－2024年 249人、目標値 2026－2030年 280人、出典 栃木県環境森林部集計／No.12「林業従事者における若年層就業者率（35歳未満）」（取組指標）：現状値 2024年 23%、目標値 2030年 25%、出典 栃木県環境森林部集計／No.13「林業大学校長期課程修了者数（累計）」（取組指標）：現状値 2024年 21人、目標値 2030年 90人、出典 栃木県環境森林部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-agriculture-forestry-vitality",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-agriculture-forestry-vitality",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略2「産業成長戦略」のプロジェクト2-3である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト2-3の正式名称は「とちぎの魅力を生かした観光立県・国際戦略プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第6位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標9件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "本プロジェクトの目標は「優れた歴史遺産や豊かな自然等の観光資源、東京圏との近接性等の強みを生かした観光地づくりと国内外からの観光誘客に取り組むとともに、県内企業の海外展開支援や、県産品・県産農産物の魅力と実力を活かした海外市場への展開により、県内産業の発展と地域の活性化を図ります。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は12件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「観光消費額」（成果指標）：現状値 2024年 9,656億円、目標値 2030年 9,706億円、出典 観光庁「共通基準による観光客入込客統計」／No.2「消費単価（国内旅行）」（取組指標）：現状値 2024年 3.2万円、目標値 2030年 4.3万円、出典 観光庁「旅行・観光消費動向調査」／No.3「消費単価（インバウンド）」（取組指標）：現状値 2024年 3万円、目標値 2030年 3.9万円、出典 観光庁「インバウンド消費動向調査」／No.4「外国人宿泊数」（取組指標）：現状値 2024年 28万人、目標値 2030年 31万人、出典 栃木県「観光客入込数・宿泊数推定調査」／No.5「日光国立公園訪日外国人利用者数（千人）」（取組指標）：現状値 2024年 428千人、目標値 2030年 572千人、出典 環境省推計値／No.6「海外取引（輸出又は輸入）を行う県内企業数」（成果指標）：現状値 2023年 317社、目標値 2029年 332社、出典 栃木県「国際経済交流調査」／No.7「輸出入実績のない企業のうち、輸出入に関心がある企業数」（取組指標）：現状値 2023年 20社、目標値 2029年 31社、出典 栃木県「国際経済交流調査」／No.8「フードバレー海外販路開拓部会会員数」（取組指標）：現状値 2024年 116社、目標値 2030年 170社、出典 栃木県産業労働観光部集計／No.9「農産物輸出額」（成果指標）：現状値 2024年 8.2億円、目標値 2030年 15億円、出典 栃木県農政部集計／No.10「牛肉の輸出額」（取組指標）：現状値 2024年 5.6億円、目標値 2030年 8億円、出典 栃木県農政部集計／No.11「いちごの輸出額」（取組指標）：現状値 2024年 0.7億円、目標値 2030年 3億円、出典 栃木県農政部集計／No.12「輸出拡大に係る計画が承認された産地数（フラッグシップ輸出産地・輸出事業計画承認産地）」（取組指標）：現状値 2024年 6産地、目標値 2030年 25産地、出典 栃木県農政部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-a",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-tourism-international-strategy",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-tourism-international-strategy",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略3「健康・共生戦略」のプロジェクト3-1である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト3-1の正式名称は「健康長寿いきいきプロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第7位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標7件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「すべての県民が若い頃から良好な食生活や運動習慣を日常的に取り入れるなど、一人ひとりに応じた健康的な生活習慣を実践できる取組やそれを支える環境づくりを一体的に実施し、疾病の予防・早期発見等を推進することにより、健康寿命の延伸を図ります。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は10件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「健康寿命」（成果指標）：現状値 2022年 男性73.06年（全国10位） 女性75.36年（全国30位）、目標値 2028年 現状値より増加、出典 厚生労働省公表／No.2「健康経営事業所数」（取組指標）：現状値 2024年 712事業所、目標値 2030年 1,000事業所、出典 栃木県保健福祉部集計／No.3「食環境の向上を目指すまちづくりに取り組む市町数」（取組指標）：現状値 2025年 未公表（－）、目標値 2030年 12市町、出典 栃木県保健福祉部集計／No.4「食環境づくりに取り組む事業所数」（取組指標）：現状値 2025年 未公表（－）、目標値 2030年 70事業所、出典 栃木県保健福祉部集計、厚生労働省公表／No.5「健康長寿高齢者の割合」（成果指標）：現状値 2023年 91.6%、目標値 2029年 現状値より増加、出典 栃木県保健福祉部集計／No.6「とちぎフレイル予防サポーター・リーダー（食生活改善推進員）の養成数」（取組指標）：現状値 2024年 467人、目標値 2030年 770人、出典 栃木県保健福祉部集計／No.7「フレイル予防教室参加者数」（取組指標）：現状値 2024年 10,937人、目標値 2030年 19,000人、出典 栃木県保健福祉部集計／No.8「三大死因（がん・心疾患・脳卒中）による死者数（人口10万人対、年齢調整死亡率）」（成果指標）：現状値 2023年 531.3人、目標値 2029年 現状値より減少、出典 栃木県保健福祉部集計／No.9「特定健康診査実施率」（取組指標）：現状値 2023年 60.8%、目標値 2029年 70%、出典 厚生労働省公表／No.10「糖尿病性腎症による新規透析導入患者数」（取組指標）：現状値 2023年 272人、目標値 2029年 260人、出典 栃木県臓器移植推進協会集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-healthy-longevity",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-healthy-longevity",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略3「健康・共生戦略」のプロジェクト3-2である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト3-2の正式名称は「地域を支える医療・介護推進プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第8位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標11件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「県民が生涯にわたって住み慣れた地域で安心して暮らすことができるよう、地域の実情に応じた地域包括ケアシステムの構築を進めるとともに、その重要な要素である医療・介護提供体制の充実・強化を図ります。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は14件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「希望する場所で医療・介護を受けることができると考えている県民の割合」（成果指標）：現状値 2025年 未公表（－）、目標値 2030年 初回調査値より増加、出典 栃木県「県政世論調査」／No.2「人生会議（ACP）の認知度」（取組指標）：現状値 2025年 21%、目標値 2030年 現状値より増加、出典 栃木県「県政世論調査」／No.3「医療と介護が連携して行った退院指導を受けた患者数」（取組指標）：現状値 2023年 387人/月、目標値 2029年 570人/月、出典 厚生労働省「医療計画作成支援データブック（NDB）」／No.4「在宅ターミナルケアを受けた患者数」（取組指標）：現状値 2023年 203人/月、目標値 2029年 350人/月、出典 厚生労働省「医療計画作成支援データブック（NDB）」／No.5「介護予防につながる通いの場への高齢者の参加率」（取組指標）：現状値 2023年 4.9%、目標値 2029年 8%、出典 厚生労働省「介護予防・日常生活支援総合事業（地域支援事業）の実施状況に関する調査」／No.6「救命救急センターの応需率」（成果指標）：現状値 2024年 82.2%、目標値 2030年 87%、出典 厚生労働省「救命救急センターの充実段階評価」／No.7「医療施設従事医師数（人口10万人対）」（取組指標）：現状値 2024年 244.3人、目標値 2030年 283.6人、出典 厚生労働省「医師・歯科医師・薬剤師統計」／No.8「就業看護職員数」（取組指標）：現状値 2024年 26,272人、目標値 2030年 現状値より増加、出典 栃木県保健福祉部集計／No.9「特定行為研修修了看護師の就業者数」（取組指標）：現状値 2024年 227人、目標値 2029年 442人、出典 栃木県保健福祉部集計／No.10「救急搬送患者受入促進医療機関数」（取組指標）：現状値 2024年 42施設、目標値 2030年 48施設、出典 栃木県保健福祉部集計／No.11「介護職員数（要介護（要支援）認定者１万人対）」（成果指標）：現状値 2023年 2,845人、目標値 2029年 現状値より増加、出典 厚生労働省「介護サービス施設・事業所調査」、厚生労働省「介護保険事業状況報告」／No.12「介護員養成研修の初任者研修課程の修了者数」（取組指標）：現状値 2023年 899人、目標値 2029年 977人、出典 栃木県保健福祉部集計／No.13「栃木県介護生産性向上総合相談センターへの相談件数」（取組指標）：現状値 2024年 未公表（－）、目標値 2030年 200件、出典 栃木県保健福祉部集計／No.14「とちぎ介護人材育成認証制度の認証法人数」（取組指標）：現状値 2024年 53法人、目標値 2030年 84法人、出典 栃木県保健福祉部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-medical-care-community",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-medical-care-community",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略3「健康・共生戦略」のプロジェクト3-3である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト3-3の正式名称は「共に支え、共に生きる社会実現プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第9位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標2件・取組指標7件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「年齢や障害の有無、国籍、性別などにかかわらず、すべての人が地域社会の中で共に支え合い、安心して暮らし、あらゆる場で活躍できる社会の実現を推進します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は9件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「困ったときに、家族・親族以外で相談できるところ（相手）がいない県民の割合」（成果指標）：現状値 2025年 14.7%、目標値 2030年 現状値より減少、出典 栃木県「県政世論調査」／No.2「包括的支援体制の調整役となる相談支援コーディネーターの数」（取組指標）：現状値 2024年 90人、目標値 2030年 340人、出典 栃木県保健福祉部集計／No.3「つながりサポーター養成数」（取組指標）：現状値 2024年 未公表（－）、目標値 2030年 4,000人、出典 栃木県保健福祉部集計／No.4「「高齢者、障害者、外国人等を含むあらゆる人々が、地域を構成する一員として共に活躍できる社会となっている」と感じている県民の割合」（成果指標）：現状値 2025年 未公表（－）、目標値 2030年 初回調査値より増加、出典 栃木県「県政世論調査」／No.5「高齢者の社会貢献活動参加率」（取組指標）：現状値 2025年 53.1%、目標値 2030年 現状値より増加、出典 栃木県「県政世論調査」／No.6「障害者の地域生活移行者数（累計）」（取組指標）：現状値 2024年 10人、目標値 2026年 30人、出典 厚生労働省「第７期障害福祉計画及び第３期障害児福祉計画に係る実施状況報告」／No.7「在県外国人支援に係る人材の登録者数（トランスレーター、災害時外国人サポーター、やさしい日本語普及員、外国人キーパーソン、ホストファミリー、オンライン日本語学習支援者）」（取組指標）：現状値 2024年 808人、目標値 2030年 1,100人、出典 栃木県生活文化スポーツ部集計／No.8「民間企業における障害者の雇用率」（取組指標）：現状値 2024年 2.48%、目標値 2030年 2.8%、出典 厚生労働省公表／No.9「外国人雇用事業所数」（取組指標）：現状値 2024年 5,150所、目標値 2030年 7,310所、出典 厚生労働省公表"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-inclusive-community",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-inclusive-community",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略4「安全・安心戦略」のプロジェクト4-1である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト4-1の正式名称は「危機管理・災害対応力強化プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第10位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標2件・取組指標4件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「近年発生が想定される大規模な自然災害に備えるため、「自助・共助・公助」が連携したソフト対策の充実・強化により、県民一人ひとりの防災意識を高めるとともに、災害等の危機事象に強い地域社会と災害対応体制を構築します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は6件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「普段から災害に備えている県民の割合」（成果指標）：現状値 2025年 67.6%、目標値 2030年 85%、出典 栃木県「県政世論調査」／No.2「地区防災計画の策定数」（取組指標）：現状値 2024年 186件、目標値 2030年 480件、出典 栃木県危機管理防災局調査／No.3「自主防災組織の平均訓練回数」（取組指標）：現状値 2024年 0.36回/年、目標値 2030年 1回/年、出典 消防庁公表／No.4「スフィア基準を満たす避難所を整備するための災害用物資・資機材の備蓄を行っている市町数」（成果指標）：現状値 2024年 0市町、目標値 2030年 25市町、出典 内閣府公表／No.5「物流事業者と連携した物資拠点運営市町数」（取組指標）：現状値 2024年 2市町、目標値 2030年 25市町、出典 栃木県危機管理防災局集計／No.6「避難所のレイアウトに基づく避難所設置運営訓練実施市町数」（取組指標）：現状値 2024年 18市町、目標値 2030年 25市町、出典 内閣府公表"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-crisis-disaster-management",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-crisis-disaster-management",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略4「安全・安心戦略」のプロジェクト4-2である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト4-2の正式名称は「いのちと暮らしを守る県土づくりプロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第11位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標6件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「頻発・激甚化する自然災害から県民の「命」や「財産」はもとより、日々の「暮らし」や「生業」を守るため、予防保全の観点やグリーンインフラの活用等も踏まえながら、社会資本の整備・保全などのハード対策やソフト対策を計画的に推進し、災害に強く、日本一安全で安心な県土の構築を目指します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は9件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「県土強靱化に資する道路・河川等整備完了率」（成果指標）：現状値 2024年 未公表（－）、目標値 2030年 100%、出典 栃木県県土整備部集計／No.2「広域道路ネットワークを構成する主要路線の整備延長」（取組指標）：現状値 2025年 未公表（－）、目標値 2030年 10km、出典 栃木県県土整備部集計／No.3「河川における優先整備区間の整備延長」（取組指標）：現状値 2024年 90.4km、目標値 2030年 120km、出典 栃木県県土整備部集計／No.4「栃木県が管理する公共土木施設の長寿命化対策完了率」（成果指標）：現状値 2024年 19.7%、目標値 2030年 100%、出典 栃木県県土整備部集計／No.5「橋梁の長寿命化対策実施数」（取組指標）：現状値 2024年 41橋、目標値 2030年 217橋、出典 栃木県県土整備部集計／No.6「砂防関係施設の長寿命化対策実施数」（取組指標）：現状値 2024年 1箇所、目標値 2030年 12箇所、出典 栃木県県土整備部集計／No.7「新規建設業就業者数（累計）」（成果指標）：現状値 2020－2024年 637人、目標値 2026－2030年 643人、出典 栃木県県土整備部集計／No.8「建設系以外の高校へのＰＲ強化率」（取組指標）：現状値 2024年 0%、目標値 2030年 100%、出典 栃木県県土整備部集計／No.9「公共工事における現場見学会等の開催件数」（取組指標）：現状値 2024年 43件、目標値 2030年 50件、出典 栃木県県土整備部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-safe-land-infrastructure",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-safe-land-infrastructure",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略4「安全・安心戦略」のプロジェクト4-3である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト4-3の正式名称は「みんなで創る安全・安心プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第12位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標8件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「県民一人ひとりが犯罪や交通事故、消費者トラブルなどの身近な危険から自らを守る意識を高め、行動するとともに、地域全体が連携して支え合うことで、誰もが安心して穏やかに暮らせる社会を実現します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は11件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「刑法犯認知件数」（成果指標）：現状値 2024年 12,163件、目標値 2030年 11,000件、出典 栃木県警察本部「犯罪統計」／No.2「刑法犯検挙率」（取組指標）：現状値 2024年 35.3%、目標値 2030年 40%、出典 栃木県警察本部「犯罪統計」／No.3「再犯防止推進計画を策定した市町数（単独計画以外も含む）」（取組指標）：現状値 2024年 14市町、目標値 2030年 25市町、出典 栃木県生活文化スポーツ部集計／No.4「交通事故死者数」（成果指標）：現状値 2025年 69人、目標値 2030年 60人、出典 栃木県警察本部「交通年鑑」／No.5「交通事故重傷者数」（取組指標）：現状値 2025年 520人、目標値 2030年 500人、出典 栃木県警察本部「交通年鑑」／No.6「自転車のヘルメット着用率」（取組指標）：現状値 2025年 13.2%、目標値 2030年 38%、出典 警察庁「自転車乗車用ヘルメット着用率調査結果」／No.7「通学路等の歩道整備延長」（取組指標）：現状値 2025年 未公表（－）、目標値 2030年 60km、出典 栃木県県土整備部集計／No.8「事故危険箇所の対策箇所数（累計）」（取組指標）：現状値 2024年 56箇所、目標値 2030年 71箇所、出典 栃木県県土整備部集計／No.9「１年以内に消費者トラブルにあった経験を持つ県民の割合」（成果指標）：現状値 2025年 未公表（－）、目標値 2030年 初回調査値より減少、出典 栃木県「県政世論調査」／No.10「消費者教育の受講者数」（取組指標）：現状値 2024年 16,519人、目標値 2030年 18,300人、出典 栃木県生活文化スポーツ部集計／No.11「消費者安全確保地域協議会を設置した市町数」（取組指標）：現状値 2024年 10市町、目標値 2030年 16市町、出典 栃木県生活文化スポーツ部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-community-safety",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-community-safety",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略5「地域・環境戦略」のプロジェクト5-1である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト5-1の正式名称は「ふるさとの魅力創造プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第13位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標7件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「文化・スポーツ等の地域資源の活用や大規模イベント・国際会議の誘致等により、関係人口の創出と地域活性化を図るとともに、地域の魅力を高め、栃木県への愛着と誇りを育むことにより、国内外にその魅力を広く発信し、“訪れたい・住みたい・住み続けたいとちぎ”の実現を目指します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は10件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「都道府県間人口移動数（日本人）」（成果指標）：現状値 2024年 -2,464人、目標値 2030年 -1,232人、出典 総務省「住民基本台帳人口移動報告」／No.2「県民愛着度」（取組指標）：現状値 2025年 73.8%、目標値 2030年 現状値より増加、出典 栃木県「県政世論調査」／No.3「県及び市町で受け付けた移住相談件数」（取組指標）：現状値 2024年 9,633件、目標値 2030年 13,500件、出典 総務省「移住・定住に関する調査」／No.4「文化・芸術活動（鑑賞を含む）実施率」（成果指標）：現状値 2025年 65.4%、目標値 2030年 71%、出典 栃木県「県政世論調査」／No.5「県内公立文化施設入館者数」（取組指標）：現状値 2024年 80.8万人、目標値 2030年 82万人、出典 栃木県生活文化スポーツ部集計／No.6「県主催のメディア芸術事業への参加者数」（取組指標）：現状値 2025年 未公表（－）、目標値 2030年 180人、出典 栃木県生活文化スポーツ部集計／No.7「日光杉並木街道保護活動の支援者数」（取組指標）：現状値 2024年 539人、目標値 2030年 595人、出典 栃木県生活文化スポーツ部集計／No.8「スポーツ活動実施率」（成果指標）：現状値 2025年 56.1%、目標値 2030年 70%、出典 栃木県「県政世論調査」／No.9「スポーツ合宿等の相談団体数」（取組指標）：現状値 2024年 238団体、目標値 2030年 400団体、出典 栃木県生活文化スポーツ部集計／No.10「栃木県障害者スポーツ大会参加者数」（取組指標）：現状値 2024年 1,276人、目標値 2030年 1,500人、出典 栃木県保健福祉部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-hometown-charm-creation",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-hometown-charm-creation",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略5「地域・環境戦略」のプロジェクト5-2である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト5-2の正式名称は「スマートで暮らしやすい「まち」づくりプロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第14位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標6件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「地域の特性に応じた機能が集積したコンパクトな拠点の形成や公共交通サービスの確保・充実により、持続可能でにぎわいのある誰もが暮らしやすい「まち」づくりを推進します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は9件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「鉄道・バス等の利用者数」（成果指標）：現状値 2023年 21.1万人/日、目標値 2029年 24.6万人/日、出典 栃木県県土整備部集計／No.2「公共交通に関する満足度」（取組指標）：現状値 2025年 59.2%、目標値 2030年 60%、出典 栃木県「県政世論調査」／No.3「多様な関係者の連携による公共交通にかかわる取組件数（累計）」（取組指標）：現状値 2024年 48件、目標値 2030年 100件、出典 栃木県県土整備部集計／No.4「立地適正化計画策定市町数」（成果指標）：現状値 2024年 16市町、目標値 2030年 21市町、出典 栃木県県土整備部集計／No.5「空家等管理活用支援法人の指定法人数（累計）」（取組指標）：現状値 2024年 3法人、目標値 2030年 15法人、出典 栃木県県土整備部集計／No.6「下水道普及率」（取組指標）：現状値 2024年 70.4%、目標値 2030年 73.2%、出典 栃木県県土整備部集計／No.7「地域の課題解決等に資するデジタル技術を活用した取組数（累計）」（成果指標）：現状値 2025年 131件、目標値 2030年 306件、出典 内閣官房・内閣府公表／No.8「産学官連携による地域ＤＸ推進体制に参加する企業等数（累計）」（取組指標）：現状値 2024年 未公表（－）、目標値 2030年 280者、出典 栃木県総合政策部集計／No.9「研修等によるデジタル人材育成数（累計）」（取組指標）：現状値 2024年 811人、目標値 2030年 5,400人、出典 栃木県総合政策部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-smart-livable-town",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-smart-livable-town",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "計画書第2部の体系（重点戦略5―プロジェクト15）、計画書資料編「成果指標・取組指標一覧」の表構造（重点戦略―プロジェクト―指標）、および段階1の plan_review。",
+        "review_note": "指標一覧は重点戦略・プロジェクトごとに指標を設定しており、プロジェクトが計画自身の登録単位である。段階0棚卸しでは重点戦略が第一候補とされたが、指標の帰属単位がプロジェクトであるため、プロジェクトを登録単位とし、重点戦略は parent_policy として保持した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "登録単位は新とちぎ未来創造プランのプロジェクトとし、本件は重点戦略5「地域・環境戦略」のプロジェクト5-3である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "計画書第2部のプロジェクト見出し、および概要版のプロジェクト見出し。",
+        "review_note": "プロジェクト名は計画書の印字どおりに転記した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト5-3の正式名称は「次世代につなぐ環境立県プロジェクト」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "data/catalog/tochigi_prefecture_priority_project_selection.json（母集団は15プロジェクトの全件）。",
+        "review_note": "選定による抽出は行わず、計画の掲載順に全プロジェクトを登録した。金額順・規模順では選んでいない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトは母集団15プロジェクトのうち掲載順第15位であり、全件登録の対象である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "計画書第2部および概要版のプロジェクトページ（プロジェクトの目標）。",
+        "review_note": "プロジェクトの目標は計画書の文章を転記した。成果指標3件・取組指標6件の対応は資料編「成果指標・取組指標一覧」の表の罫線（結合セル境界）で確認した。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "本プロジェクトの目標は「県民一人ひとりが、温室効果ガスの排出削減などによるカーボンニュートラルの推進や廃棄物等の発生抑制などによる循環型社会の形成のほか、豊かな自然環境の保全・活用などに取り組むことにより、次世代を切り拓く環境立県とちぎを目指します。」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（出典欄）。",
+        "review_note": "指標一覧の出典欄は統計の出所（調査名・集計主体）であり、プロジェクト単位の担当部局の公表ではないため null とした。推測で補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "プロジェクト単位の担当部局は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "計画書および県の予算公表資料。",
+        "review_note": "プロジェクト単位の予算額・決算額の公式な対応表（合計額）は公表されていないため、金額は接続せず欠損として明示した。0では補完しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b"
+        ],
+        "statement": "プロジェクト単位の予算額は公表されていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "計画書第2部（進行管理の記述）および評価会議設置要綱。",
+        "review_note": "評価会議の仕組みは公表されているが、計画初年度であり、プロジェクト単位の公式評価はまだ公表されていないため null とした。",
+        "source_ids": [
+          "tochigi-pref-plan-page"
+        ],
+        "statement": "プロジェクト単位の公式評価は未公表である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "計画書資料編「成果指標・取組指標一覧」（冊子pp.108〜112）。",
+        "review_note": "指標の名称・現状値・目標値・目標値の考え方・出典を印字どおりに転記した。現状値が「－」の指標は baseline を not_published とし値を登録していない。進捗（実績値）の公表はまだないため全指標 actuals 空・not_assessable。",
+        "source_ids": [
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本プロジェクトの成果指標・取組指標は9件である（進捗未公表のため全件 actuals 空・assessment は not_assessable）。No.1「温室効果ガス排出量削減率（2013年度比）」（成果指標）：現状値 2022年 20.2%、目標値 2028年 43%、出典 栃木県環境森林部集計／No.2「再生可能エネルギー導入容量」（取組指標）：現状値 2024年 376kW、目標値 2030年 420kW、出典 資源エネルギー庁公表／No.3「乗用車保有台数に占める電動車の割合」（取組指標）：現状値 2023年 22.3%、目標値 2029年 53%、出典 一般財団法人自動車検査登録情報協会「低公害車の燃料別・車種別保有台数」、軽自動車検査協会「管轄別、燃料別保有車両数バックナンバー」／No.4「県内で排出された一般廃棄物及び産業廃棄物の最終処分量」（成果指標）：現状値 2023年 133千t 一廃56千t 産廃77千t、目標値 2029年 120千t 一廃45千t 産廃75千t、出典 栃木県環境森林部集計／No.5「資源循環に関する環境学習実施数」（取組指標）：現状値 2024年 11,820人、目標値 2030年 12,000人、出典 栃木県環境森林部集計／No.6「サーキュラーエコノミー動静脈産業マッチング件数（累計）」（取組指標）：現状値 2024年 未公表（－）、目標値 2030年 20件、出典 栃木県環境森林部集計／No.7「30by30自然共生サイト認定数（累計）」（成果指標）：現状値 2024年 7件、目標値 2030年 19件、出典 環境省公表／No.8「みどりづくり活動団体数」（取組指標）：現状値 2024年 454団体、目標値 2030年 1,000団体、出典 栃木県環境森林部集計／No.9「自然公園入込数（千人）」（取組指標）：現状値 2024年 17,993千人、目標値 2030年 19,000千人、出典 栃木県産業労働観光部集計"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "docs/VERIFICATION_CRITERIA.md の段階2基準、および段階1の plan_review（本登録で更新）。",
+        "review_note": "登録単位は公式資料の構造と公式評価の公表単位に一致させた。版をまたぐ対応付けは行っていない。本登録のレビュー・昇格判断は、所有者が2026-11-15に Muse へ委任した権限に基づくものであり、所有者本人のレビューではない。所有者本人のレビューとして記録しない。",
+        "source_ids": [
+          "tochigi-pref-plan-page",
+          "tochigi-pref-plan-part2-b",
+          "tochigi-pref-plan-indicators"
+        ],
+        "statement": "本登録は検証基準の段階2基準に基づき一次資料（県公式の計画ページ・計画書・指標一覧）で確認した。本登録のレビュー・昇格は所有者から Muse へ委任された判断に基づく（所有者本人のレビューではない）。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-project-2026-environment-next-generation",
+    "open_questions": [
+      "成果指標・取組指標の実績値（進捗）は計画初年度のため未公表。県の評価会議による評価の公表後に actuals と assessment を更新する。",
+      "プロジェクト単位の金額（予算額・決算額）が公式の対応表とともに公表された場合は接続する。",
+      "プロジェクト単位の担当部局が公表された場合は responsible_department を接続する。",
+      "段階3（知事公約）の登録後に、本プロジェクトと公約の公式対応が確認できたものは related_promise_ids へ接続する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-project-2026-environment-next-generation",
+    "subject_type": "project"
+  }
+]
