@@ -1,0 +1,104 @@
+[
+  {
+    "as_of": "2026-12-01",
+    "assembly_id": "jp-local-090000-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-090000-assembly-2023-disclosure-2026",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "会派別議員名簿・50音別議員名簿が県議会公式サイトで公開されている。令和8年4月20日現在で定数50名・現員45名（欠員5名）、任期は令和9年4月29日までと印字されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "会派別議員名簿に7会派の構成が掲載されている（とちぎ自民党議員会29名・民主市民クラブ5名・公明党栃木県議会議員会3名・県民クラブ3名・夢と希望あふれる栃木を創る会3名・日本維新の会1名・日本共産党栃木県議団1名）。令和7年度に政務活動費の交付を受けたえがおの会は、令和8年4月20日現在の名簿に掲載されていない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "委員会ページと第415回通常会議の付託表で、常任委員会6（県政経営・生活保健福祉・農林環境・経済企業・県土整備・文教警察）、議会運営委員会、予算特別委員会・決算特別委員会の構成を確認できる。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "proposals_and_results",
+        "note": "議案書（知事提出議案・追加議案）と会議録検索システムの議案議決結果一覧で、第415回通常会議の議案と議決結果を確認できる。報告第1号から第4号・報告追第1号・報告追第2号は報告事項で議決対象ではないため登録していない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "「議案に対する各会派の採決態度」PDFで、議決日ごとに7会派の記号（○＝賛成、×＝反対、－＝棄権）が公表されている。請願・陳情については記号は委員会審査結果への賛否（○＝賛成、×＝反対、－＝棄権）を示す。本登録では印字どおりに記録し、解釈の置き換えはしていない。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "議員別の賛否は公表されていないため、本登録では復元していない（会派別の採決態度のみを登録）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "political_activity_expense_reports",
+        "note": "政務活動費は会派に交付され（月額30万円×所属議員数）、会派別の収支報告書が県議会公式サイトで公開されている。令和7年度分は8会派分が公開され、公式集計（交付額174,600,000円・支出額141,825,545円・返還額32,774,455円）と全区分で一致することを検算した。",
+        "source_url": null
+      },
+      {
+        "availability": "restricted",
+        "granularity": "document",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書等の写しはWeb公開されておらず、議事堂4階の議会図書室での閲覧のみ可能である。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "assembly",
+        "item": "inspection_trip_reports",
+        "note": "議員派遣は議案として議決・公表されるが、派遣や視察の報告書の公表ページは県議会公式サイトで確認できなかったため、視察レコードは登録していない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "会議録検索システムで平成11年以降の本会議会議録が公開されている。第415回通常会議分の収録は本登録時点で確認できず、採決態度表の性質（表決方法）の会議録との突合は後続確認事項とした。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "本会議のインターネット中継（ライブ・録画）が県議会公式サイトから提供されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "petition_results",
+        "note": "請願・陳情の審査結果は会議録検索システムの請願・陳情ページで公表されている。第415回通常会議では陳情4件（第31号は継続審査、第33号は採択、第34号・第35号は不採択）が扱われた。陳情第32号は第414回通常会議で不採択となったものである。",
+        "source_url": null
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "tochigi-pref-assembly-roster-factions",
+      "tochigi-pref-assembly-committees",
+      "tochigi-pref-assembly-session-415",
+      "tochigi-pref-assembly-415-faction-positions-2026-10-13",
+      "tochigi-pref-assembly-415-petition-results",
+      "tochigi-pref-assembly-activity-expense-reports-fy2025",
+      "tochigi-pref-assembly-minutes-system"
+    ]
+  }
+]

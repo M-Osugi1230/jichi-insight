@@ -1,0 +1,77 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term_and_seats",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tochigi-pref-assembly-roster-factions"
+        ],
+        "statement": "栃木県議会の定数は50名、現員は45名（令和8年4月20日現在）。議員の任期は2027年4月29日までと会派別議員名簿に印字されている。任期開始日2023年4月30日は前任期の満了日（2023年4月29日）の翌日として確定した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tochigi-pref-assembly-roster-factions"
+        ],
+        "statement": "会派は7会派で、構成はとちぎ自民党議員会29名・民主市民クラブ5名・公明党栃木県議会議員会3名・県民クラブ3名・夢と希望あふれる栃木を創る会3名・日本維新の会1名・日本共産党栃木県議団1名である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "electoral_districts",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tochigi-pref-assembly-roster-names"
+        ],
+        "statement": "選挙区は16で、50音別議員名簿に各議員の選挙区（宇都宮市・上三川町、足利市、栃木市、佐野市、鹿沼市、日光市、小山市・野木町、真岡市、大田原市、矢板市、那須塩原市・那須町、さくら市・塩谷郡、那須烏山市・那珂川町、芳賀郡、壬生町、下野市）が印字されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tochigi-pref-assembly-committees",
+          "tochigi-pref-assembly-415-standing-referral"
+        ],
+        "statement": "委員会は議会運営委員会、常任委員会6（県政経営・生活保健福祉・農林環境・経済企業・県土整備・文教警察）、予算特別委員会・決算特別委員会の9つである。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-assembly-2023",
+    "open_questions": [
+      "令和8年10月13日分の採決態度表（知事提出議案）のテキスト層には、民主市民クラブの列の下に白色で不可視の注記（○と－の人数らしき表記）が含まれていた。可視の公表内容ではないため登録には用いていない。公表資料の改訂や会議録の収録時に再確認する。",
+      "議員派遣・視察の報告書の公表ページは確認できなかった。公表が確認できたら視察レコードを追加する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session_dates",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "tochigi-pref-assembly-session-415",
+          "tochigi-pref-assembly-bill-results-415"
+        ],
+        "statement": "令和8年度栃木県議会第415回通常会議の会期は2026年9月17日から10月13日までで、第415回通常会議ページと議案議決結果一覧で確認した。"
+      }
+    ],
+    "id": "evidence-jp-local-090000-assembly-2023-session-2026-09",
+    "open_questions": [
+      "第415回通常会議の本会議会議録が会議録検索システムに収録されたら、採決態度表の性質を突合して method を追認する（Issue #706）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-090000-assembly-2023-session-2026-09",
+    "subject_type": "session"
+  }
+]
