@@ -1,0 +1,127 @@
+{
+ "issue": 1228,
+ "municipality_id": "jp-local-170003",
+ "municipality_key": "ishikawa-prefecture",
+ "population": {
+  "description": "石川県成長戦略（2023年9月策定、2023年度〜2032年度）の8つの戦略（6つの戦略と2つの横断的戦略）を母集団とする。計画の体系は基本目標―8戦略―施策―主要目標・KPIであり、KPIは計画書付属「主要目標とKPI」に戦略・施策ごとに設定され（印字211行）、県は年度ごとの実施状況で同じ指標群について実績値と達成状況を公表している。登録単位は戦略とし（段階0棚卸しと段階1の plan_review で方針を定め、段階2で冊子と実施状況により確定）、母集団の全8戦略を登録した。2026年3月の知事交代後に成長戦略の改定・見直しが公表されていないことを県公式で確認し、現行戦略を正本とした。Phase 9で登録済みの目標記述9件は目標文の登録であり、本登録（戦略とKPIの構造化登録）とは重複しない。",
+  "fiscal_year": 2026,
+  "project_count": 8,
+  "source_ids": [
+   "ishikawa-growth-strategy-portal",
+   "ishikawa-growth-strategy-booklet",
+   "ishikawa-growth-strategy-kpi-list",
+   "ishikawa-growth-strategy-fy2025-status"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "initial",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である8つの戦略の全件を、計画の掲載順（戦略1→6、横断的戦略1→2）に登録した。金額順・規模順では選んでいない。各戦略のKPIは、計画書「主要目標とKPI」に当該戦略の指標として公表された指標のうち、再掲を除く固有の指標の全件とした（固有の指標174件。再掲は主たる配置の戦略でのみ登録し、二重登録していない）。県立看護大学における国家試験の合格率は、実施状況の付属一覧が看護師・保健師・助産師の職種ごとに実績値と達成状況を示すため、3件に分けて登録し、KPIは計176件となった。横断的戦略2の指標は全て他の戦略からの再掲のため、同戦略のKPIは0件である。"
+ },
+ "selections": [
+  {
+   "area_number": 1,
+   "official_title": "新たな時代を捉えて飛躍・成長する産業づくり",
+   "project_id": "jp-local-170003-project-2026-strategy-1-industry-growth",
+   "selection_basis": "登録単位は成長戦略の戦略であり、母集団8戦略の全てを登録対象とした。本戦略は計画書第5章の戦略1で、計画の掲載順では第1位。KPIは25件を登録した。",
+   "series_id": "jp-local-170003-project-series-strategy-1-industry-growth",
+   "source_ids": [
+    "ishikawa-growth-strategy-portal",
+    "ishikawa-growth-strategy-booklet",
+    "ishikawa-growth-strategy-kpi-list",
+    "ishikawa-growth-strategy-fy2025-status"
+   ]
+  },
+  {
+   "area_number": 2,
+   "official_title": "収益力の高い農林水産業と次世代につなぐ農山漁村づくり",
+   "project_id": "jp-local-170003-project-2026-strategy-2-agriculture-forestry-fisheries",
+   "selection_basis": "登録単位は成長戦略の戦略であり、母集団8戦略の全てを登録対象とした。本戦略は計画書第5章の戦略2で、計画の掲載順では第2位。KPIは19件を登録した。",
+   "series_id": "jp-local-170003-project-series-strategy-2-agriculture-forestry-fisheries",
+   "source_ids": [
+    "ishikawa-growth-strategy-portal",
+    "ishikawa-growth-strategy-booklet",
+    "ishikawa-growth-strategy-kpi-list",
+    "ishikawa-growth-strategy-fy2025-status"
+   ]
+  },
+  {
+   "area_number": 3,
+   "official_title": "個性と魅力にあふれる交流盛んな地域づくり",
+   "project_id": "jp-local-170003-project-2026-strategy-3-exchange-region",
+   "selection_basis": "登録単位は成長戦略の戦略であり、母集団8戦略の全てを登録対象とした。本戦略は計画書第5章の戦略3で、計画の掲載順では第3位。KPIは51件を登録した。",
+   "series_id": "jp-local-170003-project-series-strategy-3-exchange-region",
+   "source_ids": [
+    "ishikawa-growth-strategy-portal",
+    "ishikawa-growth-strategy-booklet",
+    "ishikawa-growth-strategy-kpi-list",
+    "ishikawa-growth-strategy-fy2025-status"
+   ]
+  },
+  {
+   "area_number": 4,
+   "official_title": "石川の未来を切り拓く人づくり",
+   "project_id": "jp-local-170003-project-2026-strategy-4-human-development",
+   "selection_basis": "登録単位は成長戦略の戦略であり、母集団8戦略の全てを登録対象とした。本戦略は計画書第5章の戦略4で、計画の掲載順では第4位。KPIは15件を登録した。",
+   "series_id": "jp-local-170003-project-series-strategy-4-human-development",
+   "source_ids": [
+    "ishikawa-growth-strategy-portal",
+    "ishikawa-growth-strategy-booklet",
+    "ishikawa-growth-strategy-kpi-list",
+    "ishikawa-growth-strategy-fy2025-status"
+   ]
+  },
+  {
+   "area_number": 5,
+   "official_title": "温もりのある社会づくり",
+   "project_id": "jp-local-170003-project-2026-strategy-5-warm-society",
+   "selection_basis": "登録単位は成長戦略の戦略であり、母集団8戦略の全てを登録対象とした。本戦略は計画書第5章の戦略5で、計画の掲載順では第5位。KPIは30件を登録した。",
+   "series_id": "jp-local-170003-project-series-strategy-5-warm-society",
+   "source_ids": [
+    "ishikawa-growth-strategy-portal",
+    "ishikawa-growth-strategy-booklet",
+    "ishikawa-growth-strategy-kpi-list",
+    "ishikawa-growth-strategy-fy2025-status"
+   ]
+  },
+  {
+   "area_number": 6,
+   "official_title": "安全・安心かつ持続可能な地域づくり",
+   "project_id": "jp-local-170003-project-2026-strategy-6-safety-sustainability",
+   "selection_basis": "登録単位は成長戦略の戦略であり、母集団8戦略の全てを登録対象とした。本戦略は計画書第5章の戦略6で、計画の掲載順では第6位。KPIは29件を登録した。",
+   "series_id": "jp-local-170003-project-series-strategy-6-safety-sustainability",
+   "source_ids": [
+    "ishikawa-growth-strategy-portal",
+    "ishikawa-growth-strategy-booklet",
+    "ishikawa-growth-strategy-kpi-list",
+    "ishikawa-growth-strategy-fy2025-status"
+   ]
+  },
+  {
+   "area_number": 7,
+   "official_title": "デジタル活用の推進",
+   "project_id": "jp-local-170003-project-2026-cross-strategy-1-digital",
+   "selection_basis": "登録単位は成長戦略の戦略であり、母集団8戦略の全てを登録対象とした。本戦略は計画書第5章の横断的戦略1で、計画の掲載順では第7位。KPIは7件を登録した。",
+   "series_id": "jp-local-170003-project-series-cross-strategy-1-digital",
+   "source_ids": [
+    "ishikawa-growth-strategy-portal",
+    "ishikawa-growth-strategy-booklet",
+    "ishikawa-growth-strategy-kpi-list",
+    "ishikawa-growth-strategy-fy2025-status"
+   ]
+  },
+  {
+   "area_number": 8,
+   "official_title": "カーボンニュートラルの推進",
+   "project_id": "jp-local-170003-project-2026-cross-strategy-2-carbon-neutral",
+   "selection_basis": "登録単位は成長戦略の戦略であり、母集団8戦略の全てを登録対象とした。本戦略は計画書第5章の横断的戦略2で、計画の掲載順では第8位。KPIは0件を登録した。",
+   "series_id": "jp-local-170003-project-series-cross-strategy-2-carbon-neutral",
+   "source_ids": [
+    "ishikawa-growth-strategy-portal",
+    "ishikawa-growth-strategy-booklet",
+    "ishikawa-growth-strategy-kpi-list",
+    "ishikawa-growth-strategy-fy2025-status"
+   ]
+  }
+ ]
+}

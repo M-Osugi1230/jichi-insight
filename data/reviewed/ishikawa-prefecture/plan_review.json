@@ -1,9 +1,9 @@
 {
  "id": "phase27-ishikawa-plan-review",
  "name_ja": "石川県",
- "next_action": "Stage 2: fix the registration unit against the plan book (the eight strategies as projects; the fourteen major goals and their KPIs as indicators), first confirming on official pages whether the Growth Strategy is revised under Governor Yamano, then register the baseline and target values from the plan's KPI list. Stage 3 registers Governor Yamano's promises from the 2026 election bulletin; stage 4 covers the prefectural assembly.",
+ "next_action": "Stage 2 complete (Issue #1228): the eight strategies are registered as projects and the 176 KPIs as indicators with FY2025 implementation-status actuals and converted prefectural achievement ratings; no post-handover revision of the Growth Strategy had been published as of 2026-12-02. Stage 3 registers Governor Yamano's promises from the 2026 election bulletin; stage 4 covers the prefectural assembly.",
  "official_code": "170003",
- "quality_boundary": "The prefecture's top-level plan is the Ishikawa Prefecture Growth Strategy (adopted September 2023, FY2023-FY2032), the comprehensive plan that forms the basis of prefectural administration, under the basic goal of creating an Ishikawa future toward the highest level of well-being in Japan; it also serves as the prefecture's machi-hito-shigoto creation comprehensive strategy. This review fixes that identity, the eight-strategy structure (six strategies plus two cross-cutting strategies) with fourteen major goals and KPIs, and the annual implementation-status reporting (summary and detailed editions) as the progress-governance form; it does not evaluate the plan's content or progress. The Phase 9 programme already registered nine target statements taken from the plan's general remarks (data/reviewed/phase9/17.json, with a Phase 11 normalization); both are untouched, and the stage-2 registration must neither duplicate nor contradict them. The plan was adopted under the previous governor, Hase Hiroshi; whether it is revised after the March 2026 change of governor is checked at the start of stage 2.",
+ "quality_boundary": "The prefecture's top-level plan is the Ishikawa Prefecture Growth Strategy (adopted September 2023, FY2023-FY2032), the comprehensive plan that forms the basis of prefectural administration, under the basic goal of creating an Ishikawa future toward the highest level of well-being in Japan; it also serves as the prefecture's machi-hito-shigoto creation comprehensive strategy. This review fixes that identity, the eight-strategy structure (six strategies plus two cross-cutting strategies) with fourteen major goals and KPIs, and the annual implementation-status reporting (summary and detailed editions) as the progress-governance form; it does not evaluate the plan's content or progress. The Phase 9 programme already registered nine target statements taken from the plan's general remarks (data/reviewed/phase9/17.json, with a Phase 11 normalization); both are untouched, and the stage-2 registration must neither duplicate nor contradict them. The plan was adopted under the previous governor, Hase Hiroshi; whether it is revised after the March 2026 change of governor is checked at the start of stage 2. Stage 2 (Issue #1228) registered the eight strategies as projects and the plan book's KPI list as indicators: baselines and targets follow the plan book as adopted, actuals and achievement ratings follow the FY2025 implementation-status report; where the two publications differ, the difference is recorded in each KPI's definition rather than silently harmonized. Stage 2 (Issue #1228) registered the eight strategies as projects and the plan book's KPI list as indicators: baselines and targets follow the plan book as adopted, actuals and achievement ratings follow the FY2025 implementation-status report; where the two publications differ, the difference is recorded in each KPI's definition rather than silently harmonized.",
  "records": [
   {
    "decision": "accepted",
@@ -21,9 +21,9 @@
    "evidence_location": "成長戦略冊子本体の目次・第5章「戦略と施策」および分割公表資料「主要目標とKPI」",
    "evidence_role": "policy_structure",
    "id": "ishikawa-plan-policy-structure",
-   "review_note": "6つの戦略と2つの横断的戦略の名称・順序は計画ページの分割ダウンロード一覧と冊子本体で確認した。主要目標14件の総数は段階0棚卸しで計画本文により確認した値であり、段階2の登録時に冊子本体で再検証する。",
+   "review_note": "6つの戦略と2つの横断的戦略の名称・順序は計画ページの分割ダウンロード一覧と冊子本体で確認した。主要目標14件とKPIの件数は、段階2で冊子「主要目標とKPI」の印字行を全件転記・重複排除して再検証した。",
    "source_url": "https://www.pref.ishikawa.lg.jp/kikaku/keikaku/documents/ishikawakenseichosenryaku_syousai_1.pdf",
-   "statement": "成長戦略の政策体系は、第5章で『1 新たな時代を捉えて飛躍・成長する産業づくり』『2 収益力の高い農林水産業と次世代につなぐ農山漁村づくり』『3 個性と魅力にあふれる交流盛んな地域づくり』『4 石川の未来を切り拓く人づくり』『5 温もりのある社会づくり』『6 安全・安心かつ持続可能な地域づくり』の6つの戦略と、横断的戦略『1 デジタル活用の推進』『2 カーボンニュートラルの推進』の計8つの戦略で構成され、その下に14の主要目標とKPIが置かれる。段階2ではこの体系を登録単位として確定する。",
+   "statement": "成長戦略の政策体系は、第5章で『1 新たな時代を捉えて飛躍・成長する産業づくり』『2 収益力の高い農林水産業と次世代につなぐ農山漁村づくり』『3 個性と魅力にあふれる交流盛んな地域づくり』『4 石川の未来を切り拓く人づくり』『5 温もりのある社会づくり』『6 安全・安心かつ持続可能な地域づくり』の6つの戦略と、横断的戦略『1 デジタル活用の推進』『2 カーボンニュートラルの推進』の計8つの戦略で構成され、その下に14の主要目標とKPIが置かれる。段階2では冊子付属「主要目標とKPI」（冊子pp.176-190）の印字行を母集団として再検証し、主要目標14件と、再掲を除く固有のKPI174件（県立看護大学の合格率を実施状況の職種別評価に合わせて3件に分けたため登録は176件）を確認し、8つの戦略を projects、KPIを indicators として登録した（Issue #1228）。",
    "title": "政策体系（8つの戦略と14の主要目標）",
    "value": "8つの戦略（6戦略＋横断的戦略2）と14の主要目標・KPI"
   },
@@ -32,9 +32,9 @@
    "evidence_location": "分割公表資料「主要目標とKPI」の指標表（基準値・目標値（令和14年度）・指標の説明・出典の各欄）および計画ページの中間評価の記載",
    "evidence_role": "implementation_layer",
    "id": "ishikawa-plan-implementation-layer",
-   "review_note": "KPI表の形式（戦略・施策ごとに指標名・基準値・目標値を印字）は実物で確認した。知事交代後の見直し動向は未確認であり、段階2冒頭の確認事項として保持する。",
+   "review_note": "KPI表の形式（戦略・施策ごとに指標名・基準値・目標値を印字）は実物で確認した。知事交代後の見直し動向は段階2冒頭で確認済みであり、改定がないため現行戦略を登録単位の正本とした。",
    "source_url": "https://www.pref.ishikawa.lg.jp/kikaku/keikaku/documents/10_syuyoumokuhyou_kpi_1.pdf",
-   "statement": "各戦略の施策は、主要目標とKPI（基準値・目標値（令和14年度）・出典を明記）の一覧とともに公表され、実施層は戦略→施策→指標の階層で構成される。計画は策定から5年後を目途に中間評価を行い、必要に応じて見直すこととされている。なお本計画は馳前知事の下で策定されたものであり、2026年3月の知事交代後の見直し・改定の動向は段階2の冒頭で県公式資料により確認する。",
+   "statement": "各戦略の施策は、主要目標とKPI（基準値・目標値（令和14年度）・出典を明記）の一覧とともに公表され、実施層は戦略→施策→指標の階層で構成される。計画は策定から5年後を目途に中間評価を行い、必要に応じて見直すこととされている。なお本計画は馳前知事の下で策定されたものであるが、2026年3月の知事交代（山野之義知事の就任）後に成長戦略の改定・見直しは公表されていないことを、段階2の冒頭で県公式資料により確認した（2026年12月2日確認）。計画ページ（2026年10月2日更新）は現行計画として2023年策定の戦略を提示し続け、山野知事は令和8年第3回県議会定例会の議案説明要旨（2026年5月28日）で成長戦略に基づく事業を「しっかりと引き継ぐ」と明言している。同要旨で改定が表明されたのは別文書「いしかわ創生人口ビジョン」であり、成長戦略本体ではない。",
    "title": "実施層（主要目標・KPIと中間評価）",
    "value": "戦略ごとに主要目標とKPIの一覧を公表し、5年後を目途に中間評価"
   },
@@ -43,9 +43,9 @@
    "evidence_location": "計画ページの「石川県成長戦略の実施状況について」（令和5年度・令和6年度・令和7年度の概要版・詳細版への導線）",
    "evidence_role": "progress_governance",
    "id": "ishikawa-plan-progress-governance",
-   "review_note": "実施状況の公表形式（年度ごとの概要版・詳細版）は計画ページで確認した。実績値の登録は段階2で行う。",
+   "review_note": "実施状況の公表形式（年度ごとの概要版・詳細版）と、詳細版付属のKPI一覧（目標値・策定時の直近実績値・実績値・達成状況・進捗説明）は実物で確認した。",
    "source_url": "https://www.pref.ishikawa.lg.jp/kikaku/keikaku/seichosenryaku.html",
-   "statement": "県は成長戦略の実施状況を年度ごとに取りまとめ、『実施状況【概要版】』『実施状況【詳細版】』として計画ページで公表している（令和5年度・令和6年度・令和7年度分を確認）。段階1ではこの公表形式の存在までを確認し、実績値の登録は段階2で行う。",
+   "statement": "県は成長戦略の実施状況を年度ごとに取りまとめ、『実施状況【概要版】』『実施状況【詳細版】』として計画ページで公表している（令和5年度・令和6年度・令和7年度分を確認）。段階2では、令和7年度実施状況【詳細版】付属「主要目標及びKPI一覧」の実績値（令和5〜7年度）と県の達成状況（A：達成／B：前進／C：横ばい／D：後退／ー：評価なし）を、換算ルールを明記して各KPIに登録した。",
    "title": "進捗管理（年度ごとの実施状況の公表）",
    "value": "年度ごとに実施状況（概要版・詳細版）を公表"
   }
