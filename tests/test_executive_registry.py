@@ -41,8 +41,8 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 314
-    assert len({record["id"] for record in catalog["records"]}) == 314
+    assert len(catalog["records"]) == 315
+    assert len({record["id"] for record in catalog["records"]}) == 315
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
@@ -951,14 +951,15 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     assert by_municipality["jp-local-100005"]["manifesto_source_ids"] == [
         "gunma-pref-governor-election-2023-bulletin",
     ]
-    # Maebashi City registers no manifesto source yet: the
-    # by_municipality lookup resolves to the current term (the
-    # list order puts it after the completed first term), and
-    # neither the 2026 snap-election bulletin nor the 2024
-    # bulletin could be located on the city's current official
-    # pages at the stage-1 initial search, so the search record
-    # stays follow_up_required until the full search at stage 3.
-    assert by_municipality["jp-local-102016"]["manifesto_source_ids"] == []
+    # Maebashi City registers the 2026 snap-election bulletin on
+    # the current term (the by_municipality lookup resolves to
+    # the current term; the list order puts it after the
+    # completed first term). The bulletin is live on the city's
+    # current official site and is byte-identical to its
+    # election-period Wayback capture (Issue #1208, stage 3).
+    assert by_municipality["jp-local-102016"]["manifesto_source_ids"] == [
+        "maebashi-city-mayor-election-2026-bulletin"
+    ]
 
 
 def test_every_executive_has_evidence_and_known_sources() -> None:
