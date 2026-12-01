@@ -104,7 +104,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         for search in searches
         if search["result_status"] == "no_stable_primary_source_found"
     ]
-    # Forty-three searches have registered a primary source (Fukuoka
+    # Forty-six searches have registered a primary source (Fukuoka
     # Prefecture, Fukuoka City, Kitakyushu City, Aichi Prefecture,
     # Nagoya City, Sapporo City, Hokkaido, Osaka Prefecture, Osaka
     # City, Kanagawa Prefecture, Yokohama City, Kawasaki City,
@@ -117,6 +117,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # Prefecture, Fukushima City, Akita Prefecture, Akita City,
     # Yamagata Prefecture, Aomori Prefecture, Iwate Prefecture,
     # Takamatsu City, Kochi Prefecture, Tokushima
+    # Prefecture, Tokushima City, Matsuyama City, Ehime
     # Prefecture and Ibaraki Prefecture,
     # each closed by its
     # official election bulletin (the Sendai, Shizuoka City,
