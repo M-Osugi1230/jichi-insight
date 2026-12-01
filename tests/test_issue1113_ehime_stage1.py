@@ -224,23 +224,20 @@ def test_plan_review_records() -> None:
 
 def test_governor_term_registration() -> None:
     terms = load_json(ROOT / "data" / "entities" / "executives" / "executive_terms.json")
-    term = next(t for t in terms if t["municipality_id"] == MID)
-    assert term["id"] == "jp-local-380008-executive-2022-12-01"
+    term = next(t for t in terms if t["id"] == "jp-local-380008-executive-2022-12-01")
+    assert term["municipality_id"] == MID
     assert term["office"] == "governor"
     assert term["person_name"] == "中村 時広"
     assert term["term_start"] == "2022-12-01"
     assert term["term_end"] == "2026-11-30"
     assert term["election_date"] == "2022-11-20"
-    assert term["status"] == "current"
-    # The current term rests on the 2022 election; the 2026
-    # bulletin belongs to the next term and is connected only
-    # once that term is registered after it starts (Issue #706).
+    # The fourth term ended 2026-11-30; it is kept with status
+    # completed now that the fifth term has started (Issue #706).
+    assert term["status"] == "completed"
+    # The fourth term rests on the 2022 election; the 2026
+    # bulletin belongs to the fifth term.
     assert term["manifesto_source_ids"] == []
     assert len(term["sources"]) == 4
-    # The next term is not registered before it starts.
-    assert not any(
-        t["id"] == "jp-local-380008-executive-2026-12-01" for t in terms
-    )
 
     packets = load_json(ROOT / "data" / "entities" / "executives" / "evidence_packets.json")
     packet = next(p for p in packets if p["subject_id"] == term["id"])

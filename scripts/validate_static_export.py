@@ -2241,7 +2241,7 @@ def validate_tohoku_cluster_export() -> list[str]:
         promise for promise in promises
         if promise["review_status"] in ("reviewed", "verified")
     ]
-    if len(terms) != 55 or len(reviewed) != 652:
+    if len(terms) != 56 or len(reviewed) != 652:
         failures.append(
             f"Unexpected executive registry counts: {len(terms)} terms, "
             f"{len(reviewed)} reviewed promises"
@@ -2249,7 +2249,7 @@ def validate_tohoku_cluster_export() -> list[str]:
     promises_page = EXPORT_ROOT / "promises/index.html"
     if promises_page.is_file():
         html = normalized_html(promises_page)
-        for marker in ("652件", "55件"):
+        for marker in ("652件", "56件"):
             if marker not in html:
                 failures.append(f"Promises page missing updated count: {marker}")
     return failures
@@ -2261,7 +2261,7 @@ def validate_shikoku_clusters_export() -> list[str]:
     expected = {
         "kagawa-prefecture": ("池田", "193,244票", 31, 40, 4),
         "takamatsu-city": ("大西", "90,485票", 41, 38, 3),
-        "ehime-prefecture": ("中村", "341,064票", 34, 47, 4),
+        "ehime-prefecture": ("中村", "382,623票", 34, 47, 4),
         "matsuyama-city": ("中野", "84,859票", 23, 43, 2),
     }
     for slug, (person, vote_count, proposals_count, expense_count, pending) in (

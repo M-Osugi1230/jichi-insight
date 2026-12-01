@@ -76,7 +76,7 @@ def test_bulletin_source_registered_from_single_wayback_capture() -> None:
 
 def test_current_term_keeps_empty_manifesto_sources() -> None:
     terms = load_json(EXECUTIVES / "executive_terms.json")
-    assert len(terms) == 55
+    assert len(terms) == 56
     by_id = {term["id"]: term for term in terms}
     # 新任期は開始前（2026-12-03）のため term レコード自体を登録しない。
     assert TERM_ID not in by_id
