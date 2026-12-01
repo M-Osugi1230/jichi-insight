@@ -113,7 +113,7 @@ def test_review_closes_as_not_segmented_with_zero_records() -> None:
 
 def test_no_promises_were_created_and_total_is_unchanged() -> None:
     promises = load_json("data/entities/executives/promises.json")
-    assert len(promises) == 656
+    assert len(promises) == 661
     assert not [p for p in promises if p["executive_term_id"] == TERM_ID]
     assert not [p for p in promises if p["municipality_id"] == MUNICIPALITY_ID]
 

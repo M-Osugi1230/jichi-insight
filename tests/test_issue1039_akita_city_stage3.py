@@ -344,11 +344,11 @@ def test_search_and_review_records() -> None:
 
 def test_registry_totals_after_registration() -> None:
     all_promises = load_json("data/entities/executives/promises.json")
-    assert len(all_promises) == 656
+    assert len(all_promises) == 661
     packets = load_json(
         "data/entities/executives/promise_evidence_packets.json"
     )
-    assert len(packets) == 656
+    assert len(packets) == 661
     assert {packet["subject_id"] for packet in packets} == {
         record["id"] for record in all_promises
     }

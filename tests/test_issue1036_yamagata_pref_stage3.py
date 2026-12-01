@@ -181,9 +181,9 @@ def test_eleven_promises_in_panel_order() -> None:
 
 def test_totals_grew_by_eleven() -> None:
     all_promises = load_json("data/entities/executives/promises.json")
-    assert len(all_promises) == 656
+    assert len(all_promises) == 661
     packets = load_json("data/entities/executives/promise_evidence_packets.json")
-    assert len(packets) == 656
+    assert len(packets) == 661
 
 
 def test_policy_area_distribution() -> None:
