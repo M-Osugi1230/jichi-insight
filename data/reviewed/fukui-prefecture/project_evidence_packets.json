@@ -1,0 +1,2013 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策1「子どもが主役の「夢と希望」、「ふくい愛」を育む教育の推進」で、第1分野「個性を伸ばす（人材力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策1の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「子どもが主役の「夢と希望」、「ふくい愛」を育む教育の推進」であり、第1分野「個性を伸ばす（人材力）」の政策1である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策1のKPI表に印字された指標の全5件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策1の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策1の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）0件・○（概ね順調に進捗）5件・△（対策強化が必要）0件・―（判断時期未到来）0件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策1のKPI表と、年度実績資料・別冊の政策1の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 5件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（0件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-education-dreams",
+  "open_questions": [
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-education-dreams",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策2「ふくいの産業・社会を支える人づくり」で、第1分野「個性を伸ばす（人材力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策2の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「ふくいの産業・社会を支える人づくり」であり、第1分野「個性を伸ばす（人材力）」の政策2である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策2のKPI表に印字された指標の全4件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策2の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策2の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）1件・△（対策強化が必要）0件・―（判断時期未到来）2件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策2のKPI表と、年度実績資料・別冊の政策2の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 4件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（2件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-human-resources",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが2件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-human-resources",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策3「多様な個性や能力を育み、活かす共生社会の実現」で、第1分野「個性を伸ばす（人材力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策3の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「多様な個性や能力を育み、活かす共生社会の実現」であり、第1分野「個性を伸ばす（人材力）」の政策3である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策3のKPI表に印字された指標の全8件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策3の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策3の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）0件・○（概ね順調に進捗）3件・△（対策強化が必要）1件・―（判断時期未到来）4件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策3のKPI表と、年度実績資料・別冊の政策3の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 8件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（4件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-inclusive-society",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが4件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-inclusive-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策4「こども・子育ての“よろこび”を次世代につなぐ「ふく育県」の推進」で、第1分野「個性を伸ばす（人材力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策4の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「こども・子育ての“よろこび”を次世代につなぐ「ふく育県」の推進」であり、第1分野「個性を伸ばす（人材力）」の政策4である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策4のKPI表に印字された指標の全5件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策4の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策4の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）0件・○（概ね順調に進捗）2件・△（対策強化が必要）1件・―（判断時期未到来）2件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策4のKPI表と、年度実績資料・別冊の政策4の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 5件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（2件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-fukuiku-child-rearing",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが2件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-fukuiku-child-rearing",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策5「稼げる農林水産業で農山漁村の活性化」で、第2分野「成長を創る（産業力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策5の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「稼げる農林水産業で農山漁村の活性化」であり、第2分野「成長を創る（産業力）」の政策5である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策5のKPI表に印字された指標の全5件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策5の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策5の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）1件・△（対策強化が必要）0件・―（判断時期未到来）3件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策5のKPI表と、年度実績資料・別冊の政策5の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 5件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（3件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-agriculture-forestry-fisheries",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが3件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-agriculture-forestry-fisheries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策6「創業・新事業展開の推進」で、第2分野「成長を創る（産業力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策6の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「創業・新事業展開の推進」であり、第2分野「成長を創る（産業力）」の政策6である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策6のKPI表に印字された指標の全3件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策6の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策6の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）2件・△（対策強化が必要）0件・―（判断時期未到来）0件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策6のKPI表と、年度実績資料・別冊の政策6の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 3件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（0件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-startups-new-business",
+  "open_questions": [
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-startups-new-business",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策7「未来志向型の産業革新」で、第2分野「成長を創る（産業力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策7の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「未来志向型の産業革新」であり、第2分野「成長を創る（産業力）」の政策7である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策7のKPI表に印字された指標の全6件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策7の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策7の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）3件・△（対策強化が必要）2件・―（判断時期未到来）0件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策7のKPI表と、年度実績資料・別冊の政策7の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 6件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（0件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-industrial-innovation",
+  "open_questions": [
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-industrial-innovation",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策8「世界のふくいファンを拡大」で、第2分野「成長を創る（産業力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策8の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「世界のふくいファンを拡大」であり、第2分野「成長を創る（産業力）」の政策8である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策8のKPI表に印字された指標の全4件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策8の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策8の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）2件・△（対策強化が必要）0件・―（判断時期未到来）1件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策8のKPI表と、年度実績資料・別冊の政策8の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 4件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（1件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-global-fukui-fans",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが1件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-global-fukui-fans",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策9「北陸新幹線効果を最大化・持続化」で、第3分野「楽しみを広げる（創造力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策9の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「北陸新幹線効果を最大化・持続化」であり、第3分野「楽しみを広げる（創造力）」の政策9である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策9のKPI表に印字された指標の全5件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策9の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策9の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）0件・○（概ね順調に進捗）1件・△（対策強化が必要）1件・―（判断時期未到来）3件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策9のKPI表と、年度実績資料・別冊の政策9の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 5件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（3件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-shinkansen-tourism",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが3件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-shinkansen-tourism",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策10「交流を広げる基盤整備」で、第3分野「楽しみを広げる（創造力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策10の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「交流を広げる基盤整備」であり、第3分野「楽しみを広げる（創造力）」の政策10である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策10のKPI表に印字された指標の全4件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策10の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策10の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）0件・○（概ね順調に進捗）1件・△（対策強化が必要）1件・―（判断時期未到来）2件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策10のKPI表と、年度実績資料・別冊の政策10の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 4件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（2件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-exchange-infrastructure",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが2件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-exchange-infrastructure",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策11「ふくい型移住・定住の促進」で、第3分野「楽しみを広げる（創造力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策11の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「ふくい型移住・定住の促進」であり、第3分野「楽しみを広げる（創造力）」の政策11である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策11のKPI表に印字された指標の全5件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策11の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策11の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）2件・△（対策強化が必要）1件・―（判断時期未到来）1件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策11のKPI表と、年度実績資料・別冊の政策11の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 5件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（1件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-migration-settlement",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが1件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-migration-settlement",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策12「文化芸術・スポーツ力の強化」で、第3分野「楽しみを広げる（創造力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策12の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「文化芸術・スポーツ力の強化」であり、第3分野「楽しみを広げる（創造力）」の政策12である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策12のKPI表に印字された指標の全6件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策12の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策12の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）5件・△（対策強化が必要）0件・―（判断時期未到来）0件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策12のKPI表と、年度実績資料・別冊の政策12の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 6件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（0件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-culture-arts-sports",
+  "open_questions": [
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-culture-arts-sports",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策13「人生100年時代の充実生活応援」で、第4分野「住みやすさを高める（地域力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策13の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「人生100年時代の充実生活応援」であり、第4分野「住みやすさを高める（地域力）」の政策13である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策13のKPI表に印字された指標の全6件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策13の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策13の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）2件・○（概ね順調に進捗）1件・△（対策強化が必要）0件・―（判断時期未到来）3件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策13のKPI表と、年度実績資料・別冊の政策13の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 6件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（3件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-healthy-fulfilling-life",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが3件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-healthy-fulfilling-life",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策14「誰も取り残されない安心の医療・介護・福祉の充実」で、第4分野「住みやすさを高める（地域力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策14の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「誰も取り残されない安心の医療・介護・福祉の充実」であり、第4分野「住みやすさを高める（地域力）」の政策14である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策14のKPI表に印字された指標の全6件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策14の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策14の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）2件・△（対策強化が必要）2件・―（判断時期未到来）1件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策14のKPI表と、年度実績資料・別冊の政策14の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 6件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（1件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-medical-care-welfare",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが1件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-medical-care-welfare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策15「豊かで美しいふくいの環境の継承」で、第4分野「住みやすさを高める（地域力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策15の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「豊かで美しいふくいの環境の継承」であり、第4分野「住みやすさを高める（地域力）」の政策15である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策15のKPI表に印字された指標の全5件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策15の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策15の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）2件・○（概ね順調に進捗）1件・△（対策強化が必要）0件・―（判断時期未到来）2件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策15のKPI表と、年度実績資料・別冊の政策15の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 5件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（0件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-environment-heritage",
+  "open_questions": [
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。",
+   "温室効果ガス排出量の削減と再生可能エネルギーの導入量は、統計の確定が遅れるため、2025年度時点の達成度が―（判断時期未到来）とされている。確定値の公表後に実績値と達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-environment-heritage",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策16「防災・治安先進県ふくいの実現」で、第4分野「住みやすさを高める（地域力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策16の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「防災・治安先進県ふくいの実現」であり、第4分野「住みやすさを高める（地域力）」の政策16である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策16のKPI表に印字された指標の全5件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策16の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策16の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）3件・○（概ね順調に進捗）2件・△（対策強化が必要）0件・―（判断時期未到来）0件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策16のKPI表と、年度実績資料・別冊の政策16の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 5件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（0件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。防犯インフラ整備支援地区数の現状値については、計画書（143地区、2023年度）と年度実績資料・別冊（28地区、2023年度）の印字が一致しない。本登録は計画書の印字値を現状値とし、この相違を当該KPIの定義にも記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-disaster-prevention-safety",
+  "open_questions": [
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。",
+   "防犯インフラ整備支援地区数の現状値について、計画書（143地区）と年度実績資料・別冊（28地区）の印字が一致しない。県の訂正・説明が公表された場合は登録を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-disaster-prevention-safety",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策17「「チームふくい」の行政運営」で、第5分野「ともに進める（総合力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策17の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「「チームふくい」の行政運営」であり、第5分野「ともに進める（総合力）」の政策17である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策17のKPI表に印字された指標の全4件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策17の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策17の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）2件・○（概ね順調に進捗）1件・△（対策強化が必要）0件・―（判断時期未到来）1件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策17のKPI表と、年度実績資料・別冊の政策17の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 4件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（1件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-team-fukui-administration",
+  "open_questions": [
+   "2025年度の実績値が未公表のKPIが1件ある（公表予定は各KPIの定義に記録）。公表後に実績値と達成度を更新する。",
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-team-fukui-administration",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第2部の実行プランの体系（5分野・政策18件と各政策のKPI表）、および年度実績資料（本冊の巻末資料の分野別集計と別冊の政策ごとの実行プランKPI表）。",
+    "review_note": "段階1の plan_review の方針（実行プランの政策を登録単位として計画書自体から登録する）とも一致する。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "登録単位は福井県長期ビジョン実行プラン（2025〜2029年度）の政策とした。実行プランは5つの分野の下に政策1から政策18を置き、各政策にKPI（重要業績評価指標）表を印字する。県は年度実績資料で、この18政策・87KPIの単位で進捗を公表しており（本冊の巻末資料に分野別の達成度集計、別冊に政策ごとの実行プランKPI表）、登録単位は計画の公式な構成と公式評価の公表単位に一致する。最重点プロジェクト4件と人口減少対策プロジェクトは政策を横断する再編成であり、独自のKPI表を持たないため登録単位としない（人口減少対策プロジェクトの適応戦略に掲げる「主なKPI」は政策KPIの再掲であることを照合した）。第IV章の総合目標（5指標）は計画全体の目標であって政策のKPIではないため登録単位とせず、うち合計特殊出生率と社会増減（日本人のみ）は政策4・政策11のKPIと重複する。本政策は政策18「広域連携の強化」で、第5分野「ともに進める（総合力）」に位置付けられる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第2部の政策18の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の名称は計画書第2部の印字どおり「広域連携の強化」であり、第5分野「ともに進める（総合力）」の政策18である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書第2部の5分野・政策18件の一覧と、各政策のKPI表の印字。",
+    "review_note": "抽出や間引きは行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "選定による抽出は行わず、母集団である18政策の全件を計画の掲載順に登録した。本政策のKPIは、計画書の政策18のKPI表に印字された指標の全1件である。県は実行プラン全体を「18政策・87KPI」と数えており、本登録も印字された指標の単位（計画全体で87件）のまま登録し、複合指標（小学校・中学校別など）を構成要素に分割する加工は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第2部の政策18の冒頭文。",
+    "review_note": "計画書の叙述に基づく範囲に限った。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策の目的は計画書第2部の政策18の冒頭文の叙述に基づく。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "計画書の記載範囲（政策単位の担当部局一覧の公表なし）。",
+    "review_note": "推測で部局を割り当てていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の担当部局は計画書に公表されていないため未接続（null）とした。計画の推進と年度実績のとりまとめは未来戦略課が担い、年度実績資料では施策ごとに担当部局が印字されるが、政策単位の担当部局の対応表は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および県の公表資料の記載範囲（政策単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "fukui-pref-plan-booklet"
+    ],
+    "statement": "政策単位の予算額・決算額は公表されていないため、金額はnullとし、推測で補完していない。県の予算は事業単位で編成・公表される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）の本冊（結果概要・巻末資料）と別冊（政策ごとの実行プランKPI表）。",
+    "review_note": "県の公表区分を換算したもので、本サイト独自の評価は加えていない。チャレンジの実践目標KPI（340件）は別レイヤーとして登録していない。",
+    "source_ids": [
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "県は「未来をつくる実践目標 チャレンジ2025【年度実績】」（2026年5月）で、実行プランKPIの2025年度の進捗を公表した。本政策の達成度（県の公表区分）は◎（想定を超えて進捗）1件・○（概ね順調に進捗）0件・△（対策強化が必要）0件・―（判断時期未到来）0件である。計画全体では◎18件・○35件・△9件・―25件で、達成度（◎と○の合計、判断時期未到来を除く）は85.5%（2026年4月末時点）と公表された。本登録のassessmentは県の区分を◎=mostly_achieved、○=in_progress、△=partially_achieved、―=not_assessableに換算したものであり、最終目標の達成判定ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書第2部の政策18のKPI表と、年度実績資料・別冊の政策18の実行プランKPI表。",
+    "review_note": "0補完はしていない。目標が数値で印字されていない指標は、印字された文言をそのまま目標値として登録した。",
+    "source_ids": [
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-bessatsu"
+    ],
+    "statement": "本政策のKPI 1件は、計画書のKPI表に印字された現状・目標の全件である。2025年度の実績値は年度実績資料・別冊の実行プランKPI表の印字どおりに登録し、未公表の指標（0件）は実績なし（not_published）として欠損を明示した。現状値・目標値に期間累計の指標と単年の指標が混在する場合は、各資料の印字どおりに期間を記録し、換算は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の長期ビジョンページ、計画書（SHA-256は段階1の財政カタログ fukui-pref-plan-document の記録と一致）、年度実績資料、知事記者会見の県公式概要、および令和8年度主要政策（2026年12月2日確認）。",
+    "review_note": "2026-11-15の所有者からMuseへのレビュー委任に基づく。",
+    "source_ids": [
+     "fukui-pref-vision-portal",
+     "fukui-pref-plan-booklet",
+     "fukui-pref-fy2025-results-main",
+     "fukui-pref-fy2025-results-bessatsu",
+     "fukui-pref-challenge2026-booklet",
+     "fukui-gov-press-conference-20260619"
+    ],
+    "statement": "本登録は2026-11-15の所有者からMuseへのレビュー委任に基づくClaudeの確認であり、所有者本人のレビューではない。計画書は段階1で記録したSHA-256と一致する同一ファイルで確認した。知事交代（2026年1月）後の計画動向は段階2で県の公式資料により確認した。2026年6月19日の知事記者会見の県公式概要で、石田知事は新たな政策方針「世界があこがれる福井」と強化軸「3つのS」を掲げつつ「長期ビジョンを継承しながら政策を強化していく」と明言し、2026年10月の令和8年度主要政策「未来をつくる実践目標2026」も長期ビジョンの体系（最重点プロジェクト4件・5分野・18政策・87KPI）のまま編成されている。2026年12月2日時点で長期ビジョンの改定・廃止の公表はない。"
+   }
+  ],
+  "id": "evidence-jp-local-180009-project-2025-wide-area-cooperation",
+  "open_questions": [
+   "政策単位の担当部局一覧と予算額・決算額は公表されていない（県の予算は事業単位で編成・公表される）。",
+   "2026年度の年度実績（2027年公表見込み）が公表された場合は、実績値・達成度を更新する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-project-2025-wide-area-cooperation",
+  "subject_type": "project"
+ }
+]

@@ -97,3 +97,61 @@ assembly is checked at stage 4.
   search stays no_stable_primary_source_found with no
   nonexistence claim; stage 3 re-checks the city election
   commission's pages.
+
+## Stage 2 (Issue #1247): execution-plan policies and KPIs
+
+Stage 2 registers the current plan's policy structure as
+projects: the eighteen policies of Part 2, the execution plan
+of the Fukui Prefecture Long-Term Vision (revised March 2025,
+FY2025-FY2029), each with the KPIs printed in its KPI table —
+87 KPIs in total, matching the prefecture's own published
+count ("18 policies, 87 KPIs"). The four priority projects
+and the population-decline programme are cross-policy
+rearrangements with no KPI tables of their own (the adaptation
+strategy's "main KPIs" are re-listings of policy KPIs, verified
+item by item), so they are not registration units; the
+chapter-IV overall goals (five indicators) are plan-wide
+goals, not policy KPIs, and are not registered as such (two of
+them duplicate the policy 4 and policy 11 KPIs). Composite
+indicators printed as one indicator (e.g. elementary/junior-high
+values) are registered as printed, not split.
+
+FY2025 actual values and the prefecture's own progress
+categories are registered from the official annual-results
+volumes ("Challenge 2025 annual results", May 2026): the
+supplement prints, per policy, a table of the execution-plan
+KPIs with baseline, FY2025 actual, target and category
+(◎ ahead of pace 18, ○ roughly on pace 35, △ needs
+strengthening 9, ― judgement timing not yet arrived 25;
+overall achievement rate 85.5 percent as of end-April 2026).
+The categories are pace judgements toward the final-year
+targets, converted as ◎=mostly_achieved, ○=in_progress,
+△=partially_achieved, ―=not_assessable and documented in each
+KPI definition; they are not the site's own evaluation. The
+Challenge practice-goal KPIs (340) published in the same
+volumes are a separate annual layer and are not registered as
+plan KPIs. Indicators whose FY2025 values are unpublished are
+registered as not_published with the scheduled publication
+timing recorded; the two environment indicators whose latest
+published values lag (FY2023) carry the values with the
+prefecture's ― category kept as not_assessable. One
+discrepancy is recorded unresolved: the results supplement
+prints the baseline of the crime-prevention infrastructure
+indicator as 28 districts (FY2023) against the plan book's
+143 districts; the plan book value is registered as the
+baseline and the difference is documented in the KPI
+definition and the evidence packet.
+
+The post-governor-change review required by the stage-1
+plan_review is complete. In the official summary of the
+19 June 2026 press conference, Governor Ishida announced the
+new policy direction "a Fukui the world longs for" and the
+"three S" strengthening axes while stating that policies
+would be strengthened "while inheriting the long-term
+vision"; the FY2026 practice-goal volume (October 2026) is
+organised on the unchanged framework of four priority
+projects, five fields, eighteen policies and 87 KPIs; and
+the plan book currently published carries the governor's
+March 2026 preface. No revision or replacement of the
+long-term vision has been made or announced as of
+2 December 2026.
