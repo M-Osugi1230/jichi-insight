@@ -18,6 +18,14 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "toyama-prefecture":
+    "議員別・会派別の賛否は公表されておらず、復元しません。" +
+    " 令和7年度決算認定7件は継続審査中です。" +
+    " 表決方法は未確定（unknown）です。",
+  "ishikawa-prefecture":
+    "会派別の賛否のみ公表されており、議員別の賛否は復元しません。" +
+    " 表決方法は会議録と突合済みです（起立採決11件・異議なしの簡易採決68件）。" +
+    " 令和7年度決算17件と剰余金処分2件は継続審査中です。",
   "gunma-prefecture":
     "令和7年度決算19件は認定済みです。" +
     " 議員別の賛否は公式の議決結果一覧で公表されており、議長を除く45人分を登録します。" +
