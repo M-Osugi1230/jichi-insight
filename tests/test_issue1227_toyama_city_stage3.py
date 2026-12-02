@@ -254,7 +254,7 @@ def test_review_and_term_connection() -> None:
         record["id"]: record
         for record in load_json("data/entities/executives/manifesto_reviews.json")
     }
-    assert len(reviews) == 59
+    assert len(reviews) == 60
     review = reviews[REVIEW_ID]
     assert_valid("schemas/manifesto_review.schema.json", review)
     assert review["executive_term_id"] == TERM_ID

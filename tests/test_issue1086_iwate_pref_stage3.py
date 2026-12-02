@@ -342,7 +342,7 @@ def test_search_and_review_records() -> None:
     assert "ダイジェストによる原典との同一性照合は行えていない" in search["review_note"]
 
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 59
+    assert len(reviews) == 60
     review = next(record for record in reviews if record["id"] == REVIEW_ID)
     assert review["executive_term_id"] == TERM_ID
     assert review["source_id"] == BULLETIN_ID
@@ -399,11 +399,11 @@ def test_search_and_review_records() -> None:
 
 def test_registry_totals() -> None:
     all_promises = load_json("data/entities/executives/promises.json")
-    assert len(all_promises) == 729
+    assert len(all_promises) == 731
     all_packets = load_json(
         "data/entities/executives/promise_evidence_packets.json"
     )
-    assert len(all_packets) == 729
+    assert len(all_packets) == 731
     assert {packet["subject_id"] for packet in all_packets} == {
         record["id"] for record in all_promises
     }
