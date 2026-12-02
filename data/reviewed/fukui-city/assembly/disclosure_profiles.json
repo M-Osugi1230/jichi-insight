@@ -1,0 +1,98 @@
+[
+ {
+  "as_of": "2026-12-02",
+  "assembly_id": "jp-local-182010-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-182010-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "賛否が分かれた4件（議案第81号・第85号・第95号、請願第12号）について、市議会だよりNo.243（令和8年11月25日発行）15面に議員別の賛否表を公表（議長は「ー」で原則として採決に加わらない）。表の賛否は委員長報告に対するものである。他の17件については議員別賛否を公表していない。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/giji/p026087_d/fil/No243.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データの会派別表決は議員別賛否表からの集計である。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/giji/p026087_d/fil/No243.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（令和8年11月30日現在）を市公式サイトで公表。定数32人・現員31人（議席32番は欠員）、議長は野嶋祐記、副議長は玉村正人。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/giin/p020856.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派等名簿（令和8年8月21日現在）を市公式サイトで公表。一真会13人・市民クラブ6人・新政会5人・公明党3人・日本共産党2人・会派に属さない議員2人。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/giin/p015912.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "委員会名簿（令和8年11月30日現在）を市公式サイトで公表。常任委員会4（総務・建設・教育民生・経済企業）、議会運営委員会、特別委員会2（未来につなげる地域交通対策・予算）。決算特別委員会は会期中の設置のため名簿に掲載がない。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/giin/p015976.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録システムで本会議・委員会の会議録を公表。令和8年9月定例会分はAPI経由で本文を取得し、表決方法と討論内容を市議会だよりの賛否表と突合した。",
+    "source_url": "https://ssp.kaigiroku.net/tenant/fukui/"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の録画・中継配信の公開状況は本段階では確認していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "審議議案等ページで定例会ごとの提出議案等及び審議結果（件名・上程日・議決日・審議結果等）を公表。継続審査中の決算関係5件は「継続審査」と明示される。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は条例上、会派と議員の双方に交付される（月額150,000円を申出額に応じて按分）。令和7年度の公式公表は議員個人31人分の収支報告書のみで、会派分の報告書は公表ファイルに含まれていない。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/sonota/p070047.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "member",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等は市民サービス推進課で閲覧できると案内されているが、オンライン公開の範囲は登録時点で確認できなかった。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/sonota/p070047.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "行政視察報告書の公開状況は本段階では確認しておらず、個別の視察レコードは登録していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は審議議案等及び審議結果に受理番号・件名・審議結果（採択・不採択）を含めて公表。令和8年9月定例会では請願第12号が不採択となった。今会期に陳情の提出はなかった。",
+    "source_url": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "fukui-city-assembly-dayori-243"
+  ]
+ }
+]
