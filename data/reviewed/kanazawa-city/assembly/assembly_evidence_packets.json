@@ -1,0 +1,76 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kanazawa-city-election-term-list"
+    ],
+    "statement": "議員任期は2023年5月2日から2027年5月1日まで（総務省「地方公共団体の議会の議員及び長の任期満了に関する調」で金沢市議会議員の任期満了日が令和9年5月1日であることを確認）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kanazawa-city-assembly-dayori-314"
+    ],
+    "statement": "条例定数38人・現員38人。議会だよりNo.314の議員別賛否表の議員列は38列（議長を含む）で、欠員はない。2025年12月時点では欠員2（議席9番・27番相当）があったが、2026年3月の補欠選挙で解消された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kanazawa-city-assembly-dayori-314"
+    ],
+    "statement": "会派構成は議決時点の8会派（自由民主党金沢市議員会19人・みらい金沢5人・市民目線の会4人・公明党金沢市議員会4人・日本共産党金沢市議員団3人・創生かなざわ1人・金沢さくら会1人・結び会1人）で登録した。議会だよりNo.314の賛否表の会派区分と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kanazawa-city-assembly-dayori-314"
+    ],
+    "statement": "常任委員会は総務・経済環境・市民福祉・建設企業・文教消防の5委員会で、これに議会運営委員会を加えた6委員会を登録した（議会だよりNo.314の議会日誌・委員会構成）。令和8年9月定例月議会では決算審査特別委員会（一般会計等・企業会計）が設置された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "session",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kanazawa-city-assembly-dayori-314"
+    ],
+    "statement": "令和8年9月定例月議会は2026年9月1日に開会し9月15日に閉会した（議会だよりNo.314）。12月定例月議会は2026年12月1日開会。"
+   },
+   {
+    "decision": "accepted",
+    "field": "political_activity_expenses",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kanazawa-city-assembly-dayori-314"
+    ],
+    "statement": "政務活動費は議員個人に交付され（月額160,000円・年額1,920,000円）、令和7年度の収支報告書37人分（現員38人のうち大西克利議員分を除く）について、収入（交付額＋その他収入）−支出＝残額と支出12区分の合計＝支出合計の2点を全件検算し一致を確認した。交付額合計67,520,000円（通年35人×1,920,000円＋年度途中の補欠選挙当選者2人×160,000円）、支出合計59,989,707円、残額合計9,438,154円。"
+   }
+  ],
+  "id": "evidence-jp-local-172014-assembly-2023",
+  "open_questions": [
+   "賛否表の性質（実際の表決記録か事前の態度表明か）は、会議録の採決数値との全文突合が未了のため確定できていない。会議録システム（ssp.kaigiroku.net）はJavaScriptアプリケーションでテキスト取得では内容を取得できなかった。表決の method は unknown とし、Issue #706 で追跡する。",
+   "大西克利議員の令和7年度政務活動費収支報告書は、市の公開ファイル群（material/files/group/94）で所在を確認できなかった（他37人分は確認済み）。未登録であり、金額は推測しない。",
+   "令和7年度分の領収書等の写しのオンライン公開の所在は登録時点で確認できなかった（令和6年度分は公開されていたことをウェブアーカイブの索引で確認）。",
+   "2026年3月の補欠選挙の当選者（荒井一郎・金丸奈緒美）は、賛否表の議員構成と両名の政務活動費収支報告書（交付額が令和8年3月分の160,000円）から特定したが、選挙管理委員会の公式な当選人資料での直接確認は未了。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-172014-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
