@@ -210,8 +210,26 @@ def test_projects_register_all_16_unique_policies() -> None:
         assert "not_assessable" in evaluation["rating"]
         assert p["responsible_department"] is None
         assert p["target_population"] is None
-        # Governor promises are registered at stage 3, not here.
-        assert p["related_promise_ids"] == []
+        # Stage 3 (governor promises, Issue #1248) linked nine
+        # policies to bulletin items bidirectionally; the other
+        # seven policies have no bulletin counterpart and stay
+        # unlinked.
+        term = "jp-local-190004-executive-2023-02-17"
+        expected_links = {
+            "strategy-1-disaster-resilience": [f"{term}-promise-001"],
+            "strategy-1-regional-economy-resilience": [f"{term}-promise-001"],
+            "strategy-2-livelihood-infrastructure": [f"{term}-promise-001"],
+            "strategy-2-inclusive-society": [f"{term}-promise-002"],
+            "strategy-2-recovery-rechallenge": [f"{term}-promise-002"],
+            "strategy-3-natural-capital-region": [f"{term}-promise-002"],
+            "strategy-3-transport-network": [f"{term}-promise-002"],
+            "strategy-4-education": [f"{term}-promise-002"],
+            "strategy-5-regional-economy-profitability": [
+                f"{term}-promise-001",
+                f"{term}-promise-002",
+            ],
+        }
+        assert p["related_promise_ids"] == expected_links.get(EXPECTED[i][0], [])
 
 
 def test_kpis_register_all_216_unique_indicators() -> None:
