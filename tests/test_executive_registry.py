@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 334
-    assert len({record["id"] for record in catalog["records"]}) == 334
+    assert len(catalog["records"]) == 345
+    assert len({record["id"] for record in catalog["records"]}) == 345
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 69
+    assert len(terms) == 71
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-170003",
         "jp-local-172014",
@@ -59,6 +59,8 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-102016",
         "jp-local-160008",
         "jp-local-162019",
+        "jp-local-190004",
+        "jp-local-192015",
         "jp-local-092010",
         "jp-local-090000",
         "jp-local-082015",
@@ -599,6 +601,22 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # expiry, and the outstanding cross-check against a
         # printed term-expiry list is recorded in the packet.
         "jp-local-162019": "2029-04-23",
+        # Yamanashi Prefecture's end (2027-02-16) is stated
+        # directly in the federation of prefectural election
+        # commissions' governor list; its start (2023-02-17) is
+        # constructed from the previous term's expiry
+        # (2023-02-16) under the Article 259 proviso chain, and
+        # the construction and limit are recorded in the
+        # evidence packet.
+        "jp-local-190004": "2027-02-16",
+        # Kofu City's end (2027-02-01) is stated directly in
+        # the Ministry of Internal Affairs and Communications'
+        # term-expiry survey (Reiwa 8 edition); its start
+        # (2023-02-02) is constructed from the previous term's
+        # expiry (2023-02-01), stated on the city election
+        # commission's official page, under the Article 259
+        # proviso chain.
+        "jp-local-192015": "2027-02-01",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's end, and the fifth term's end is
@@ -729,6 +747,18 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-172014": "2026-03-13",
         "jp-local-160008": "2024-11-09",
         "jp-local-162019": "2025-04-24",
+        # Yamanashi Prefecture's start (2023-02-17) is the day
+        # after the previous term's expiry (2023-02-16) under
+        # the Article 259 proviso; the expiry is stated in the
+        # federation of prefectural election commissions'
+        # governor list and on the Kofu City election
+        # commission's official page.
+        "jp-local-190004": "2023-02-17",
+        # Kofu City's start (2023-02-02) is the day after the
+        # previous term's expiry (2023-02-01) under the
+        # Article 259 proviso; the expiry is stated on the
+        # city election commission's official page.
+        "jp-local-192015": "2023-02-02",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's start, and the fifth term's start is

@@ -2031,5 +2031,59 @@
     ],
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-yamanashi-pref-2023",
+    "executive_term_id": "jp-local-190004-executive-2023-02-17",
+    "searched_at": "2026-12-02",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search"
+    ],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "yamanashi-pref-governor-election-2023-bulletin"
+    ],
+    "checked_source_ids": [
+      "yamanashi-pref-governor-election-2023-index",
+      "yamanashi-pref-governor-election-2023-bulletin",
+      "yamanashi-pref-governor-election-2023-bulletin-audio"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2023年1月22日執行の山梨県知事選挙の選挙公報は、県選挙管理委員会の選挙ページから現在も到達でき（2026年12月2日確認）、PDFを取得した（全2ページ、2,773,289バイト、SHA-256: a0926a8fa20b94751d9040c275520ddb43143687a777d171aa7f9c3cde909e91）。長崎幸太郎候補の欄は1ページ目下段にあり、「夢と挑戦に満ちた『令和の雄藩』へ」を掲げ、「ふるさと強靭化」と「開の国」プロジェクトを示す。県選管が公表する音声読み上げ対応データ（長崎候補のみ提出）とも内容が一致することを確認した。公約の抽出・登録は段階3で行う。選挙公報は候補者提出原稿をそのまま印刷した公式文書であり、県選管の公式サイトから直接取得できたため confidence は high とした。本出典は現任期（2023年2月17日〜2027年2月16日）の term の manifesto_source_ids へ接続済みである。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "公報の掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する",
+      "候補者が公表した詳細な政策資料の安定した一次資料が確認できれば、登録済みの公約文と照合する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-kofu-city-2023",
+    "executive_term_id": "jp-local-192015-executive-2023-02-02",
+    "searched_at": "2026-12-02",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "candidate_publication_search",
+      "general_web_search"
+    ],
+    "result_status": "no_stable_primary_source_found",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "kofu-city-election-2023-page",
+      "kofu-city-election-2023-info",
+      "kofu-city-mayor-election-2023-results"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2023年1月22日執行の甲府市長選挙の選挙公報は発行され、市選挙管理委員会の選挙情報ページによれば2023年1月19日に新聞朝刊へ折り込まれ、「作成でき次第、ホームページに掲載する予定」と告知された。しかし、市の現行公式サイト（リニューアル後）には公報への導線はなく、公式URLの Wayback Machine 保存コピーでも、選挙情報ページの投開票前（2023年1月5日）・投開票後（2023年1月23日・1月31日）の各捕捉に公報PDFへのリンクは確認できず、市選管の文書フォルダの保存記録の列挙にも市長選挙の公報PDFは含まれなかった（市議会議員選挙の公報PDFは保存記録に存在する）。選挙ドットコム等の公報複写も検索では特定できなかった。以上により、検証可能な安定した原典を特定できなかったため公約は登録しない。これは選挙公報が存在しないという主張ではない（nonexistence_claim は false。紙の公報は発行済みである）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "紙の選挙公報の現物または市選挙管理委員会の保管資料が確認できれば、原典として再判定・登録する",
+      "市公式サイトに公報PDFの掲載（過去分を含む）が確認できれば、原典として再探索・登録する",
+      "2027年1月の次回市長選挙では、選挙期間中に選挙公報の公式掲載を確認し、新任期の公約原文資料として登録する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "medium"
   }
 ]

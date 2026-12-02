@@ -2915,5 +2915,60 @@
       "藤井候補の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-yamanashi-pref-2023",
+    "subject_id": "manifesto-source-search-yamanashi-pref-2023",
+    "subject_type": "manifesto_source_search",
+    "claims": [
+      {
+        "field": "result_status",
+        "statement": "選挙公報は県選管の選挙ページに現存し、原典として登録した。",
+        "location_note": "選挙ページのリンク先PDF（documents/107001/web144_tiji.pdf）。",
+        "source_ids": [
+          "yamanashi-pref-governor-election-2023-bulletin",
+          "yamanashi-pref-governor-election-2023-index"
+        ],
+        "decision": "accepted",
+        "review_note": "取得したPDFのSHA-256（a0926a8fa20b94751d9040c275520ddb43143687a777d171aa7f9c3cde909e91）を出典レコードに記録した。"
+      }
+    ],
+    "open_questions": [
+      "公約の抽出は段階3で実施する。音声読み上げ対応データが判読の補助となる。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-kofu-city-2023",
+    "subject_id": "manifesto-source-search-kofu-city-2023",
+    "subject_type": "manifesto_source_search",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市選管の選挙情報ページ（投開票前後の保存コピー）と開票結果ページを確認した。公報PDFへの導線は確認できなかった。",
+        "location_note": "各出典（2026-12-02に確認）。",
+        "source_ids": [
+          "kofu-city-election-2023-page",
+          "kofu-city-mayor-election-2023-results"
+        ],
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報は発行されたが、市の公式サイト上の安定した掲載を特定できなかったため、result_status を no_stable_primary_source_found とし、公約は登録しない。公報の不存在を主張するものではない。",
+        "location_note": "本探索レコード全体。",
+        "source_ids": [
+          "kofu-city-election-2023-page"
+        ],
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "紙の選挙公報の現物が確認できれば原典として再判定する。",
+      "次回市長選挙（2027年1月）では選挙期間中に公式掲載を確認する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
