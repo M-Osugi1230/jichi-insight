@@ -1,0 +1,105 @@
+[
+  {
+    "as_of": "2026-12-02",
+    "assembly_id": "jp-local-190004-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-190004-assembly-2023-disclosure-2026",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "会派別名簿（令和8年11月25日現在）が県議会公式サイトで公開されている。定数37人・現員35人（欠員2＝甲府市選挙区。2026年11月15日の補欠選挙で鮫田光一・深澤健吾が無投票当選し、欠員は解消方向だが名簿の現員表記は35人）。議員の任期は2023年4月30日から2027年4月29日まで。なお対象会期（令和8年9月定例会）時点の議員は34人で、9月25日時点では35人だった飯島修が会期中に離任した（両日の本会議会議録の出席議員名簿で確認）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "現行名簿（2026年11月25日）では8会派（自由民主党 政風やまなし15人・自由民主党新緑の会7人・未来やまなし5人・自由民主党・開の国3人・日本共産党2人・公明党1人・やまなし県民会議1人・えがお夢1人、計35人）。会期時点（2026年10月15日）の賛否一覧では7会派34人で、佐野弘仁は未来やまなしに、小沢栄一は自由民主党新緑の会に含まれる。登録は会期時点の構成を正とした。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "常任委員会4（総務・教育厚生・農政産業観光・土木森林環境）、議会運営委員会、特別委員会2（決算特別委員会、県民のための県有地の貸付及び賃料に関する特別委員会）の構成が公式資料で確認できる。決算特別委員会は令和8年9月定例会中の2026年10月6日に設置された。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "proposals_and_results",
+        "note": "令和8年9月定例会の提出議案（PDF）と議決結果（PDF）が公表されている。知事提出19件（第82〜92号・認第1・2号・同第4〜6号・承第3〜5号）と議員提出4件（議第13〜16号）の計23件に請願1件を加えた24件を登録した。認第1・2号（令和7年度決算認定）は議決結果に掲載がなく、閉会中継続審査が決定されたため pending とした。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "議員別の賛否一覧から会派別に集計して登録した。議長（宮本秀憲）は表決に加わらないため、自由民主党 政風やまなしの賛成数は所属15人から議長を除いた数とした。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "「議案に対する賛否一覧」（PDF）で議員別の賛否が記号（○＝賛成、×＝反対、議＝議長、欠＝欠席、除＝除斥、－＝不在）で公表されている。全21案件とも出席者数34・表決者数33で、賛否が分かれた第83・84・85号と議第16号は賛成31・反対2（反対は名取泰・菅野幹子）。議長は表決に加わらないため member_votes には含めていない。継続審査となった認第1・2号は賛否が公表されていない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "political_activity_expense_reports",
+        "note": "令和7年度分の収支報告書が議員分（36人）・会派分（9件）のPDFで Web 公開されている。議員交付額は条例の月額230,000円×12か月の2,760,000円で全員同額。会派分は月額50,000円×所属議員数（条例、手引き収録分で確認）。全45件で内訳合計と残余を検算した。",
+        "source_url": null
+      },
+      {
+        "availability": "restricted",
+        "granularity": "document",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書等の証拠書類は県議会事務局での閲覧のみで、Web では公開されていない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "inspection_trip_reports",
+        "note": "政務活動費の調査研究費による海外調査及び宿泊を伴う県外調査の報告概要が公式ページに掲載されている。令和7年度実施分は会派による県外調査6件で、実施会派・調査先・実施期間が公表されている（参加議員名・費用は一覧に掲載なし）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "会議録検索システム（kaigiroku.pref.yamanashi.jp）で本会議の会議録が公開されている。2026年10月15日本会議の会議録と突合し、第83・84・85号と議第16号は起立採決、その他は異議なしの決定であったことを確認したため、method は standing／unanimous として登録した。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "本会議のインターネット中継（録画を含む）が県議会公式サイトから提供されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "petition_results",
+        "note": "請願処理結果が会期ごとに公表されている。令和8年9月定例会では請願第8-4号が採択された。受理番号の公表がない請願6件は閉会中継続審査とされたことが会議録に記録されているが、登録対象としなかった。陳情は委員会への報告のみで採否の決定がなされない制度のため登録対象外とした。",
+        "source_url": null
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "yamanashi-pref-assembly-roster-faction",
+      "yamanashi-pref-assembly-r8-sep-session-top",
+      "yamanashi-pref-assembly-r8-sep-proposals",
+      "yamanashi-pref-assembly-r8-sep-results",
+      "yamanashi-pref-assembly-r8-sep-member-votes",
+      "yamanashi-pref-assembly-seimu-2025-index",
+      "yamanashi-pref-assembly-seimu-guide",
+      "yamanashi-pref-assembly-minutes-20261015"
+    ]
+  }
+]
