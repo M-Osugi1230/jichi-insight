@@ -120,6 +120,8 @@ import toyamaCityFiscalEvidence from "../../../data/reviewed/toyama-city/evidenc
 import toyamaCitySettlementEvidence from "../../../data/reviewed/toyama-city/settlement_evidence_packets.json";
 import yamanashiFiscalRecords from "../../../data/reviewed/yamanashi-prefecture/fiscal_records.json";
 import yamanashiFiscalEvidence from "../../../data/reviewed/yamanashi-prefecture/evidence_packets.json";
+import yamanashiSettlementRecords from "../../../data/reviewed/yamanashi-prefecture/settlement_records.json";
+import yamanashiSettlementEvidence from "../../../data/reviewed/yamanashi-prefecture/settlement_evidence_packets.json";
 import kofuCityFiscalRecords from "../../../data/reviewed/kofu-city/fiscal_records.json";
 import kofuCitySettlementRecords from "../../../data/reviewed/kofu-city/settlement_records.json";
 import kofuCityFiscalEvidence from "../../../data/reviewed/kofu-city/evidence_packets.json";
@@ -382,7 +384,7 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "kanazawa-city": [...kanazawaCityFiscalRecords, ...kanazawaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "toyama-prefecture": [...toyamaFiscalRecords, ...toyamaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "toyama-city": [...toyamaCityFiscalRecords, ...toyamaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
-  "yamanashi-prefecture": [...yamanashiFiscalRecords] as typeof fukuokaPrefectureFinance.records,
+  "yamanashi-prefecture": [...yamanashiFiscalRecords, ...yamanashiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "kofu-city": [...kofuCityFiscalRecords, ...kofuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "fukui-prefecture": [...fukuiFiscalRecords] as typeof fukuokaPrefectureFinance.records,
   "fukui-city": [...fukuiCityFiscalRecords, ...fukuiCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -455,7 +457,7 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "kanazawa-city": [...kanazawaCityFiscalEvidence, ...kanazawaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "toyama-prefecture": [...toyamaFiscalEvidence, ...toyamaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "toyama-city": [...toyamaCityFiscalEvidence, ...toyamaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
-  "yamanashi-prefecture": [...yamanashiFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "yamanashi-prefecture": [...yamanashiFiscalEvidence, ...yamanashiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "kofu-city": [...kofuCityFiscalEvidence, ...kofuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "fukui-prefecture": [...fukuiFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "fukui-city": [...fukuiCityFiscalEvidence, ...fukuiCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
