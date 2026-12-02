@@ -143,6 +143,8 @@ const municipalityIdToKey = {
   "jp-local-182010": "fukui-city",
   "jp-local-200000": "nagano-prefecture",
   "jp-local-202011": "nagano-city",
+  "jp-local-210005": "gifu-prefecture",
+  "jp-local-212016": "gifu-city",
   "jp-local-362018": "tokushima-city",
   "jp-local-080004": "ibaraki-prefecture",
   "jp-local-082015": "mito-city",

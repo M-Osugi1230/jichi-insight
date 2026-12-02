@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-12-02",
   "scope": "phase15-core-capital-review",
   "records": [
     {
@@ -128,6 +128,20 @@
       "review_status": "reviewed",
       "confidence": "high",
       "notes": "総括表に普通会計の収支・主要財政指標・地方債現在高（臨時財政対策債除き）・基金現在高を千円単位で印字する資料集。岐阜県が県内市町村分を一括公表するExcel版を一次資料とした。総務省決算カードの照合先として使用した。"
+    },
+    {
+      "id": "gifu-city-budget-2026-statement",
+      "municipality_key": "gifu-city",
+      "organization": "岐阜市",
+      "category": "budget",
+      "title": "令和8年度予算に関する説明書（岐阜市）",
+      "url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/035/841/r8yosannsetumeisyo.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "一般会計歳入歳出予算事項別明細書の総括（歳入）に市税69,739,726千円（歳入合計200,680,000千円）を千円単位で印字する。当初予算案資料の一般会計当初予算（歳入）表の市税額とも一致する。ファイルは1,496,502バイト、SHA-256: d3bcbf976e8111b4b9ef5fd8ac21635420c23ddd1af3420765fbd0720f746e73（Issue #1266）。"
     }
   ]
 }

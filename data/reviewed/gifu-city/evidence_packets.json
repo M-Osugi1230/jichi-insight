@@ -57,5 +57,27 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-212016-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "岐阜市公式『令和8年度予算に関する説明書』の一般会計歳入歳出予算事項別明細書・総括（歳入）（単位 千円）の第1款市税69,739,726千円（歳入合計200,680,000千円）、および市公式の当初予算案資料の一般会計当初予算（歳入）表の市税同額。成立は第1号議案『令和8年度岐阜市一般会計予算』の2026年3月27日原案可決（登録済みの歳出総額レコードで確認済み）",
+        "review_note": "成立した当初予算の市税額を市の公式説明書の千円表から抽出し、当初予算案資料の表および登録済み総額との一致を確認したレビュー済みレコード。",
+        "source_ids": [
+          "gifu-budget-2026",
+          "gifu-city-budget-2026-statement"
+        ],
+        "statement": "令和8年度一般会計当初予算の市税は69,739,726千円（69,739,726,000円）である。"
+      }
+    ],
+    "id": "evidence-gifu-city-2026-local-tax",
+    "open_questions": [
+      "予算書（議案書）に収録された第1号議案第1表歳入の市税行との最終突合は未実施であり、残件として保持する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-212016-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]
