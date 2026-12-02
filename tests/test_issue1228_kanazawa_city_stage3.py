@@ -354,8 +354,8 @@ def test_bulletin_source_record_points_at_official_wayback_capture() -> None:
 
 def test_shared_ledger_totals() -> None:
     promises = load_json("data/entities/executives/promises.json")
-    assert len(promises) == 737
+    assert len(promises) == 745
     packets = load_json("data/entities/executives/promise_evidence_packets.json")
-    assert len(packets) == 737
+    assert len(packets) == 745
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 61
+    assert len(reviews) == 62

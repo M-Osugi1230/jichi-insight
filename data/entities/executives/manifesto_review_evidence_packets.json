@@ -2773,5 +2773,48 @@
       "候補者が公表した詳細な政策資料が安定した所在で確認できれば、登録済みの公約文と照合する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-gifu-city-2026-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-212016-2026",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "しばはし正直候補欄は公報（全1ページ）の上部に配置され、全体見出し「岐阜を動かす重点政策」の下に2つのグループ（左「「岐阜を動かす」集大成」・右「新たな課題への挑戦」）が置かれる。欄の下部は大須賀しづか候補欄であり、柴橋候補の記載はない。紙面の下半分は投票日・投票時間と期日前投票の案内である。",
+        "source_ids": [
+          "gifu-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全1ページ）の上部。",
+        "decision": "accepted",
+        "review_note": "候補者欄の位置と構成はPDFの描画画像で確認した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "2つのグループの番号付き項目1件（見出し＋説明文）を各1レコードとし、公約レコード8件を作成した。全体見出し、グループ見出し、全体見出しの注記（進捗公表の予告・二次元コードの案内）、氏名・顔写真は登録単位に含めていない。",
+        "source_ids": [
+          "gifu-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報（全1ページ）・上部のしばはし正直候補欄全体。",
+        "decision": "accepted",
+        "review_note": "登録単位は金沢市・富山市の段階3の先例（項目単位）に倣い、見出しの扱いは福岡県知事選挙の先例に倣った。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は岐阜市選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは市公式サイトに現存し（2026年12月2日に取得、2,899,147バイト、SHA-256: ab128b1770b3cd0072dd69bef4608f16e99df81ee0fc0c9378de9b7ceac6b7f5）、段階3の再取得でもダイジェストが一致した。候補者欄は画像形式でテキスト層からは判読できないため、登録文はPDFの描画画像（全体200dpi・候補者欄300dpi）の目視転記を正とし、複数解像度で照合した。",
+        "source_ids": [
+          "gifu-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報PDF（市公式サイト掲載、全1ページ、SHA-256: ab128b1770b3cd0072dd69bef4608f16e99df81ee0fc0c9378de9b7ceac6b7f5）。",
+        "decision": "accepted",
+        "review_note": "原典性が市選管の公式サイトに現存する公式ファイルで担保できたため confidence は high とした。"
+      }
+    ],
+    "open_questions": [
+      "岐阜市の総合計画の施策・KPIは個別の計画プロジェクトとして未登録のため事業接続は行っていない。対応する事業が登録されれば接続を検討する。（計画レビューは登録済みだが、施策単位のレコードはない。）",
+      "登録単位（グループ内の番号付き項目単位）は金沢市・富山市の段階3の先例に倣った境界判断であり、資料上の項目境界の解釈が変われば見直す。",
+      "候補者の政策の全容（二次元コードの案内先を含む）が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
