@@ -175,3 +175,40 @@ the plan book currently published carries the governor's
 March 2026 preface. No revision or replacement of the
 long-term vision has been made or announced as of
 2 December 2026.
+
+## Stage 3 (Issue #1247): governor's promises
+
+Stage 3 registers Governor Ishida Takato's promises from the
+2026 election bulletin: seven records, one for each item of
+the "POLICY" section of his panel (a heading plus its body
+text, following the Miyagi heading-plus-body precedent). The
+introductory statement of intent and the career profile are
+not promises and are not registered. No item states a numeric
+target, a deadline or a funding method, so all seven are
+directional commitments, and no official per-item progress
+evaluation has been published, so all seven are
+not_assessable.
+
+The bulletin is published per candidate on the prefectural
+election commission's special election site as an
+audio-readable text page; no visual (printed-image) version
+was located on the official site at stage 1 or stage 3, so
+the registered texts rest on that text page, whose bytes were
+hash-checked at stage 3 against the stage-1 record (26,451
+bytes, SHA-256:
+db9e683e30238a78f6f53d74f51fcb4fbf7fb2e14077d64d5c6def6abb4ea3d9). The text page is written entirely in
+kana for screen readers, with full-width spaces separating
+words; the original texts are transcribed with those
+separator spaces removed and the body's line wraps joined,
+and no kanji conversion was applied, because the printed
+panel's kanji orthography cannot be verified from the
+official site (the kanji reading is given in each record's
+plain summary; if a visual version is published, the texts
+will be collated against it).
+
+Six of the seven promises are linked bidirectionally to
+eleven of the stage-2 execution-plan policies (eleven link
+pairs). The nuclear-coexistence item has no corresponding
+policy among the eighteen — none of them treats nuclear
+power as its subject — and stays unlinked with the reason
+recorded; seven policies have no bulletin counterpart.

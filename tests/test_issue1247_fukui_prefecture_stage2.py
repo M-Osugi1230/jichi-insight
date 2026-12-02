@@ -91,6 +91,23 @@ EXPECTED = [
     ("wide-area-cooperation", "広域連携の強化", "governance", F5, 1),
 ]
 
+# Governor promises were registered at stage 3 (Issue #1247) and
+# linked bidirectionally to eleven of the eighteen policies
+# (eleven pairs); the stage-3 test pins the promise side.
+_TERM = "jp-local-180009-executive-2026-01-25"
+EXPECTED_PROMISE_LINKS = {
+    "education-dreams": [f"{_TERM}-promise-004"],
+    "human-resources": [f"{_TERM}-promise-007"],
+    "inclusive-society": [f"{_TERM}-promise-007"],
+    "fukuiku-child-rearing": [f"{_TERM}-promise-004"],
+    "agriculture-forestry-fisheries": [f"{_TERM}-promise-006"],
+    "startups-new-business": [f"{_TERM}-promise-005"],
+    "industrial-innovation": [f"{_TERM}-promise-005"],
+    "shinkansen-tourism": [f"{_TERM}-promise-001"],
+    "exchange-infrastructure": [f"{_TERM}-promise-001"],
+    "culture-arts-sports": [f"{_TERM}-promise-003"],
+    "medical-care-welfare": [f"{_TERM}-promise-004"],
+}
 
 def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -202,9 +219,11 @@ def test_projects_register_all_18_policies() -> None:
         assert "85.5%" in p["official_evaluation"]["rating"]
         assert "本サイトの評価ではない" in p["official_evaluation"]["note"]
         assert p["responsible_department"] is None
-        # Governor promises are a stage-3 registration; nothing is
-        # linked yet.
-        assert p["related_promise_ids"] == []
+        # Governor promises were registered at stage 3 and linked
+        # bidirectionally (see EXPECTED_PROMISE_LINKS).
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            EXPECTED[i][0], []
+        )
 
 
 def test_kpis_register_all_87_plan_kpis() -> None:
