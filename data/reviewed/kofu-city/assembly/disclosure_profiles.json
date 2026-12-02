@@ -1,0 +1,101 @@
+[
+ {
+  "as_of": "2026-12-02",
+  "assembly_id": "jp-local-192015-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-192015-disclosure-assembly",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "令和8年9月定例会分を議員別表決結果一覧として公式公表。ただし表は議員名の列に会派単位で結合表示されており、記号（賛成〇・反対×・棄権△・欠席欠）は会派ブロックごとに1つだけ示される。議長（山中和男）は「議」と表示され採決に加わらない。第114号には部分反対の注記（※1・※2）がある。本サイトでは会議録で突合した本会議の票数と一致する範囲で、会派ブロックの記号を所属議員全員（議長を除く）に展開して登録した。",
+    "source_url": "https://www.city.kofu.lg.jp/documents/38214/r8-9hyouketsu.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の集計値を公表していないため、議員別表決結果一覧の会派ブロック表示から集計して登録した。",
+    "source_url": "https://www.city.kofu.lg.jp/documents/38214/r8-9hyouketsu.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿を公式公表（現員30名・欠員2）。令和8年9月定例会時点では32名が在職し、その後、鮫田光一・深澤健吾の両議員が山梨県議会議員補欠選挙（甲府市選挙区）立候補に伴い辞職した。",
+    "source_url": "https://www.city.kofu.lg.jp/k085/p006280.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "名簿に会派別構成を掲載。令和8年9月定例会時点の構成は政和こうふ10人・こうふ明水会5人・公明党4人・こうふ未来4人・日本共産党3人・政友クラブ2人・市民クラブ2人・無所属2人。",
+    "source_url": "https://www.city.kofu.lg.jp/k085/p006280.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会（総務・民生文教・経済建設・環境水道）と議会運営委員会の構成を公式公表。",
+    "source_url": "https://www.city.kofu.lg.jp/k086/p006285.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（DBSR）で本会議会議録を公開。令和8年9月定例会分は第1号〜第6号と議案審議結果を収録。",
+    "source_url": "https://www.city.kofu.yamanashi.dbsr.jp/"
+   },
+   {
+    "availability": "unknown",
+    "granularity": null,
+    "item": "session_broadcast",
+    "note": "本会議の映像配信の有無は本段階では確認していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに審議結果（議案番号・件名・付託委員会・議決年月日・審議結果）を公式公表。",
+    "source_url": "https://www.city.kofu.lg.jp/k086/p007996.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "会派別収支状況は令和元年度〜令和6年度分を公表。令和7年度分は2026年12月2日時点で未公表のため、登録は令和6年度分とした。各会派の収支報告書も併せて公開。",
+    "source_url": "https://www.city.kofu.lg.jp/k085/p006080.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "支出一覧・経費内訳書・領収書を会派ごとに公式公表。",
+    "source_url": "https://www.city.kofu.lg.jp/k085/p006080.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "inspection_trip_reports",
+    "note": "視察報告書は政務活動費の支出一覧の添付資料として会派ごとに公開されている。本段階では個別の視察レコードの登録は行わなかった。",
+    "source_url": "https://www.city.kofu.lg.jp/k085/p006080.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "審議結果ページに請願の審査結果（採択・不採択・継続審査）を掲載。陳情は議会運営委員会で取り扱いを協議し本会議で議決しない制度のため、結果表への掲載はなく、本サイトでも議案として登録していない。",
+    "source_url": "https://www.city.kofu.lg.jp/k086/p007996.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "kofu-city-assembly-results-2026-09",
+   "kofu-city-assembly-member-votes-2026-09",
+   "kofu-city-assembly-roster",
+   "kofu-city-assembly-activity-expense-fy2024"
+  ]
+ }
+]
