@@ -1,0 +1,257 @@
+{
+ "issue": 1247,
+ "municipality_id": "jp-local-180009",
+ "municipality_key": "fukui-prefecture",
+ "population": {
+  "description": "福井県長期ビジョン第2部「実行プラン」（2025年3月改定、計画期間2025年度〜2029年度）の5つの分野の下に置かれた政策1から政策18を母集団とする。実行プランの体系は、最重点プロジェクト4件（ひとが活躍、まちに活気、くらしに活力、次世代ファースト戦略）と5分野・18政策であり、各政策の末尾にKPI（重要業績評価指標）表が印字され、県は全体を「18政策・87KPI」と数える。県は年度実績資料（「未来をつくる実践目標 チャレンジ2025【年度実績】」、2026年5月）で、この87KPIの2025年度の進捗を政策単位で公表している。登録単位は政策とし（段階1の plan_review で方針を定め、段階2で確定）、母集団の全18政策を登録した。最重点プロジェクトと人口減少対策プロジェクトは政策の横断的な再編成で独自のKPI表を持たず、適応戦略の「主なKPI」は政策KPIの再掲であるため、登録単位としない。第IV章の総合目標（5指標）は計画全体の目標であり、政策のKPIではないため登録していない。年度実践目標「チャレンジ」の実践目標KPI（340件）は別レイヤーであり、計画KPIには含めない。",
+  "fiscal_year": 2025,
+  "project_count": 18,
+  "source_ids": [
+   "fukui-pref-vision-portal",
+   "fukui-pref-plan-booklet",
+   "fukui-pref-fy2025-results-main",
+   "fukui-pref-fy2025-results-bessatsu"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "initial",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である実行プランの18政策の全件を、計画の掲載順（政策1→18）に登録した。金額順・規模順では選んでいない。各政策のKPIは、計画書の当該政策のKPI表に〈現状〉〈目標〉として印字された指標の全件とし、県の公式な数え方（18政策・87KPI）に合わせて印字された指標の単位のまま87件を登録した（複合指標の構成要素への分割は行っていない）。2025年度の実績値・達成度は、県の年度実績資料の実行プランKPI表の印字どおりに登録し、未公表の指標は欠損を明示した。"
+ },
+ "selections": [
+  {
+   "official_title": "子どもが主役の「夢と希望」、「ふくい愛」を育む教育の推進",
+   "policy_number": 1,
+   "project_id": "jp-local-180009-project-2025-education-dreams",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第1分野「個性を伸ばす（人材力）」の政策1で、計画の掲載順では第1位。KPIは5件を登録した。",
+   "series_id": "jp-local-180009-project-series-education-dreams",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "ふくいの産業・社会を支える人づくり",
+   "policy_number": 2,
+   "project_id": "jp-local-180009-project-2025-human-resources",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第1分野「個性を伸ばす（人材力）」の政策2で、計画の掲載順では第2位。KPIは4件を登録した。",
+   "series_id": "jp-local-180009-project-series-human-resources",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "多様な個性や能力を育み、活かす共生社会の実現",
+   "policy_number": 3,
+   "project_id": "jp-local-180009-project-2025-inclusive-society",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第1分野「個性を伸ばす（人材力）」の政策3で、計画の掲載順では第3位。KPIは8件を登録した。",
+   "series_id": "jp-local-180009-project-series-inclusive-society",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "こども・子育ての“よろこび”を次世代につなぐ「ふく育県」の推進",
+   "policy_number": 4,
+   "project_id": "jp-local-180009-project-2025-fukuiku-child-rearing",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第1分野「個性を伸ばす（人材力）」の政策4で、計画の掲載順では第4位。KPIは5件を登録した。",
+   "series_id": "jp-local-180009-project-series-fukuiku-child-rearing",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "稼げる農林水産業で農山漁村の活性化",
+   "policy_number": 5,
+   "project_id": "jp-local-180009-project-2025-agriculture-forestry-fisheries",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第2分野「成長を創る（産業力）」の政策5で、計画の掲載順では第5位。KPIは5件を登録した。",
+   "series_id": "jp-local-180009-project-series-agriculture-forestry-fisheries",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "創業・新事業展開の推進",
+   "policy_number": 6,
+   "project_id": "jp-local-180009-project-2025-startups-new-business",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第2分野「成長を創る（産業力）」の政策6で、計画の掲載順では第6位。KPIは3件を登録した。",
+   "series_id": "jp-local-180009-project-series-startups-new-business",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "未来志向型の産業革新",
+   "policy_number": 7,
+   "project_id": "jp-local-180009-project-2025-industrial-innovation",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第2分野「成長を創る（産業力）」の政策7で、計画の掲載順では第7位。KPIは6件を登録した。",
+   "series_id": "jp-local-180009-project-series-industrial-innovation",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "世界のふくいファンを拡大",
+   "policy_number": 8,
+   "project_id": "jp-local-180009-project-2025-global-fukui-fans",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第2分野「成長を創る（産業力）」の政策8で、計画の掲載順では第8位。KPIは4件を登録した。",
+   "series_id": "jp-local-180009-project-series-global-fukui-fans",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "北陸新幹線効果を最大化・持続化",
+   "policy_number": 9,
+   "project_id": "jp-local-180009-project-2025-shinkansen-tourism",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第3分野「楽しみを広げる（創造力）」の政策9で、計画の掲載順では第9位。KPIは5件を登録した。",
+   "series_id": "jp-local-180009-project-series-shinkansen-tourism",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "交流を広げる基盤整備",
+   "policy_number": 10,
+   "project_id": "jp-local-180009-project-2025-exchange-infrastructure",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第3分野「楽しみを広げる（創造力）」の政策10で、計画の掲載順では第10位。KPIは4件を登録した。",
+   "series_id": "jp-local-180009-project-series-exchange-infrastructure",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "ふくい型移住・定住の促進",
+   "policy_number": 11,
+   "project_id": "jp-local-180009-project-2025-migration-settlement",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第3分野「楽しみを広げる（創造力）」の政策11で、計画の掲載順では第11位。KPIは5件を登録した。",
+   "series_id": "jp-local-180009-project-series-migration-settlement",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "文化芸術・スポーツ力の強化",
+   "policy_number": 12,
+   "project_id": "jp-local-180009-project-2025-culture-arts-sports",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第3分野「楽しみを広げる（創造力）」の政策12で、計画の掲載順では第12位。KPIは6件を登録した。",
+   "series_id": "jp-local-180009-project-series-culture-arts-sports",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "人生100年時代の充実生活応援",
+   "policy_number": 13,
+   "project_id": "jp-local-180009-project-2025-healthy-fulfilling-life",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第4分野「住みやすさを高める（地域力）」の政策13で、計画の掲載順では第13位。KPIは6件を登録した。",
+   "series_id": "jp-local-180009-project-series-healthy-fulfilling-life",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "誰も取り残されない安心の医療・介護・福祉の充実",
+   "policy_number": 14,
+   "project_id": "jp-local-180009-project-2025-medical-care-welfare",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第4分野「住みやすさを高める（地域力）」の政策14で、計画の掲載順では第14位。KPIは6件を登録した。",
+   "series_id": "jp-local-180009-project-series-medical-care-welfare",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "豊かで美しいふくいの環境の継承",
+   "policy_number": 15,
+   "project_id": "jp-local-180009-project-2025-environment-heritage",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第4分野「住みやすさを高める（地域力）」の政策15で、計画の掲載順では第15位。KPIは5件を登録した。",
+   "series_id": "jp-local-180009-project-series-environment-heritage",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "防災・治安先進県ふくいの実現",
+   "policy_number": 16,
+   "project_id": "jp-local-180009-project-2025-disaster-prevention-safety",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第4分野「住みやすさを高める（地域力）」の政策16で、計画の掲載順では第16位。KPIは5件を登録した。",
+   "series_id": "jp-local-180009-project-series-disaster-prevention-safety",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "「チームふくい」の行政運営",
+   "policy_number": 17,
+   "project_id": "jp-local-180009-project-2025-team-fukui-administration",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第5分野「ともに進める（総合力）」の政策17で、計画の掲載順では第17位。KPIは4件を登録した。",
+   "series_id": "jp-local-180009-project-series-team-fukui-administration",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  },
+  {
+   "official_title": "広域連携の強化",
+   "policy_number": 18,
+   "project_id": "jp-local-180009-project-2025-wide-area-cooperation",
+   "selection_basis": "登録単位は実行プランの政策であり、母集団18政策の全てを登録対象とした。本政策は第5分野「ともに進める（総合力）」の政策18で、計画の掲載順では第18位。KPIは1件を登録した。",
+   "series_id": "jp-local-180009-project-series-wide-area-cooperation",
+   "source_ids": [
+    "fukui-pref-vision-portal",
+    "fukui-pref-plan-booklet",
+    "fukui-pref-fy2025-results-main",
+    "fukui-pref-fy2025-results-bessatsu"
+   ]
+  }
+ ]
+}
