@@ -94,7 +94,7 @@ def test_gifu_prefecture_municipality_is_registered():
     assert municipality["name_ja"] == "岐阜県"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["official_url"] == "https://www.pref.gifu.lg.jp/"
     catalog_ids = {
         record["id"]

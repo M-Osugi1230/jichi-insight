@@ -3,8 +3,9 @@
 Scope: Gifu cluster stage 1 (Issue #1266) — entity identity,
 the identity review of the top-level plan ("Seiryu-no-Kuni
 Gifu" Creation Strategy, FY2023-FY2027), the FY2026
-general-account initial budget, Governor Ezaki Yoshihide's
-current term, and Gifu City's FY2026 city tax record and
+general-account initial budget, (stage-1 extension) the
+FY2022-FY2024 ordinary-account settlements, Governor Ezaki
+Yoshihide's current term, and Gifu City's FY2026 city tax record and
 Mayor Shibahashi Masanao's current term (the terms live in
 the shared executive registry; the Gifu City fiscal record
 itself is appended to the existing Phase 15 package under
@@ -47,6 +48,21 @@ prefectural assembly is checked at stage 4.
   2025 after winning the January 2025 election held on his
   predecessor's retirement at term expiry; it is not a
   predecessor-compiled budget.
+- FY2022-FY2024 settlements (stage-1 extension): 51
+  ordinary-account records (17 metrics x 3 years), each
+  cross-checked between the Ministry of Internal Affairs and
+  Communications' prefectural settlement cards (Gifu sheet)
+  and the prefecture's own fiscal situation collections as
+  published on the ministry's site; every metric agreed
+  across both systems for all three years, and the arithmetic
+  checks (revenue minus expenditure equals the formal balance,
+  the formal balance minus carryover resources equals the real
+  balance, and both breakdowns summing to total expenditure)
+  all pass. Both systems rest on the same national settlement
+  statistics, so the cross-check detects transcription and
+  aggregation errors but is not an independent verification of
+  the statistics themselves; this limitation is recorded in
+  every settlement evidence packet.
 - Governor's current term: 2025-02-06 to 2029-02-05 (first
   term). The election of 2025-01-26 was a term-expiry
   election: Governor Furuta Hajime (five terms, twenty
