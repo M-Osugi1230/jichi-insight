@@ -1,0 +1,235 @@
+{
+ "issue": 1248,
+ "municipality_id": "jp-local-190004",
+ "municipality_key": "yamanashi-prefecture",
+ "population": {
+  "description": "山梨県総合計画（2023年策定版、計画期間2023年度〜2026年度）第3章アクションプランの政策体系を母集団とする。体系は2つの基本戦略―5戦略―政策―施策であり、政策は延べ18件のうち2件（戦略4の政策1「地域を担う人財づくり」と政策3「共生社会化の推進」）が戦略2の政策の再掲のため、固有の政策は16件である。KPIの母集団は、県の実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」に成果指標として公表された248行であり、再掲政策の32行を除く固有の成果指標は216件である。登録単位は政策とし（段階0棚卸しと段階1の plan_review で方針を定め、段階2で計画書と実施状況資料により確定）、母集団の固有16政策の全件を登録した。本計画は2026年度が最終年度であり、次期計画の策定動向は2026年12月2日時点で県公式の公表を確認できなかった。Phase 9で登録済みの目標文314件は目標文の登録であり、本登録（政策とKPIの構造化登録）とは重複しない。",
+  "fiscal_year": 2023,
+  "project_count": 16,
+  "source_ids": [
+   "yamanashi-plan-portal",
+   "yamanashi-plan-structure",
+   "yamanashi-plan-strategy-1",
+   "yamanashi-plan-strategy-2",
+   "yamanashi-plan-strategy-3",
+   "yamanashi-plan-strategy-4",
+   "yamanashi-plan-strategy-5",
+   "yamanashi-plan-fy2024-status"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "initial",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である固有16政策の全件を、計画の掲載順（戦略1→5、各戦略内の政策順）に登録した。金額順・規模順では選んでいない。各政策のKPIは、実施状況資料に当該政策の成果指標として公表された指標の全件とした（固有の成果指標216件）。戦略4の再掲2政策の成果指標32件は、初出の戦略2の政策に登録し、二重登録していない。複合指標（小中・高別、公立小中学校・県立学校別、品目・認証区分別に値が分かれるもの）は、実施状況資料の印字行ごとに1件のKPIとして登録した。"
+ },
+ "selections": [
+  {
+   "area_number": 1,
+   "official_title": "感染症に強靱な地域づくり",
+   "project_id": "jp-local-190004-project-2023-strategy-1-infectious-disease-resilience",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略1の政策1で、計画の掲載順では第1位。KPIは5件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-1-infectious-disease-resilience",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-1",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 2,
+   "official_title": "防災・減災、県土の強靱化",
+   "project_id": "jp-local-190004-project-2023-strategy-1-disaster-resilience",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略1の政策2で、計画の掲載順では第2位。KPIは19件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-1-disaster-resilience",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-1",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 3,
+   "official_title": "地域経済基盤の強靱化",
+   "project_id": "jp-local-190004-project-2023-strategy-1-regional-economy-resilience",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略1の政策3で、計画の掲載順では第3位。KPIは18件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-1-regional-economy-resilience",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-1",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 4,
+   "official_title": "安全・安心、快適なまちづくり",
+   "project_id": "jp-local-190004-project-2023-strategy-1-safe-community",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略1の政策4で、計画の掲載順では第4位。KPIは23件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-1-safe-community",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-1",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 5,
+   "official_title": "子育て支援の充実",
+   "project_id": "jp-local-190004-project-2023-strategy-2-childrearing-support",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略2の政策1で、計画の掲載順では第5位。KPIは5件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-2-childrearing-support",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-2",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 6,
+   "official_title": "共生社会化の推進",
+   "project_id": "jp-local-190004-project-2023-strategy-2-inclusive-society",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略2の政策2で、計画の掲載順では第6位。KPIは17件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-2-inclusive-society",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-2",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 7,
+   "official_title": "生活基盤の保障",
+   "project_id": "jp-local-190004-project-2023-strategy-2-livelihood-infrastructure",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略2の政策3で、計画の掲載順では第7位。KPIは22件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-2-livelihood-infrastructure",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-2",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 8,
+   "official_title": "困難からの脱却・再挑戦に開かれた社会づくり",
+   "project_id": "jp-local-190004-project-2023-strategy-2-recovery-rechallenge",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略2の政策4で、計画の掲載順では第8位。KPIは8件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-2-recovery-rechallenge",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-2",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 9,
+   "official_title": "地域を担う人財づくり",
+   "project_id": "jp-local-190004-project-2023-strategy-2-human-resources",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略2の政策5で、計画の掲載順では第9位。KPIは15件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-2-human-resources",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-2",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 10,
+   "official_title": "海と空に開かれた「開の国」交通ネットワークの充実",
+   "project_id": "jp-local-190004-project-2023-strategy-3-transport-network",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略3の政策1で、計画の掲載順では第10位。KPIは3件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-3-transport-network",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-3",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 11,
+   "official_title": "「自然首都圏」創出のための基盤整備",
+   "project_id": "jp-local-190004-project-2023-strategy-3-natural-capital-region",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略3の政策2で、計画の掲載順では第11位。KPIは2件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-3-natural-capital-region",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-3",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 12,
+   "official_title": "「上質な空間」づくり",
+   "project_id": "jp-local-190004-project-2023-strategy-3-quality-space",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略3の政策3で、計画の掲載順では第12位。KPIは10件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-3-quality-space",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-3",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 13,
+   "official_title": "教育の充実",
+   "project_id": "jp-local-190004-project-2023-strategy-4-education",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略4の政策2で、計画の掲載順では第13位。KPIは13件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-4-education",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-4",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 14,
+   "official_title": "地域経済の収益力向上",
+   "project_id": "jp-local-190004-project-2023-strategy-5-regional-economy-profitability",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略5の政策1で、計画の掲載順では第14位。KPIは37件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-5-regional-economy-profitability",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-5",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 15,
+   "official_title": "文化芸術の振興",
+   "project_id": "jp-local-190004-project-2023-strategy-5-culture-arts",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略5の政策2で、計画の掲載順では第15位。KPIは10件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-5-culture-arts",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-5",
+    "yamanashi-plan-fy2024-status"
+   ]
+  },
+  {
+   "area_number": 16,
+   "official_title": "スポーツの振興",
+   "project_id": "jp-local-190004-project-2023-strategy-5-sports",
+   "selection_basis": "登録単位は総合計画アクションプランの政策であり、再掲を除く固有の政策16件の全てを登録対象とした。本政策は戦略5の政策3で、計画の掲載順では第16位。KPIは9件を登録した。",
+   "series_id": "jp-local-190004-project-series-strategy-5-sports",
+   "source_ids": [
+    "yamanashi-plan-portal",
+    "yamanashi-plan-structure",
+    "yamanashi-plan-strategy-5",
+    "yamanashi-plan-fy2024-status"
+   ]
+  }
+ ]
+}

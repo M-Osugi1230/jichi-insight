@@ -1,0 +1,1894 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-1",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略1の政策1「感染症に強靱な地域づくり」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略1）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1"
+    ],
+    "statement": "公式の政策名は「感染症に強靱な地域づくり」であり、計画書第3章アクションプラン（戦略1）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全5件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略1）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1"
+    ],
+    "statement": "感染症の発生予防・まん延防止と未知の感染症への備えを強化し、有事にも必要な医療を届ける体制と、感染対策と社会経済活動が両立する社会の構築を目指す。県感染症対策センターを中心とした体制を整備し、関係機関と連携して医療提供体制の整備や的確な情報提供を進める。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全5件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は福祉保健部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が3件、50%以上100%未満が0件、0%以上50%未満が0件、0%未満が0件、進捗率の公表がないものが2件（全5件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略1）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは5件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-1-infectious-disease-resilience",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-1-infectious-disease-resilience",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-1",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略1の政策2「防災・減災、県土の強靱化」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略1）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1"
+    ],
+    "statement": "公式の政策名は「防災・減災、県土の強靱化」であり、計画書第3章アクションプラン（戦略1）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全19件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略1）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1"
+    ],
+    "statement": "大規模自然災害から県民の生命・財産を守り、公共施設の被害を最小化して社会の重要な機能を維持するため、流域治水や土砂災害対策などの事前防災、道路ネットワークの機能強化、インフラの老朽化対策、電力供給体制の強靱化等による災害に強い基盤づくりを進め、あわせて防災知識の普及や市町村と連携した訓練により災害発生時の対応力の強化を図る。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全19件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は森林環境部、県土整備部、農政部、防災局、高度政策推進局である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が5件、50%以上100%未満が10件、0%以上50%未満が2件、0%未満が2件、進捗率の公表がないものが0件（全19件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略1）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは19件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-1-disaster-resilience",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。",
+   "県土強靱化計画の重要業績指標の割合の目標値が計画書（90%以上）と実施状況資料（60%以上）で異なる理由（中間目標の設定等）は、公式資料では確認できなかった。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-1-disaster-resilience",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-1",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略1の政策3「地域経済基盤の強靱化」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略1）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1"
+    ],
+    "statement": "公式の政策名は「地域経済基盤の強靱化」であり、計画書第3章アクションプラン（戦略1）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全18件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略1）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1"
+    ],
+    "statement": "感染症の拡大やエネルギー・原材料価格の高騰など厳しい情勢でも経済活動に支障が生じない、しなやかに対応できる経済基盤の構築を目指し、医療機器・ヘルスケアや次世代エネルギー関連産業の育成、省エネ・再エネ設備の導入支援、観光客の満足度とリピート率の向上、果樹産地との一体的な産地強化、中小事業者の事業継続力強化計画の策定やDX推進の支援等を進める。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全18件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は産業政策部、観光文化・スポーツ部、農政部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が5件、50%以上100%未満が8件、0%以上50%未満が4件、0%未満が1件、進捗率の公表がないものが0件（全18件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略1）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは18件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-1-regional-economy-resilience",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。",
+   "峡南地域における一人当たり平均観光消費額の目標値は計画書では「10%UP（R5比）」と相対値で示され、実施状況資料は14,028円と換算して印字する。換算の根拠は同資料の印字（基準値12,753円の10%増）に基づく。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-1-regional-economy-resilience",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-1",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略1の政策4「安全・安心、快適なまちづくり」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略1）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1"
+    ],
+    "statement": "公式の政策名は「安全・安心、快適なまちづくり」であり、計画書第3章アクションプラン（戦略1）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全23件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略1）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1"
+    ],
+    "statement": "人と人とがつながる地域コミュニティの活性化を通じて快適な生活環境の創出・維持を図るため、多様な主体の交流・連携による地域活動の活性化、防犯対策など暮らしやすい地域づくり、良好な景観の保全等によるまちづくりを進める。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全23件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は教育委員会、森林環境部、県土整備部、福祉保健部、総合県民支援局、警察本部、防災局である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が6件、50%以上100%未満が4件、0%以上50%未満が5件、0%未満が5件、進捗率の公表がないものが3件（全23件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略1）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-1",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは23件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-1-safe-community",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-1-safe-community",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略2の政策1「子育て支援の充実」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "公式の政策名は「子育て支援の充実」であり、計画書第3章アクションプラン（戦略2）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全5件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "結婚・出産の希望がかない、安心して子どもを産み育てることができる環境を整えるため、結婚・出産・子育ての各ライフステージに応じた支援、子育て支援を担う人材の確保、質の高い幼児教育・保育を受ける機会の充実を図る。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全5件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は総合県民支援局である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が1件、50%以上100%未満が2件、0%以上50%未満が2件、0%未満が0件、進捗率の公表がないものが0件（全5件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略2）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは5件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-2-childrearing-support",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-2-childrearing-support",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略2の政策2「共生社会化の推進」を1つの project として登録し、その成果指標を KPI として登録した。本政策は戦略4の政策3にも再掲されているが、二重登録を避けるため初出の戦略2でのみ登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "公式の政策名は「共生社会化の推進」であり、計画書第3章アクションプラン（戦略2）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全17件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "支え合う共生社会の実現に向け、男女共同参画の意識改革や男性の育児休業取得の促進など誰もが働きやすい職場環境づくりを進めるとともに、年齢・性別・障害や疾病の有無・国籍等にかかわらず、それぞれの希望に応じて就労や地域での活動が可能となり、社会の担い手として活躍できる環境づくりを進める。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全17件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。本政策は戦略4の政策3にも再掲されているが、二重登録を避けるため初出の戦略2でのみ登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は教育委員会、福祉保健部、総務部、総合県民支援局である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が6件、50%以上100%未満が6件、0%以上50%未満が3件、0%未満が1件、進捗率の公表がないものが1件（全17件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略2）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは17件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-2-inclusive-society",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-2-inclusive-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略2の政策3「生活基盤の保障」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "公式の政策名は「生活基盤の保障」であり、計画書第3章アクションプラン（戦略2）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全22件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "安心して医療を受けることができる体制を確保するとともに、健康寿命の更なる延伸により県民一人ひとりのQOLの向上を図るため、地域医療体制の整備、疾病対策、健康づくりや生活習慣病予防を進め、あわせて地域包括ケアシステムや障害福祉サービス、自殺防止対策、介護待機者ゼロに向けた施設整備等を推進する。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全22件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は福祉保健部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が8件、50%以上100%未満が4件、0%以上50%未満が5件、0%未満が0件、進捗率の公表がないものが5件（全22件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略2）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは22件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-2-livelihood-infrastructure",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-2-livelihood-infrastructure",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略2の政策4「困難からの脱却・再挑戦に開かれた社会づくり」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "公式の政策名は「困難からの脱却・再挑戦に開かれた社会づくり」であり、計画書第3章アクションプラン（戦略2）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全8件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "生活困窮世帯の子どもやひきこもりの状態にある方、不登校の児童生徒等が、困難な環境や境遇から抜け出し、夢や希望を叶える機会を得られるよう、誰一人取り残されない包摂性のある社会の実現を目指し、「子ども主体の授業」への転換や学びの多様化学校の導入、子どもの貧困対策や居場所の確保、ICTを活用した学びの支援等を進める。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全8件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は福祉保健部、総合県民支援局である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が1件、50%以上100%未満が2件、0%以上50%未満が2件、0%未満が0件、進捗率の公表がないものが3件（全8件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略2）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは8件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-2-recovery-rechallenge",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-2-recovery-rechallenge",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略2の政策5「地域を担う人財づくり」を1つの project として登録し、その成果指標を KPI として登録した。本政策は戦略4の政策1にも再掲されているが、二重登録を避けるため初出の戦略2でのみ登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "公式の政策名は「地域を担う人財づくり」であり、計画書第3章アクションプラン（戦略2）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全15件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略2）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2"
+    ],
+    "statement": "産業構造の変化に対応した人材の育成と若者の県外流出の防止・県内定着を図るため、教育機関の専門的な知見を活用した産業人材の育成、起業や社会課題の解決に資する教育、県内就職やUターン・Iターンの促進、DX人材育成エコシステムの形成等を進める。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全15件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。本政策は戦略4の政策1にも再掲されているが、二重登録を避けるため初出の戦略2でのみ登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は新価値・地域創造推進局、森林環境部、産業政策部、総合県民支援局、観光文化・スポーツ部、農政部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が3件、50%以上100%未満が4件、0%以上50%未満が5件、0%未満が2件、進捗率の公表がないものが1件（全15件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略2）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-2",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは15件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-2-human-resources",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-2-human-resources",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-3",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略3の政策1「海と空に開かれた「開の国」交通ネットワークの充実」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略3）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3"
+    ],
+    "statement": "公式の政策名は「海と空に開かれた「開の国」交通ネットワークの充実」であり、計画書第3章アクションプラン（戦略3）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全3件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略3）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3"
+    ],
+    "statement": "リニア中央新幹線の開業により短縮する時間距離のメリットを全県に波及させる交通網の整備と、日常生活に必要な公共交通の確保のため、中部横断自動車道や新山梨環状道路等の高規格道路の整備、次世代モビリティ・システムの検討・推進、公共交通を補完する新たな交通サービスの導入等を進める。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全3件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は新価値・地域創造推進局、県土整備部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が0件、50%以上100%未満が0件、0%以上50%未満が1件、0%未満が0件、進捗率の公表がないものが2件（全3件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略3）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは3件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-3-transport-network",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。",
+   "本政策の施策のうち、施策1・3・4・6は計画書の「施策の目指す姿」が定性的な記述のみで数値の成果指標が設定されておらず、実施状況資料にも掲載がないため、本政策のKPIは施策2・5の3件のみである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-3-transport-network",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-3",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略3の政策2「「自然首都圏」創出のための基盤整備」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略3）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3"
+    ],
+    "statement": "公式の政策名は「「自然首都圏」創出のための基盤整備」であり、計画書第3章アクションプラン（戦略3）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全2件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略3）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3"
+    ],
+    "statement": "新たなワーク＆ライフスタイルの希望がかなう「自然首都圏」として認知され、県内へのヒトの流れを強化するため、「富士五湖自然首都圏フォーラム」を核として地域を進化させる取り組み、若年世代を主な対象とした移住・定住支援の拠点整備と相談支援体制の強化、二拠点居住の取り組みを推進する。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全2件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は人口減少危機対策本部事務局である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が0件、50%以上100%未満が0件、0%以上50%未満が1件、0%未満が1件、進捗率の公表がないものが0件（全2件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略3）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは2件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-3-natural-capital-region",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。",
+   "本政策の施策のうち、施策1「「富士五湖自然首都圏フォーラム」の推進」と施策4「良好な住宅ストックの整備」は数値の成果指標が設定されておらず、実施状況資料にも掲載がないため、本政策のKPIは施策2・3の2件のみである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-3-natural-capital-region",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-3",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略3の政策3「「上質な空間」づくり」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略3）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3"
+    ],
+    "statement": "公式の政策名は「「上質な空間」づくり」であり、計画書第3章アクションプラン（戦略3）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全10件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略3）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3"
+    ],
+    "statement": "地球温暖化対策や限りある資源の循環的利用、生活環境の保全等の課題に適切に対応し、恵み豊かな自然環境の保全と、良質な水や豊かな森林等の地域資源の活用により、環境・経済・社会の好循環が実現する持続可能な社会づくりを進める。クリーンエネルギーの活用や自立・分散型エネルギーシステムの導入促進、県民総参加による地球温暖化対策、廃棄物対策も推進する。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全10件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は新価値・地域創造推進局、森林環境部、観光文化・スポーツ部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が1件、50%以上100%未満が2件、0%以上50%未満が2件、0%未満が3件、進捗率の公表がないものが2件（全10件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略3）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-3",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは10件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-3-quality-space",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-3-quality-space",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-4",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略4の政策2「教育の充実」を1つの project として登録し、その成果指標を KPI として登録した。戦略4の他の2政策（地域を担う人財づくり、共生社会化の推進）は戦略2からの再掲であり初出の戦略2に登録したため、本戦略の登録対象政策は本政策のみである。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略4）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-4"
+    ],
+    "statement": "公式の政策名は「教育の充実」であり、計画書第3章アクションプラン（戦略4）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全13件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略4）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-4"
+    ],
+    "statement": "家庭環境や本人の特性等にかかわらず、誰一人取り残されることなく全ての子どもたちの可能性を引き出す教育を実現するため、個別最適な学びと協働的な学びの一体的な充実、少人数教育やICTの積極的な活用、キャリア教育の充実、「子ども主体の授業」への転換を進めるとともに、相談支援体制の充実や教員の働き方改革により、教員が子どもと向き合う時間を確保できる環境の整備を図る。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全13件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。戦略4の他の2政策（地域を担う人財づくり、共生社会化の推進）は戦略2からの再掲であり初出の戦略2に登録したため、本戦略の登録対象政策は本政策のみである。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は教育委員会である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が4件、50%以上100%未満が3件、0%以上50%未満が3件、0%未満が3件、進捗率の公表がないものが0件（全13件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略4）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-4",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは13件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-4-education",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-4-education",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-5",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略5の政策1「地域経済の収益力向上」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略5）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5"
+    ],
+    "statement": "公式の政策名は「地域経済の収益力向上」であり、計画書第3章アクションプラン（戦略5）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全37件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略5）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5"
+    ],
+    "statement": "基幹産業である機械電子産業の技術の蓄積を生かした新たな技術の取り入れと起業・創業の促進、地場産品の高付加価値化と海外への販路拡大、観光地経営の高度化と付加価値の高い観光地づくり、「グルマン・エコノミー（美食経済）」の推進、農林畜水産業のブランド力強化とICTを活用した生産性向上等により、地域経済の収益力向上を図る。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全37件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は新価値・地域創造推進局、森林環境部、産業政策部、観光文化・スポーツ部、農政部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が9件、50%以上100%未満が9件、0%以上50%未満が10件、0%未満が9件、進捗率の公表がないものが0件（全37件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略5）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは37件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-5-regional-economy-profitability",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-5-regional-economy-profitability",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-5",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略5の政策2「文化芸術の振興」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略5）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5"
+    ],
+    "statement": "公式の政策名は「文化芸術の振興」であり、計画書第3章アクションプラン（戦略5）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全10件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略5）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5"
+    ],
+    "statement": "県民参画による文化芸術活動の促進、日常的に文化や芸術を楽しめる環境の整備、生活に根ざした文化芸術とクリエイターが創り出す文化芸術のシナジーによる新たな価値の創造と文化芸術の創造拠点としての進化、県立美術館等の文化施設の機能発揮により、文化芸術の振興を図る。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全10件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は観光文化・スポーツ部、農政部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が2件、50%以上100%未満が2件、0%以上50%未満が6件、0%未満が0件、進捗率の公表がないものが0件（全10件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略5）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは10件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-5-culture-arts",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-5-culture-arts",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "計画書第3章アクションプランの政策体系と戦略別PDFの政策構成、および実施状況資料の戦略―政策―施策の公表構造。",
+    "review_note": "段階0棚卸しと段階1の plan_review で定めた方針（政策を projects、成果指標を KPI とする）を、計画書と実施状況資料の実物で再検証して確定した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-strategy-5",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "登録単位は山梨県総合計画（2023年策定版）第3章アクションプランの政策とした。戦略5の政策3「スポーツの振興」を1つの project として登録し、その成果指標を KPI として登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "計画書第3章アクションプラン（戦略5）の当該政策の見出し。",
+    "review_note": "計画書の印字どおりに転記した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5"
+    ],
+    "statement": "公式の政策名は「スポーツの振興」であり、計画書第3章アクションプラン（戦略5）の政策体系と実施状況資料の印字で確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "計画書の政策体系と実施状況資料の成果指標一覧（印字248行）。",
+    "review_note": "抽出や間引きは行っていない。再掲政策の成果指標は初出の政策にのみ登録した。",
+    "source_ids": [
+     "yamanashi-plan-structure",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "選定による抽出は行っていない。実施状況資料に本政策の成果指標として公表された全9件を、資料の掲載順に登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "計画書第3章アクションプラン（戦略5）の当該政策の「政策の基本的な考え方」。",
+    "review_note": "計画本文の記載範囲に基づき要約し、登録範囲の注記を付した。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5"
+    ],
+    "statement": "公立中学校の休日における部活動の地域移行や新しいスポーツの普及・啓発など、誰もがスポーツに親しめる環境づくりによりスポーツを振興し、自己の可能性を最大限に発揮して自分らしく豊かに暮らすための地域づくりを進めるとともに、本県の魅力を生かしたスポーツツーリズムの展開等により、スポーツで稼げる地域づくりを進める。本政策のKPIは、県の実施状況資料に本政策の成果指標として公表された全9件を登録した。基準値・目標値は原則として計画書の印字を正本とし、実績値は同資料の令和6年度現況値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況資料の成果指標ごとの担当部局欄。",
+    "review_note": "政策単位の担当部局は公表されていないため、推測で部局を割り当てていない。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "実施状況資料は成果指標ごとに担当部局を印字しており、本政策のKPIの担当部局は教育委員会、県土整備部、観光文化・スポーツ部である。政策単位の担当部局は計画書・実施状況資料のいずれにも公表されていないため、project の responsible_department は未設定（null）とし、担当部局は各KPIの definition に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "計画書および実施状況資料の記載範囲（政策・戦略単位の金額の公表なし）。",
+    "review_note": "金額の推測・按分は行っていない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "山梨県総合計画および県の実施状況資料は、政策・戦略単位の予算額・決算額を公表していない。県の予算は事業単位で編成・公表されており、政策との公式の対応表は確認できないため、金額は推測で補完せず未接続とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況資料「総合計画 令和6年度における成果指標（数値目標）の達成状況」の当該政策の指標群。",
+    "review_note": "県は成果指標ごとの等級評価を公表していないため、県公表の進捗率の内訳のみを集計し、本サイトの評価区分は全件 not_assessable とした。",
+    "source_ids": [
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "県の実施状況資料に公表された進捗率（令和6年度現況値時点）の内訳は、進捗率100%以上が4件、50%以上100%未満が2件、0%以上50%未満が2件、0%未満が1件、進捗率の公表がないものが0件（全9件）。県は成果指標ごとの等級評価を公表していないため、本サイトの評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "計画書（戦略5）の各施策の「施策の目指す姿」と実施状況資料の成果指標一覧。",
+    "review_note": "基準値・目標値は計画書の印字を正本とし、実施状況資料と異なる値が示された指標はその旨を各KPIの definition に記録した。未公表の項目は not_published で明示し、推測で補完していない。",
+    "source_ids": [
+     "yamanashi-plan-strategy-5",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "KPIは9件。基準値・目標値は計画書の印字を正本とし（両資料で異なる場合は計画書値を登録し、差異を当該KPIの definition に記録した）、実績値は実施状況資料の令和6年度現況値とした。進捗率は県の算出値をそのまま記録し、県が等級評価を公表していないため評価区分は全件 not_assessable とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "plan_transition_check",
+    "location_note": "県公式の総合計画策定ページおよび山梨政策評議会ページ（2026年12月2日確認）。",
+    "review_note": "後継計画の公表は確認できなかったため、現行計画（2023年策定版）を登録の正本とした。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-council"
+    ],
+    "statement": "本計画は2026年度が最終年度である。次期総合計画の策定動向について、県公式の総合計画策定ページと山梨政策評議会ページを2026年12月2日に確認したが、次期計画の策定方針等の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "プログラム Issue #1248（第28クラスター・山梨県）の段階2作業記録。",
+    "review_note": "所有者本人のレビューではない。",
+    "source_ids": [
+     "yamanashi-plan-portal",
+     "yamanashi-plan-fy2024-status"
+    ],
+    "statement": "本登録は、所有者から委任されたレビュー（2026-11-15 の Phase 15 委任）に基づき、計画書と県公式の実施状況資料の印字を突き合わせて作成したものであり、所有者本人のレビューではない。プログラム Issue #1248 の段階2として登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-190004-project-2023-strategy-5-sports",
+  "open_questions": [
+   "本計画は2026年度が最終年度である。次期総合計画の策定動向について、2026年12月2日時点で県公式の公表は確認できなかった。次期計画が策定・公表された場合は、本登録との対応付けを公式の対応表がある場合にのみ行う（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-190004-project-2023-strategy-5-sports",
+  "subject_type": "project"
+ }
+]
