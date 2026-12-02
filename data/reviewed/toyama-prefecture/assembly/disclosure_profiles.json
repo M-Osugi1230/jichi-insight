@@ -1,0 +1,102 @@
+[
+  {
+    "assembly_id": "jp-local-160008-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-160008-assembly-2023-disclosure-profile",
+    "items": [
+      {
+        "availability": "not_published",
+        "key": "member_votes",
+        "notes": "議案議決結果（PDF）には議案ごとの議決結果（原案可決・否決・継続審査等）のみが掲載され、議員ごとの賛否は公表されていない。そのため議員別賛否は復元せず、未公表であること自体を登録した（福岡県議会と同型の欠損明示）。",
+        "source_url": null,
+        "subject_type": "member"
+      },
+      {
+        "availability": "not_published",
+        "key": "faction_votes",
+        "notes": "会派別の賛否も公表されていないため、会派別賛否は登録していない。",
+        "source_url": null,
+        "subject_type": "faction"
+      },
+      {
+        "availability": "published",
+        "key": "member_roster",
+        "notes": "全議員一覧名簿と会派別議員名簿（令和8年6月19日更新）が県議会公式サイトで公開されている。定数40人・現職39人（欠員1人）。議員の任期は2023年4月30日から2027年4月29日まで。",
+        "source_url": null,
+        "subject_type": "member"
+      },
+      {
+        "availability": "published",
+        "key": "faction_composition",
+        "notes": "会派別議員名簿に4会派の構成が掲載されている（自由民主党富山県議会議員会34人・富山県議会立憲民主党議員会3人・日本共産党富山県議員会1人・公明党富山県議員会1人、計39人）。",
+        "source_url": null,
+        "subject_type": "faction"
+      },
+      {
+        "availability": "published",
+        "key": "committee_composition",
+        "notes": "常任委員会別名簿（常任委員会5）と特別委員会等別名簿（特別委員会3・議会運営委員会）で各委員会の構成を確認できる。予算特別委員会・決算特別委員会は定例会ごとに設置される。",
+        "source_url": null,
+        "subject_type": "assembly"
+      },
+      {
+        "availability": "published",
+        "key": "meeting_minutes",
+        "notes": "会議録検索システム（外部サイト）で本会議会議録が公開されている。議員別の賛否表自体が公表されていないため、会議録との突合による表決方法の判定対象はなく、votes の method は unknown とした。",
+        "source_url": null,
+        "subject_type": "document"
+      },
+      {
+        "availability": "published",
+        "key": "session_broadcast",
+        "notes": "本会議のインターネット中継（ライブ・録画）が県議会公式サイトから提供されている。",
+        "source_url": null,
+        "subject_type": "assembly"
+      },
+      {
+        "availability": "published",
+        "key": "proposals_and_results",
+        "notes": "会期ごとに「提案の内容」「議決の内容」「議案議決結果」の各ページ・PDFが公表され、議案ごとの件名・議決年月日・議決の結果を確認できる。本登録は令和8年9月定例会分（令和8年度の最新で結果公表済みの会期）。",
+        "source_url": null,
+        "subject_type": "document"
+      },
+      {
+        "availability": "published",
+        "key": "political_activity_expense_reports",
+        "notes": "会派別の収支報告書と収支報告一覧がオンラインで公表されている。令和7年度分は訂正版（令和8年9月4日訂正）の値で登録した。交付は会派単位（1人会派を含む）で、議員1人当たり月額300,000円。",
+        "source_url": null,
+        "subject_type": "faction"
+      },
+      {
+        "availability": "published",
+        "key": "political_activity_expense_receipts",
+        "notes": "会計帳簿、領収書その他の証拠書類の写しもオンラインで公表されている（原本は議会事務局内で閲覧可能）。",
+        "source_url": null,
+        "subject_type": "faction"
+      },
+      {
+        "availability": "published",
+        "key": "inspection_trip_reports",
+        "notes": "委員会の県外・県内視察報告が公式サイトで公表されており、本登録では報告書が公表された10件を登録した。地方創生産業委員会の県内視察は報告書へのリンクがない。議員の海外視察の報告書は議会事務局内での閲覧のみで、オンラインでは公表されていない。",
+        "source_url": null,
+        "subject_type": "committee"
+      },
+      {
+        "availability": "published",
+        "key": "petition_results",
+        "notes": "議決の内容には請願の受理件数と結果の内訳のみが公表され（令和8年9月定例会は受理3件・一部採択1件・不採択2件）、件名・番号は議案議決結果に掲載されていない。件名は会議録でのみ確認できるため、本登録では請願の個別レコードは作成していない。",
+        "source_url": null,
+        "subject_type": "assembly"
+      }
+    ],
+    "municipality_id": "jp-local-160008",
+    "review_status": "reviewed",
+    "sources": [
+      "toyama-pref-assembly-roster-factions",
+      "toyama-pref-assembly-minutes-system",
+      "toyama-pref-assembly-seimu-top",
+      "toyama-pref-assembly-inspection-index",
+      "toyama-pref-assembly-petition-guide"
+    ]
+  }
+]

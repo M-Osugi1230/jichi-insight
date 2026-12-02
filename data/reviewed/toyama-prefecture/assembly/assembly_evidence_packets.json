@@ -1,0 +1,95 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term_and_seats",
+        "location_note": "会派別議員名簿・全議員一覧名簿・議長あいさつ",
+        "review_note": null,
+        "source_ids": [
+          "toyama-pref-assembly-roster-factions",
+          "toyama-pref-assembly-roster-all",
+          "toyama-pref-assembly-chair-message"
+        ],
+        "statement": "富山県議会の定数は40人、現職は39人（欠員1人）。議員の任期は2023年4月30日から2027年4月29日まで。議長は筱岡貞郎議員（自由民主党富山県議会議員会）、副議長は山崎宗良議員（同）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": "会派別議員名簿",
+        "review_note": null,
+        "source_ids": [
+          "toyama-pref-assembly-roster-factions"
+        ],
+        "statement": "会派は4会派（自由民主党富山県議会議員会34人・富山県議会立憲民主党議員会3人・日本共産党富山県議員会1人・公明党富山県議員会1人）で、合計39人が現職数と一致する（会派別議員名簿、令和8年6月19日更新）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": "常任委員会別名簿・特別委員会等別名簿",
+        "review_note": null,
+        "source_ids": [
+          "toyama-pref-assembly-committees-standing",
+          "toyama-pref-assembly-committees-special"
+        ],
+        "statement": "常任委員会5（経営企画・教育警務・厚生環境・地方創生産業・県土整備農林水産）、特別委員会3（地域公共交通対策・こどもの未来対策・人口未来対策）と議会運営委員会を各名簿で確認した。予算特別委員会・決算特別委員会は定例会ごとに設置される（令和8年9月定例会では決算特別委員会が令和7年度決算認定議案を審査した）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "member_votes",
+        "location_note": "議案議決結果（予算、条例等）・議案議決結果（意見書）・会議録検索システム",
+        "review_note": null,
+        "source_ids": [
+          "toyama-pref-assembly-r8-sep-bill-results",
+          "toyama-pref-assembly-r8-sep-opinion-results",
+          "toyama-pref-assembly-minutes-system"
+        ],
+        "statement": "富山県議会は議員別・会派別の賛否を公表していない。議案議決結果には議決の結果のみが印字されるため、本登録では賛否未公表の欠損明示型とし、votes は member_votes 空・totals null・method unknown で登録した。議員別の賛否表が存在しないため、会議録との突合による表決方法の判定対象はない。"
+      }
+    ],
+    "id": "evidence-jp-local-160008-assembly-2023",
+    "open_questions": [
+      "令和8年11月定例会（令和8年11月26日開会、12月14日までの予定）で令和7年度決算認定議案7件の結論が出たら、pending の状態を更新する（Issue #706 で追跡）。",
+      "令和8年2月定例会・6月定例会の議案・議決結果は未登録であり、後続登録の対象とする。",
+      "請願（令和8年9月定例会で受理3件）の件名・番号は会議録でのみ確認できるため未登録である。会議録の収録後に個別登録する。",
+      "議員の海外視察報告書は議会事務局内閲覧のみでオンライン未公表のため、海外視察レコードは登録していない。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-160008-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session",
+        "location_note": "議案書・議案議決結果",
+        "review_note": null,
+        "source_ids": [
+          "toyama-pref-assembly-r8-sep-bills",
+          "toyama-pref-assembly-r8-sep-bills-2",
+          "toyama-pref-assembly-r8-sep-bill-results",
+          "toyama-pref-assembly-r8-sep-opinion-results"
+        ],
+        "statement": "令和8年9月定例会は令和8年9月7日から9月30日まで開かれた。議案第91号から第111号までが9月7日に、議案第112号・第113号が9月17日に提出され、決算認定7件は9月17日に継続審査と議決され、その他の議案は9月30日に議決された。議員提出議案第8号から第13号までの意見書は9月30日に提出され、同日に議決された。"
+      },
+      {
+        "decision": "accepted",
+        "field": "counts",
+        "location_note": "令和8年9月定例会 議決の内容の集計表",
+        "review_note": null,
+        "source_ids": [
+          "toyama-pref-assembly-r8-sep-results-summary"
+        ],
+        "statement": "登録した議案は47件（知事提出の議案23件・議員提出議案6件・専決処分の承認18件）。県の集計（議決の内容）では、利益の処分を含む議案第107号・第108号・第111号を事件議決と認定の双方に数えるため、区分の単純合計は50件となる。本登録では1議案を1レコードとした。"
+      }
+    ],
+    "id": "evidence-jp-local-160008-assembly-2023-session-2026-09",
+    "open_questions": [
+      "決算認定議案7件（議案第105号から第111号）は継続審査中であり、令和8年11月定例会での結論公表後に outcome を更新する（Issue #706 で追跡）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-160008-assembly-2023-session-2026-09",
+    "subject_type": "session"
+  }
+]
