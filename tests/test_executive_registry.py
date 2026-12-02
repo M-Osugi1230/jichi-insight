@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 354
-    assert len({record["id"] for record in catalog["records"]}) == 354
+    assert len(catalog["records"]) == 364
+    assert len({record["id"] for record in catalog["records"]}) == 364
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 73
+    assert len(terms) == 75
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-170003",
         "jp-local-172014",
@@ -63,6 +63,8 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-192015",
         "jp-local-180009",
         "jp-local-182010",
+        "jp-local-210005",
+        "jp-local-212016",
         "jp-local-092010",
         "jp-local-090000",
         "jp-local-082015",
@@ -629,6 +631,12 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # the construction and limit are recorded in the
         # evidence packet.
         "jp-local-190004": "2027-02-16",
+        # Gifu cluster stage 1 (Issue #1266): the prefectural election
+        # commission states the governor's term end directly (2029-02-05);
+        # the mayor's term end is stated in the prefectural commission's
+        # municipal-executives list (2030-02-23).
+        "jp-local-210005": "2029-02-05",
+        "jp-local-212016": "2030-02-23",
         # Kofu City's end (2027-02-01) is stated directly in
         # the Ministry of Internal Affairs and Communications'
         # term-expiry survey (Reiwa 8 edition); its start
@@ -774,6 +782,13 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # governor list and on the Kofu City election
         # commission's official page.
         "jp-local-190004": "2023-02-17",
+        # Gifu cluster stage 1 (Issue #1266): the governor's profile
+        # states the inauguration date (2025-02-06), which also follows
+        # Article 259's proviso after the previous term expired on
+        # 2025-02-05; the mayor's start is the day after the previous
+        # term expired (2026-02-23) in a term-expiry election.
+        "jp-local-210005": "2025-02-06",
+        "jp-local-212016": "2026-02-24",
         # Kofu City's start (2023-02-02) is the day after the
         # previous term's expiry (2023-02-01) under the
         # Article 259 proviso; the expiry is stated on the

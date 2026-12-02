@@ -4215,5 +4215,116 @@
       "公報の単独PDFの市公式サイトでの現行掲載は確認できていない（安定した所在は『選挙の記録』の再録）。市が再掲載すれば現行URLを再確認する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-gifu-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-210005-executive-2025-02-06",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "岐阜県の現職知事が江崎禎英（公選第21代、1期目）であることを県公式の知事プロフィール、県選挙管理委員会の投開票結果および総務省の選挙結果調で確認した。前知事・古田肇（5期20年）は任期満了で退任した。",
+        "source_ids": [
+          "gifu-pref-governor-profile",
+          "gifu-pref-governor-election-2025-results",
+          "gifu-pref-governor-election-2025-mic-results"
+        ],
+        "location_note": "県公式「知事プロフィール」、県選管「投・開票等の結果」の当選者欄、および総務省『選挙結果調』の当落欄。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と1期目であることを保持する。知事交代（前知事の任期満了退任に伴う初当選）であることもあわせて保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は、前知事・古田肇の任期満了に伴い2025年1月26日に執行された第21回岐阜県知事選挙（告示2025年1月9日、候補者は新人2名）であり、江崎禎英が436,418票で初当選した。県選挙管理委員会の投開票結果（確定）で和田れいこ135,224票をあわせて照合し、候補者別得票の合計571,642票が有効投票数と一致することを検算した（無効投票8,290票、投票者数579,933人、投票率36.21%、当日有権者数1,601,505人）。総務省の選挙結果調および都道府県選挙管理委員会連合会の知事一覧でも選挙期日と436,418票が一致する。",
+        "source_ids": [
+          "gifu-pref-governor-election-2025-results",
+          "gifu-pref-governor-election-2025-mic-results",
+          "gifu-pref-governor-term-federation-list"
+        ],
+        "location_note": "県選管『投・開票等の結果』の開票結果（確定）欄と投票結果欄、総務省『選挙結果調』の開票結果欄、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値と総務省の結果調が一致し、得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2025年2月6日。本選挙は任期満了による選挙であり、任期満了による選挙で当選した者の任期は公職選挙法第259条ただし書により前任期の満了日の翌日から起算される。前任期の満了日は2025年2月5日であり、県公式の知事プロフィールも「2025（令和7）年2月に岐阜県知事に就任（2月6日）」と就任日を日単位で明記する。県選挙管理委員会の任期満了一覧が明示する満了日（2029年2月5日）は、この開始日とする4年の任期と整合する。",
+        "source_ids": [
+          "gifu-pref-governor-profile",
+          "gifu-pref-term-expiry-list"
+        ],
+        "location_note": "県公式「知事プロフィール」の略歴（2025年2月6日更新）、県選管「任期満了日」の知事欄（令和11年2月5日）、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "開始日は知事プロフィールの日単位の明記と第259条ただし書の構成が一致するため確定する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2029年2月5日である。",
+        "source_ids": [
+          "gifu-pref-term-expiry-list",
+          "gifu-pref-governor-term-federation-list"
+        ],
+        "location_note": "岐阜県選挙管理委員会「国会議員・岐阜県知事・岐阜県議会議員の任期満了日」の岐阜県知事欄（令和11年2月5日）、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "当選人告示（県報）の掲載号は段階1では特定していない。得票・任期は県選管の投開票結果と総務省の選挙結果調で確定済みであり、告示が公表されれば出典に追加する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-gifu-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-212016-executive-2026-02-24",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "岐阜市の現職市長が柴橋正直（第23代、3期目）であることを市公式の市長プロフィールと市選挙管理委員会の開票結果で確認した。",
+        "source_ids": [
+          "gifu-city-mayor-profile",
+          "gifu-city-mayor-election-2026-results"
+        ],
+        "location_note": "市公式「市長のプロフィール」、および市選管『開票結果（最終）』の順位欄。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と3期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2026年2月1日に執行された岐阜市長選挙（任期満了に伴う選挙）であり、柴橋正直が81,423票で3選した。市選挙管理委員会の公式開票結果（最終）で大須賀しづか20,049票をあわせて照合し、合計101,472票が有効投票数（総計）と一致することを検算した（無効票1,609票、投票者数103,083人、投票率31.45%、当日有権者数327,787人）。",
+        "source_ids": [
+          "gifu-city-mayor-election-2026-results"
+        ],
+        "location_note": "市選管『令和8年岐阜市長選挙 開票結果（最終）』の候補者別得票欄と投票者数・無効票欄。",
+        "decision": "accepted",
+        "review_note": "市選管の公式開票結果の印字値であり、合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年2月24日。前任期の満了日（2026年2月23日）の翌日としての構成であり、本選挙が任期満了による選挙であることは市長プロフィールの再任記録（令和8年2月、第23代・3期目）および県選管の市町村長名簿の現任期の満了日と整合する。なお県選管の市町村長名簿に印字される任期起算日（平成30年2月24日）は初当選以来の通算表示であり、現任期の開始日ではない。",
+        "source_ids": [
+          "gifu-city-mayor-election-2026-results",
+          "gifu-city-mayor-profile",
+          "gifu-pref-municipal-executives-list"
+        ],
+        "location_note": "県選管「市町村長名簿」の岐阜市行（満了日・当選回数3）、市公式プロフィールの再任記録、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "開始日は前任期満了日の翌日としての構成値であり、段階0の棚卸し記録どおり証拠パケットにその構成を明記する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年2月23日である。",
+        "source_ids": [
+          "gifu-pref-municipal-executives-list"
+        ],
+        "location_note": "岐阜県選挙管理委員会「市町村長名簿 市町村長・議員任期一覧」（令和8年11月17日現在）の岐阜市長欄（令和12年2月23日）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "現任期の開始日（2026年2月24日）を日単位で直接印字した市公式文書は未確認であり、開始日は前任期満了日の翌日としての構成で記録した。直接の明記が公表されれば出典を差し替える。"
+    ],
+    "review_status": "reviewed"
   }
 ]

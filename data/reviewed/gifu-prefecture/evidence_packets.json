@@ -1,0 +1,71 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "提出議案集の議第1号「令和8年度岐阜県一般会計予算」第1条および第1表（歳入）の合計欄。",
+    "review_note": "当初予算の概要は億円単位の概数（9,568.8億円）のため、検証基準に従い議案書の第1条と第1表で確定した。第1表の歳入16款の合計が印字総額と一致することを検算した。議決（2026年3月25日、県議会の議決内容で「賛多」）も確認した。本予算は江崎知事の就任後初の当初予算であり、前知事の編成ではない。",
+    "source_ids": [
+     "gifu-pref-budget-2026-bill",
+     "gifu-pref-assembly-2026-bill-results",
+     "gifu-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の一般会計歳入総額は956,880,000千円。"
+   }
+  ],
+  "id": "evidence-gifu-prefecture-2026-initial-budget-total-revenue",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-210005-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "同議案書の第1表（歳入）の第1款県税の欄。",
+    "review_note": "第1表は千円単位で印字され、県税の12税目の内訳合計が県税額と一致し、歳入16款の合計も総額と一致するため、県税の値も千円単位の確定値と判断した。概要の「税収等」4,576億円の括り（県税に地方消費税清算金等を含む）とは範囲が異なるため、概要の概数では登録していない。",
+    "source_ids": [
+     "gifu-pref-budget-2026-bill",
+     "gifu-pref-assembly-2026-bill-results",
+     "gifu-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の県税は279,800,000千円。"
+   }
+  ],
+  "id": "evidence-gifu-prefecture-2026-initial-budget-local-tax",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-210005-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "同議案書の第1表（歳出）の合計欄。",
+    "review_note": "歳入総額と同額であることを第1表（歳出）で確認した。議決は県議会の議案等の議決内容で確認した。",
+    "source_ids": [
+     "gifu-pref-budget-2026-bill",
+     "gifu-pref-assembly-2026-bill-results",
+     "gifu-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の一般会計歳出総額は956,880,000千円で、歳入総額と同額。"
+   }
+  ],
+  "id": "evidence-gifu-prefecture-2026-initial-budget-total-expenditure",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-210005-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record"
+ }
+]
