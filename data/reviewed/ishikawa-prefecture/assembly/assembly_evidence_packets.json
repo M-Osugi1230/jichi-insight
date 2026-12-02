@@ -1,0 +1,88 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term_and_seats",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ishikawa-pref-assembly-roster"
+        ],
+        "statement": "石川県議会の定数は41人、現員は40人（欠員1人＝金沢市選挙区）で、議員の任期は2023年4月30日から2027年4月29日までと会派別名簿（令和8年3月2日現在）に印字されている。議長は不破大仁議員（自由民主党石川県議会議員協議会）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ishikawa-pref-assembly-roster"
+        ],
+        "statement": "会派は6会派（自由民主党石川県議会議員協議会29人・未来石川議員会6人・公明党2人・日本共産党1人・まっすぐ県民目線の会1人・参政党1人）で、合計40人が現員数と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ishikawa-pref-assembly-committees",
+          "ishikawa-pref-assembly-r8-4-schedule"
+        ],
+        "statement": "常任委員会4（総務危機復興企画・文化商工公安・厚生文教・環境農林建設）、予算委員会、議会運営委員会、特別委員会4（少子高齢化対策・海外戦略対策・災害対策・決算特別委員会）の10委員会を委員会別名簿で確認した。決算特別委員会は2026年9月17日に設置され、委員長は安居知世議員、副委員長は安実隆直議員。"
+      },
+      {
+        "decision": "accepted",
+        "field": "member_votes",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ishikawa-pref-assembly-r8-4-faction-votes",
+          "ishikawa-pref-assembly-minutes-20260930"
+        ],
+        "statement": "議員別の賛否は公表されておらず、県議会が公表するのは会派別の賛否の状況のみである。2026年9月30日本会議の会議録と突合し、討論のあった議案・請願（議会議案第6・7・8・9・10号、議案第1・8号、請願第54・55・56・57号）は起立採決、その他は異議なしの簡易採決で議決されたことを確認したため、賛否の状況は本会議の表決結果を会派別に集計した公式公表と判定し、method は起立採決を standing、簡易採決を unanimous として登録した。"
+      }
+    ],
+    "id": "evidence-jp-local-170003-assembly-2023",
+    "open_questions": [
+      "令和7年度決算17件と議案第38・39号（未処分利益剰余金の処分）は決算特別委員会で継続審査中であり、議決後に outcome と decided_at を更新する（Issue #706）。",
+      "令和8年の他の会期（第4回定例会以外）の議案・賛否は未登録であり、順次登録する（Issue #706）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-170003-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session_dates",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ishikawa-pref-assembly-r8-4-session-top",
+          "ishikawa-pref-assembly-r8-4-schedule",
+          "ishikawa-pref-assembly-r8-4-results"
+        ],
+        "statement": "令和8年第4回定例会（9月定例会）の会期は2026年9月8日から9月30日までの23日間で、全議案の議決は2026年9月30日の本会議で行われた（会期日程・議決結果一覧）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "session_scope",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "ishikawa-pref-assembly-r8-4-results",
+          "ishikawa-pref-assembly-r8-4-faction-votes"
+        ],
+        "statement": "本登録の対象は議会議案10件・知事提出議案46件・令和7年度決算17件・請願6件の計79件である。報告50件は議決不要のため登録対象外とした。陳情は本会期の議決結果・賛否のいずれにも登場しないため登録していない。"
+      }
+    ],
+    "id": "evidence-jp-local-170003-assembly-2023-session-2026-09",
+    "open_questions": [],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-170003-assembly-2023-session-2026-09",
+    "subject_type": "session"
+  }
+]
