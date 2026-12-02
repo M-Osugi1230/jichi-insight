@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 354
-    assert len({record["id"] for record in catalog["records"]}) == 354
+    assert len(catalog["records"]) == 365
+    assert len({record["id"] for record in catalog["records"]}) == 365
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 73
+    assert len(terms) == 75
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-200000",
+        "jp-local-202011",
         "jp-local-170003",
         "jp-local-172014",
         "jp-local-130001",
@@ -637,6 +639,24 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # commission's official page, under the Article 259
         # proviso chain.
         "jp-local-192015": "2027-02-01",
+        # Nagano Prefecture's end (2030-08-31) is stated
+        # directly in the prefectural election commission's
+        # official term-expiry list (令和12年8月31日) and agrees
+        # with the federation of prefectural election
+        # commissions' governor list; its start (2026-09-01)
+        # is printed directly in the prefecture's official
+        # list of past governors (the fourth term is shown as
+        # ending 2026-08-31 and the fifth as starting
+        # 2026-09-01), so neither endpoint is a construction.
+        "jp-local-200000": "2030-08-31",
+        # Nagano City's end (2029-11-10) is stated directly in
+        # the city's official list of past mayors ("term until
+        # 2029-11-10") and in the Nagano Prefectural Election
+        # Commission's official term-expiry list
+        # (令和11年11月10日); its start (2025-11-11) is
+        # printed directly in the same list of past mayors,
+        # so neither endpoint is a construction.
+        "jp-local-202011": "2029-11-10",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's end, and the fifth term's end is
@@ -791,6 +811,21 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # Article 259 proviso; the construction is recorded in
         # the evidence packet.
         "jp-local-182010": "2023-12-23",
+        # Nagano Prefecture's start (2026-09-01) is printed
+        # directly in the prefecture's official list of past
+        # governors (the fifth term is shown as starting
+        # 2026-09-01, the day after the fourth term's printed
+        # expiry 2026-08-31), and the governor stated at his
+        # 1 September 2026 press conference that the fifth
+        # term started that day; the Article 259 proviso chain
+        # agrees.
+        "jp-local-200000": "2026-09-01",
+        # Nagano City's start (2025-11-11) is printed
+        # directly in the city's official list of past mayors
+        # (the second term is shown as starting 2025-11-11,
+        # the day after the first term's printed expiry
+        # 2025-11-10); the Article 259 proviso chain agrees.
+        "jp-local-202011": "2025-11-11",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's start, and the fifth term's start is

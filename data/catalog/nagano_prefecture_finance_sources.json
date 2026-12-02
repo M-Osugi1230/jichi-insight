@@ -1,0 +1,85 @@
+{
+ "records": [
+  {
+   "availability": "published",
+   "category": "official_profile",
+   "id": "nagano-pref-home",
+   "indexed_at": "2026-12-02",
+   "municipality_key": "nagano-prefecture",
+   "notes": "長野県の公式サイト。法人番号1000020200000（団体コード200000を含む）は県公式サイトの表記で確認した（段階0）。知事プロフィール・財政・総合計画への導線を確認した（Issue #1265）。",
+   "organization": "長野県",
+   "review_status": "reviewed",
+   "source_kind": "landing_page",
+   "title": "長野県公式ホームページ",
+   "url": "https://www.pref.nagano.lg.jp/"
+  },
+  {
+   "availability": "published",
+   "category": "budget",
+   "id": "nagano-pref-budget-2026-overview",
+   "indexed_at": "2026-12-02",
+   "municipality_key": "nagano-prefecture",
+   "notes": "令和8年度当初予算案の概要（2026年2月5日、総務部財政課）。当初予算総括と一般会計予算（歳入・歳出）表に一般会計1,065,851,898千円・県税267,255,646千円を千円単位で印字する。歳入16款の合計が総額と一致することを検算した。ファイルは199,468バイト、SHA-256: 6fe75c8ded1896bbbe7f2110e34ba5bb09734c79ba2ef5535a48b6b5df688d68（Issue #1265）。",
+   "organization": "長野県",
+   "review_status": "reviewed",
+   "source_kind": "document",
+   "title": "令和8年度当初予算案の概要（長野県）",
+   "url": "https://www.pref.nagano.lg.jp/zaisei/kensei/soshiki/yosan/r08/documents/03-1_r8_soukatsu.pdf"
+  },
+  {
+   "availability": "published",
+   "category": "budget",
+   "id": "nagano-pref-budget-2026-supplement-overview",
+   "indexed_at": "2026-12-02",
+   "municipality_key": "nagano-prefecture",
+   "notes": "令和8年度6月補正予算案概要（2026年6月12日公表）。補正予算総括および一般会計の歳入・歳出表の「補正前の額」が、成立した当初予算の確定値（一般会計1,065,851,898千円・県税267,255,646千円）を印字し、当初予算案の概要の値と一致することを確認した。ファイルは264,650バイト、SHA-256: 0925b5342453afc629efe74ee3ec65dfe851b2b4c684374dd95edb8b4f726f0b（Issue #1265）。",
+   "organization": "長野県",
+   "review_status": "reviewed",
+   "source_kind": "document",
+   "title": "令和8年度6月補正予算案概要（長野県）",
+   "url": "https://www.pref.nagano.lg.jp/zaisei/yosan/hosei/documents/r0806_gaiyou.pdf"
+  },
+  {
+   "availability": "published",
+   "category": "assembly",
+   "id": "nagano-pref-assembly-2026-bill-results",
+   "indexed_at": "2026-12-02",
+   "municipality_key": "nagano-prefecture",
+   "notes": "令和8年2月定例会の知事提出議案一覧。第1号議案「令和8年度長野県一般会計予算案」が令和8年2月13日上程・令和8年3月12日「可決」と記録される（更新日2026年3月12日、Issue #1265で確認）。",
+   "organization": "長野県議会",
+   "review_status": "reviewed",
+   "source_kind": "landing_page",
+   "title": "知事提出議案（令和8年2月定例会）（長野県議会）",
+   "url": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0802/tijiteisyutugian0802.html"
+  },
+  {
+   "availability": "published",
+   "category": "comprehensive_plan",
+   "id": "nagano-pref-plan-page",
+   "indexed_at": "2026-12-02",
+   "municipality_key": "nagano-prefecture",
+   "notes": "しあわせ信州創造プラン3.0の公表ページ。計画期間（2023年度〜2027年度）と計画書の編構成（7編＋附属資料）・各編PDFへの導線を示す。Phase 9の出典レジストリ（nagano-plan3-target-indicators）と同一の公表ページ（Issue #1265）。",
+   "organization": "長野県",
+   "review_status": "reviewed",
+   "source_kind": "landing_page",
+   "title": "しあわせ信州創造プラン3.0 公表ページ（長野県）",
+   "url": "https://www.pref.nagano.lg.jp/kikaku/kensei/soshiki/shingikai/ichiran/sogokeikaku/plan3/keikaku_kouhyou_20230324.html"
+  },
+  {
+   "availability": "published",
+   "category": "comprehensive_plan",
+   "id": "nagano-pref-plan-point",
+   "indexed_at": "2026-12-02",
+   "municipality_key": "nagano-prefecture",
+   "notes": "「しあわせ信州創造プラン3.0のポイント」（2023年3月24日）。基本目標「確かな暮らしを守り、信州からゆたかな社会を創る」、5つの政策の柱、主要目標40・施策達成目標128、共通視点（社会的共通資本・学びと自治）、新時代創造プロジェクト8件を印字する。ファイルは747,147バイト、SHA-256: f2dd22f25fb292102ab897159ac9c32f84c2b18a72c3dc617a2d6f2741f2c58e（Issue #1265）。",
+   "organization": "長野県",
+   "review_status": "reviewed",
+   "source_kind": "document",
+   "title": "しあわせ信州創造プラン3.0のポイント（長野県）",
+   "url": "https://www.pref.nagano.lg.jp/kikaku/kensei/soshiki/shingikai/ichiran/sogokeikaku/plan3/documents/20_point.pdf"
+  }
+ ],
+ "scope": "cluster29-nagano-deep-dive",
+ "updated_at": "2026-12-02",
+ "version": "0.1.0"
+}

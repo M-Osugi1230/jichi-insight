@@ -25,7 +25,7 @@ def test_nagano_candidate_validates_and_is_not_published():
     assert errors == []
     assert candidate["candidate_id"] == "nagano-phase15-review-candidate"
     assert candidate["phase"] == 15
-    assert candidate["official_code"] == "202010"
+    assert candidate["official_code"] == "202011"
     assert candidate["name_ja"] == "長野市"
     assert (
         candidate["source_inventory_path"]
@@ -80,11 +80,11 @@ def test_nagano_prepared_candidate_records_only_verified_fiscal_values():
     assert len(fiscal_records) == 3
     by_id = {rec["id"]: rec for rec in fiscal_records}
     assert set(by_id) == {
-        "jp-local-202010-fiscal-2026-total-expenditure",
-        "jp-local-202010-fiscal-2024-total-revenue",
-        "jp-local-202010-fiscal-2024-total-expenditure",
+        "jp-local-202011-fiscal-2026-total-expenditure",
+        "jp-local-202011-fiscal-2024-total-revenue",
+        "jp-local-202011-fiscal-2024-total-expenditure",
     }
-    assert all(rec["municipality_id"] == "jp-local-202010" for rec in fiscal_records)
+    assert all(rec["municipality_id"] == "jp-local-202011" for rec in fiscal_records)
     assert all(rec["account_type"] == "general" for rec in fiscal_records)
     assert all(rec["value_status"] == "available" for rec in fiscal_records)
     assert all(rec["review_status"] == "needs_review" for rec in fiscal_records)
@@ -97,7 +97,7 @@ def test_nagano_prepared_candidate_records_only_verified_fiscal_values():
     # is the exact sen-yen total stated in Article 1 and
     # Table 1 of the official budget book (195,220,000千円,
     # up 2,100,000千円 from FY2025's 193,120,000千円).
-    budget = by_id["jp-local-202010-fiscal-2026-total-expenditure"]
+    budget = by_id["jp-local-202011-fiscal-2026-total-expenditure"]
     assert budget["fiscal_year"] == 2026
     assert budget["stage"] == "initial_budget"
     assert budget["metric"] == "total_expenditure"
@@ -115,12 +115,12 @@ def test_nagano_prepared_candidate_records_only_verified_fiscal_values():
     # of 4,247,193,994 yen, and the real balance after the
     # carryover source of 1,610,940,000 yen must equal the
     # published real balance of 2,636,253,994 yen.
-    revenue = by_id["jp-local-202010-fiscal-2024-total-revenue"]
+    revenue = by_id["jp-local-202011-fiscal-2024-total-revenue"]
     assert revenue["fiscal_year"] == 2024
     assert revenue["stage"] == "settlement"
     assert revenue["metric"] == "total_revenue"
     assert revenue["amount_yen"] == 170949499030
-    expenditure = by_id["jp-local-202010-fiscal-2024-total-expenditure"]
+    expenditure = by_id["jp-local-202011-fiscal-2024-total-expenditure"]
     assert expenditure["fiscal_year"] == 2024
     assert expenditure["stage"] == "settlement"
     assert expenditure["metric"] == "total_expenditure"
@@ -144,7 +144,7 @@ def test_nagano_prepared_candidate_records_only_verified_fiscal_values():
     budget_packet = next(
         pkt
         for pkt in packets
-        if pkt["subject_id"] == "jp-local-202010-fiscal-2026-total-expenditure"
+        if pkt["subject_id"] == "jp-local-202011-fiscal-2026-total-expenditure"
     )
     assert "議案第1号" in budget_packet["claims"][0]["statement"]
     assert "原案可決" in budget_packet["claims"][0]["statement"]
@@ -158,7 +158,7 @@ def test_nagano_prepared_candidate_records_only_verified_fiscal_values():
     revenue_packet = next(
         pkt
         for pkt in packets
-        if pkt["subject_id"] == "jp-local-202010-fiscal-2024-total-revenue"
+        if pkt["subject_id"] == "jp-local-202011-fiscal-2024-total-revenue"
     )
     assert "認定第2号" in revenue_packet["claims"][0]["statement"]
     assert "令和7年9月30日" in revenue_packet["claims"][0]["statement"]
@@ -259,7 +259,7 @@ def test_nagano_prepared_candidate_records_only_verified_fiscal_values():
 def test_nagano_promotion_is_reflected_in_canonical_queue():
     queue = read(QUEUE)
     item = next(
-        row for row in queue["execution_queue"] if row["official_code"] == "202010"
+        row for row in queue["execution_queue"] if row["official_code"] == "202011"
     )
     assert item["status"] == "reviewed_complete"
     assert item["completion_path"] == "data/catalog/nagano_phase15_completion.json"

@@ -14,7 +14,7 @@ WAVE3 = {
     "172014": "data/indexed/kanazawa-city/source_inventory.json",
     "182010": "data/indexed/fukui-city/source_inventory.json",
     "192015": "data/indexed/kofu-city/source_inventory.json",
-    "202010": "data/indexed/nagano-city/source_inventory.json",
+    "202011": "data/indexed/nagano-city/source_inventory.json",
     "202029": "data/indexed/matsumoto-city/source_inventory.json",
 }
 
@@ -100,7 +100,7 @@ def test_phase14_wave3_preserves_transition_and_new_plan_boundaries():
     toyama = load(ROOT / WAVE3["162019"])
     fukui = load(ROOT / WAVE3["182010"])
     kofu = load(ROOT / WAVE3["192015"])
-    nagano = load(ROOT / WAVE3["202010"])
+    nagano = load(ROOT / WAVE3["202011"])
     matsumoto = load(ROOT / WAVE3["202029"])
 
     for inventory in (toyama, fukui, nagano):
@@ -122,7 +122,7 @@ def test_phase14_wave3_preserves_transition_and_new_plan_boundaries():
 def test_phase14_wave3_keeps_source_reported_progress_non_evaluative():
     kanazawa = load(ROOT / WAVE3["172014"])
     fukui = load(ROOT / WAVE3["182010"])
-    nagano = load(ROOT / WAVE3["202010"])
+    nagano = load(ROOT / WAVE3["202011"])
 
     assert "独自政策達成" in kanazawa["sources"][1]["review_boundary"]
     assert "独自評価" in fukui["sources"][2]["review_boundary"]

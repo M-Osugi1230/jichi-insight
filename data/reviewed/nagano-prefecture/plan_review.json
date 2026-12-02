@@ -1,0 +1,55 @@
+{
+ "id": "phase29-nagano-plan-review",
+ "name_ja": "長野県",
+ "next_action": "Stage 2 registers the plan's policy structure (the five policy pillars and the measures under the comprehensive-expenditure chapter) and its goals from the plan book itself (Issue #1265). Stage 3 covers the governor's promises from the 2026 election bulletin, and stage 4 the prefectural assembly. The FY2022-FY2024 ordinary-account settlement extension follows the Fukui/Yamanashi pattern as a separate registration and is not part of this stage-1 package.",
+ "official_code": "200000",
+ "quality_boundary": "The prefecture's top-level plan is the Nagano Prefecture Comprehensive Five-Year Plan, 'Shiawase Shinshu Sozo Plan 3.0' (FY2023-FY2027), published on 24 March 2023. This review fixes that identity, the seven-part structure, and the promotion framework; it does not evaluate the plan's content or progress. The Phase 9 programme already registered target statements from the current plan (336 statements) and the prefecture-coverage entry exists separately; both are untouched. Individual policies and targets are registered at stage 2 from the plan book itself, not from summary materials. A successor comprehensive plan is under preparation (the governor stated on 1 September 2026 that how to treat the next plan was still open while its formulation proceeds); plan 3.0 remains the current plan through FY2027 and no revision or replacement has been published as of 2 December 2026.",
+ "records": [
+  {
+   "decision": "accepted",
+   "evidence_location": "県公式の計画公表ページ（計画期間・計画書の構成）および「計画のポイント」（2023年3月24日）",
+   "evidence_role": "current_plan_identity",
+   "id": "nagano-plan-current-identity",
+   "review_note": "計画名・副題・計画期間・公表日は県公式の計画公表ページと「計画のポイント」で確認した。Phase 9の出典レジストリ（nagano-plan3-target-indicators）の計画名・期間とも一致する。",
+   "source_url": "https://www.pref.nagano.lg.jp/kikaku/kensei/soshiki/shingikai/ichiran/sogokeikaku/plan3/keikaku_kouhyou_20230324.html",
+   "statement": "長野県の最上位計画は、長野県総合5か年計画「しあわせ信州創造プラン3.0 ～大変革への挑戦 「ゆたかな社会」を実現するために～」である。計画期間は2023年度から2027年度までの5年間で、2023年3月24日に公表された。",
+   "title": "現行計画（しあわせ信州創造プラン3.0）",
+   "value": "しあわせ信州創造プラン3.0（長野県総合5か年計画、計画期間2023年度〜2027年度、2023年3月24日公表）"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "計画書の編構成（県公式の計画公表ページの計画書一覧）および「計画のポイント」の基本目標・政策の柱・目標数の記載",
+   "evidence_role": "policy_structure",
+   "id": "nagano-plan-policy-structure",
+   "review_note": "7編構成と附属資料、基本目標・5つの政策の柱・新時代創造プロジェクト8件は計画公表ページと「計画のポイント」の印字どおり。主要目標40・施策達成目標128は計画自身の公表値であり、Phase 9が附属資料から登録した目標文336件とは数え方が異なる（段階2で計画書自体から体系を登録する際に突合する）。",
+   "source_url": "https://www.pref.nagano.lg.jp/kikaku/kensei/soshiki/shingikai/ichiran/sogokeikaku/plan3/documents/20_point.pdf",
+   "statement": "計画は7編と附属資料で構成される（第1編 現状と課題、第2編 政策構築・推進に当たっての共通視点、第3編 基本目標、第4編 施策の総合的展開、第5編 新時代創造プロジェクト、第6編 地域計画、第7編 計画推進の基本姿勢）。基本目標は「確かな暮らしを守り、信州からゆたかな社会を創る」であり、その実現のため5つの政策の柱（持続可能で安定した暮らしを守る／創造的で強靱な産業の発展を支援する／快適でゆとりのある社会生活を創造する／誰にでも居場所と出番がある社会をつくる／誰もが主体的に学ぶことができる環境をつくる）を設定する。計画は主要目標を40、施策達成目標を128設定すると公表し、社会を変革するプロジェクトとして8つの「新時代創造プロジェクト」を掲げる。政策構築・推進に当たっての共通視点は「社会的共通資本」と「学びと自治」である。",
+   "title": "政策体系（7編構成・基本目標・5つの政策の柱）",
+   "value": "7編構成（＋附属資料）。基本目標「確かな暮らしを守り、信州からゆたかな社会を創る」の下に5つの政策の柱、主要目標40・施策達成目標128、新時代創造プロジェクト8件"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "計画書第4編・第5編・第6編の構成（県公式の計画公表ページの計画書一覧）",
+   "evidence_role": "implementation_layer",
+   "id": "nagano-plan-implementation-layer",
+   "review_note": "実施層の正本は計画書の施策の総合的展開・新時代創造プロジェクト・地域計画であること、政策評価が別レイヤーの運用資料であることは、Phase 9出典レジストリの境界記録と一致する。",
+   "source_url": "https://www.pref.nagano.lg.jp/kikaku/kensei/soshiki/shingikai/ichiran/sogokeikaku/plan3/keikaku_kouhyou_20230324.html",
+   "statement": "実施計画の正本は計画書の第4編「施策の総合的展開」（政策の柱の下の施策体系）、第5編「新時代創造プロジェクト」および第6編「地域計画」であり、施策とその目標はこれらに定められる。県が毎年度公表する政策評価の結果は計画の進捗を測る運用資料であり、計画の目標本文を上書きしない別レイヤーとして保持する。個別の政策・目標の登録は段階2で計画書自体から行う。",
+   "title": "実施層（施策の総合的展開・新時代創造プロジェクト・地域計画）",
+   "value": "第4編・第5編・第6編を実施計画の正本とし、政策評価は別レイヤーの運用資料として保持"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "計画書第7編「計画推進の基本姿勢」および県公式の政策評価ページ、2026年9月1日の知事会見（県公式）",
+   "evidence_role": "progress_governance",
+   "id": "nagano-plan-progress-governance",
+   "review_note": "推進の基本姿勢と政策評価の公表は県公式資料の記載どおり。知事交代はなく、次期計画の扱いは2026年9月1日の知事会見で知事自身が「まだ白紙」と述べた範囲で記録し、計画3.0が2027年度まで現行計画であることは計画期間の印字で確認した。",
+   "source_url": "https://www.pref.nagano.lg.jp/kikaku/kensei/soshiki/shingikai/ichiran/sogokeikaku/plan3/keikaku_kouhyou_20230324.html",
+   "statement": "計画書は第7編「計画推進の基本姿勢 ～「学ぶ県組織」と「対話と共創」～」として、「学ぶ県組織」の浸透、県民との「対話と共創」、県・市町村関係の改革、地方分権・規制改革による大変革を推進の基本姿勢と定める。県は計画の政策評価を実施し、その結果を県公式サイトで公表している（令和7年度政策評価結果など）。2026年8月9日の知事選挙で阿部守一知事が5選され知事の交代はない。次期総合5か年計画については、2026年9月1日の知事会見で知事が「今後の総合5か年計画をどうするかについてはまだ白紙の状況」と述べつつ策定の検討が進められており、2026年12月2日時点で計画3.0の改定・廃止は行われていない。",
+   "title": "推進方針（「学ぶ県組織」と「対話と共創」、政策評価）",
+   "value": "「学ぶ県組織」と「対話と共創」を基本姿勢とし、政策評価の結果を毎年度公表する"
+  }
+ ],
+ "review_status": "reviewed",
+ "reviewed_at": "2026-12-02"
+}

@@ -17,7 +17,7 @@
       "予算に関する説明書（事項別明細書）の款別合計との最終突合は未実施であり、残件として保持する。"
     ],
     "review_status": "reviewed",
-    "subject_id": "jp-local-202010-fiscal-2026-total-expenditure",
+    "subject_id": "jp-local-202011-fiscal-2026-total-expenditure",
     "subject_type": "fiscal_record"
   },
   {
@@ -38,7 +38,7 @@
       "決算書（歳入歳出決算事項別明細書）の款別合計との突合は未実施であり、残件として保持する。"
     ],
     "review_status": "reviewed",
-    "subject_id": "jp-local-202010-fiscal-2024-total-revenue",
+    "subject_id": "jp-local-202011-fiscal-2024-total-revenue",
     "subject_type": "fiscal_record"
   },
   {
@@ -57,7 +57,28 @@
     "id": "evidence-nagano-city-2024-total-expenditure",
     "open_questions": [],
     "review_status": "reviewed",
-    "subject_id": "jp-local-202010-fiscal-2024-total-expenditure",
+    "subject_id": "jp-local-202011-fiscal-2024-total-expenditure",
+    "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "市公式『令和8年度長野市（一般会計・特別会計・企業会計）予算』（予算書）の議案第1号第1表「歳入歳出予算」の第1款「市税」およびその内訳7税目。",
+        "review_note": "市税の内訳7税目の合計が63,693,000千円と一致し、歳入21款の合計が登録済みの一般会計当初予算総額195,220,000千円と一致することを検算した。公表精度は千円単位のため千円精度のまま記録する。",
+        "source_ids": [
+          "nagano-budget-2026"
+        ],
+        "statement": "令和8年度一般会計当初予算の市税は63,693,000千円である。"
+      }
+    ],
+    "id": "evidence-nagano-city-2026-local-tax",
+    "open_questions": [
+      "予算に関する説明書（事項別明細書）の款別合計との最終突合は未了であり、今後の照合課題とする。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-202011-fiscal-2026-local-tax",
     "subject_type": "fiscal_record"
   }
 ]
