@@ -61,5 +61,26 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 31726983000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-192015-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-192015",
+    "note": "甲府市公式『令和8年度甲府市当初予算案資料』の一般会計歳入予算款別一覧（単位 千円）の第1款市税の印字値31,726,983千円。同資料の歳入21款の合計91,787,060千円が登録済みの一般会計総額と一致し、市税の構成比34.57%も同資料の印字値と一致する（検算済み）。同資料の概要文の市税収入317.3億円とも整合する。市税を含む令和8年度一般会計予算は議案第5号『令和8年度甲府市一般会計予算』として2026年3月25日に可決された成立当初予算である。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "kofu-budget-2026"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

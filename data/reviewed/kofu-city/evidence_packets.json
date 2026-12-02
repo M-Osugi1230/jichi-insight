@@ -59,5 +59,26 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-192015-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "甲府市公式『令和8年度予算』ページからリンクされる『令和8年度甲府市当初予算案資料』の一般会計歳入予算款別一覧（単位 千円）の第1款市税31,726,983千円。",
+        "review_note": "歳入21款の合計が登録済みの一般会計総額91,787,060千円と一致し、市税の構成比34.57%が資料の印字値と一致することを検算した。議案第5号の可決（令和8年3月25日）は登録済みの総額レコードの証拠で確認済みであり、成立予算の一部である。",
+        "source_ids": [
+          "kofu-budget-2026"
+        ],
+        "statement": "令和8年度一般会計当初予算の市税は31,726,983千円（31,726,983,000円）である。"
+      }
+    ],
+    "id": "evidence-kofu-city-2026-local-tax",
+    "open_questions": [
+      "予算書・予算に関する説明書（事項別明細書）の税目別内訳との最終突合は未実施であり、残件として保持する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-192015-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]
