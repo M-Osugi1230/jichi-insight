@@ -34,6 +34,8 @@ import gunmaFinanceCatalog from "../../../data/catalog/gunma_prefecture_finance_
 import ishikawaFinanceCatalog from "../../../data/catalog/ishikawa_prefecture_finance_sources.json";
 import toyamaFinanceCatalog from "../../../data/catalog/toyama_prefecture_finance_sources.json";
 import toyamaCityFinanceCatalog from "../../../data/catalog/toyama_city_finance_sources.json";
+import fukuiPrefectureFinanceCatalog from "../../../data/catalog/fukui_prefecture_finance_sources.json";
+import fukuiCityFinanceCatalog from "../../../data/catalog/fukui_city_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -107,7 +109,9 @@ export type MunicipalityKey =
   | "ishikawa-prefecture"
   | "kanazawa-city"
   | "toyama-prefecture"
-  | "toyama-city";
+  | "toyama-city"
+  | "fukui-prefecture"
+  | "fukui-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -554,6 +558,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "fukui-prefecture": {
+    name: "福井県", type: "都道府県",
+    summary: "福井県長期ビジョン（将来構想2040年目標・実行プラン2025〜2029年度）、FY2026一般会計当初予算と石田嵩人知事の現任期を確認します。決算の登録は今後の段階で行います。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+  },
+  "fukui-city": {
+    name: "福井市", type: "中核市",
+    summary: "第八次福井市総合計画（2022〜2026年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、西行茂市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -593,6 +609,8 @@ export const sourceCatalog = [
   ...(ishikawaFinanceCatalog.records as SourceRecord[]),
   ...(toyamaFinanceCatalog.records as SourceRecord[]),
   ...(toyamaCityFinanceCatalog.records as SourceRecord[]),
+  ...(fukuiPrefectureFinanceCatalog.records as SourceRecord[]),
+  ...(fukuiCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),

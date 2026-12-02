@@ -137,6 +137,8 @@ const municipalityIdToKey = {
   "jp-local-172014": "kanazawa-city",
   "jp-local-160008": "toyama-prefecture",
   "jp-local-162019": "toyama-city",
+  "jp-local-180009": "fukui-prefecture",
+  "jp-local-182010": "fukui-city",
   "jp-local-362018": "tokushima-city",
   "jp-local-080004": "ibaraki-prefecture",
   "jp-local-082015": "mito-city",

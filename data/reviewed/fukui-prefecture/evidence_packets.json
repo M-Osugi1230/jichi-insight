@@ -1,0 +1,74 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "令和8年度6月補正予算関係議案書 第56号議案の明細書総括（歳入）の「補正前の額」欄。",
+    "review_note": "当初予算案の概要は億円単位の概数（5,012億円）のため、検証基準に従い補正予算議案の明細書総括の「補正前の額」で確定した。歳入15款の合計が印字総額と一致し、第1号補正後の総額から追加額を差し引いた値とも一致する。議決（2026年3月18日「原案可決」）は県議会の議案等の審議結果で確認した。本予算は石田知事の就任後初の当初予算であり、前知事の編成ではない。",
+    "source_ids": [
+     "fukui-pref-budget-2026-supplement-bill",
+     "fukui-pref-assembly-2026-bill-results",
+     "fukui-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の一般会計歳入総額は501,168,107千円。"
+   }
+  ],
+  "id": "evidence-fukui-prefecture-2026-initial-budget-total-revenue",
+  "open_questions": [
+   "当初予算議案書（第441回定例会第1号議案）本体の第1条・第1表との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "同明細書総括（歳入）の第1款県税の「補正前の額」欄。",
+    "review_note": "明細書総括は千円単位で印字され、県税を含む歳入15款の合計が総額と一致するため、県税の値も千円単位の確定値と判断した。概要の概数（県税収入1,387億円）とも整合する。",
+    "source_ids": [
+     "fukui-pref-budget-2026-supplement-bill",
+     "fukui-pref-assembly-2026-bill-results",
+     "fukui-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の県税は138,696,326千円。"
+   }
+  ],
+  "id": "evidence-fukui-prefecture-2026-initial-budget-local-tax",
+  "open_questions": [
+   "県税の税目別内訳との突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "同議案書の明細書総括（歳出）の「補正前の額」欄。",
+    "review_note": "歳入総額と同額であることを明細書総括（歳出）で確認した。議決は県議会の議案等の審議結果で確認した。",
+    "source_ids": [
+     "fukui-pref-budget-2026-supplement-bill",
+     "fukui-pref-assembly-2026-bill-results",
+     "fukui-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の一般会計歳出総額は501,168,107千円で、歳入総額と同額。"
+   }
+  ],
+  "id": "evidence-fukui-prefecture-2026-initial-budget-total-expenditure",
+  "open_questions": [
+   "当初予算議案書本体の第1表歳出との最終突合は未了であり、今後の照合課題とする。",
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-180009-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record"
+ }
+]
