@@ -197,3 +197,46 @@ June 2026, reported to the prefectural assembly on
   applied. Policy-level budget amounts are not published,
   so each project carries a single null-amount budget
   record documenting the gap.
+
+## Stage 3: the governor's promises (Issue #1266)
+
+Stage 3 registers Governor Ezaki Yoshihide's promises from
+the 2025 gubernatorial election bulletin and links them to
+the stage-2 strategy measures.
+
+- Source and provenance: the bulletin is the printed-image
+  PDF the prefectural election commission publishes on the
+  governor-election result page as the "record of the
+  election bulletin" (the candidates' submitted manuscripts
+  printed as submitted). The file was re-downloaded at
+  stage 3 and is byte-identical to the stage-1 record
+  (3,283,589 bytes, SHA-256:
+  01508f86fef991e975f62021e58518ad03a1f2a98bef554ea415009416420dda).
+  The PDF carries no text layer, so the registered texts
+  were transcribed visually from the printed image and
+  re-checked against enlarged crops.
+- Registration unit: Ezaki's panel states ten numbered
+  goals ("10 goals"), each a heading plus two bulleted
+  concrete measures (the second measure closes with "etc.").
+  Each goal is one record with its heading and both measures
+  transcribed together (the Miyagi / Fukui heading-plus-body
+  precedent): ten records in total. The panel's slogan, the
+  endorsing organisations, the introductory statement of
+  intent and the career profile are not records. No goal
+  states a numeric target, a deadline or a funding method,
+  so every record is a directional commitment, and no
+  official progress evaluation of the individual bulletin
+  goals has been published (the strategy's status report
+  publishes progress rates for the strategy's measures and
+  KPIs, not for the bulletin goals), so every record is
+  not_assessable.
+- Plan links: the ten promises are linked bidirectionally
+  to 22 of the strategy's 41 measures (27 pairs), as
+  inferred links from the goal and measure wording; no
+  official promise-to-measure mapping has been published.
+  Governor Ezaki's two-focus, three-pillar framework is the
+  FY2026 budget compilation framework (confirmed at
+  stage 2), not part of the strategy's structure, so it is
+  not a link target. The 19 measures with no bulletin
+  counterpart stay unlinked, with the position recorded in
+  the review evidence packet.

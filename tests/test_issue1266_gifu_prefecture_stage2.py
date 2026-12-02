@@ -45,6 +45,44 @@ SRC_STATUS = "gifu-pref-strategy-fy2025-status-report"
 SRC_BUDGET = "gifu-pref-budget-fy2026-overview"
 SRC_FUTURE = "gifu-pref-future-strategy-status"
 
+# Governor promises were registered at stage 3 (Issue #1266)
+# and linked bidirectionally to 22 of the 41 measures (27
+# pairs); the stage-3 test pins the promise side.
+_TERM = "jp-local-210005-executive-2025-02-06"
+EXPECTED_PROMISE_LINKS = {
+    "furusato-education": [f"{_TERM}-promise-009"],
+    "seamless-education": [f"{_TERM}-promise-009"],
+    "school-social-education": [f"{_TERM}-promise-009"],
+    "gender-equality-society": [
+        f"{_TERM}-promise-001",
+        f"{_TERM}-promise-002",
+    ],
+    "disability-inclusion-society": [f"{_TERM}-promise-003"],
+    "all-ages-society": [f"{_TERM}-promise-001", f"{_TERM}-promise-003"],
+    "medical-care-childcare-hr": [f"{_TERM}-promise-002"],
+    "childrearing-community": [f"{_TERM}-promise-002"],
+    "medical-care-services": [f"{_TERM}-promise-004"],
+    "disaster-crisis-resilience": [
+        f"{_TERM}-promise-004",
+        f"{_TERM}-promise-008",
+    ],
+    "community-support-hr": [f"{_TERM}-promise-003"],
+    "living-infrastructure": [f"{_TERM}-promise-004"],
+    "seiryu-culture-arts": [f"{_TERM}-promise-010"],
+    "decarbonized-society": [f"{_TERM}-promise-006"],
+    "environment-preservation": [f"{_TERM}-promise-005"],
+    "sports-prefecture": [f"{_TERM}-promise-010"],
+    "seiryu-brand": [f"{_TERM}-promise-007"],
+    "industry-hr": [f"{_TERM}-promise-001"],
+    "industry-vitality": [f"{_TERM}-promise-007", f"{_TERM}-promise-008"],
+    "sustainable-tourism": [f"{_TERM}-promise-007"],
+    "future-agriculture-rural": [
+        f"{_TERM}-promise-005",
+        f"{_TERM}-promise-008",
+    ],
+    "future-forest": [f"{_TERM}-promise-006"],
+}
+
 # (id suffix, official title, policy area, parent policy, KPI count)
 EXPECTED = [
     (
@@ -430,8 +468,13 @@ def test_projects_register_all_41_measures() -> None:
         assert "not_assessable" in evaluation["rating"]
         assert p["responsible_department"] is None
         assert p["target_population"] is None
-        # Promises are linked at stage 3, not stage 2.
-        assert p["related_promise_ids"] == []
+        # Governor promises were registered at stage 3 (Issue
+        # #1266) and linked bidirectionally (see
+        # EXPECTED_PROMISE_LINKS); the stage-3 test pins the
+        # promise side.
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            EXPECTED[i][0], []
+        )
 
 
 def test_kpis_register_all_191_unique_indicators() -> None:
