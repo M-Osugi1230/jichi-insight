@@ -127,3 +127,71 @@ published documents alone; nothing was replaced.
   no_stable_primary_source_found with no nonexistence
   claim; stage 3 re-checks the city election commission's
   pages.
+
+## Stage 2 (Issue #1265): the plan's measures and KPIs
+
+Stage 2 registers the current plan's policy structure as
+projects: the thirty-four measures of Part 4, "Comprehensive
+Development of Measures", of the Shiawase Shinshu Sozo Plan
+3.0 (FY2023-FY2027), grouped under the five policy pillars
+and twenty measure groups, each with the KPIs printed in its
+achievement-target table — 128 KPIs in total, matching the
+prefecture's own published count (40 major targets and 128
+measure achievement targets). The count of 128 is the
+listing-based count of the plan appendix's target list: 127
+unique indicators plus the renewable-energy output indicator
+that the plan lists under two measures (registered under
+both). The digital-training enrolment indicator re-listed
+under measure 3-1-2 is marked as a re-listing in the
+evaluation materials and is registered only under its primary
+measure (2-1-3). The eight New-Era Creation Projects are
+cross-measure projects with no achievement-target tables of
+their own and are not registration units; the plan's basic
+goal is a plan-wide goal, not a measure KPI. Composite
+indicators printed as one indicator (bridge/tunnel repair
+rates, healthy life expectancy, child cafes, and similar) are
+registered as printed, not split. The Phase 9 target
+statements (336) are a separate layer and are untouched.
+
+FY2025 actual values and the prefecture's own progress
+categories are registered from the FY2026 policy evaluation
+(published September 2026), whose summary table prints, per
+indicator, the baseline, the latest value, the target and a
+progress category (A: progress rate at least 100 percent;
+B: 80 to under 100 percent; C: under 80 percent; D: below the
+baseline; no judgement where no value exists). Across the
+table's 136 sub-units the official aggregate is A58, B12,
+C34, D28 and 4 without judgement; the extraction used here
+reproduces that aggregate exactly, including for the 44
+major-target sub-units (A20, B4, C13, D7). The categories are
+converted as A=mostly_achieved, B=in_progress,
+C=partially_achieved, D=not_achieved and
+no-judgement=not_assessable, documented in each KPI
+definition; they are not the site's own evaluation. For the
+three composite indicators whose components fall in
+different categories, the slowest component's category is
+adopted and documented. Three indicators have no published
+actual value and are registered as not_published.
+
+On 27 March 2026 the prefecture revised seven targets in
+line with individual plans (per-capita waste output, the
+specific health-check uptake rate, the general-waste
+recycling rate, tourism consumption, inbound tourism
+consumption, foreign guest nights, and the male childcare
+leave rate at prefectural businesses). The revised values
+are registered as the targets, with the originally printed
+values and the revision documented in each KPI definition;
+the FY2026 evaluation categories already rest on the revised
+targets. Where the evaluation's retroactively revised
+baselines differ from the plan book (greenhouse-gas
+emissions, final energy consumption, labour productivity,
+per-capita household disposable income, the Arts Council
+support count, and four survey-based indicators whose
+judgement baselines were reset to later actuals), the plan
+book values are registered and the differences are
+documented in the KPI definitions. Five indicators print no
+baseline in the plan and are registered with the baseline
+marked not_published, with the evaluation's judgement
+baseline recorded in the definition. Measure-level budgets
+and responsible departments are not published per measure
+and are left unregistered rather than apportioned.
