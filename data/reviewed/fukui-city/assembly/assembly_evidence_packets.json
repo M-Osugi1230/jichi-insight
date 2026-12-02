@@ -1,0 +1,90 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "fukui-city-election-term-list"
+    ],
+    "statement": "議員任期は2023年5月2日から2027年5月1日まで（福井県選挙管理委員会「地方公共団体の議会の議員及び長の任期満了に関する調」で福井市議会議員の任期満了日が令和9年5月1日であることを確認）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "fukui-city-assembly-roster"
+    ],
+    "statement": "条例定数32人・現員31人（議員名簿、令和8年11月30日現在）。議席32番は欠員。議長は野嶋祐記（新政会）、副議長は玉村正人（市民クラブ）。2026年3月定例会時点の議長は田中義乃であり、交代している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "fukui-city-assembly-factions",
+     "fukui-city-assembly-dayori-243"
+    ],
+    "statement": "会派構成は会派等名簿（令和8年8月21日現在）の一真会13人・市民クラブ6人・新政会5人・公明党3人・日本共産党2人・会派に属さない議員2人で登録した。市議会だよりNo.243の賛否表の会派区分（無所属）とも一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "fukui-city-assembly-committees"
+    ],
+    "statement": "委員会名簿（令和8年11月30日現在）に掲載の常任委員会4（総務・建設・教育民生・経済企業）、議会運営委員会、特別委員会2（未来につなげる地域交通対策・予算）の7委員会を登録した。令和8年9月定例会で設置された決算特別委員会は本名簿に掲載がない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "session",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "fukui-city-assembly-results-2026-09",
+     "fukui-city-assembly-minutes"
+    ],
+    "statement": "令和8年9月定例会は2026年8月31日に開会し9月25日に閉会した。12月定例会は登録時点で開催中のため対象とせず、直近の閉会済み定例会である9月定例会を登録対象とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "member_votes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "fukui-city-assembly-dayori-243",
+     "fukui-city-assembly-minutes"
+    ],
+    "statement": "議員別賛否は市議会だよりNo.243（15面「賛否が分かれた議案等一覧」）が公表する4件（議案第81号・第85号・第95号、請願第12号）のみ登録した。表の賛否は委員長報告に対する賛否であり、議案・請願自体への賛否として登録した（請願第12号は委員長報告が不採択のため賛否を反転）。会議録との突合では、討論のあった4件がいずれも起立採決であり、討論内容（鈴木正樹議員の第81号・第85号反対と請願採択賛成、近藤實議員の第95号反対）と表が整合することを確認した。他の17件は討論の通告がなく異議なしの簡易表決であり、議員別賛否は公表されていないため復元していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "political_activity_expenses",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "fukui-city-assembly-seimu-2025",
+     "fukui-city-assembly-seimu-page"
+    ],
+    "statement": "政務活動費は条例上、会派と議員の双方に交付される（月額150,000円を申出に応じて按分）が、令和7年度の公式公表は議員個人の収支報告書31人分のみであり、全員について交付額1,800,000円、支出10区分の合計=支出合計、交付額-支出額=残額の検算を行い一致を確認した。交付額合計55,800,000円、支出合計45,107,665円、残額合計12,752,046円。支出合計が交付額を上回る4人（佐野弘・髙田稔浩・浦上逸人・寺島恭也）は内訳合計を支出額として印字どおり登録し、残額は0とした。"
+   }
+  ],
+  "id": "evidence-jp-local-182010-assembly-2023",
+  "open_questions": [
+   "決算関係5件（議案第99号〜第103号）は閉会中継続審査中であり、認定・不認定の結論が公表された後に outcome を更新する（Issue #706で追跡）。",
+   "令和7年度政務活動費について、条例上は会派にも交付されるが、公式公表ファイル（R7_syuushi.pdf）は議員個人31人分のみであり、会派分の収支報告書の公表有無は確認できていない。",
+   "政務活動費の領収書等は市民サービス推進課で閲覧できると案内されているが、オンライン公開の範囲は未確認のため receipt_access は unknown とした。",
+   "人権擁護委員候補者の推薦（2026年9月25日本会議の日程15）は意見聴取・答申であり、公式の審議結果表にも議案として掲載されていないため、議案レコードは作成していない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-182010-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
