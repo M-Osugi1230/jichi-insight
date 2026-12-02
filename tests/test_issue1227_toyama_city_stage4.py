@@ -136,11 +136,11 @@ def test_shared_executive_ledgers_unchanged():
     catalog = json.loads(
         (ROOT / "data/catalog/executive_sources.json").read_text(
             encoding="utf-8"))
-    assert len(catalog["records"]) == 354
-    assert catalog["version"] == "0.94.0"
+    assert len(catalog["records"]) == 364
+    assert catalog["version"] == "0.95.0"
     base = ROOT / "data/entities/executives"
     assert len(json.loads(
-        (base / "executive_terms.json").read_text(encoding="utf-8"))) == 73
+        (base / "executive_terms.json").read_text(encoding="utf-8"))) == 75
     assert len(json.loads(
         (base / "promises.json").read_text(encoding="utf-8"))) == 737
     assert len(json.loads(

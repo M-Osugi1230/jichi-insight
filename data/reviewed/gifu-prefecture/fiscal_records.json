@@ -1,0 +1,71 @@
+[
+ {
+  "account_type": "general",
+  "amount_yen": 956880000000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-210005-fiscal-2026-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "municipality_id": "jp-local-210005",
+  "note": "令和8年度当初予算の一般会計歳入総額。県公式の提出議案集（令和8年第1回岐阜県議会定例会議案・令和8年度予算関係）の議第1号「令和8年度岐阜県一般会計予算」の第1条に、歳入歳出予算の総額は歳入歳出それぞれ956,880,000千円と定められ、第1表（歳入）の16款の合計が同額と一致する（検算済み）。当初予算の概要（令和8年2月、資料2-2）は一般会計9,568.8億円と億円単位の概数を示す。議決は県議会の議案等の議決内容で、議第1号は「賛多」（賛成多数で可決、賛否内訳あり）と公表され、定例会概要では定例会最終日（2026年3月25日）に、既に可決された議案を除く知事提出議案53件が原案どおり可決されたとされる。本予算は、前知事・古田肇の任期満了に伴う2025年1月の知事選挙で初当選した江崎禎英知事が編成し2026年2月26日に提出した、就任後初の当初予算であり、前知事の編成ではない。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "gifu-pref-budget-2026-bill",
+   "gifu-pref-assembly-2026-bill-results",
+   "gifu-pref-budget-2026-overview"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 279800000000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-210005-fiscal-2026-local-tax",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "municipality_id": "jp-local-210005",
+  "note": "同議案書の第1表（歳入）の第1款県税279,800,000千円。県民税96,980,000千円・事業税69,302,000千円・地方消費税67,182,000千円・不動産取得税4,527,000千円・県たばこ税2,019,000千円・ゴルフ場利用税1,576,000千円・軽油引取税8,273,000千円・自動車税29,756,000千円・鉱区税13,000千円・狩猟税17,000千円・乗鞍環境保全税8,000千円・旧法による税147,000千円の12税目の合計が県税額と一致する（検算済み）。当初予算の概要は県税を「税収等」4,576億円の括りでしか示さないため、千円単位の正確値は議案書の第1表による。議決は2026年3月25日「賛多」。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "gifu-pref-budget-2026-bill",
+   "gifu-pref-assembly-2026-bill-results",
+   "gifu-pref-budget-2026-overview"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 956880000000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-210005-fiscal-2026-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "municipality_id": "jp-local-210005",
+  "note": "同議案書の第1表（歳出）の合計で、歳入総額と同額の956,880,000千円。議決は県議会の議案等の議決内容で議第1号「賛多」（2026年3月25日）。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "gifu-pref-budget-2026-bill",
+   "gifu-pref-assembly-2026-bill-results",
+   "gifu-pref-budget-2026-overview"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]
