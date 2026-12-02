@@ -1,0 +1,90 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term_and_seats",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "yamanashi-pref-assembly-roster-faction",
+          "yamanashi-pref-assembly-r8-sep-member-votes"
+        ],
+        "statement": "山梨県議会の定数は37人。議員の任期は2023年4月30日から2027年4月29日まで。対象会期（令和8年9月定例会）の最終日2026年10月15日時点の議員は34人で、賛否一覧の出席者数34と一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "yamanashi-pref-assembly-r8-sep-member-votes"
+        ],
+        "statement": "会期時点の会派構成は賛否一覧の表頭により7会派（自由民主党 政風やまなし15人・自由民主党新緑の会7人・未来やまなし5人・自由民主党・開の国3人・日本共産党2人・やまなし県民会議1人・えがお夢1人、計34人）とし、この構成で登録した。議長は宮本秀憲（自由民主党 政風やまなし）、副議長は長澤健（自由民主党新緑の会）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "roster_changes",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "yamanashi-pref-assembly-minutes-20260925",
+          "yamanashi-pref-assembly-minutes-20261015",
+          "yamanashi-pref-assembly-roster-faction"
+        ],
+        "statement": "9月25日の本会議出席議員名簿（35人）には飯島修が含まれるが、10月15日の名簿（34人）には含まれず、会期中の離任が確認できる。現行名簿（2026年11月25日、35人）との差異は次のとおり。(1) 小沢栄一は名簿になく、県議を辞職して韮崎市長に当選した（2026年11月30日初登庁）。(2) 甲府市選挙区の欠員2は2026年11月15日の補欠選挙（無投票）で鮫田光一（自由民主党新緑の会）・深澤健吾（未来やまなし）が当選した。(3) 佐野弘仁は現行名簿では公明党所属だが、会期時点の賛否一覧では未来やまなしの列に配置されている。賛否と会派別集計は会期時点の表どおりとし、差異はここに記録する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "yamanashi-pref-assembly-roster-faction",
+          "yamanashi-pref-assembly-r8-sep-summary"
+        ],
+        "statement": "常任委員会は総務・教育厚生・農政産業観光・土木森林環境の4委員会。ほかに議会運営委員会と特別委員会2（決算特別委員会＝2026年10月6日設置、県民のための県有地の貸付及び賃料に関する特別委員会）を確認した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "member_votes",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "yamanashi-pref-assembly-r8-sep-member-votes",
+          "yamanashi-pref-assembly-minutes-20261015"
+        ],
+        "statement": "賛否一覧は議員別の表決結果を記号で公表するもので、2026年10月15日本会議の会議録と突合した。第83・84・85号（起立多数）と議第16号（起立）は起立採決、その他は異議なしの決定であり、賛否一覧は本会議の表決結果そのものの公表と判定した。method は起立採決を standing、異議なしを unanimous として登録した。"
+      }
+    ],
+    "id": "evidence-jp-local-190004-assembly-2023",
+    "open_questions": [
+      "認第1・2号（令和7年度決算認定）は閉会中継続審査中であり、結論が出た会期で outcome を更新する（Issue #706 の更新サイクルで追跡）。",
+      "受理番号の公表がないまま閉会中継続審査となった請願6件は、公式の審査結果一覧が公表された時点で登録可否を再判定する。",
+      "令和8年6月・12月定例会など他の会期の議案・賛否は未登録であり、後続の段階4拡張で扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-190004-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "yamanashi-pref-assembly-r8-sep-summary",
+          "yamanashi-pref-assembly-r8-sep-schedule"
+        ],
+        "statement": "令和8年9月定例会は2026年9月25日から10月15日までの21日間の会期で開催された（総括）。本会議は9月25日、9月30日、10月1日、10月5日、10月6日、10月15日に開かれ、最終日に21案件が可決・承認・同意された。"
+      }
+    ],
+    "id": "evidence-jp-local-190004-assembly-2023-session-2026-09",
+    "open_questions": [],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-190004-assembly-2023-session-2026-09",
+    "subject_type": "session"
+  }
+]
