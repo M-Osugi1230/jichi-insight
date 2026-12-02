@@ -52,6 +52,23 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "16", area: "富山県・富山市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "富山県総合計画と第2次富山市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["富山県", "富山市", "計画・財政・議会"],
+    href: "/municipalities/toyama-prefecture", action: "富山クラスターを見る",
+  },
+  {
+    code: "17", area: "石川県・金沢市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "石川県成長戦略と未来共創計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["石川県", "金沢市", "計画・財政・議会"],
+    href: "/municipalities/ishikawa-prefecture", action: "石川クラスターを見る",
+  },
+
+  {
     code: "10", area: "群馬県・前橋市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "新・群馬県総合計画と第七次前橋市総合計画。",
