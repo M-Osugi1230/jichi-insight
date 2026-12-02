@@ -361,7 +361,7 @@ def test_search_and_review_records() -> None:
             "data/entities/executives/manifesto_review_evidence_packets.json"
         )
     }
-    assert len(review_packets) == 59
+    assert len(review_packets) == 60
     review_packet = review_packets[REVIEW_ID]
     assert review_packet["id"] == "evidence-yamagata-city-2023-manifesto-review"
     assert review_packet["subject_type"] == "manifesto_review"

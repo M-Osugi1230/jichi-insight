@@ -270,7 +270,7 @@ def test_review_and_term_connection() -> None:
             "data/entities/executives/manifesto_review_evidence_packets.json"
         )
     }
-    assert len(review_packets) == 59
+    assert len(review_packets) == 60
     packet = review_packets[REVIEW_ID]
     assert_valid("schemas/evidence_packet.schema.json", packet)
     assert packet["id"] == "evidence-toyama-city-2025-manifesto-review"
