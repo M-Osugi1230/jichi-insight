@@ -1,0 +1,78 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "toyama-city-assembly-members-faction"
+    ],
+    "statement": "議員任期は令和7年（2025年）4月24日から令和11年（2029年）4月23日まで（とやま市議会だよりNo.86に明記）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "toyama-city-assembly-members-faction",
+     "toyama-city-assembly-vote-table-2026-09"
+    ],
+    "statement": "定数38人・現員38人。会派別議員名簿（令和8年3月11日現在）の合計と、令和8年9月定例会の賛否表の議員列38列（うち議長1列）が一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "toyama-city-assembly-members-faction"
+    ],
+    "statement": "会派別議員名簿（令和8年3月11日現在）に基づき13会派を登録した。政策・維新32は、政策フォーラム32と日本維新の会が令和8年3月11日に解散し同日に結成した会派である（政務活動費収支報告書ページの注記）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "toyama-city-assembly-committees"
+    ],
+    "statement": "令和8年9月30日現在の委員会として、総務環境・厚生・経済教育・建設の各常任委員会、予算決算委員会、議会運営委員会の6委員会を登録した。議長は柞山数男議員、副議長は金谷幸則議員。"
+   },
+   {
+    "decision": "accepted",
+    "field": "session",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "toyama-city-assembly-results-2026-09",
+     "toyama-city-assembly-vote-table-2026-09"
+    ],
+    "statement": "令和8年9月定例会（2026年9月4日～9月30日）の56件（市長提出議案第156号～第185号、認定第1号～第20号、議員提出議案第10号～第15号）を登録した。認定20件と企業会計の未処分利益剰余金処分の4件は、予算決算委員会に付託の上、全会一致で継続審査を議決したため outcome=pending とした（継続審査の議決日2026年9月30日を decided_at に登録。北海道議会の継続審査議案の先例に倣った）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "political_activity_expenses",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "toyama-city-assembly-seimu",
+     "toyama-city-assembly-seimu-reports-2025"
+    ],
+    "statement": "政務活動費は会派に対し所属議員数×月額150,000円を四半期毎に交付する。令和7年度（5月～3月分）は10会派の収支報告書が公開され、全会派で内訳合計と残額の検算が一致した。政策フォーラム32・日本維新の会・みどりは交付を申請していないため報告書がない（収支報告書ページの注記）。なお令和7年度中の会派構成は現名簿と異なり、誠政と気魄は合同会派「誠政気魄」として、福田敏彦議員は富山ファーストの会・未来をつくるの順に所属していたことが各報告書から読み取れる。"
+   }
+  ],
+  "id": "evidence-jp-local-162019-assembly-2025",
+  "open_questions": [
+   "賛否表の性質（実際の表決記録か事前の態度表明か）は、会議録の採決数値との全文突合が未了のため確定できていない。本会議録検索システムには本作業環境から到達できなかった。表決の method は unknown とし、Issue #706 で追跡する。",
+   "継続審査となった認定20件と未処分利益剰余金処分の4件は、令和8年12月定例会（2026年11月30日開会）までの閉会中継続審査とされた。公式の審議結果が公表され次第、認定・処分の結論を更新する（Issue #706 で追跡）。",
+   "富山ファーストの会の収支報告書には所属議員数の記載がなく、交付額2,400,000円（令和7年6月～令和8年3月分）の議員数×月数の内訳を公式資料で確定できなかった。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-162019-assembly-2025",
+  "subject_type": "assembly"
+ }
+]
