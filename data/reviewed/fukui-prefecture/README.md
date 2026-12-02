@@ -5,7 +5,9 @@ the identity review of the top-level plan (Fukui Prefecture
 Long-Term Vision: future vision toward 2040 adopted in July
 2020, execution and regional plans revised in March 2025 for
 FY2025-FY2029), the FY2026 general-account initial budget,
-Governor Ishida Takato's current term, and Fukui City's FY2026
+Governor Ishida Takato's current term, (stage-1 extension)
+the FY2022-FY2024 ordinary-account settlements, and Fukui
+City's FY2026
 city tax record and Mayor Saigyo Shigeru's current term (the
 terms live in the shared executive registry; the Fukui City
 fiscal record itself is appended to the existing Phase 15
@@ -43,6 +45,24 @@ assembly is checked at stage 4.
   budget compiled by Governor Ishida, who took office in
   January 2026 after his predecessor resigned; it is not a
   predecessor-compiled budget.
+- FY2022-FY2024 settlements (stage-1 extension): 51
+  ordinary-account records (17 metrics x 3 years), each
+  cross-checked between the Ministry of Internal Affairs and
+  Communications' prefectural settlement cards (Fukui sheet)
+  and the prefecture's own fiscal situation collections as
+  published on the ministry's site; every metric agreed across
+  both systems for all three years, and the arithmetic checks
+  (revenue minus expenditure equals the formal balance, the
+  formal balance minus carryover resources equals the real
+  balance, and both breakdowns summing to total expenditure)
+  all pass. Both systems rest on the same national settlement
+  statistics, so the cross-check detects transcription and
+  aggregation errors but is not an independent verification of
+  the statistics themselves; this limitation is recorded in
+  every settlement evidence packet. The population figures
+  are the Basic Resident Register population as of 1 January
+  of the year following each settlement year, as printed in
+  both systems.
 - Governor's current term: 2026-01-25 to 2030-01-24 (first
   term). The election of 2026-01-25 was a vacancy election
   held after Governor Sugimoto Tatsuji resigned on

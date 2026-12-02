@@ -126,6 +126,8 @@ import kofuCityFiscalEvidence from "../../../data/reviewed/kofu-city/evidence_pa
 import kofuCitySettlementEvidence from "../../../data/reviewed/kofu-city/settlement_evidence_packets.json";
 import fukuiFiscalRecords from "../../../data/reviewed/fukui-prefecture/fiscal_records.json";
 import fukuiFiscalEvidence from "../../../data/reviewed/fukui-prefecture/evidence_packets.json";
+import fukuiSettlementRecords from "../../../data/reviewed/fukui-prefecture/settlement_records.json";
+import fukuiSettlementEvidence from "../../../data/reviewed/fukui-prefecture/settlement_evidence_packets.json";
 import fukuiCityFiscalRecords from "../../../data/reviewed/fukui-city/fiscal_records.json";
 import fukuiCitySettlementRecords from "../../../data/reviewed/fukui-city/settlement_records.json";
 import fukuiCityFiscalEvidence from "../../../data/reviewed/fukui-city/evidence_packets.json";
@@ -384,7 +386,7 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "toyama-city": [...toyamaCityFiscalRecords, ...toyamaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "yamanashi-prefecture": [...yamanashiFiscalRecords] as typeof fukuokaPrefectureFinance.records,
   "kofu-city": [...kofuCityFiscalRecords, ...kofuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
-  "fukui-prefecture": [...fukuiFiscalRecords] as typeof fukuokaPrefectureFinance.records,
+  "fukui-prefecture": [...fukuiFiscalRecords, ...fukuiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "fukui-city": [...fukuiCityFiscalRecords, ...fukuiCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tokushima-prefecture": [...tokushimaFiscalRecords, ...tokushimaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "ibaraki-prefecture": [...ibarakiFiscalRecords, ...ibarakiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -457,7 +459,7 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "toyama-city": [...toyamaCityFiscalEvidence, ...toyamaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "yamanashi-prefecture": [...yamanashiFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "kofu-city": [...kofuCityFiscalEvidence, ...kofuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
-  "fukui-prefecture": [...fukuiFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "fukui-prefecture": [...fukuiFiscalEvidence, ...fukuiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "fukui-city": [...fukuiCityFiscalEvidence, ...fukuiCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tokushima-prefecture": [...tokushimaFiscalEvidence, ...tokushimaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "ibaraki-prefecture": [...ibarakiFiscalEvidence, ...ibarakiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

@@ -1,0 +1,2044 @@
+[
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 554078342000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の千円単位の値を円換算し、福井県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 535947139000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 145213861000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 18131203000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 8972504000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 9158699000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 3.5,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 262208954000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 36560919000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 9426784000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 3316203000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 23817932000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 805895031000,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 543622692000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 262272339000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 94.9,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 11.8,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 149.1,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.40106,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の値を、福井県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 759777,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）の住民基本台帳人口（2023年1月1日現在）の値を、福井県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 939032000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 44524114000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 62089468000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 32424145000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 1309370000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 34078436000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 58282027000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 78548180000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 22483790000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 97767826000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 5115222000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 74410648000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 47724000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 771446000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 679061000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 19353510000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 168983000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 3381000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 347889000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 2602887000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2022,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2022-04-01",
+  "period_end": "2023-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2022",
+   "fukui-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和4年度都道府県決算カード』（福井県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 199062826000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 112082294000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 81096828000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 12826874000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 74153658000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 210928958000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 29144772000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 6406625000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 128070757000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 4872328000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 7192410000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 2941119000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 32300947000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 125955355000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 120840133000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 63332148000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 39965617000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 5115222000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 539080066000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の千円単位の値を円換算し、福井県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 523817438000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 146531016000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 15262628000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 8553596000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 6709032000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 2.5,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 264055575000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 47234047000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 10427242000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 3461061000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 33345744000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 814905833000,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 524353642000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 290552191000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 92.6,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 11.7,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 153.8,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.39806,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の値を、福井県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 752390,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）の住民基本台帳人口（2024年1月1日現在）の値を、福井県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 951568000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 53070817000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 67368536000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 17494947000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 1503949000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 34391466000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 52347330000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 78053929000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 24208046000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 95408493000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 8967049000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 65884248000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 37749000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 762838000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 803397000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 19229377000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 152116000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "amount_yen": 33898000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 388112000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 2759573000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2023,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2023-04-01",
+  "period_end": "2024-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2023",
+   "fukui-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和5年度都道府県決算カード』（福井県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 186709337000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 108365887000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 81831311000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 12704227000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 65639223000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 196906596000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 28250994000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 6117197000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 107264233000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 5177608000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 17337275000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 2052878000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 30706411000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 140201505000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 131242527000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 61269039000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 53155639000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 8958978000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "unit": "yen",
+  "amount_yen": 522766299000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の千円単位の値を円換算し、福井県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "unit": "yen",
+  "amount_yen": 511183883000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "unit": "yen",
+  "amount_yen": 156029891000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "unit": "yen",
+  "amount_yen": 11582416000,
+  "value": null,
+  "note": "歳入総額から歳出総額を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "unit": "yen",
+  "amount_yen": 7115770000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "unit": "yen",
+  "amount_yen": 4466646000,
+  "value": null,
+  "note": "形式収支から翌年度に繰越すべき財源を差し引いた額と一致する（検算済み）。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 1.7,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "unit": "yen",
+  "amount_yen": 270199824000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "unit": "yen",
+  "amount_yen": 43509865000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "amount_yen": 10621987000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "amount_yen": 3666882000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "amount_yen": 29220996000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "unit": "yen",
+  "amount_yen": 797865104000,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "breakdown": [
+   {
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "amount_yen": 526194771000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "amount_yen": 271670333000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 96,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 11.6,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "unit": "percent",
+  "amount_yen": null,
+  "value": 146.6,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "unit": "index",
+  "amount_yen": null,
+  "value": 0.42101,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の値を、福井県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "unit": "persons",
+  "amount_yen": null,
+  "value": 746690,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）の住民基本台帳人口（2025年1月1日現在）の値を、福井県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。"
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "assembly",
+    "label": "議会費",
+    "amount_yen": 968657000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "general_affairs",
+    "label": "総務費",
+    "amount_yen": 41336616000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "welfare",
+    "label": "民生費",
+    "amount_yen": 63146295000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "public_health",
+    "label": "衛生費",
+    "amount_yen": 13476375000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "labor",
+    "label": "労働費",
+    "amount_yen": 1684169000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "amount_yen": 35369788000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "commerce_industry",
+    "label": "商工費",
+    "amount_yen": 43565326000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "civil_engineering",
+    "label": "土木費",
+    "amount_yen": 73446859000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "police",
+    "label": "警察費",
+    "amount_yen": 25153348000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "education",
+    "label": "教育費",
+    "amount_yen": 101574070000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "amount_yen": 5860493000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 78359633000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "amount_yen": 49227000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "amount_yen": 1042673000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "amount_yen": 1388822000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "amount_yen": 21098765000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "amount_yen": 150409000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "amount_yen": 469397000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "amount_yen": 3042961000,
+    "parent_key": null,
+    "note": null
+   }
+  ]
+ },
+ {
+  "municipality_id": "jp-local-180009",
+  "fiscal_year": 2024,
+  "account_type": "ordinary",
+  "stage": "settlement",
+  "period_start": "2024-04-01",
+  "period_end": "2025-03-31",
+  "review_status": "reviewed",
+  "confidence": "high",
+  "sources": [
+   "fukui-prefecture-mic-settlement-card-fy2024",
+   "fukui-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "value_status": "available",
+  "id": "jp-local-180009-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "unit": "yen",
+  "amount_yen": null,
+  "value": null,
+  "note": "総務省『令和6年度都道府県決算カード』（福井県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "breakdown": [
+   {
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "amount_yen": 209262080000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "personnel",
+    "label": "人件費",
+    "amount_yen": 118107707000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "amount_yen": 84511439000,
+    "parent_key": "personnel",
+    "note": null
+   },
+   {
+    "key": "assistance",
+    "label": "扶助費",
+    "amount_yen": 13037836000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "debt_service",
+    "label": "公債費",
+    "amount_yen": 78116537000,
+    "parent_key": "mandatory_expenses",
+    "note": null
+   },
+   {
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "amount_yen": 181267864000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "goods_and_services",
+    "label": "物件費",
+    "amount_yen": 28546024000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "maintenance",
+    "label": "維持補修費",
+    "amount_yen": 6014391000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidies",
+    "label": "補助費等",
+    "amount_yen": 107528749000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "transfers_out",
+    "label": "繰出金",
+    "amount_yen": 4213954000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "fund_contributions",
+    "label": "積立金",
+    "amount_yen": 6602365000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "amount_yen": 2161587000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "loans",
+    "label": "貸付金",
+    "amount_yen": 26200794000,
+    "parent_key": "other_expenses",
+    "note": null
+   },
+   {
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "amount_yen": 120653939000,
+    "parent_key": null,
+    "note": null
+   },
+   {
+    "key": "construction",
+    "label": "普通建設事業費",
+    "amount_yen": 114793446000,
+    "parent_key": "capital_expenses",
+    "note": null
+   },
+   {
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "amount_yen": 58135549000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "independent_construction",
+    "label": "うち単独",
+    "amount_yen": 38686140000,
+    "parent_key": "construction",
+    "note": null
+   },
+   {
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "amount_yen": 5860493000,
+    "parent_key": "capital_expenses",
+    "note": null
+   }
+  ]
+ }
+]
