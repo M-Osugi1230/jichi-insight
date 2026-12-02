@@ -1,0 +1,466 @@
+{
+ "issue": 1265,
+ "municipality_id": "jp-local-200000",
+ "municipality_key": "nagano-prefecture",
+ "population": {
+  "description": "しあわせ信州創造プラン3.0（長野県総合5か年計画、2023年3月24日公表、計画期間2023年度〜2027年度）第4編「施策の総合的展開」の施策体系を母集団とする。体系は5つの政策の柱―20の施策グループ―34の施策であり、各施策に「I 達成目標」表が印字される。KPIの母集団は計画の達成目標であり、県は「主要目標40・施策達成目標128」と公表する。施策達成目標128件は、附属資料「達成目標一覧」の掲載ベースの件数（固有127件に、2施策へ重複掲載される再生可能エネルギー生産量の重複分を含む）であり、本登録も同じ数え方で128件とした。登録単位は施策とし（段階1の plan_review で方針を定め、段階2で計画書第4編と附属資料により確定）、母集団の34施策の全件を登録した。新時代創造プロジェクト8件は施策を横断するプロジェクトで独自の達成目標表を持たないため登録単位としない。Phase 9で登録済みの目標文336件は目標文の登録であり、本登録（施策とKPIの構造化登録）とは重複しない。",
+  "fiscal_year": 2023,
+  "project_count": 34,
+  "source_ids": [
+   "nagano-pref-plan3-portal",
+   "nagano-pref-plan3-part4",
+   "nagano-pref-plan3-appendix",
+   "nagano-pref-r8-evaluation-overview",
+   "nagano-pref-r8-evaluation-detail"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "pilot",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である第4編の34施策の全件を、計画の掲載順（政策の柱1→5、施策グループ・施策の掲載順）に登録した。金額順・規模順では選んでいない。各施策のKPIは、計画書第4編の当該施策の達成目標表に印字された指標の全件とし、県の公式な数え方（主要目標40・施策達成目標128）に合わせて128件を登録した（複合指標の構成要素への分割は行っていない）。2025年度までの実績値・進捗区分は、県の令和8年度政策評価の印字どおりに登録し、未公表の指標は欠損を明示した。"
+ },
+ "selections": [
+  {
+   "official_title": "持続可能な脱炭素社会の創出",
+   "policy_number": 1,
+   "project_id": "jp-local-200000-project-2023-decarbonization",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「地球環境を保全する」の施策1-1-①で、計画の掲載順では第1位。KPIは5件を登録した。",
+   "series_id": "jp-local-200000-project-series-decarbonization",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "人と自然が共生する社会の実現",
+   "policy_number": 2,
+   "project_id": "jp-local-200000-project-2023-nature-coexistence",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「地球環境を保全する」の施策1-1-②で、計画の掲載順では第2位。KPIは2件を登録した。",
+   "series_id": "jp-local-200000-project-series-nature-coexistence",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "良好な生活環境保全の推進",
+   "policy_number": 3,
+   "project_id": "jp-local-200000-project-2023-living-environment",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「地球環境を保全する」の施策1-1-③で、計画の掲載順では第3位。KPIは4件を登録した。",
+   "series_id": "jp-local-200000-project-series-living-environment",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "災害に強い県づくりの推進",
+   "policy_number": 4,
+   "project_id": "jp-local-200000-project-2023-disaster-resilience",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「災害に強い県づくりを推進する」の施策1-2-①で、計画の掲載順では第4位。KPIは8件を登録した。",
+   "series_id": "jp-local-200000-project-series-disaster-resilience",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "社会的なインフラの維持・発展",
+   "policy_number": 5,
+   "project_id": "jp-local-200000-project-2023-infrastructure-maintenance",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「社会的なインフラの維持・発展を図る」の施策1-3-①で、計画の掲載順では第5位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-infrastructure-maintenance",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "公共交通の充実をはじめ移動の利便性・快適性の向上",
+   "policy_number": 6,
+   "project_id": "jp-local-200000-project-2023-public-transport",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「公共交通の充実をはじめ移動の利便性・快適性を向上する」の施策1-4-①で、計画の掲載順では第6位。KPIは2件を登録した。",
+   "series_id": "jp-local-200000-project-series-public-transport",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "健康づくりの推進",
+   "policy_number": 7,
+   "project_id": "jp-local-200000-project-2023-health-promotion",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「健康づくり支援と医療・介護サービスの充実を図る」の施策1-5-①で、計画の掲載順では第7位。KPIは4件を登録した。",
+   "series_id": "jp-local-200000-project-series-health-promotion",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "充実した医療・介護提供体制の構築",
+   "policy_number": 8,
+   "project_id": "jp-local-200000-project-2023-medical-care-system",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「健康づくり支援と医療・介護サービスの充実を図る」の施策1-5-②で、計画の掲載順では第8位。KPIは6件を登録した。",
+   "series_id": "jp-local-200000-project-series-medical-care-system",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "県民生活の安全確保",
+   "policy_number": 9,
+   "project_id": "jp-local-200000-project-2023-public-safety",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「持続可能で安定した暮らしを守る」の施策グループ「県民生活の安全を確保する」の施策1-6-①で、計画の掲載順では第9位。KPIは5件を登録した。",
+   "series_id": "jp-local-200000-project-series-public-safety",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "成長産業の創出・振興",
+   "policy_number": 10,
+   "project_id": "jp-local-200000-project-2023-growth-industries",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「創造的で強靱な産業の発展を支援する」の施策グループ「産業の生産性と県民所得の向上を図る」の施策2-1-①で、計画の掲載順では第10位。KPIは12件を登録した。",
+   "series_id": "jp-local-200000-project-series-growth-industries",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "稼ぐ力とブランド力の向上",
+   "policy_number": 11,
+   "project_id": "jp-local-200000-project-2023-earning-power-brand",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「創造的で強靱な産業の発展を支援する」の施策グループ「産業の生産性と県民所得の向上を図る」の施策2-1-②で、計画の掲載順では第11位。KPIは4件を登録した。",
+   "series_id": "jp-local-200000-project-series-earning-power-brand",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "産業人材の育成・確保",
+   "policy_number": 12,
+   "project_id": "jp-local-200000-project-2023-industrial-human-resources",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「創造的で強靱な産業の発展を支援する」の施策グループ「産業の生産性と県民所得の向上を図る」の施策2-1-③で、計画の掲載順では第12位。KPIは4件を登録した。",
+   "series_id": "jp-local-200000-project-series-industrial-human-resources",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "循環経済への転換の挑戦",
+   "policy_number": 13,
+   "project_id": "jp-local-200000-project-2023-circular-economy",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「創造的で強靱な産業の発展を支援する」の施策グループ「人や社会に配慮した環境再生的で分配的な経済を実現する」の施策2-2-①で、計画の掲載順では第13位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-circular-economy",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "地域内経済循環の推進",
+   "policy_number": 14,
+   "project_id": "jp-local-200000-project-2023-local-economic-circulation",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「創造的で強靱な産業の発展を支援する」の施策グループ「人や社会に配慮した環境再生的で分配的な経済を実現する」の施策2-2-②で、計画の掲載順では第14位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-local-economic-circulation",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "地域の建設業等における担い手の確保の推進",
+   "policy_number": 15,
+   "project_id": "jp-local-200000-project-2023-construction-workforce",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「創造的で強靱な産業の発展を支援する」の施策グループ「地域に根差した産業を活性化させる」の施策2-3-①で、計画の掲載順では第15位。KPIは2件を登録した。",
+   "series_id": "jp-local-200000-project-series-construction-workforce",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "サービス産業等の活力向上",
+   "policy_number": 16,
+   "project_id": "jp-local-200000-project-2023-service-industry-vitality",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「創造的で強靱な産業の発展を支援する」の施策グループ「地域に根差した産業を活性化させる」の施策2-3-②で、計画の掲載順では第16位。KPIは2件を登録した。",
+   "series_id": "jp-local-200000-project-series-service-industry-vitality",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "地域の特徴と自然の恵みを生かした快適で魅力ある空間づくりの推進",
+   "policy_number": 17,
+   "project_id": "jp-local-200000-project-2023-attractive-spaces",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「快適でゆとりのある社会生活を創造する」の施策グループ「住む人も訪れる人も快適な空間をつくる」の施策3-1-①で、計画の掲載順では第17位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-attractive-spaces",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "デジタルの力を活用した便利で快適な暮らしの実現",
+   "policy_number": 18,
+   "project_id": "jp-local-200000-project-2023-digital-living",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「快適でゆとりのある社会生活を創造する」の施策グループ「住む人も訪れる人も快適な空間をつくる」の施策3-1-②で、計画の掲載順では第18位。KPIは2件を登録した。",
+   "series_id": "jp-local-200000-project-series-digital-living",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "地域活力の維持・発展",
+   "policy_number": 19,
+   "project_id": "jp-local-200000-project-2023-regional-vitality",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「快適でゆとりのある社会生活を創造する」の施策グループ「住む人も訪れる人も快適な空間をつくる」の施策3-1-③で、計画の掲載順では第19位。KPIは5件を登録した。",
+   "series_id": "jp-local-200000-project-series-regional-vitality",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "本州中央部広域交流圏の形成",
+   "policy_number": 20,
+   "project_id": "jp-local-200000-project-2023-wide-area-exchange",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「快適でゆとりのある社会生活を創造する」の施策グループ「住む人も訪れる人も快適な空間をつくる」の施策3-1-④で、計画の掲載順では第20位。KPIは1件を登録した。",
+   "series_id": "jp-local-200000-project-series-wide-area-exchange",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "移住・交流・多様なかかわりの展開",
+   "policy_number": 21,
+   "project_id": "jp-local-200000-project-2023-migration-exchange",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「快適でゆとりのある社会生活を創造する」の施策グループ「住む人も訪れる人も快適な空間をつくる」の施策3-1-⑤で、計画の掲載順では第21位。KPIは4件を登録した。",
+   "series_id": "jp-local-200000-project-series-migration-exchange",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "世界水準の山岳高原観光地づくりの推進",
+   "policy_number": 22,
+   "project_id": "jp-local-200000-project-2023-mountain-tourism",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「快適でゆとりのある社会生活を創造する」の施策グループ「住む人も訪れる人も快適な空間をつくる」の施策3-1-⑥で、計画の掲載順では第22位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-mountain-tourism",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "文化芸術の振興と文化芸術の力の様々な分野への活用",
+   "policy_number": 23,
+   "project_id": "jp-local-200000-project-2023-culture-arts",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「快適でゆとりのある社会生活を創造する」の施策グループ「文化、スポーツの振興などゆとりある暮らしを創造する」の施策3-2-①で、計画の掲載順では第23位。KPIは2件を登録した。",
+   "series_id": "jp-local-200000-project-series-culture-arts",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "「信州やまなみ国スポ・全障スポ」の開催を契機としたスポーツ振興の推進",
+   "policy_number": 24,
+   "project_id": "jp-local-200000-project-2023-sports-promotion",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「快適でゆとりのある社会生活を創造する」の施策グループ「文化、スポーツの振興などゆとりある暮らしを創造する」の施策3-2-②で、計画の掲載順では第24位。KPIは4件を登録した。",
+   "series_id": "jp-local-200000-project-series-sports-promotion",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "若者の結婚・出産・子育ての希望実現",
+   "policy_number": 25,
+   "project_id": "jp-local-200000-project-2023-marriage-childrearing",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰にでも居場所と出番がある社会をつくる」の施策グループ「子どもや若者の幸福追求を最大限支援する」の施策4-1-①で、計画の掲載順では第25位。KPIは5件を登録した。",
+   "series_id": "jp-local-200000-project-series-marriage-childrearing",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "子ども・若者が夢を持てる社会の創造",
+   "policy_number": 26,
+   "project_id": "jp-local-200000-project-2023-children-youth-dreams",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰にでも居場所と出番がある社会をつくる」の施策グループ「子どもや若者の幸福追求を最大限支援する」の施策4-1-②で、計画の掲載順では第26位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-children-youth-dreams",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "年齢、性別、国籍、障がいの有無や経済状況等が障壁とならない公正な社会の創出",
+   "policy_number": 27,
+   "project_id": "jp-local-200000-project-2023-fair-society",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰にでも居場所と出番がある社会をつくる」の施策グループ「年齢、性別、国籍、障がいの有無や経済状況等が障壁とならない公正な社会をつくる」の施策4-2-①で、計画の掲載順では第27位。KPIは2件を登録した。",
+   "series_id": "jp-local-200000-project-series-fair-society",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "働き方改革の推進と就労支援の強化",
+   "policy_number": 28,
+   "project_id": "jp-local-200000-project-2023-work-style-reform",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰にでも居場所と出番がある社会をつくる」の施策グループ「働き方改革を推進し、就労支援を強化する」の施策4-3-①で、計画の掲載順では第28位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-work-style-reform",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "女性が自分らしく輝ける環境づくり",
+   "policy_number": 29,
+   "project_id": "jp-local-200000-project-2023-women-empowerment",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰にでも居場所と出番がある社会をつくる」の施策グループ「女性が自分らしく輝ける環境をつくる」の施策4-4-①で、計画の掲載順では第29位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-women-empowerment",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "高齢者の活躍の支援",
+   "policy_number": 30,
+   "project_id": "jp-local-200000-project-2023-senior-participation",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰にでも居場所と出番がある社会をつくる」の施策グループ「高齢者の活躍を支援する」の施策4-5-①で、計画の掲載順では第30位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-senior-participation",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "一人ひとりが自分にとっての幸せを実現できる学びの推進",
+   "policy_number": 31,
+   "project_id": "jp-local-200000-project-2023-self-directed-learning",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰もが主体的に学ぶことができる環境をつくる」の施策グループ「一人ひとりが自分にとっての幸せを実現できる学びを推進する」の施策5-1-①で、計画の掲載順では第31位。KPIは7件を登録した。",
+   "series_id": "jp-local-200000-project-series-self-directed-learning",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "一人の子どもも取り残されない「多様性を包み込む」学びの環境の創出",
+   "policy_number": 32,
+   "project_id": "jp-local-200000-project-2023-inclusive-learning",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰もが主体的に学ぶことができる環境をつくる」の施策グループ「一人の子どもも取り残されない「多様性を包み込む」学びの環境をつくる」の施策5-2-①で、計画の掲載順では第32位。KPIは4件を登録した。",
+   "series_id": "jp-local-200000-project-series-inclusive-learning",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "高等教育の振興による地域の中核となる人材の育成",
+   "policy_number": 33,
+   "project_id": "jp-local-200000-project-2023-higher-education",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰もが主体的に学ぶことができる環境をつくる」の施策グループ「高等教育の振興により地域の中核となる人材を育成する」の施策5-3-①で、計画の掲載順では第33位。KPIは3件を登録した。",
+   "series_id": "jp-local-200000-project-series-higher-education",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  },
+  {
+   "official_title": "学びの共創による地域づくりの推進と生涯を通じた多様な学びの創造",
+   "policy_number": 34,
+   "project_id": "jp-local-200000-project-2023-lifelong-learning",
+   "selection_basis": "登録単位は計画書第4編「施策の総合的展開」の施策であり、母集団34施策の全てを登録対象とした。本施策は政策の柱「誰もが主体的に学ぶことができる環境をつくる」の施策グループ「学びの共創による地域づくりを推進し、生涯を通じた多様な学びを創造する」の施策5-4-①で、計画の掲載順では第34位。KPIは2件を登録した。",
+   "series_id": "jp-local-200000-project-series-lifelong-learning",
+   "source_ids": [
+    "nagano-pref-plan3-portal",
+    "nagano-pref-plan3-part4",
+    "nagano-pref-plan3-appendix",
+    "nagano-pref-r8-evaluation-detail"
+   ]
+  }
+ ]
+}
