@@ -212,3 +212,63 @@ pairs). The nuclear-coexistence item has no corresponding
 policy among the eighteen — none of them treats nuclear
 power as its subject — and stays unlinked with the reason
 recorded; seven policies have no bulletin counterpart.
+
+## Stage 4 (Issue #1247): prefectural assembly
+
+The assembly package registers the Fukui Prefectural Assembly
+(37 statutory seats, 36 current members with one vacancy in
+the Fukui City district; term 2023-04-30 to 2027-04-29; five
+factions of 26/4/3/2/1 members; seven committees) and its
+444th regular session (2026-09-03 to 2026-10-07). All 23
+voted items are registered: 21 governor bills (seven
+supplementary budgets including the FY2026 general-account
+supplements, two ordinance amendments, eight contracts and
+property acquisitions, two FY2025 settlements and two
+personnel consents) and two member opinion bills. The
+official results page states there were no other member
+bills and no petitions or appeals; the 20 reports require no
+vote and are out of scope. Every item was approved.
+
+The two FY2025 settlements (bills 74 and 75) were referred
+to the Budget and Settlements Special Committee, which
+decided on continued review during the recess; the plenary
+adopted that report on 2026-10-07 (the faction table prints
+a dash for every faction). They were then certified on
+2026-11-27 at the 445th session. Because that conclusion
+was already published when this registration was made, the
+settlements are registered as approved with decided_at
+2026-11-27 rather than as pending, with the full path
+documented in their evidence packets. The 445th session's
+minutes are not yet published (the session is still in
+progress), so the vote method for those two items is
+recorded as unknown and listed as a follow-up in the
+assembly evidence packet (tracked under Issue #706).
+
+Votes are published only by faction. The faction table was
+cross-checked against the plenary minutes (444th session,
+days 1 and 6): bills 58-76 were decided in a single en-bloc
+standing vote (all members standing), the two personnel
+bills by individual standing votes (all standing), opinion
+bill 43 by standing vote (all standing), and opinion bill
+42 by standing vote with a majority after opposing and
+supporting speeches (Minshu-Mirai against, the other four
+factions for). The method is therefore recorded as standing
+for all 21 items decided at this session; member-level
+votes are not published and are not reconstructed.
+
+FY2025 political activity expenses cover all 38 published
+reports (37 members and one faction, Minshu-Mirai), read
+from the first page of each official PDF: grants total
+129,600,000 yen, spending 99,300,200 yen and returned
+balances 30,518,635 yen. For every report the printed
+category breakdown sums to the printed spending total, and
+income (grant plus interest and any self-funding, both
+recorded in the evidence packets) minus spending equals
+the printed balance. Six members received less than the
+full 3,600,000 yen (300,000 yen x 12 months); the printed
+amounts are registered as-is. Receipts and payment
+certificates are published inside the same PDFs, so
+receipt_access is published. No inspection-trip reports
+are registered: no official publication of dispatch reports
+was found on the assembly site, and the gap is recorded as
+not_published in the disclosure profile.

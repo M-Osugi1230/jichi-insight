@@ -1,0 +1,89 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term_and_seats",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "fukui-pref-assembly-roster-districts",
+          "fukui-pref-assembly-term-expiry-list"
+        ],
+        "statement": "福井県議会の定数は37人（12選挙区の定員の合計）、現員は36人で、福井市選挙区に欠員1人がある（選挙区別名簿、2026年5月19日現在）。議員の任期は2023年4月30日から2027年4月29日まで（県選挙管理委員会の任期満了一覧で県議会議員の任期満了日が令和9年4月29日と明示されている）。議長は小堀友廣議員（自民党福井県議会、第444回定例会会議録）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "fukui-pref-assembly-roster-factions"
+        ],
+        "statement": "会派は5会派（自民党福井県議会26人・民主・みらい4人・ふくいの党3人・越前若狭の会2人・公明党1人）で、合計36人が現員数と一致する（会派別名簿、2026年4月1日現在）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "fukui-pref-assembly-committees"
+        ],
+        "statement": "常任委員会4（総務教育・厚生・産業・土木警察）、特別委員会2（予算決算・ハラスメント対策）、議会運営委員会の計7委員会を委員会別名簿（2026年5月19日現在）で確認した。予算決算特別委員会の委員長は畑孝幸議員。"
+      },
+      {
+        "decision": "accepted",
+        "field": "member_votes",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "fukui-pref-assembly-444-faction-votes",
+          "fukui-pref-assembly-minutes-444-day1",
+          "fukui-pref-assembly-minutes-444-day6"
+        ],
+        "statement": "議員別の賛否は公表されておらず、県議会が公表するのは会派別の賛否の状況のみである。第444回定例会の本会議会議録（第1号・第6号）と突合し、第58号から第76号までの議案は一括して起立採決（起立全員）、第77・78号議案は個別に起立採決（起立全員）、発議第43号は起立採決（起立全員）、発議第42号は討論のうえ起立採決（起立多数）で議決されたことを確認したため、賛否の状況は本会議の表決結果を会派別に集計した公式公表と判定し、method は全件 standing として登録した。決算2件（第74・75号議案）は第445回定例会（2026年11月27日）で認定されたが、同会期の会議録は登録時点で未公表のため、その議決の method は unknown とした。"
+      }
+    ],
+    "id": "evidence-jp-local-180009-assembly-2023",
+    "open_questions": [
+      "第445回定例会の会議録が公表され次第、決算2件（第74・75号議案）の2026年11月27日の議決方法（method）を追認する（Issue #706）。",
+      "令和8年の他の会期（第444回定例会以外）の議案・賛否は未登録であり、順次登録する（Issue #706）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-180009-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session_dates",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "fukui-pref-assembly-r8-results",
+          "fukui-pref-assembly-minutes-444-day1",
+          "fukui-pref-assembly-minutes-444-day6"
+        ],
+        "statement": "第444回定例会（令和8年9月定例会）の会期は2026年9月3日から10月7日までで、本会議は9月3日（第1号）・9月8日（第2号）・9月14日（第3号）・9月15日（第4号）・9月28日（第5号）・10月7日（第6号・閉会日）に開かれた（会議録）。議決は発議第42号が9月3日、知事提出議案と発議第43号が10月7日に行われ、決算2件は第445回定例会の2026年11月27日に認定された。"
+      },
+      {
+        "decision": "accepted",
+        "field": "session_scope",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "fukui-pref-assembly-r8-results",
+          "fukui-pref-assembly-444-faction-votes"
+        ],
+        "statement": "本登録の対象は知事提出議案21件（第58号から第78号まで）と議員提出の意見書2件（発議第42・43号）の計23件である。議員提出議案（意見書・決議を除く）はなく、請願・陳情もないことが審議結果ページに明記されている。報告20件（報告第43号から第62号まで）は議決不要のため登録対象外とした。"
+      }
+    ],
+    "id": "evidence-jp-local-180009-assembly-2023-session-2026-09",
+    "open_questions": [],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-180009-assembly-2023-session-2026-09",
+    "subject_type": "session"
+  }
+]

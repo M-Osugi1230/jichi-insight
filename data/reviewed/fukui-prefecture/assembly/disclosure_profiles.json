@@ -1,0 +1,104 @@
+[
+  {
+    "as_of": "2026-12-02",
+    "assembly_id": "jp-local-180009-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-180009-assembly-2023-disclosure-2026",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "選挙区別名簿（2026年5月19日現在）が県議会公式サイトで公開されている。定数37人（12選挙区）、現員36人（福井市選挙区に欠員1人）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "会派別名簿（2026年4月1日現在）に5会派の構成が掲載されている（自民党福井県議会26人・民主・みらい4人・ふくいの党3人・越前若狭の会2人・公明党1人、計36人）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "委員会別名簿（2026年5月19日現在）で、常任委員会4（総務教育・厚生・産業・土木警察）、特別委員会2（予算決算・ハラスメント対策）、議会運営委員会の計7委員会の構成を確認できる。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "proposals_and_results",
+        "note": "議案等の審議結果（令和8年度）のページで、第444回定例会の知事提出議案21件と意見書2件の議決結果（議決年月日・議決結果）が公表されている。議員提出議案（意見書・決議を除く）と請願・陳情は「なし」と明記されている。報告は議決不要のため登録対象外とした。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "「議案等に対する各会派の賛否の状況」で5会派の賛否が○（賛成）・×（反対）で公表されている。第444回定例会で継続審査となった決算2件は全会派が「―」（賛否の表示なし）のため、その議決（第445回定例会で認定）の会派別賛否は第445回定例会の賛否の状況から登録した。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "議員ごとの賛否は公表されていない。県議会が公表するのは会派別の賛否の状況のみであり、議員別の賛否は復元していない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "political_activity_expense_reports",
+        "note": "令和7年度分の収支報告書が県議会公式サイトで公開されている（2026年7月1日公開）。公開単位は議員37人と会派1件（民主・みらい）の計38件で、交付は議員1人当たり月額30万円を基準とする。全38件で、支出内訳の合計=支出額、交付額+利息収入-支出額=残額の検算を行った。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "political_activity_expense_receipts",
+        "note": "収支報告書のPDFには、集計表と支払証明書・領収書等の証拠書類が一体で掲載され、オンラインで閲覧できる。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "assembly",
+        "item": "inspection_trip_reports",
+        "note": "議員派遣は本会議で決定されるが、視察・派遣の報告書が県議会公式サイトで公表されていることは確認できなかったため、登録していない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "会議録検索システム（pref.fukui.dbsr.jp）で本会議・委員会の会議録が公開されている。第444回定例会の第1号（9月3日）と第6号（10月7日）の本文と突合し、全議案が起立採決で議決されたことを確認したため、賛否の状況は本会議の表決結果の会派別集計と判定し method は standing とした。決算2件の議決（第445回定例会、2026年11月27日）の会議録は登録時点で未公表のため method は unknown とした。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "本会議の質問・中継・字幕が県議会サイトとYouTubeで公開されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "petition_results",
+        "note": "議案等の審議結果のページに請願・陳情の欄があり、第444回定例会については「なし」と明記されている。",
+        "source_url": null
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "fukui-pref-assembly-roster-factions",
+      "fukui-pref-assembly-roster-districts",
+      "fukui-pref-assembly-committees",
+      "fukui-pref-assembly-r8-results",
+      "fukui-pref-assembly-444-faction-votes",
+      "fukui-pref-assembly-minutes-system",
+      "fukui-pref-assembly-seimu-2025-index"
+    ]
+  }
+]
