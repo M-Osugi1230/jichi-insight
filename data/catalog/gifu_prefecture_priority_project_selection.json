@@ -1,0 +1,556 @@
+{
+ "issue": 1266,
+ "municipality_id": "jp-local-210005",
+ "municipality_key": "gifu-prefecture",
+ "population": {
+  "description": "「清流の国ぎふ」創生総合戦略（2023〜2027年度、2023年3月策定）の施策体系を母集団とする。体系は3つの政策の柱・9つの方向・41施策であり、施策編（令和8年3月改訂版）が現行の目標版である。KPIの母集団は改訂版施策編に施策のKPIとして印字された192件であり、うち1件は「清流長良川あゆパーク」における体験プログラム参加者数の農林畜水産業人材施策への再掲のため、固有のKPIは191件である。KPIが設定されていない施策が3件（感染症に強い地域づくり、行政サービスの連携・横断的な実施、学校教育と社会教育との連携）ある。登録単位は施策とし（段階1の plan_review で方針を定め、段階2で確定）、母集団の41施策の全件を登録した。実績値は令和7年度実施状況報告書（令和8年6月、改訂前の体系で評価）の公表値から接続した。同報告書のKPIは番号付き190件（うち1件は再掲）であり、改訂で廃止された13件は登録せず、改訂で新設・定義変更された14件は実績値を接続していない。複合指標5件は施策編の印字どおり構成要素を併記して1件として登録した。本編の成果指標（計画全体の目標）と行財政運営の指標は施策のKPIではないため登録していない。Phase 9で登録済みの目標文1,500件は目標文の登録であり、本登録（施策とKPIの構造化登録）とは重複しない。",
+  "fiscal_year": 2023,
+  "project_count": 41,
+  "source_ids": [
+   "gifu-pref-strategy-portal",
+   "gifu-pref-strategy-main-volume",
+   "gifu-pref-strategy-policy-volume-2026",
+   "gifu-pref-strategy-fy2025-status-report"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "initial",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である41施策の全件を、計画の掲載順（第1の柱から第3の柱、各方向内の施策順）に登録した。金額順・規模順では選んでいない。各施策のKPIは、改訂版施策編に当該施策のKPIとして印字された指標の全件とし、県の公式な数え方（41施策・固有KPI191件）に合わせて印字された指標の単位のまま登録した（複合指標の構成要素への分割は行っていない）。実績値・進捗率は、県の令和7年度実施状況報告書の印字どおりに登録し、未公表の指標は欠損を明示した。"
+ },
+ "selections": [
+  {
+   "area_number": 1,
+   "official_title": "地域や企業等と連携したふるさと教育の展開",
+   "project_id": "jp-local-210005-project-2023-furusato-education",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「未来を支える人」の施策で、計画の掲載順では第1位。KPIは2件を登録した。",
+   "series_id": "jp-local-210005-project-series-furusato-education",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 2,
+   "official_title": "地域の声を反映した産業教育の展開",
+   "project_id": "jp-local-210005-project-2023-industry-education",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「未来を支える人」の施策で、計画の掲載順では第2位。KPIは6件を登録した。",
+   "series_id": "jp-local-210005-project-series-industry-education",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 3,
+   "official_title": "幼児期から高等教育まで切れ目のない教育の展開",
+   "project_id": "jp-local-210005-project-2023-seamless-education",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「未来を支える人」の施策で、計画の掲載順では第3位。KPIは3件を登録した。",
+   "series_id": "jp-local-210005-project-series-seamless-education",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 4,
+   "official_title": "学校教育と社会教育との連携",
+   "project_id": "jp-local-210005-project-2023-school-social-education",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「未来を支える人」の施策で、計画の掲載順では第4位。KPIは0件を登録した。",
+   "series_id": "jp-local-210005-project-series-school-social-education",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 5,
+   "official_title": "デジタル社会に対応した教育の展開",
+   "project_id": "jp-local-210005-project-2023-digital-education",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「未来を創る人」の施策で、計画の掲載順では第5位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-digital-education",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 6,
+   "official_title": "ＳＤＧｓを推進する教育の展開",
+   "project_id": "jp-local-210005-project-2023-sdgs-education",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「未来を創る人」の施策で、計画の掲載順では第6位。KPIは2件を登録した。",
+   "series_id": "jp-local-210005-project-series-sdgs-education",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 7,
+   "official_title": "グローバル社会に対応した教育の展開",
+   "project_id": "jp-local-210005-project-2023-global-education",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「未来を創る人」の施策で、計画の掲載順では第7位。KPIは3件を登録した。",
+   "series_id": "jp-local-210005-project-series-global-education",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 8,
+   "official_title": "性差に関わらず活躍できる社会の確立",
+   "project_id": "jp-local-210005-project-2023-gender-equality-society",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「誰もがともに活躍できる共創社会」の施策で、計画の掲載順では第8位。KPIは3件を登録した。",
+   "series_id": "jp-local-210005-project-series-gender-equality-society",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 9,
+   "official_title": "障がいのある人もない人も共に活躍できる社会の確立",
+   "project_id": "jp-local-210005-project-2023-disability-inclusion-society",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「誰もがともに活躍できる共創社会」の施策で、計画の掲載順では第9位。KPIは8件を登録した。",
+   "series_id": "jp-local-210005-project-series-disability-inclusion-society",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 10,
+   "official_title": "外国籍の方も活躍できる社会の確立",
+   "project_id": "jp-local-210005-project-2023-foreign-residents-society",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「誰もがともに活躍できる共創社会」の施策で、計画の掲載順では第10位。KPIは5件を登録した。",
+   "series_id": "jp-local-210005-project-series-foreign-residents-society",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 11,
+   "official_title": "若者から高齢者まで年齢に関わらず活躍できる社会の確立",
+   "project_id": "jp-local-210005-project-2023-all-ages-society",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第1の柱「「清流の国ぎふ」を支える人づくり」・方向「誰もがともに活躍できる共創社会」の施策で、計画の掲載順では第11位。KPIは2件を登録した。",
+   "series_id": "jp-local-210005-project-series-all-ages-society",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 12,
+   "official_title": "感染症に強い地域づくり",
+   "project_id": "jp-local-210005-project-2023-infectious-disease-resilience",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「健やかに暮らせる地域」の施策で、計画の掲載順では第12位。KPIは0件を登録した。",
+   "series_id": "jp-local-210005-project-series-infectious-disease-resilience",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 13,
+   "official_title": "医療・介護・子育てを支える人材の育成・確保",
+   "project_id": "jp-local-210005-project-2023-medical-care-childcare-hr",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「健やかに暮らせる地域」の施策で、計画の掲載順では第13位。KPIは10件を登録した。",
+   "series_id": "jp-local-210005-project-series-medical-care-childcare-hr",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 14,
+   "official_title": "子どもを産み育てやすい地域づくり",
+   "project_id": "jp-local-210005-project-2023-childrearing-community",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「健やかに暮らせる地域」の施策で、計画の掲載順では第14位。KPIは12件を登録した。",
+   "series_id": "jp-local-210005-project-series-childrearing-community",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 15,
+   "official_title": "医療・介護サービスの充実",
+   "project_id": "jp-local-210005-project-2023-medical-care-services",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「健やかに暮らせる地域」の施策で、計画の掲載順では第15位。KPIは8件を登録した。",
+   "series_id": "jp-local-210005-project-series-medical-care-services",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 16,
+   "official_title": "全世代の生きがい・健康づくり",
+   "project_id": "jp-local-210005-project-2023-health-promotion-all-ages",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「健やかに暮らせる地域」の施策で、計画の掲載順では第16位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-health-promotion-all-ages",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 17,
+   "official_title": "貧困からの脱却支援",
+   "project_id": "jp-local-210005-project-2023-poverty-escape-support",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「安らかに暮らせる地域」の施策で、計画の掲載順では第17位。KPIは3件を登録した。",
+   "series_id": "jp-local-210005-project-series-poverty-escape-support",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 18,
+   "official_title": "虐待・家庭内暴力の防止と被害者の支援",
+   "project_id": "jp-local-210005-project-2023-abuse-dv-prevention",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「安らかに暮らせる地域」の施策で、計画の掲載順では第18位。KPIは2件を登録した。",
+   "series_id": "jp-local-210005-project-series-abuse-dv-prevention",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 19,
+   "official_title": "孤独・孤立対策の推進",
+   "project_id": "jp-local-210005-project-2023-loneliness-isolation-measures",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「安らかに暮らせる地域」の施策で、計画の掲載順では第19位。KPIは5件を登録した。",
+   "series_id": "jp-local-210005-project-series-loneliness-isolation-measures",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 20,
+   "official_title": "雇用・企業活動の維持再生",
+   "project_id": "jp-local-210005-project-2023-employment-business-continuity",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「安らかに暮らせる地域」の施策で、計画の掲載順では第20位。KPIは2件を登録した。",
+   "series_id": "jp-local-210005-project-series-employment-business-continuity",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 21,
+   "official_title": "犯罪・交通事故防止の推進",
+   "project_id": "jp-local-210005-project-2023-crime-traffic-prevention",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「安らかに暮らせる地域」の施策で、計画の掲載順では第21位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-crime-traffic-prevention",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 22,
+   "official_title": "災害と危機事案に強い岐阜県づくり",
+   "project_id": "jp-local-210005-project-2023-disaster-crisis-resilience",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「安らかに暮らせる地域」の施策で、計画の掲載順では第22位。KPIは12件を登録した。",
+   "series_id": "jp-local-210005-project-series-disaster-crisis-resilience",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 23,
+   "official_title": "地域を支援する人材の育成・確保",
+   "project_id": "jp-local-210005-project-2023-community-support-hr",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「誰もが暮らしやすい地域」の施策で、計画の掲載順では第23位。KPIは2件を登録した。",
+   "series_id": "jp-local-210005-project-series-community-support-hr",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 24,
+   "official_title": "新次元の地方分散に向けた環境整備",
+   "project_id": "jp-local-210005-project-2023-regional-dispersion-environment",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「誰もが暮らしやすい地域」の施策で、計画の掲載順では第24位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-regional-dispersion-environment",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 25,
+   "official_title": "地域公共交通体系など生活サービスの再編・効率化",
+   "project_id": "jp-local-210005-project-2023-public-transport-living-services",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「誰もが暮らしやすい地域」の施策で、計画の掲載順では第25位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-public-transport-living-services",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 26,
+   "official_title": "行政のデジタル化の推進",
+   "project_id": "jp-local-210005-project-2023-digital-government",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「誰もが暮らしやすい地域」の施策で、計画の掲載順では第26位。KPIは8件を登録した。",
+   "series_id": "jp-local-210005-project-series-digital-government",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 27,
+   "official_title": "行政サービスの連携・横断的な実施",
+   "project_id": "jp-local-210005-project-2023-admin-service-coordination",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「誰もが暮らしやすい地域」の施策で、計画の掲載順では第27位。KPIは0件を登録した。",
+   "series_id": "jp-local-210005-project-series-admin-service-coordination",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 28,
+   "official_title": "生活を支えるインフラの整備",
+   "project_id": "jp-local-210005-project-2023-living-infrastructure",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第2の柱「健やかで安らかな地域づくり」・方向「誰もが暮らしやすい地域」の施策で、計画の掲載順では第28位。KPIは2件を登録した。",
+   "series_id": "jp-local-210005-project-series-living-infrastructure",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 29,
+   "official_title": "「清流の国ぎふ」の文化・芸術の創造・伝承・発信",
+   "project_id": "jp-local-210005-project-2023-seiryu-culture-arts",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「地域の魅力・清流文化の創造・伝承・発信」の施策で、計画の掲載順では第29位。KPIは3件を登録した。",
+   "series_id": "jp-local-210005-project-series-seiryu-culture-arts",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 30,
+   "official_title": "「脱炭素社会ぎふ」の実現",
+   "project_id": "jp-local-210005-project-2023-decarbonized-society",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「地域の魅力・清流文化の創造・伝承・発信」の施策で、計画の掲載順では第30位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-decarbonized-society",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 31,
+   "official_title": "美しく豊かな環境の保全・継承",
+   "project_id": "jp-local-210005-project-2023-environment-preservation",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「地域の魅力・清流文化の創造・伝承・発信」の施策で、計画の掲載順では第31位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-environment-preservation",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 32,
+   "official_title": "「スポーツ立県・ぎふ」の推進",
+   "project_id": "jp-local-210005-project-2023-sports-prefecture",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「地域の魅力・清流文化の創造・伝承・発信」の施策で、計画の掲載順では第32位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-sports-prefecture",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 33,
+   "official_title": "「『清流の国ぎふ』ブランド」づくり",
+   "project_id": "jp-local-210005-project-2023-seiryu-brand",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「地域の魅力・清流文化の創造・伝承・発信」の施策で、計画の掲載順では第33位。KPIは9件を登録した。",
+   "series_id": "jp-local-210005-project-series-seiryu-brand",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 34,
+   "official_title": "産業を支える人材の育成・確保",
+   "project_id": "jp-local-210005-project-2023-industry-hr",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「次世代を見据えた産業の振興」の施策で、計画の掲載順では第34位。KPIは5件を登録した。",
+   "series_id": "jp-local-210005-project-series-industry-hr",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 35,
+   "official_title": "ＤＸによる産業活性化",
+   "project_id": "jp-local-210005-project-2023-industry-dx",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「次世代を見据えた産業の振興」の施策で、計画の掲載順では第35位。KPIは3件を登録した。",
+   "series_id": "jp-local-210005-project-series-industry-dx",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 36,
+   "official_title": "県内産業の活力の強化と新事業展開の推進",
+   "project_id": "jp-local-210005-project-2023-industry-vitality",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「次世代を見据えた産業の振興」の施策で、計画の掲載順では第36位。KPIは11件を登録した。",
+   "series_id": "jp-local-210005-project-series-industry-vitality",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 37,
+   "official_title": "世界に選ばれる持続可能な観光地域づくり",
+   "project_id": "jp-local-210005-project-2023-sustainable-tourism",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「次世代を見据えた産業の振興」の施策で、計画の掲載順では第37位。KPIは4件を登録した。",
+   "series_id": "jp-local-210005-project-series-sustainable-tourism",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 38,
+   "official_title": "産業を支える広域ネットワーク・インフラの整備",
+   "project_id": "jp-local-210005-project-2023-wide-area-network-infrastructure",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「次世代を見据えた産業の振興」の施策で、計画の掲載順では第38位。KPIは1件を登録した。",
+   "series_id": "jp-local-210005-project-series-wide-area-network-infrastructure",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 39,
+   "official_title": "農林畜水産業を支える人材の育成・確保",
+   "project_id": "jp-local-210005-project-2023-agriculture-forestry-fisheries-hr",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「農林畜水産業の活性化」の施策で、計画の掲載順では第39位。KPIは2件を登録した。",
+   "series_id": "jp-local-210005-project-series-agriculture-forestry-fisheries-hr",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 40,
+   "official_title": "「未来を支える農業・農村づくり」の推進",
+   "project_id": "jp-local-210005-project-2023-future-agriculture-rural",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「農林畜水産業の活性化」の施策で、計画の掲載順では第40位。KPIは14件を登録した。",
+   "series_id": "jp-local-210005-project-series-future-agriculture-rural",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  },
+  {
+   "area_number": 41,
+   "official_title": "「未来を支える森林づくり」の推進",
+   "project_id": "jp-local-210005-project-2023-future-forest",
+   "selection_basis": "登録単位は創生総合戦略の施策であり、41施策の全てを登録対象とした。本施策は第3の柱「地域にあふれる魅力と活力づくり」・方向「農林畜水産業の活性化」の施策で、計画の掲載順では第41位。KPIは7件を登録した。",
+   "series_id": "jp-local-210005-project-series-future-forest",
+   "source_ids": [
+    "gifu-pref-strategy-portal",
+    "gifu-pref-strategy-main-volume",
+    "gifu-pref-strategy-policy-volume-2026",
+    "gifu-pref-strategy-fy2025-status-report"
+   ]
+  }
+ ]
+}

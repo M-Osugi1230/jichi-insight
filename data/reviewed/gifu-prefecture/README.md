@@ -133,3 +133,67 @@ prefectural assembly is checked at stage 4.
   the city election commission's pages of the city's
   official site and was located at stage 1, so the mayor's
   search is also source_registered.
+
+## Stage 2: the strategy's measures and KPIs (Issue #1266)
+
+Stage 2 registers the creation strategy's measures as
+projects and their KPIs, from the policy volume itself
+(the March 2026 revised edition, the current target
+version), with actual values and progress rates connected
+from the FY2025 implementation-status report (published
+June 2026, reported to the prefectural assembly on
+2026-06-23 as report No. 27).
+
+- Registration unit and population: the strategy's
+  structure is three policy pillars, nine directions and
+  41 measures (the measure count was verified against the
+  main volume's policy-structure chapter). The policy
+  volume prints 192 KPI entries for the measures, one of
+  which is a re-listing of the Ayu Park experience-program
+  KPI under the agriculture human-resources measure, so
+  the unique KPI population is 191. All 41 measures are
+  registered as projects in plan order, and all 191 unique
+  KPIs are registered as printed (compound indicators are
+  registered as one KPI with their components stated
+  together, not split). Three measures have no KPI set in
+  the policy volume (infectious-disease resilience,
+  cross-cutting administrative services, and school/social
+  education coordination) and are registered with empty
+  KPI lists. The main volume's outcome indicators
+  (plan-wide goals) and fiscal-administration indicators
+  are not measure KPIs and are not registered. The Phase 9
+  programme's 1,500 reviewed target statements are a
+  separate layer and are untouched.
+- Positioning check (required at the outset of stage 2):
+  the March 2026 revision keeps the 2023 strategy's
+  three-pillar, nine-direction, 41-measure structure.
+  Governor Ezaki's policy framework — the FY2026 budget
+  theme "a strong Gifu that opens the future", the two
+  focuses (residents' security; creating excitement and
+  pride in the future) with three policy pillars each —
+  is the FY2026 budget compilation framework shown in the
+  budget outline and the governor's assembly answers, not
+  a reorganisation of the strategy's measure structure.
+  The prefecture is also drafting a successor top-level
+  plan, the "Gifu Prefecture Future Strategy", in FY2026
+  (drafting status published 2026-12-01; outline draft in
+  November 2026, public comment in December, final draft
+  to be submitted to the assembly in February 2027); the
+  current strategy runs to FY2027 and stays in force.
+- Values and differences: baselines and targets follow
+  the revised policy volume as the authoritative current
+  version. The FY2025 status report evaluates the
+  pre-revision structure (190 numbered KPIs, one of them
+  re-listed); where its baselines or targets differ from
+  the revised volume, the difference is recorded in the
+  KPI's definition. Thirteen status-report KPIs were
+  dropped by the revision and are not registered; the 14
+  KPIs newly set or redefined by the revision carry no
+  connected actuals. The status report publishes, per KPI,
+  the prefecture's own progress rate and annual-target
+  achievement rate (progress = (actual - baseline) /
+  (target - baseline)); it publishes no letter grades, so
+  every assessment is not_assessable and no conversion is
+  applied. Policy-level budget amounts are not published,
+  so each project carries a single null-amount budget
+  record documenting the gap.
