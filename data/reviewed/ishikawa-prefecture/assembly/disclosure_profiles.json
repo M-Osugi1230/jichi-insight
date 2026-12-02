@@ -1,0 +1,105 @@
+[
+  {
+    "as_of": "2026-12-02",
+    "assembly_id": "jp-local-170003-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-170003-assembly-2023-disclosure-2026",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "会派別名簿（令和8年3月2日現在）が県議会公式サイトで公開されている。定数41人・現員40人（欠員1人＝金沢市選挙区）、任期は2023年4月30日から2027年4月29日まで。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "会派別名簿に6会派の構成が掲載されている（自由民主党石川県議会議員協議会29人・未来石川議員会6人・公明党2人・日本共産党1人・まっすぐ県民目線の会1人・参政党1人、計40人）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "委員会別名簿で、常任委員会4（総務危機復興企画・文化商工公安・厚生文教・環境農林建設）、予算委員会、議会運営委員会、特別委員会4（少子高齢化対策・海外戦略対策・災害対策・決算特別委員会）の10委員会の構成を確認できる。決算特別委員会は令和8年第4回定例会中の2026年9月17日に設置された。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "proposals_and_results",
+        "note": "令和8年9月定例会の議決結果一覧で、議会議案10件・知事提出議案46件・令和7年度決算17件の議決結果が公表されている（全件2026年9月30日議決）。決算は議案番号が付されず会計別に列挙されるため proposal_number は「決算認定」とした。請願6件は議決結果一覧には含まれず、賛否の状況に結果が印字される。報告50件は議決不要のため登録対象外とした。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "「各会派の議案等に対する賛否の状況」で6会派の賛否が記号で公表されている。議会議案では◎（提案・賛成）と○（提案せず・賛成）が区別されるが、いずれも賛成として登録した。決算17件と議案第38・39号は全会派が「継」（継続）のため、position に対応する値がなく会派別賛否レコードは作成せず、証拠パケットに記録した。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "議員ごとの賛否は公表されていない。県議会が公表するのは会派別の賛否の状況のみであり、議員別の賛否は復元していない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "political_activity_expense_reports",
+        "note": "令和7年度分の収支報告書が県議会公式サイトで公開されている（2026年7月31日公開）。公開単位は会派交付分2件（未来石川議員会・公明党）と議員交付分43件の計45件で、交付額は議員1人あたり月額30万円を基準とする。全45件で区分合計=支出合計、交付額-支出額=残余の額の検算が一致した。支出が交付額を上回り残余がマイナスとなった18件は returned_yen を null とした。",
+        "source_url": null
+      },
+      {
+        "availability": "restricted",
+        "granularity": "document",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書等の写しはWeb公開されておらず、議会図書室での閲覧のみであるため、receipt_access は in_person_only とした。",
+        "source_url": null
+      },
+      {
+        "availability": "not_published",
+        "granularity": "assembly",
+        "item": "inspection_trip_reports",
+        "note": "県議会公式サイトの「行政調査のご案内」は他議会からの視察の受入れ案内であり、石川県議会議員の視察・行政調査の報告書を公表するページは確認できなかったため、視察レコードは登録していない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "会議録検索システムで本会議会議録が公開されている。令和8年第4回定例会の会議録は2026年11月24日に追加された。2026年9月30日本会議の会議録と賛否の状況を突合し、討論のあった議案・請願は起立採決、その他は異議なしの簡易採決で議決されたことを確認したため、method は起立採決の案件を standing、簡易採決の案件（継続審査の決定を含む）を unanimous として登録した。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "本会議の模様は議会中継で配信されており、定例会の一般質問等の録画がYouTubeで公開されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "petition_results",
+        "note": "請願6件（第53号の1・第53号の2・第54号・第55号・第56号・第57号）の結果は賛否の状況に採択・不採択が印字され公表されており、全件登録した。本会期の議決結果・賛否のいずれにも陳情は登場しないため、陳情は登録していない。",
+        "source_url": null
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "ishikawa-pref-assembly-roster",
+      "ishikawa-pref-assembly-committees",
+      "ishikawa-pref-assembly-r8-4-session-top",
+      "ishikawa-pref-assembly-r8-4-results",
+      "ishikawa-pref-assembly-r8-4-faction-votes",
+      "ishikawa-pref-assembly-seimu-2025-index",
+      "ishikawa-pref-assembly-seimu-guide",
+      "ishikawa-pref-assembly-minutes-system"
+    ]
+  }
+]
