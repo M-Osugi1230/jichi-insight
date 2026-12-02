@@ -215,7 +215,7 @@ def test_search_closed_as_source_registered() -> None:
             "data/entities/executives/manifesto_source_searches.json"
         )
     }
-    assert len(searches) == 69
+    assert len(searches) == 71
     search = searches[SEARCH_ID]
     assert_valid("schemas/manifesto_source_search.schema.json", search)
     assert search["executive_term_id"] == TERM_ID
@@ -234,7 +234,7 @@ def test_search_closed_as_source_registered() -> None:
             "data/entities/executives/manifesto_source_search_evidence_packets.json"
         )
     }
-    assert len(packets) == 69
+    assert len(packets) == 71
     packet = packets[SEARCH_ID]
     assert_valid("schemas/evidence_packet.schema.json", packet)
     assert packet["id"] == "evidence-manifesto-source-search-toyama-city-2025"
@@ -293,8 +293,8 @@ def test_review_and_term_connection() -> None:
 
 def test_new_source_record() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.92.0"
-    assert len(catalog["records"]) == 345
+    assert catalog["version"] == "0.93.0"
+    assert len(catalog["records"]) == 353
     by_id = {record["id"]: record for record in catalog["records"]}
     bulletin = by_id[BULLETIN_ID]
     assert bulletin["url"] == BULLETIN_URL

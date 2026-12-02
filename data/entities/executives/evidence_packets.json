@@ -4091,5 +4091,119 @@
       "次回市長選挙は2027年1月17日告示・1月24日投開票と報じられており、新任期の term は任期開始後に Issue #706 の更新サイクルで追加する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-fukui-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-180009-executive-2026-01-25",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "福井県の現職知事が石田嵩人（公選第21代、1期目）であることを県公式の知事プロフィール、県選挙管理委員会の開票結果調および当選人告示（県報号外第18号・選管告示第52号）で確認した。",
+        "source_ids": [
+          "fukui-pref-governor-profile",
+          "fukui-pref-governor-election-2026-results",
+          "fukui-pref-governor-election-2026-winner-notice"
+        ],
+        "location_note": "県公式「知事プロフィール」、県選管「開票結果調」の当選者欄、および県報号外第18号の当選人告示。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と1期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は、前知事・杉本達治が県職員へのセクハラにあたるメッセージ送信を認めて2025年12月4日に辞職したことに伴う欠員選挙であり、2026年1月25日に執行され、石田嵩人が134,620票で初当選した。県選挙管理委員会の開票結果調で山田賢一130,290票・金元幸枝15,735票をあわせて照合し、候補者別得票の合計280,645票が有効投票数と一致することを検算した（無効投票2,174票、投票者総数282,820人、投票率46.29%）。都道府県選挙管理委員会連合会の知事一覧でも選挙期日と134,620票が一致する。",
+        "source_ids": [
+          "fukui-pref-governor-election-2026-results",
+          "fukui-pref-governor-term-federation-list",
+          "fukui-pref-governor-election-2026-winner-notice"
+        ],
+        "location_note": "県選管『開票結果調』の候補者別得票欄と投票総数・無効投票欄、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "得票の合計と有効投票数が一致することを検算した。欠員選挙である前後関係（前知事の辞職日2025年12月4日）もあわせて保持する。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年1月25日。本選挙は前知事の辞職に伴う欠員選挙であり、欠員選挙で当選した者の任期は公職選挙法第259条本文により選挙の日から起算される。県選挙管理委員会の任期満了一覧が明示する満了日（2030年1月24日）は、選挙の日を開始日とする4年の任期とだけ整合し、連合会知事一覧の満了日とも一致する。当選の告示・当選証書の付与・就任は2026年1月28日（県報号外第18号・選管告示第52号）であり、初登庁は1月29日であるが、これらは就任の手続であって任期の起算日ではない。一部の二次資料が2026年1月28日を就任日として記すのはこの手続の日付である。県公式の知事プロフィールは「令和8年1月就任」と月単位までの記載であり、日単位の開始日を直接は印字しない。本リポジトリの静岡県知事（鈴木康友）の欠員選挙の登録先例（開始日は選挙の日2024年5月26日、当選告示・就任は同年5月28日）および兵庫県知事の欠員選挙の登録と同型である。",
+        "source_ids": [
+          "fukui-pref-term-expiry-list",
+          "fukui-pref-governor-term-federation-list",
+          "fukui-pref-governor-election-2026-winner-notice",
+          "fukui-pref-governor-profile"
+        ],
+        "location_note": "県選管「任期満了一覧」の満了日（令和12年1月24日）、県報号外第18号の当選人告示（2026年1月28日）、および公職選挙法第259条本文の起算。",
+        "decision": "accepted",
+        "review_note": "満了日の明示値と第259条本文の起算が一致するため、開始日は選挙の日で確定する。就任日（1月28日）を開始日とする二次資料の記載は採用しない。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年1月24日である。",
+        "source_ids": [
+          "fukui-pref-term-expiry-list",
+          "fukui-pref-governor-term-federation-list"
+        ],
+        "location_note": "福井県選挙管理委員会「県内市町長・県知事、市町議会議員・県議会議員の任期満了一覧」（令和8年8月1日現在）の福井県知事欄（令和12年1月24日）、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "段階0の棚卸しで示された知事選の当日有権者数615,412人は、県選管の確定資料では裏付けられなかった（開票結果調の投票者総数282,820人・投票率46.29%とは整合しない）ため登録していない。確定資料が特定できれば照合する。",
+      "知事プロフィールは就任を月単位（令和8年1月）までしか明記しない。開始日を日単位で直接印字した県公式文書が公表されれば出典を差し替える。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-fukui-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-182010-executive-2023-12-23",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "福井市の現職市長が西行茂（第17代、1期目）であることを市公式の市長プロフィールと県選挙管理委員会の選挙結果報告書で確認した。",
+        "source_ids": [
+          "fukui-city-mayor-profile",
+          "fukui-city-mayor-election-2023-results"
+        ],
+        "location_note": "市公式「市長プロフィール」、および県選管『選挙結果報告書』の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と1期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2023年12月10日に執行された福井市長選挙（任期満了に伴う選挙）であり、西行茂が44,218票で初当選した。県選挙管理委員会の選挙結果報告書で鈴木宏治41,895票をあわせて照合し、合計86,113票が有効投票数と一致することを検算した（無効投票903票、投票率41.16%、当日有権者数211,414人）。当選証書付与日は2023年12月12日である。",
+        "source_ids": [
+          "fukui-city-mayor-election-2023-results"
+        ],
+        "location_note": "県選管『選挙結果報告書（福井市長選挙）』の候補者別得票欄と選挙の概要欄。",
+        "decision": "accepted",
+        "review_note": "県選管の公式報告書の印字値であり、合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2023年12月23日。前任期の満了日（2023年12月22日）の翌日としての構成であり、本選挙が任期満了による選挙であることは県選管の選挙結果報告書に記録されている。市公式プロフィールも「令和5年12月 福井市長就任」と整合する。",
+        "source_ids": [
+          "fukui-city-mayor-election-2023-results",
+          "fukui-city-mayor-profile",
+          "fukui-pref-term-expiry-list"
+        ],
+        "location_note": "選挙結果報告書の選挙事由（任期満了）の記載、県選管「任期満了一覧」の現任期の満了日（令和9年12月22日）から遡る前任期の満了日、および市公式プロフィール。",
+        "decision": "accepted",
+        "review_note": "開始日は前任期満了日の翌日としての構成値であり、段階0の棚卸し記録どおり証拠パケットにその構成を明記する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2027年12月22日である。",
+        "source_ids": [
+          "fukui-pref-term-expiry-list"
+        ],
+        "location_note": "福井県選挙管理委員会「県内市町長・県知事、市町議会議員・県議会議員の任期満了一覧」（令和8年8月1日現在）の福井市長欄（令和9年12月22日）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "2023年市長選挙の選挙公報の公表形式（市公式サイトへの掲載の有無）は未確認であり、探索記録に残した。段階3で市選挙管理委員会の公表ページを再確認する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
