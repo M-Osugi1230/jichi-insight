@@ -2188,22 +2188,26 @@
       "official_document_archive",
       "general_web_search"
     ],
-    "result_status": "no_stable_primary_source_found",
-    "manifesto_source_ids_found": [],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "nagano-city-mayor-election-2025-bulletin"
+    ],
     "checked_source_ids": [
       "nagano-city-mayor-profile",
       "nagano-city-mayor-term-history",
       "nagano-city-mayor-election-2025-results",
-      "nagano-pref-term-expiry-list"
+      "nagano-pref-term-expiry-list",
+      "nagano-city-mayor-election-2025-bulletin"
     ],
     "nonexistence_claim": false,
-    "review_note": "2025年10月26日執行の長野市長選挙の選挙公報について、市公式サイトと市選挙管理委員会の公表ページ、検索エンジン、および Wayback Machine の CDX 索引（市公式ドメインの選挙関係文書フォルダ documents/21740・21741。投票状況速報と開票結果のみが収録され、公報ファイルは含まれない）を探索したが、選挙公報の公表形式（市公式サイトへの掲載の有無）を確認できなかったため、no_stable_primary_source_found とした。公報が存在しないとは判定しない（nonexistence_claim は false）。公約レコードは作成していない。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "review_note": "段階1（2026年12月2日）では、2025年10月26日執行の長野市長選挙の選挙公報について、市公式サイトと市選挙管理委員会の公表ページ、検索エンジン、および Wayback Machine の CDX 索引（市公式ドメインの選挙関係文書フォルダ documents/21740・21741。投票状況速報と開票結果のみが収録され、公報ファイルは含まれない）を探索したが、選挙公報の公表形式を確認できず、no_stable_primary_source_found とした。段階3（2026年12月2日）の再探索では、Wayback Machine の CDX 索引で市公式ドメインの文書ファイルをファイル名で列挙し、市公式URL（https://www.city.nagano.nagano.jp/documents/21680/sichokoho.pdf）が本公報であることを特定した（同一フォルダ documents/21680 には市議会議員補欠選挙の公報 sigihokoho.pdf も収録されていた）。同URLは選挙期間中の2025年10月23日に Wayback Machine へ捕捉されており（HTTP 200）、その捕捉ファイル（全2ページ、2,168,079バイト、SHA-256: f35858f972ecb30176c631bc00299f6574f72bc0152ab99d6c399c036a8f37da）の紙面の標題（長野市長選挙公報・長野市選挙管理委員会）で市選挙管理委員会発行の公報であることを確認した。市公式の立候補届出等事務日程表は選挙公報の新聞折込日を10月22日としており、紙の公報の発行自体も裏付けられる。おぎわら健司候補欄（2ページ目中段）の4つのテーマのUPDATE欄の項目36件を公約レコード36件として登録し、本出典は現任期（2025年11月11日〜2029年11月10日）の term の manifesto_source_ids へ接続済みである。市公式URLは現在（2026年12月2日確認）HTTP 404で掲載を終了しているため、出典レコードのURLは市公式URLの Wayback Machine 捕捉とした。公報が存在しないとは判定しない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
     "next_actions": [
-      "市選挙管理委員会の選挙特設ページが再公開されれば公報の掲載形式を再確認する",
-      "公報の複写（選挙の記録等）が公式に公表されれば原典として登録する"
+      "長野市の計画プロジェクト（第五次総合計画の施策・事業）が登録されれば公約との接続を検討する",
+      "公約の進捗評価が公式に公表されれば progress_state を見直す",
+      "市公式URLは掲載を終了している（HTTP 404）。市が公報を再掲載すれば現行URLを再確認する"
     ],
     "review_status": "reviewed",
-    "confidence": "medium"
+    "confidence": "high"
   },
   {
     "id": "manifesto-source-search-gifu-pref-2025",

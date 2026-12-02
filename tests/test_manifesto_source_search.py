@@ -123,7 +123,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         for search in searches
         if search["result_status"] == "no_stable_primary_source_found"
     ]
-    # Forty-six searches have registered a primary source (Fukuoka
+    # Forty-seven searches have registered a primary source (Fukuoka
     # Prefecture, Fukuoka City, Kitakyushu City, Aichi Prefecture,
     # Nagoya City, Sapporo City, Hokkaido, Osaka Prefecture, Osaka
     # City, Kanagawa Prefecture, Yokohama City, Kawasaki City,
@@ -137,10 +137,11 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # Yamagata Prefecture, Aomori Prefecture, Iwate Prefecture,
     # Takamatsu City, Kochi Prefecture, Tokushima
     # Prefecture, Tokushima City, Matsuyama City, Ehime
-    # Prefecture and Ibaraki Prefecture,
+    # Prefecture, Ibaraki Prefecture and Nagano City,
     # each closed by its
     # official election bulletin (the Sendai, Shizuoka City,
-    # Hiroshima City, Kumamoto City and Takamatsu City bulletins survive only as archived copies
+    # Hiroshima City, Kumamoto City, Takamatsu City and Nagano
+    # City bulletins survive only as archived copies
     # of the cities' official election-period URLs; the Akita
     # Prefecture bulletin survives as a copy on the Yurihonjo City
     # official site, proven byte-identical to the Wayback Machine
@@ -160,7 +161,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # commission's official election record, as is the Fukui City
     # bulletin in the city election commission's official
     # election record).
-    # Twelve searches remain exceptions:
+    # Eleven searches remain exceptions:
     # Toyota City (the 2024 bulletin is not extant as an official web
     # publication), Asahikawa City (the 2025 bulletin has no official
     # web publication), Sakai City (the 2023 bulletin has no official
@@ -205,20 +206,13 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # the archived captures of the official election page and none
     # appears in the archived records of the commission's document
     # folder; the full search is re-run if a stable primary source
-    # surfaces) and Nagano City
-    # (the 2025 bulletin could not be located on the city's current
-    # official pages at stage 1 — the city's election document
-    # folders, as captured in the Wayback Machine, hold only the
-    # turnout and ballot-count files, and no bulletin file or
-    # publication format could be confirmed; the full search is
-    # stage 3); in all twelve
+    # surfaces); in all eleven
     # cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 12
+    assert len(missing) == 11
     assert {search["executive_term_id"] for search in missing} == {
-        "jp-local-202011-executive-2025-11-11",
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
         "jp-local-232114-executive-2024-02-19",

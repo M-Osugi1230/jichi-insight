@@ -39,13 +39,20 @@ in Table 1 of Bill No. 1 in the city's FY2026 budget
 book; its seven tax items sum to the same figure, and
 the twenty-one revenue items sum to the
 already-registered general account total 195,220,000
-thousand yen. The 2025 election bulletin's publication
-format could not be confirmed from the city's current
-official site, the search engines, or the Wayback CDX
-index of the city's election document folders (which
-hold only turnout and ballot-count files), so the search
-closed as no_stable_primary_source_found (no
-nonexistence claim) and no promises were created.
+thousand yen. At stage 1 the 2025 election bulletin's
+publication format could not be confirmed from the
+city's current official site, the search engines, or
+the Wayback CDX index of the city's election document
+folders (which hold only turnout and ballot-count
+files), so the search closed as
+no_stable_primary_source_found (no nonexistence claim)
+and no promises were created. Stage 3 re-searched the
+Wayback CDX index by filename across the city official
+domain and identified the bulletin at the official URL
+documents/21680/sichokoho.pdf, captured during the
+election period, so the search is now source_registered
+and 36 promises are registered (see
+test_issue1265_nagano_city_stage3.py).
 """
 from __future__ import annotations
 
@@ -126,10 +133,13 @@ def test_nagano_mayor_term() -> None:
     assert term["term_start"] == "2025-11-11"
     assert term["term_end"] == "2029-11-10"
     assert term["election_date"] == "2025-10-26"
-    # The 2025 bulletin could not be stably located, so no
-    # manifesto source is connected to the term.
-    assert term["manifesto_source_ids"] == []
-    assert len(term["sources"]) == 4
+    # Stage 3 located the 2025 bulletin at the official
+    # URL's election-period Wayback capture and connected
+    # it to the term.
+    assert term["manifesto_source_ids"] == [
+        "nagano-city-mayor-election-2025-bulletin"
+    ]
+    assert len(term["sources"]) == 5
 
     packets = load_json("data/entities/executives/evidence_packets.json")
     packet = next(p for p in packets if p["subject_id"] == TERM_ID)
@@ -148,15 +158,19 @@ def test_nagano_mayor_term() -> None:
 
 
 def test_nagano_mayor_manifesto_search() -> None:
-    # The bulletin's publication format could not be
-    # confirmed, so the search closed without a
-    # nonexistence claim and no promises were created.
+    # Stage 1 closed the search without a stable source,
+    # but stage 3 identified the bulletin at the official
+    # URL's election-period Wayback capture, so the search
+    # is now source_registered (still no nonexistence
+    # claim was ever made).
     searches = load_json(
         "data/entities/executives/manifesto_source_searches.json"
     )
     search = next(s for s in searches if s["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM_ID
-    assert search["result_status"] == "no_stable_primary_source_found"
-    assert search["confidence"] == "medium"
-    assert search["manifesto_source_ids_found"] == []
+    assert search["result_status"] == "source_registered"
+    assert search["confidence"] == "high"
+    assert search["manifesto_source_ids_found"] == [
+        "nagano-city-mayor-election-2025-bulletin"
+    ]
     assert search["nonexistence_claim"] is False
