@@ -5,8 +5,10 @@ the identity review of the top-level plan (Shiawase Shinshu
 Sozo Plan 3.0, the prefecture's comprehensive five-year plan
 for FY2023-FY2027, published on 24 March 2023), the FY2026
 general-account initial budget, Governor Abe Shuichi's
-current term, and Nagano City's FY2026 city tax record and
-Mayor Ogiwara Kenji's current term (the terms live in the
+current term, (stage-1 extension) the FY2022-FY2024
+ordinary-account settlements, and Nagano City's FY2026
+city tax record and Mayor Ogiwara Kenji's current term
+(the terms live in the
 shared executive registry; the Nagano City fiscal record
 itself is appended to the existing Phase 15 package under
 data/reviewed/nagano-city/). Nagano Prefecture had no
@@ -14,10 +16,7 @@ earlier reviewed deep-dive package in this repository (the
 Phase 9 plan-target records and the prefecture-coverage
 entry exist separately and are untouched), so this package
 is a new registration standing on the prefecture's own
-published documents alone; nothing was replaced. The
-FY2022-FY2024 ordinary-account settlement extension follows
-the Fukui/Yamanashi pattern as a separate registration and
-is not part of this stage.
+published documents alone; nothing was replaced.
 
 - Municipality: 長野県 (`jp-local-200000`, official code
   200000, cross-checked against the corporate number
@@ -63,6 +62,25 @@ is not part of this stage.
   The budget was compiled by Governor Abe in his fourth
   term, before the August 2026 election; it is not a
   successor-compiled budget.
+- FY2022-FY2024 settlements (stage-1 extension): 51
+  ordinary-account records (17 metrics x 3 years), each
+  cross-checked between the Ministry of Internal Affairs and
+  Communications' prefectural settlement cards (Nagano
+  sheet) and the prefecture's own fiscal situation
+  collections as published on the ministry's site; every
+  metric agreed across both systems for all three years, and
+  the arithmetic checks (revenue minus expenditure equals
+  the formal balance, the formal balance minus carryover
+  resources equals the real balance, and both breakdowns
+  summing to total expenditure) all pass. Both systems rest
+  on the same national settlement statistics, so the
+  cross-check detects transcription and aggregation errors
+  but is not an independent verification of the statistics
+  themselves; this limitation is recorded in every
+  settlement evidence packet. The population figures are
+  the Basic Resident Register population as of 1 January of
+  the year following each settlement year, as printed in
+  both systems.
 - Governor's current term: 2026-09-01 to 2030-08-31
   (fifth term). Governor Abe was re-elected on 2026-08-09
   with 573,742 votes in a term-expiry election; the two
