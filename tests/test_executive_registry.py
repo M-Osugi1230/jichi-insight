@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 334
-    assert len({record["id"] for record in catalog["records"]}) == 334
+    assert len(catalog["records"]) == 342
+    assert len({record["id"] for record in catalog["records"]}) == 342
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 69
+    assert len(terms) == 71
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-170003",
         "jp-local-172014",
@@ -59,6 +59,8 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-102016",
         "jp-local-160008",
         "jp-local-162019",
+        "jp-local-180009",
+        "jp-local-182010",
         "jp-local-092010",
         "jp-local-090000",
         "jp-local-082015",
@@ -590,6 +592,24 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # found; the construction and limit are recorded in the
         # evidence packet.
         "jp-local-160008": "2028-11-08",
+        # Fukui Prefecture's end (2030-01-24) is stated directly
+        # in the prefectural election commission's official
+        # term-expiry list (令和12年1月24日) and agrees with the
+        # federation of prefectural election commissions'
+        # governor list. The 2026 election was a vacancy
+        # election (the predecessor resigned on 2025-12-04), so
+        # under the main text of Article 259 the term runs from
+        # the election day itself (2026-01-25); the winner
+        # notice and inauguration on 2026-01-28 are separate
+        # events, and the evidence packet records the chain.
+        "jp-local-180009": "2030-01-24",
+        # Fukui City's end (2027-12-22) is stated directly in
+        # the Fukui Prefectural Election Commission's official
+        # term-expiry list (令和9年12月22日); its start
+        # (2023-12-23) is constructed as the day after the
+        # previous term's expiry in a term-expiry election, and
+        # the construction is recorded in the evidence packet.
+        "jp-local-182010": "2027-12-22",
         # Toyama City's start (2025-04-24) is stated directly by
         # the mayor himself in the city's official press
         # conference record of 2025-04-21, and the previous
@@ -729,6 +749,18 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-172014": "2026-03-13",
         "jp-local-160008": "2024-11-09",
         "jp-local-162019": "2025-04-24",
+        # Fukui Prefecture's start (2026-01-25) is the election
+        # day itself: the 2026 election filled the vacancy left
+        # by the predecessor's resignation, so the main text of
+        # Article 259 applies (the Shizuoka and Hyogo
+        # vacancy-election constructions); the winner notice
+        # and inauguration followed on 2026-01-28.
+        "jp-local-180009": "2026-01-25",
+        # Fukui City's start (2023-12-23) is the day after the
+        # previous term's expiry (2023-12-22) under the
+        # Article 259 proviso; the construction is recorded in
+        # the evidence packet.
+        "jp-local-182010": "2023-12-23",
     }
     # Ehime has two terms for the same office now: the dict above
     # holds the fourth term's start, and the fifth term's start is

@@ -60,5 +60,27 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-182010-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "福井市公式『令和8年度予算に関する説明書』の一般会計歳入歳出予算総括表（単位 千円）の第1款市税48,212,000千円（歳入合計137,700,000千円）、および市税（税目別）前年度対比表の合計48,212,000千円。成立は第1号議案『令和8年度福井市一般会計予算』の令和8年3月19日原案可決（市議会公式の審議結果。登録済みの歳出総額レコードで確認済み）",
+        "review_note": "成立した当初予算の市税額を公式の予算説明書の千円表から抽出し、税目別内訳の合計および歳入合計と登録済み総額との一致を検算したレビュー済みレコード。",
+        "source_ids": [
+          "fukui-budget-2026",
+          "fukui-city-budget-2026-statement"
+        ],
+        "statement": "令和8年度一般会計当初予算の市税は48,212,000千円（48,212,000,000円）である。"
+      }
+    ],
+    "id": "evidence-fukui-city-2026-local-tax",
+    "open_questions": [
+      "予算書（議案書）に収録された第1号議案第1表歳入の市税行との最終突合は未実施であり、残件として保持する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-182010-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]

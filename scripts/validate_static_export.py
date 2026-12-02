@@ -43,6 +43,7 @@ SOURCE_CATALOG_PATHS = [
     ROOT / "data" / "catalog" / "ishikawa_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "toyama_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "toyama_city_finance_sources.json",
+    ROOT / "data" / "catalog" / "fukui_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "tokushima_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "ibaraki_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "yamagata_prefecture_finance_sources.json",
