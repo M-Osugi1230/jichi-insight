@@ -18,6 +18,14 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "fukui-prefecture":
+    "会派別の賛否のみ公表されており、議員別の賛否は復元しません。" +
+    " 表決方法は会議録と突合済みです（起立採決21件）。" +
+    " 令和7年度決算2件は第445回定例会（2026年11月27日）で認定済みですが、同会期の会議録が未公表のため表決方法は未確定（unknown）です。",
+  "yamanashi-prefecture":
+    "議員別の賛否は議決済み22件分を登録し、会派別の賛否は議員別からの集計です。" +
+    " 表決方法は会議録と突合済みです（起立採決4件・異議なし20件）。" +
+    " 令和7年度決算認定2件は継続審査中（pending）です。",
   "toyama-prefecture":
     "議員別・会派別の賛否は公表されておらず、復元しません。" +
     " 令和7年度決算認定7件は継続審査中です。" +

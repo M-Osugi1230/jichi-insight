@@ -1,5 +1,19 @@
 import type { FiscalRecord, EvidencePacket } from "./finance";
 import type { SourceRecord } from "./catalog";
+import fukuiPrefectureMunicipality from "../../../data/reviewed/fukui-prefecture/municipality.json";
+import fukuiPrefecturePlan from "../../../data/reviewed/fukui-prefecture/plan_review.json";
+import fukuiPrefectureFiscal from "../../../data/reviewed/fukui-prefecture/fiscal_records.json";
+import fukuiPrefectureSettlement from "../../../data/reviewed/fukui-prefecture/settlement_records.json";
+import fukuiPrefectureBudgetEvidence from "../../../data/reviewed/fukui-prefecture/evidence_packets.json";
+import fukuiPrefectureSettlementEvidence from "../../../data/reviewed/fukui-prefecture/settlement_evidence_packets.json";
+import fukuiPrefectureSources from "../../../data/catalog/fukui_prefecture_finance_sources.json";
+import yamanashiPrefectureMunicipality from "../../../data/reviewed/yamanashi-prefecture/municipality.json";
+import yamanashiPrefecturePlan from "../../../data/reviewed/yamanashi-prefecture/plan_review.json";
+import yamanashiPrefectureFiscal from "../../../data/reviewed/yamanashi-prefecture/fiscal_records.json";
+import yamanashiPrefectureSettlement from "../../../data/reviewed/yamanashi-prefecture/settlement_records.json";
+import yamanashiPrefectureBudgetEvidence from "../../../data/reviewed/yamanashi-prefecture/evidence_packets.json";
+import yamanashiPrefectureSettlementEvidence from "../../../data/reviewed/yamanashi-prefecture/settlement_evidence_packets.json";
+import yamanashiPrefectureSources from "../../../data/catalog/yamanashi_prefecture_finance_sources.json";
 import fukushimaPrefectureMunicipality from "../../../data/reviewed/fukushima-prefecture/municipality.json";
 import fukushimaPrefecturePlan from "../../../data/reviewed/fukushima-prefecture/plan_review.json";
 import fukushimaPrefectureFiscal from "../../../data/reviewed/fukushima-prefecture/fiscal_records.json";
@@ -168,9 +182,35 @@ import matsuyamaCitySettlement from "../../../data/reviewed/matsuyama-city/settl
 import matsuyamaCityBudgetEvidence from "../../../data/reviewed/matsuyama-city/evidence_packets.json";
 import matsuyamaCitySettlementEvidence from "../../../data/reviewed/matsuyama-city/settlement_evidence_packets.json";
 import matsuyamaCitySources from "../../../data/catalog/matsuyama_city_finance_sources.json";
-export type TohokuSlug = "toyama-prefecture" | "ishikawa-prefecture" | "gunma-prefecture" | "tokyo-prefecture" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
+export type TohokuSlug = "fukui-prefecture" | "yamanashi-prefecture" | "toyama-prefecture" | "ishikawa-prefecture" | "gunma-prefecture" | "tokyo-prefecture" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
 export type TohokuFinance = { municipality: {id:string; official_code:string;name_ja:string;last_verified_at:string;data_status:string}; records: FiscalRecord[]; evidencePackets: EvidencePacket[]; sources: SourceRecord[]; plan: {records: Array<{id:string;title:string;statement:string;decision:string;source_url?:string;evidence_location?:string}>; reviewed_at?:string; quality_boundary?:string} };
 export const tohokuFinance: Record<TohokuSlug, TohokuFinance> = {
+  "fukui-prefecture": {
+    municipality: fukuiPrefectureMunicipality,
+    plan: fukuiPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(fukuiPrefectureFiscal as FiscalRecord[]),
+      ...(fukuiPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(fukuiPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(fukuiPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: fukuiPrefectureSources.records as SourceRecord[],
+  },
+  "yamanashi-prefecture": {
+    municipality: yamanashiPrefectureMunicipality,
+    plan: yamanashiPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(yamanashiPrefectureFiscal as FiscalRecord[]),
+      ...(yamanashiPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(yamanashiPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(yamanashiPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: yamanashiPrefectureSources.records as SourceRecord[],
+  },
   "toyama-prefecture": {
     municipality: toyamaPrefectureMunicipality,
     plan: toyamaPrefecturePlan as TohokuFinance["plan"],

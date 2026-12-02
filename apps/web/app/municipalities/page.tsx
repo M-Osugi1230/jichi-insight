@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "18", area: "福井県・福井市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "福井県長期ビジョンと第八次福井市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["福井県", "福井市", "計画・財政・議会"],
+    href: "/municipalities/fukui-prefecture", action: "福井クラスターを見る",
+  },
+  {
+    code: "19", area: "山梨県・甲府市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "山梨県総合計画と第七次甲府市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["山梨県", "甲府市", "計画・財政・議会"],
+    href: "/municipalities/yamanashi-prefecture", action: "山梨クラスターを見る",
+  },
+  {
     code: "16", area: "富山県・富山市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "富山県総合計画と第2次富山市総合計画。",
