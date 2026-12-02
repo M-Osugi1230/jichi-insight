@@ -1,0 +1,102 @@
+[
+ {
+  "as_of": "2026-12-02",
+  "assembly_id": "jp-local-162019-assembly-2025",
+  "confidence": "high",
+  "id": "jp-local-162019-assembly-2025-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "令和8年9月定例会では、議決された全32件について議員別の賛否表（○賛成・×反対）が「本会議での審議結果等」で公表されている。議長・柞山数男議員は表決に加わらないため「／」とされ、議員別賛否には含まれない。継続審査となった24件には議員別の記号の掲載がなく、予算決算委員会に付託の上、全会一致で継続審査を議決した旨の注記のみが掲載される。",
+    "source_url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/118/sanpi-r0809.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データの会派別表決は議員別賛否表からの集計である。",
+    "source_url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/118/sanpi-r0809.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（議席順・50音順・会派別）を公表。会派別名簿は令和8年3月11日現在で13会派38人。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/giinmeibo/1007104.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別議員名簿に会派名と所属議員数を公表（令和8年3月11日現在、13会派）。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/giinmeibo/1007104.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "正副議長及び各委員会の委員を公表（令和8年9月30日現在）。常任委員会4、予算決算委員会、議会運営委員会の構成を掲載。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/giinmeibo/1007105.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "「本会議での審議結果等」に会期ごとの議案等の審議結果（賛否表PDF）を公表。令和8年9月定例会は市長提出議案30件・認定20件・議員提出議案6件の全56件を掲載。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/kaigiroku/1007118.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "会派別の収支報告書・実績報告書を年度ごとにホームページで公開。令和7年度（5月～3月分）は10会派分を公開し、交付を申請していない会派（政策フォーラム32・日本維新の会・みどり）の注記がある。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/seimukatsudo/1018425.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等の証拠書類も年度ごとにホームページで公開される。あわせて議会棟6階閲覧室での窓口閲覧も可能。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/seimukatsudo/1007074.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会等の議事録・関連資料はホームページに掲載されるが、行政視察報告書の専用の一覧は確認できなかった。本段階では個別の視察レコードは登録せず、公開状況のみを記録する。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/kaigiroku/1011104/1018873.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "本会議録は会議録検索システムで全文を公開。委員会・諸会議の議事録等もホームページに掲載される。",
+    "source_url": "https://www.city.toyama.toyama.dbsr.jp/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "インターネットで本会議の生中継および録画中継（本会議終了後おおむね4日後から）を実施し、「会議録等の公開」ページから案内される。ケーブルテレビでの生放送もある。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/kaigiroku/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は委員会で審査し本会議で採決され、結果は審議結果（賛否表）に掲載される。令和8年9月定例会の賛否表に請願の掲載はなかった。陳情は令和8年3月定例会分から原則として写しの各会派への配付のみとする取扱いに変更された。",
+    "source_url": "https://www.city.toyama.lg.jp/gikai/seigan/1007103.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "toyama-city-assembly-results-2026-09",
+   "toyama-city-assembly-vote-table-2026-09",
+   "toyama-city-assembly-members-faction",
+   "toyama-city-assembly-committees",
+   "toyama-city-assembly-seimu-reports-2025"
+  ]
+ }
+]
