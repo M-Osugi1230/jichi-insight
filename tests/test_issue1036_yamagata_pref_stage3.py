@@ -326,7 +326,7 @@ def test_search_and_review_records() -> None:
     searches = load_json(
         "data/entities/executives/manifesto_source_searches.json"
     )
-    assert len(searches) == 73
+    assert len(searches) == 75
     search = next(record for record in searches if record["id"] == SEARCH_ID)
     assert_valid("schemas/manifesto_source_search.schema.json", search)
     assert search["executive_term_id"] == TERM_ID
@@ -361,7 +361,7 @@ def test_search_and_review_records() -> None:
             "manifesto_source_search_evidence_packets.json"
         )
     }
-    assert len(search_packets) == 73
+    assert len(search_packets) == 75
     packet = search_packets[SEARCH_ID]
     assert packet["subject_type"] == "manifesto_source_search"
     assert packet["review_status"] == "reviewed"

@@ -215,7 +215,7 @@ def test_search_closed_as_source_registered() -> None:
             "data/entities/executives/manifesto_source_searches.json"
         )
     }
-    assert len(searches) == 73
+    assert len(searches) == 75
     search = searches[SEARCH_ID]
     assert_valid("schemas/manifesto_source_search.schema.json", search)
     assert search["executive_term_id"] == TERM_ID
@@ -234,7 +234,7 @@ def test_search_closed_as_source_registered() -> None:
             "data/entities/executives/manifesto_source_search_evidence_packets.json"
         )
     }
-    assert len(packets) == 73
+    assert len(packets) == 75
     packet = packets[SEARCH_ID]
     assert_valid("schemas/evidence_packet.schema.json", packet)
     assert packet["id"] == "evidence-manifesto-source-search-toyama-city-2025"

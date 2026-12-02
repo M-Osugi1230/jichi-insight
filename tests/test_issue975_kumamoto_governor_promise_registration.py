@@ -108,7 +108,7 @@ def test_gazette_source_is_registered() -> None:
 
 def test_search_is_registered_as_no_stable_primary_source() -> None:
     searches = load_json("data/entities/executives/manifesto_source_searches.json")
-    assert len(searches) == 73
+    assert len(searches) == 75
     search = next(s for s in searches if s["id"] == SEARCH_ID)
     assert validation_errors("schemas/manifesto_source_search.schema.json", search) == []
     assert search["executive_term_id"] == TERM_ID
@@ -141,7 +141,7 @@ def test_search_evidence_packet_is_complete() -> None:
     packets = load_json(
         "data/entities/executives/manifesto_source_search_evidence_packets.json"
     )
-    assert len(packets) == 73
+    assert len(packets) == 75
     packet = next(p for p in packets if p["id"] == SEARCH_PACKET_ID)
     assert validation_errors("schemas/evidence_packet.schema.json", packet) == []
     assert packet["subject_type"] == "manifesto_source_search"
