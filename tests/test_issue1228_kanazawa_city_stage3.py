@@ -338,8 +338,8 @@ def test_review_and_term_connection() -> None:
 
 def test_bulletin_source_record_points_at_official_wayback_capture() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.95.0"
-    assert len(catalog["records"]) == 364
+    assert catalog["version"] == "0.96.0"
+    assert len(catalog["records"]) == 375
     by_id = {record["id"]: record for record in catalog["records"]}
     bulletin = by_id[BULLETIN_ID]
     assert bulletin["url"] == BULLETIN_URL

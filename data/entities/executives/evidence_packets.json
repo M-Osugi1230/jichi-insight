@@ -4217,6 +4217,117 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-nagano-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-200000-executive-2026-09-01",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "長野県の現職知事が阿部守一（公選第57代、5期目）であることを県公式の知事プロフィール、歴代知事一覧および県選挙管理委員会の開票状況速報で確認した。",
+        "source_ids": [
+          "nagano-pref-governor-profile",
+          "nagano-pref-governor-history",
+          "nagano-pref-governor-election-2026-results"
+        ],
+        "location_note": "県公式「阿部知事のプロフィール」（略歴に令和8年9月・5期目）、「長野県の歴代知事」（第53〜57代）および県選管「開票状況速報（県計）」の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と5期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は任期満了に伴う選挙であり、2026年8月9日に執行され、阿部守一が573,742票で5選した。県選挙管理委員会の開票状況速報（県計）で武田良介（たけだ良介）92,366票をあわせて照合し、候補者別得票の合計666,108票が有効投票数と一致することを検算した（無効投票5,932票、投票総数672,040票）。同委員会の投票結果確定速報は当日有権者数1,658,282人・投票者数672,045人・投票率40.53%を印字し、投票者数は投票総数と持帰りその他5票の合計と一致する。都道府県選挙管理委員会連合会の知事一覧でも選挙期日・573,742票・投票率40.53%が一致する。",
+        "source_ids": [
+          "nagano-pref-governor-election-2026-results",
+          "nagano-pref-governor-election-2026-turnout",
+          "nagano-pref-governor-term-federation-list"
+        ],
+        "location_note": "県選管『開票状況速報（県計）』の候補者別得票欄と有効投票・無効投票欄、『市町村別投票結果確定速報』の県計行、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年9月1日。県公式の歴代知事一覧は阿部守一の前任期（第56代）を「令和4(2022)年9月1日〜令和8(2026)年8月31日」とし、現任期を「令和8(2026)年9月1日〜」と直接印字する。2026年9月1日の知事会見（県公式）でも知事が「今日から私の5期目の任期がスタートしました」と述べており、任期満了に伴う選挙で当選した者の任期は公職選挙法第259条ただし書により前任期満了日の翌日から起算される構成とも一致する。",
+        "source_ids": [
+          "nagano-pref-governor-history",
+          "nagano-pref-term-expiry-list"
+        ],
+        "location_note": "県公式「長野県の歴代知事」の阿部守一の在任期間欄（令和8年9月1日〜）。",
+        "decision": "accepted",
+        "review_note": "開始日は県公式資料の直接の印字値であり、計算だけに依拠していない。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年8月31日である。",
+        "source_ids": [
+          "nagano-pref-term-expiry-list",
+          "nagano-pref-governor-term-federation-list"
+        ],
+        "location_note": "長野県選挙管理委員会「市町村長の任期満了一覧」（令和8年9月29日現在）の長野県知事欄（令和12年8月31日）、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。開始日（2026年9月1日）に4年を加えた構成とも一致する。"
+      }
+    ],
+    "open_questions": [
+      "当選の告示（県報）そのものは本段階では取得していない。告示が特定できれば出典に追加する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-nagano-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-202011-executive-2025-11-11",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "長野市の現職市長が荻原健司（第18代、2期目）であることを市公式の市長あいさつ、歴代長野市長および市選挙管理委員会の開票結果で確認した。",
+        "source_ids": [
+          "nagano-city-mayor-profile",
+          "nagano-city-mayor-term-history",
+          "nagano-city-mayor-election-2025-results"
+        ],
+        "location_note": "市公式「市長あいさつ」（長野市長荻原健司）、「歴代長野市長」（第18代）および市選管「開票結果」の当選者欄。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は任期満了に伴う選挙であり、2025年10月26日に執行され、荻原健司が78,076票で再選した。市選挙管理委員会の開票結果（開票率100%・開票終了時刻23時31分）で野々村ひろみ19,213票・小泉一真7,442票・平本浩一6,800票・草間しげお797票をあわせて照合し、候補者別得票の合計112,328票が有効投票数（得票総数）と一致することを検算した（無効投票1,033票、投票者総数113,361人）。当日有権者数304,111人・投票率37.28%は同委員会の投票状況（結果）速報による。",
+        "source_ids": [
+          "nagano-city-mayor-election-2025-results"
+        ],
+        "location_note": "市選管『開票結果』の候補者別得票欄と有効投票・無効投票欄（公式URLのWayback Machine捕捉、2025年10月26日）。",
+        "decision": "accepted",
+        "review_note": "得票の合計と有効投票数が一致することを検算した。開票結果の現行公式ページは削除済みのため、甲府市長選挙の先例と同様に公式URLのアーカイブ捕捉を原典として格付けした。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2025年11月11日。市公式の歴代長野市長は荻原健司の第2期を「令和7年11月11日〜在職中」と直接印字する。前任期（第1期）の満了日2025年11月10日も同表に印字されており、任期満了に伴う選挙で当選した者の任期は公職選挙法第259条ただし書により前任期満了日の翌日から起算される構成とも一致する。",
+        "source_ids": [
+          "nagano-city-mayor-term-history"
+        ],
+        "location_note": "市公式「歴代長野市長」の荻原健司の在任期間欄（第2期：令和7年11月11日〜）。",
+        "decision": "accepted",
+        "review_note": "開始日は市公式資料の直接の印字値であり、計算だけに依拠していない。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2029年11月10日である。",
+        "source_ids": [
+          "nagano-city-mayor-term-history",
+          "nagano-pref-term-expiry-list"
+        ],
+        "location_note": "市公式「歴代長野市長」（「任期は令和11年11月10日まで」）および長野県選挙管理委員会「市町村長の任期満了一覧」（令和8年9月29日現在）の長野市欄（令和11年11月10日）。",
+        "decision": "accepted",
+        "review_note": "満了日は両資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "2025年市長選挙の選挙公報の市公式サイトへの掲載は確認できなかった（公報探索レコードを参照）。公報の安定した一次資料が特定できれば出典に追加する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-gifu-pref-current-governor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-210005-executive-2025-02-06",

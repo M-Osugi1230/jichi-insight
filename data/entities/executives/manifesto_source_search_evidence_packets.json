@@ -3061,6 +3061,99 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-manifesto-source-search-nagano-pref-2026",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-nagano-pref-2026",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県選管の開票状況速報・投票結果確定速報、任期満了一覧、連合会の知事一覧、県公式の知事プロフィール・歴代知事一覧、および選挙公報PDFを確認した。",
+        "source_ids": [
+          "nagano-pref-governor-election-2026-results",
+          "nagano-pref-governor-election-2026-turnout",
+          "nagano-pref-term-expiry-list",
+          "nagano-pref-governor-term-federation-list",
+          "nagano-pref-governor-profile",
+          "nagano-pref-governor-history",
+          "nagano-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "各出典（2026-12-02に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "県選管の知事選特設ページ「長野県知事選挙候補者情報」に選挙公報PDFが現存し、2026年知事選挙の選挙公報であることを特定した。同PDFは県公式サイトに現存する（2026年12月2日に取得、1,870,217バイト、SHA-256: 5c737f1726053e75ca36b4f0d27dbc23b48c26e7bb41eb862a61d7722f41840d）。",
+        "source_ids": [
+          "nagano-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報PDF（県選管特設ページ、候補者情報ページからリンク）。",
+        "decision": "accepted",
+        "review_note": "公式ページが現行サイトに現存するため、所在の確度は high とする。公報は画像PDFであり、公約文の転記は段階3で描画画像から行う。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報を登録し term へ接続したため、result_status を source_registered とした。公約の抽出・登録は段階3（Issue #1265）で行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "nagano-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "公報は画像PDFでテキスト層を持たないため、登録文の照合は段階3で描画画像により行う。",
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-nagano-city-2025",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-nagano-city-2025",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市選管の開票結果、県選管の任期満了一覧、市公式の市長あいさつ・歴代長野市長を確認した。あわせて市公式サイトの選挙関係文書フォルダ（documents/21740・21741）の Wayback Machine 捕捉一覧を確認したが、収録は投票状況速報と開票結果のみで公報ファイルは含まれなかった。",
+        "source_ids": [
+          "nagano-city-mayor-election-2025-results",
+          "nagano-pref-term-expiry-list",
+          "nagano-city-mayor-profile",
+          "nagano-city-mayor-term-history"
+        ],
+        "location_note": "各出典（2026-12-02に確認）および Wayback Machine の CDX 索引。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "2025年長野市長選挙の選挙公報の安定した一次資料（市公式サイト掲載の公報PDF等）は特定できなかった。公報が存在しないとは判定しない。",
+        "source_ids": [
+          "nagano-city-mayor-election-2025-results"
+        ],
+        "location_note": "市公式サイト・市選管の公表ページ・検索エンジン・Wayback Machine CDX 索引の探索範囲全体。",
+        "decision": "accepted",
+        "review_note": "所在が確認できないため manifesto_source_ids_found は空とし、確度は medium とする。"
+      },
+      {
+        "field": "result_status",
+        "statement": "安定した一次資料が特定できないため、result_status を no_stable_primary_source_found とした。公約レコードは作成していない。",
+        "source_ids": [
+          "nagano-city-mayor-election-2025-results"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "市長選挙の選挙公報の公表形式（市公式サイトへの掲載の有無）自体が未確認であり、市の選挙特設ページの再公開時に再確認する。",
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-manifesto-source-search-gifu-pref-2025",
     "subject_type": "manifesto_source_search",
     "subject_id": "manifesto-source-search-gifu-pref-2025",

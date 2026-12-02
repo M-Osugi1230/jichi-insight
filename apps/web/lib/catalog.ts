@@ -38,6 +38,8 @@ import yamanashiFinanceCatalog from "../../../data/catalog/yamanashi_prefecture_
 import kofuCityFinanceCatalog from "../../../data/catalog/kofu_city_finance_sources.json";
 import fukuiPrefectureFinanceCatalog from "../../../data/catalog/fukui_prefecture_finance_sources.json";
 import fukuiCityFinanceCatalog from "../../../data/catalog/fukui_city_finance_sources.json";
+import naganoPrefectureFinanceCatalog from "../../../data/catalog/nagano_prefecture_finance_sources.json";
+import naganoCityFinanceCatalog from "../../../data/catalog/nagano_city_finance_sources.json";
 import gifuFinanceCatalog from "../../../data/catalog/gifu_prefecture_finance_sources.json";
 import gifuCityFinanceCatalog from "../../../data/catalog/gifu_city_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
@@ -118,6 +120,8 @@ export type MunicipalityKey =
   | "kofu-city"
   | "fukui-prefecture"
   | "fukui-city"
+  | "nagano-prefecture"
+  | "nagano-city"
   | "gifu-prefecture"
   | "gifu-city";
 export type SourceRecord = {
@@ -590,6 +594,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "nagano-prefecture": {
+    name: "長野県", type: "都道府県",
+    summary: "しあわせ信州創造プラン3.0（長野県総合5か年計画、2023〜2027年度）、FY2026一般会計当初予算と阿部守一知事の現任期を確認します。決算の登録は今後の段階で行います。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+  },
+  "nagano-city": {
+    name: "長野市", type: "中核市",
+    summary: "第五次長野市総合計画（2017〜2026年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、荻原健司市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
   "gifu-prefecture": {
     name: "岐阜県", type: "都道府県",
     summary: "「清流の国ぎふ」創生総合戦略（2023〜2027年度）、FY2026一般会計当初予算と江崎禎英知事の現任期を確認します。決算の登録は今後の段階で行います。",
@@ -645,6 +661,8 @@ export const sourceCatalog = [
   ...(kofuCityFinanceCatalog.records as SourceRecord[]),
   ...(fukuiPrefectureFinanceCatalog.records as SourceRecord[]),
   ...(fukuiCityFinanceCatalog.records as SourceRecord[]),
+  ...(naganoPrefectureFinanceCatalog.records as SourceRecord[]),
+  ...(naganoCityFinanceCatalog.records as SourceRecord[]),
   ...(gifuFinanceCatalog.records as SourceRecord[]),
   ...(gifuCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),

@@ -33,8 +33,10 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 73
+    assert len(searches) == 75
     assert {search["executive_term_id"] for search in searches} == {
+        "jp-local-200000-executive-2026-09-01",
+        "jp-local-202011-executive-2025-11-11",
         "jp-local-170003-executive-2026-03-27",
         "jp-local-172014-executive-2026-03-13",
         "jp-local-130001-executive-2024-07-31",
@@ -158,7 +160,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # commission's official election record, as is the Fukui City
     # bulletin in the city election commission's official
     # election record).
-    # Eleven searches remain exceptions:
+    # Twelve searches remain exceptions:
     # Toyota City (the 2024 bulletin is not extant as an official web
     # publication), Asahikawa City (the 2025 bulletin has no official
     # web publication), Sakai City (the 2023 bulletin has no official
@@ -203,13 +205,20 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # the archived captures of the official election page and none
     # appears in the archived records of the commission's document
     # folder; the full search is re-run if a stable primary source
-    # surfaces); in all eleven
+    # surfaces) and Nagano City
+    # (the 2025 bulletin could not be located on the city's current
+    # official pages at stage 1 — the city's election document
+    # folders, as captured in the Wayback Machine, hold only the
+    # turnout and ballot-count files, and no bulletin file or
+    # publication format could be confirmed; the full search is
+    # stage 3); in all twelve
     # cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 11
+    assert len(missing) == 12
     assert {search["executive_term_id"] for search in missing} == {
+        "jp-local-202011-executive-2025-11-11",
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
         "jp-local-232114-executive-2024-02-19",

@@ -43,7 +43,7 @@ def test_nagano_completion_contract_validates():
     assert validate(COMPLETION_SCHEMA, completion) == []
     assert completion["phase"] == 15
     assert completion["status"] == "reviewed_complete"
-    assert completion["official_code"] == "202010"
+    assert completion["official_code"] == "202011"
     assert completion["name_ja"] == "長野市"
     assert completion["completed_at"] == "2026-11-16"
 
@@ -60,11 +60,13 @@ def test_nagano_reviewed_municipality_validates():
     municipality = load(MUNICIPALITY)
 
     assert validate(MUNICIPALITY_SCHEMA, municipality) == []
-    assert municipality["id"] == "jp-local-202010"
+    assert municipality["id"] == "jp-local-202011"
     assert municipality["municipality_type"] == "core_city"
     assert municipality["data_status"] == "reviewed"
     assert municipality["fiscal_years"] == [2024, 2026]
-    assert municipality["last_verified_at"] == "2026-11-16"
+    # Stage 1 (Issue #1265) re-verified the record when it
+    # corrected the official code from 202010 to 202011.
+    assert municipality["last_verified_at"] == "2026-12-02"
 
 
 def test_nagano_common_source_and_plan_review_schemas_validate():
@@ -73,7 +75,7 @@ def test_nagano_common_source_and_plan_review_schemas_validate():
 
     assert validate(SOURCE_CATALOG_SCHEMA, source_catalog) == []
     assert validate(PLAN_REVIEW_SCHEMA, plan_review) == []
-    assert source_catalog["official_code"] == plan_review["official_code"] == "202010"
+    assert source_catalog["official_code"] == plan_review["official_code"] == "202011"
     assert source_catalog["name_ja"] == plan_review["name_ja"] == "長野市"
     assert len(source_catalog["sources"]) == 5
     assert len(plan_review["records"]) == 5
@@ -189,7 +191,9 @@ def test_nagano_progress_keeps_evaluation_and_linkage_explicit():
 
 def test_nagano_fiscal_records_validate_and_keep_exact_states():
     records = load(FISCAL)
-    assert len(records) == 3
+    # Three Phase 15 records plus the FY2026 city tax added
+    # at stage 1 (Issue #1265).
+    assert len(records) == 4
 
     for record in records:
         assert validate(FISCAL_SCHEMA, record) == []
@@ -198,7 +202,7 @@ def test_nagano_fiscal_records_validate_and_keep_exact_states():
 
     by_id = {record["id"]: record for record in records}
 
-    budget = by_id["jp-local-202010-fiscal-2026-total-expenditure"]
+    budget = by_id["jp-local-202011-fiscal-2026-total-expenditure"]
     assert budget["stage"] == "initial_budget"
     # The budget total is published at sen-yen (thousand-yen)
     # precision in the city's official budget book, so the amount
@@ -212,8 +216,8 @@ def test_nagano_fiscal_records_validate_and_keep_exact_states():
     assert "議案第1号" in budget["note"]
     assert "令和8年3月23日" in budget["note"]
 
-    revenue = by_id["jp-local-202010-fiscal-2024-total-revenue"]
-    expenditure = by_id["jp-local-202010-fiscal-2024-total-expenditure"]
+    revenue = by_id["jp-local-202011-fiscal-2024-total-revenue"]
+    expenditure = by_id["jp-local-202011-fiscal-2024-total-expenditure"]
     assert revenue["stage"] == expenditure["stage"] == "settlement"
     # The settlement totals are published at yen precision in the
     # audit commissioners' settlement-review opinion (7監査第40号),
@@ -232,7 +236,7 @@ def test_nagano_evidence_packets_validate_and_match_fiscal_records():
     packets = load(EVIDENCE)
     fiscal_ids = {record["id"] for record in load(FISCAL)}
 
-    assert len(packets) == 3
+    assert len(packets) == 4
     for packet in packets:
         assert validate(EVIDENCE_SCHEMA, packet) == []
         assert packet["subject_id"] in fiscal_ids
@@ -243,7 +247,7 @@ def test_nagano_evidence_packets_validate_and_match_fiscal_records():
     budget_packet = next(
         packet
         for packet in packets
-        if packet["subject_id"] == "jp-local-202010-fiscal-2026-total-expenditure"
+        if packet["subject_id"] == "jp-local-202011-fiscal-2026-total-expenditure"
     )
     # The final cross-check against the budget explanatory
     # materials (事項別明細書) remains an explicit open residual,
@@ -256,7 +260,7 @@ def test_nagano_evidence_packets_validate_and_match_fiscal_records():
     revenue_packet = next(
         packet
         for packet in packets
-        if packet["subject_id"] == "jp-local-202010-fiscal-2024-total-revenue"
+        if packet["subject_id"] == "jp-local-202011-fiscal-2024-total-revenue"
     )
     # The cross-check against the settlement detail book remains
     # an explicit open residual, carried over from the candidate.
@@ -268,7 +272,7 @@ def test_nagano_evidence_packets_validate_and_match_fiscal_records():
     expenditure_packet = next(
         packet
         for packet in packets
-        if packet["subject_id"] == "jp-local-202010-fiscal-2024-total-expenditure"
+        if packet["subject_id"] == "jp-local-202011-fiscal-2024-total-expenditure"
     )
     assert expenditure_packet["open_questions"] == []
 
@@ -338,7 +342,7 @@ def test_nagano_and_previous_twenty_six_are_reviewed_complete_and_matsumoto_is_n
     queue = load(QUEUE)
     by_code = {row["official_code"]: row for row in queue["execution_queue"]}
 
-    nagano = by_code["202010"]
+    nagano = by_code["202011"]
     assert nagano["status"] == "reviewed_complete"
     assert (
         nagano["completion_path"]
