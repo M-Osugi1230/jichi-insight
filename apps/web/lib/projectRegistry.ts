@@ -292,12 +292,22 @@ import kawasakiProjects from "../../../data/reviewed/kawasaki-city/projects.json
 import kawasakiKpis from "../../../data/reviewed/kawasaki-city/project_kpis.json";
 import kawasakiEvidence from "../../../data/reviewed/kawasaki-city/project_evidence_packets.json";
 import { sourceCatalog, type SourceRecord } from "./catalog";
+import fukuiPrefProjectSources from "../../../data/catalog/fukui_prefecture_project_sources.json";
+import fukuiPrefSelection from "../../../data/catalog/fukui_prefecture_priority_project_selection.json";
+import fukuiPrefProjects from "../../../data/reviewed/fukui-prefecture/projects.json";
+import fukuiPrefKpis from "../../../data/reviewed/fukui-prefecture/project_kpis.json";
+import fukuiPrefEvidence from "../../../data/reviewed/fukui-prefecture/project_evidence_packets.json";
+import yamanashiPrefProjectSources from "../../../data/catalog/yamanashi_prefecture_project_sources.json";
+import yamanashiPrefSelection from "../../../data/catalog/yamanashi_prefecture_priority_project_selection.json";
+import yamanashiPrefProjects from "../../../data/reviewed/yamanashi-prefecture/projects.json";
+import yamanashiPrefKpis from "../../../data/reviewed/yamanashi-prefecture/project_kpis.json";
+import yamanashiPrefEvidence from "../../../data/reviewed/yamanashi-prefecture/project_evidence_packets.json";
 import { fukuokaCityProjectData } from "./fukuokaCityProjects";
 import { fukuokaPrefectureProjectData } from "./fukuokaPrefectureProjects";
 import { kitakyushuProjectData, type ProjectRecord, type KpiRecord } from "./kitakyushuProjects";
 import type { EvidencePacket } from "./finance";
 
-export type ProjectArea = "fukuoka-prefecture" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city" | "niigata-city" | "okayama-city" | "niigata-prefecture" | "kumamoto-prefecture" | "okayama-prefecture" | "kumamoto-city" | "fukushima-city" | "yamagata-prefecture" | "akita-city" | "yamagata-city" | "akita-prefecture" | "fukushima-prefecture" | "aomori-city" | "aomori-prefecture" | "iwate-prefecture" | "morioka-city" | "kagawa-prefecture" | "ehime-prefecture" | "takamatsu-city" | "matsuyama-city" | "tokushima-prefecture" | "kochi-city" | "kochi-prefecture" | "tokushima-city" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokyo-prefecture" | "gunma-prefecture" | "ishikawa-prefecture" | "toyama-prefecture";
+export type ProjectArea = "fukuoka-prefecture" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city" | "niigata-city" | "okayama-city" | "niigata-prefecture" | "kumamoto-prefecture" | "okayama-prefecture" | "kumamoto-city" | "fukushima-city" | "yamagata-prefecture" | "akita-city" | "yamagata-city" | "akita-prefecture" | "fukushima-prefecture" | "aomori-city" | "aomori-prefecture" | "iwate-prefecture" | "morioka-city" | "kagawa-prefecture" | "ehime-prefecture" | "takamatsu-city" | "matsuyama-city" | "tokushima-prefecture" | "kochi-city" | "kochi-prefecture" | "tokushima-city" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokyo-prefecture" | "gunma-prefecture" | "ishikawa-prefecture" | "toyama-prefecture" | "fukui-prefecture" | "yamanashi-prefecture";
 type Selection = { updated_at?: string; population?: { description?: string; label?: string }; selection_rule?: { description?: string } | string; rule?: { description?: string } | string; };
 type SetOfProjects = { name: string; projects: ProjectRecord[]; kpis: KpiRecord[]; evidencePackets: EvidencePacket[]; selection: Selection };
 export const projectRegistry: Record<ProjectArea, SetOfProjects> = {
@@ -361,6 +371,8 @@ export const projectRegistry: Record<ProjectArea, SetOfProjects> = {
   "tokyo-prefecture": { name: "東京都", projects: tokyoPrefProjects as ProjectRecord[], kpis: tokyoPrefKpis as KpiRecord[], evidencePackets: tokyoPrefEvidence as EvidencePacket[], selection: tokyoPrefSelection },
   "gunma-prefecture": { name: "群馬県", projects: gunmaPrefProjects as ProjectRecord[], kpis: gunmaPrefKpis as KpiRecord[], evidencePackets: gunmaPrefEvidence as EvidencePacket[], selection: gunmaPrefSelection },
   "ishikawa-prefecture": { name: "石川県", projects: ishikawaPrefProjects as ProjectRecord[], kpis: ishikawaPrefKpis as KpiRecord[], evidencePackets: ishikawaPrefEvidence as EvidencePacket[], selection: ishikawaPrefSelection },
+  "fukui-prefecture": { name: "福井県", projects: fukuiPrefProjects as ProjectRecord[], kpis: fukuiPrefKpis as KpiRecord[], evidencePackets: fukuiPrefEvidence as EvidencePacket[], selection: fukuiPrefSelection },
+  "yamanashi-prefecture": { name: "山梨県", projects: yamanashiPrefProjects as ProjectRecord[], kpis: yamanashiPrefKpis as KpiRecord[], evidencePackets: yamanashiPrefEvidence as EvidencePacket[], selection: yamanashiPrefSelection },
   "toyama-prefecture": { name: "富山県", projects: toyamaPrefProjects as ProjectRecord[], kpis: toyamaPrefKpis as KpiRecord[], evidencePackets: toyamaPrefEvidence as EvidencePacket[], selection: toyamaPrefSelection },
 };
 export function isProjectArea(key: string): key is ProjectArea { return Object.prototype.hasOwnProperty.call(projectRegistry,key); }
@@ -425,4 +437,6 @@ export const projectSourceCatalog: SourceRecord[] = [...sourceCatalog,
   ...(gunmaPrefProjectSources.records as SourceRecord[]),
   ...(ishikawaPrefProjectSources.records as SourceRecord[]),
   ...(toyamaPrefProjectSources.records as SourceRecord[]),
+  ...(fukuiPrefProjectSources.records as SourceRecord[]),
+  ...(yamanashiPrefProjectSources.records as SourceRecord[]),
   ...(takamatsuCityProjectSources.records as SourceRecord[])];
