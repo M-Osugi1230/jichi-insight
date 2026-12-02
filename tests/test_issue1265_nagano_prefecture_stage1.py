@@ -63,7 +63,7 @@ def test_municipality_identity() -> None:
     assert municipality["name_ja"] == "長野県"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["last_verified_at"] == "2026-12-02"
 
 
@@ -177,7 +177,7 @@ def test_finance_source_catalog_shape() -> None:
         ROOT / "data" / "catalog" / "nagano_prefecture_finance_sources.json"
     )
     assert catalog["scope"] == "cluster29-nagano-deep-dive"
-    assert len(catalog["records"]) == 6
+    assert len(catalog["records"]) == 12
     assert all(
         r["municipality_key"] == "nagano-prefecture" for r in catalog["records"]
     )

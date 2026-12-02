@@ -136,6 +136,8 @@ import fukuiCityFiscalEvidence from "../../../data/reviewed/fukui-city/evidence_
 import fukuiCitySettlementEvidence from "../../../data/reviewed/fukui-city/settlement_evidence_packets.json";
 import naganoFiscalRecords from "../../../data/reviewed/nagano-prefecture/fiscal_records.json";
 import naganoFiscalEvidence from "../../../data/reviewed/nagano-prefecture/evidence_packets.json";
+import naganoSettlementRecords from "../../../data/reviewed/nagano-prefecture/settlement_records.json";
+import naganoSettlementEvidence from "../../../data/reviewed/nagano-prefecture/settlement_evidence_packets.json";
 import naganoCityFiscalRecords from "../../../data/reviewed/nagano-city/fiscal_records.json";
 import naganoCitySettlementRecords from "../../../data/reviewed/nagano-city/settlement_records.json";
 import naganoCityFiscalEvidence from "../../../data/reviewed/nagano-city/evidence_packets.json";
@@ -409,7 +411,7 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "fukui-prefecture": [...fukuiFiscalRecords, ...fukuiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "gifu-prefecture": [...gifuFiscalRecords, ...gifuSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "fukui-city": [...fukuiCityFiscalRecords, ...fukuiCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
-  "nagano-prefecture": [...naganoFiscalRecords] as typeof fukuokaPrefectureFinance.records,
+  "nagano-prefecture": [...naganoFiscalRecords, ...naganoSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "nagano-city": [...naganoCityFiscalRecords, ...naganoCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "gifu-city": [...gifuCityFiscalRecords, ...gifuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tokushima-prefecture": [...tokushimaFiscalRecords, ...tokushimaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -486,7 +488,7 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "fukui-prefecture": [...fukuiFiscalEvidence, ...fukuiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "gifu-prefecture": [...gifuFiscalEvidence, ...gifuSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "fukui-city": [...fukuiCityFiscalEvidence, ...fukuiCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
-  "nagano-prefecture": [...naganoFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "nagano-prefecture": [...naganoFiscalEvidence, ...naganoSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "nagano-city": [...naganoCityFiscalEvidence, ...naganoCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "gifu-city": [...gifuCityFiscalEvidence, ...gifuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tokushima-prefecture": [...tokushimaFiscalEvidence, ...tokushimaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
