@@ -2127,19 +2127,23 @@
       "official_document_archive",
       "general_web_search"
     ],
-    "result_status": "no_stable_primary_source_found",
-    "manifesto_source_ids_found": [],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "fukui-city-mayor-election-2023-bulletin"
+    ],
     "checked_source_ids": [
       "fukui-city-mayor-profile",
-      "fukui-city-mayor-election-2023-results"
+      "fukui-city-mayor-election-2023-results",
+      "fukui-city-mayor-election-2023-bulletin"
     ],
     "nonexistence_claim": false,
-    "review_note": "2026年12月2日に、市公式サイトと市選挙管理委員会の公表ページ、検索エンジン、および Wayback Machine の CDX 索引（市公式ドメイン、2023年11月〜2024年1月）を探索したが、2023年12月10日執行の福井市長選挙の選挙公報の公表形式（市公式サイトへの掲載の有無）を確認できなかった。公報が存在しないとは判定しない（nonexistence_claim は false）。段階3で市選挙管理委員会の公表ページと県報の選管告示を再確認する。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "review_note": "段階1（2026年12月2日）では、市公式サイトと市選挙管理委員会の公表ページ、検索エンジン、および Wayback Machine の CDX 索引（市公式ドメイン、2023年11月〜2024年1月）を探索したが、2023年12月10日執行の福井市長選挙の選挙公報の公表形式（市公式サイトへの掲載の有無）を確認できず、no_stable_primary_source_found とした。段階3（2026年12月2日）の再確認では、市選挙管理委員会『選挙の記録』（同選挙の記録）の第10章「選挙公報」（印刷ページ22〜23）に、公報そのものが両候補の欄と裏面を含めて再録されていることを確認した。同記録のPDFは市公式サイトの選挙結果ページから現在も到達可能であり（全42ページ、3,963,873バイト、SHA-256: fdfc2751f117c6ab2168bfe5b4bd6198afd141d127c53bc62b7a7491cdee1356、2026年12月2日取得）、紙面の標題（令和5年12月10日執行 福井市長選挙選挙公報・福井市選挙管理委員会）で市選挙管理委員会発行の公報であることを確認した。再録は候補者から提出された原稿をそのまま掲載した公報の掲載内容そのものであり、川崎市長選挙の先例と同様に、この再録を原典として出典 fukui-city-mayor-election-2023-bulletin を登録した。西行しげる候補欄（印刷ページ22の左側）の3つのテーマの項目6件を公約レコード6件として登録し、本出典は現任期（2023年12月23日〜2027年12月22日）の term の manifesto_source_ids へ接続済みである。公報の単独PDFの市公式サイトでの掲載は、段階3の再確認でも確認できなかった。公報が存在しないとは判定しない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
     "next_actions": [
-      "段階3で市選挙管理委員会の公表ページを確認し、公報の所在を特定する",
-      "所在が特定できれば公報原典から公約を抽出・登録する"
+      "福井市の計画プロジェクト（第8次総合計画の施策・KPI）が登録されれば公約との接続を検討する",
+      "公約の進捗評価が公式に公表されれば progress_state を見直す",
+      "公報の単独PDFが市公式サイトに掲載されれば現行URLを再確認する"
     ],
     "review_status": "reviewed",
-    "confidence": "medium"
+    "confidence": "high"
   }
 ]

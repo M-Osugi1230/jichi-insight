@@ -25,9 +25,11 @@ comparison table, whose six tax items sum to the same
 figure; the revenue items sum to the already-registered
 general account total 137,700,000 thousand yen. The
 publication format of the 2023 election bulletin could not
-be confirmed at stage 1, so the search record stays
+be confirmed at stage 1, so the search record started as
 no_stable_primary_source_found (no nonexistence claim);
-stage 3 re-checks the city election commission's pages.
+stage 3 located the bulletin reproduced in the city election
+commission's official election record and registered it
+(source_registered, six promises; see the stage-3 test).
 """
 from __future__ import annotations
 
@@ -96,9 +98,12 @@ def test_fukui_mayor_term() -> None:
     assert term["term_start"] == "2023-12-23"
     assert term["term_end"] == "2027-12-22"
     assert term["election_date"] == "2023-12-10"
-    # The 2023 bulletin could not be confirmed at stage 1.
-    assert term["manifesto_source_ids"] == []
-    assert len(term["sources"]) == 3
+    # The 2023 bulletin was located and connected at stage 3
+    # (reproduced in the election commission's official record).
+    assert term["manifesto_source_ids"] == [
+        "fukui-city-mayor-election-2023-bulletin"
+    ]
+    assert len(term["sources"]) == 4
 
     packets = load_json("data/entities/executives/evidence_packets.json")
     packet = next(p for p in packets if p["subject_id"] == TERM_ID)
@@ -115,12 +120,16 @@ def test_fukui_mayor_term() -> None:
 def test_fukui_mayor_manifesto_search() -> None:
     # The bulletin's publication format could not be confirmed
     # from the city's current site, search engines, or the
-    # Wayback CDX index at stage 1; no nonexistence claim.
+    # Wayback CDX index at stage 1; at stage 3 the bulletin was
+    # found reproduced in the election commission's official
+    # election record and registered. No nonexistence claim.
     searches = load_json(
         "data/entities/executives/manifesto_source_searches.json"
     )
     search = next(s for s in searches if s["id"] == SEARCH_ID)
     assert search["executive_term_id"] == TERM_ID
-    assert search["result_status"] == "no_stable_primary_source_found"
-    assert search["manifesto_source_ids_found"] == []
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "fukui-city-mayor-election-2023-bulletin"
+    ]
     assert search["nonexistence_claim"] is False
