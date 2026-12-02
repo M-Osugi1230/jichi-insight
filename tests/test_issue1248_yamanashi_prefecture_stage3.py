@@ -332,19 +332,19 @@ def test_search_review_and_term_connection() -> None:
 
 
 def test_totals_grew_by_two_promises_and_one_review() -> None:
-    assert len(load_json("data/entities/executives/promises.json")) == 731
+    assert len(load_json("data/entities/executives/promises.json")) == 737
     assert (
         len(load_json("data/entities/executives/promise_evidence_packets.json"))
-        == 731
+        == 737
     )
-    assert len(load_json("data/entities/executives/manifesto_reviews.json")) == 60
+    assert len(load_json("data/entities/executives/manifesto_reviews.json")) == 61
     assert (
         len(
             load_json(
                 "data/entities/executives/manifesto_review_evidence_packets.json"
             )
         )
-        == 60
+        == 61
     )
 
 

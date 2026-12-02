@@ -153,8 +153,10 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # Kawasaki's bulletin is registered as reprinted in the city
     # election commission's official election record, as is the
     # Yamagata Prefecture bulletin in the prefectural election
-    # commission's official election record).
-    # Twelve searches remain exceptions:
+    # commission's official election record, as is the Fukui City
+    # bulletin in the city election commission's official
+    # election record).
+    # Eleven searches remain exceptions:
     # Toyota City (the 2024 bulletin is not extant as an official web
     # publication), Asahikawa City (the 2025 bulletin has no official
     # web publication), Sakai City (the 2023 bulletin has no official
@@ -199,16 +201,12 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # the archived captures of the official election page and none
     # appears in the archived records of the commission's document
     # folder; the full search is re-run if a stable primary source
-    # surfaces) and Fukui City
-    # (the publication format of the 2023 bulletin could not be
-    # confirmed from the city's current official site, the search
-    # engines, or the Wayback CDX index at stage 1; the full search
-    # is stage 3); in all twelve
+    # surfaces); in all eleven
     # cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 12
+    assert len(missing) == 11
     assert {search["executive_term_id"] for search in missing} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -221,7 +219,6 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-370002-executive-2026-09-05",
         "jp-local-392014-executive-2023-11-30",
         "jp-local-192015-executive-2023-02-02",
-        "jp-local-182010-executive-2023-12-23",
     }
     assert all(search["manifesto_source_ids_found"] == [] for search in missing)
 

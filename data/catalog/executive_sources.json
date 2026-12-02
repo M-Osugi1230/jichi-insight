@@ -1,5 +1,5 @@
 {
-  "version": "0.93.0",
+  "version": "0.94.0",
   "updated_at": "2026-12-02",
   "scope": "pilot",
   "records": [
@@ -4943,6 +4943,20 @@
       "indexed_at": "2026-12-02",
       "review_status": "reviewed",
       "notes": "2023年12月10日執行の福井市長選挙の選挙結果報告書。西行茂44,218票・鈴木宏治41,895票を印字し、合計86,113票が有効投票数と一致することを検算した。無効投票903票、投票率41.16%（当日有権者数211,414人）。当選証書付与日は2023年12月12日。ファイルは99,909バイト、SHA-256: bbd9d50307c0f22f07390149cb6e5f4d41528a937942471ffd609d1ff59dfe12（Issue #1247）。",
+      "confidence": "high"
+    },
+    {
+      "id": "fukui-city-mayor-election-2023-bulletin",
+      "municipality_key": "fukui-city",
+      "organization": "福井市選挙管理委員会",
+      "category": "election",
+      "title": "令和5年12月10日執行 福井市長選挙 選挙公報（福井市選挙管理委員会「選挙の記録」第10章再録）",
+      "url": "https://www.city.fukui.lg.jp/sisei/senkyo/kekka/senkyonokiroku_d/fil/R5sityou.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "公報の単独PDFは市の現行公式サイトでは確認できなかった（2026年12月2日確認）。福井市選挙管理委員会『選挙の記録』（令和5年12月10日執行の福井市長選挙の記録）の第10章「選挙公報」（印刷ページ22〜23）に、公報そのもの（両候補の欄と裏面）が再録されており、市公式サイトの選挙結果ページから現在も到達可能である。同PDFは全42ページ、3,963,873バイト、SHA-256: fdfc2751f117c6ab2168bfe5b4bd6198afd141d127c53bc62b7a7491cdee1356（2026年12月2日取得）。西行しげる候補欄は印刷ページ22の左側。再録ページは画像でありテキスト層からは判読できないため、登録文はPDFの描画画像（全体110dpi・候補者欄300dpi・項目部分の拡大）から転記し複数解像度で照合した。再録は候補者から提出された原稿をそのまま掲載した公報の掲載内容そのものであり、川崎市長選挙の先例と同様に原典として格付けしたため、confidence は high とした。西行しげる候補欄の3つのテーマの項目6件を公約レコード6件として登録し、term へ接続した（Issue #1247）。",
       "confidence": "high"
     }
   ]

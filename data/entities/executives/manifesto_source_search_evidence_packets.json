@@ -3024,20 +3024,31 @@
     "claims": [
       {
         "field": "checked_source_ids",
-        "statement": "市公式の市長プロフィールと県選管の選挙結果報告書を確認した。あわせて市公式サイトの選挙関係ページ、検索エンジン、Wayback Machine の CDX 索引（市公式ドメイン、2023年11月〜2024年1月）を探索した。",
+        "statement": "市公式の市長プロフィールと県選管の選挙結果報告書を確認した。あわせて市公式サイトの選挙関係ページ、検索エンジン、Wayback Machine の CDX 索引（市公式ドメイン、2023年11月〜2024年1月）を探索した。段階3では市選挙管理委員会『選挙の記録』を確認し、第10章「選挙公報」の再録を特定した。",
         "source_ids": [
           "fukui-city-mayor-profile",
-          "fukui-city-mayor-election-2023-results"
+          "fukui-city-mayor-election-2023-results",
+          "fukui-city-mayor-election-2023-bulletin"
         ],
         "location_note": "各出典と探索経路（2026-12-02に確認）。",
         "decision": "accepted",
         "review_note": "確認した出典は checked_source_ids に列挙した。"
       },
       {
-        "field": "result_status",
-        "statement": "2023年市長選挙の選挙公報の公表形式を確認できなかったため、result_status を no_stable_primary_source_found とした。公報が存在しないとは判定しない。",
+        "field": "manifesto_source_ids_found",
+        "statement": "『選挙の記録』第10章「選挙公報」（印刷ページ22〜23）の再録を原典として、出典 fukui-city-mayor-election-2023-bulletin を登録した（記録PDFは全42ページ、3,963,873バイト、SHA-256: fdfc2751f117c6ab2168bfe5b4bd6198afd141d127c53bc62b7a7491cdee1356）。",
         "source_ids": [
-          "fukui-city-mayor-election-2023-results"
+          "fukui-city-mayor-election-2023-bulletin"
+        ],
+        "location_note": "『選挙の記録』第10章「選挙公報」（印刷ページ22〜23）。",
+        "decision": "accepted",
+        "review_note": "再録は公報の掲載内容そのものであり、川崎市長選挙の先例と同様に原典として格付けした。"
+      },
+      {
+        "field": "result_status",
+        "statement": "段階1では公報の公表形式を確認できず no_stable_primary_source_found としたが、段階3の再確認で『選挙の記録』の再録により公報原典を確保できたため、result_status を source_registered とした。公報が存在しないとは判定しない。",
+        "source_ids": [
+          "fukui-city-mayor-election-2023-bulletin"
         ],
         "location_note": "本探索レコード全体。",
         "decision": "accepted",
@@ -3045,7 +3056,7 @@
       }
     ],
     "open_questions": [
-      "市選挙管理委員会の公表ページでの公報掲載の有無は未確認であり、段階3で再確認する。"
+      "公報の単独PDFの市公式サイトでの現行掲載は確認できていない。安定した所在は市選管『選挙の記録』（第10章「選挙公報」）の再録であり、市が公報を再掲載すれば現行URLを再確認する。"
     ],
     "review_status": "reviewed"
   }

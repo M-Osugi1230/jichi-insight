@@ -388,11 +388,12 @@ def test_search_review_and_term_connection() -> None:
 
 
 def test_bulletin_source_registered_from_the_official_page() -> None:
-    # The bulletin source was registered at stage 1; stage 3
-    # adds no catalog record, so the shared ledger is unchanged.
+    # The bulletin source was registered at stage 1; prefecture
+    # stage 3 adds no catalog record. (The Fukui City stage 3
+    # added one record, bringing the shared ledger to 354.)
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.93.0"
-    assert len(catalog["records"]) == 353
+    assert catalog["version"] == "0.94.0"
+    assert len(catalog["records"]) == 354
     by_id = {record["id"]: record for record in catalog["records"]}
     source = by_id[BULLETIN_ID]
     assert source["url"] == BULLETIN_URL
