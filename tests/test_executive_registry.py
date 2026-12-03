@@ -49,7 +49,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 77
+    assert len(terms) == 78
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-200000",
         "jp-local-202011",
@@ -131,13 +131,15 @@ def test_executive_registry_matches_shared_contracts() -> None:
         assert validation_errors("schemas/executive_term.schema.json", term) == []
         # The completed terms in the registry: Ehime's fourth
         # term ended 2026-11-30 and its successor started 2026-12-01
-        # (Issue #706), and Maebashi City's first term ended with
-        # the mayor's resignation on 2025-11-27 before her snap
-        # re-election (Issue #1208). Every other term is still
-        # current, and each municipality+office has at most one
-        # current term.
+        # (Issue #706), Kumamoto City's third term ended 2026-12-02
+        # and its successor started 2026-12-03 (Issue #706), and
+        # Maebashi City's first term ended with the mayor's
+        # resignation on 2025-11-27 before her snap re-election
+        # (Issue #1208). Every other term is still current, and
+        # each municipality+office has at most one current term.
         if term["id"] in (
             "jp-local-380008-executive-2022-12-01",
+            "jp-local-431001-executive-2022-12-03",
             "jp-local-102016-executive-2024-02-28",
         ):
             assert term["status"] == "completed"
@@ -431,15 +433,18 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # inauguration press conference, and the Article 259 proviso
         # chain agrees.
         "jp-local-430005": "2028-04-15",
-        # Kumamoto City's end (2026-12-02) is stated directly in the
-        # Kumamoto Prefectural Election Commission's official list of
-        # mayoral term expiries (as of 2026-11-01); its start
-        # (2022-12-03) follows the Article 259 proviso chain anchored
-        # by that stated expiry, and the two agree. The mayor was
-        # re-elected on 2026-11-15, but the new term (2026-12-03 to
-        # 2030-12-02) had not begun at registration, so only the
-        # current term is registered; the evidence packet records
-        # the 2026 result and the open question.
+        # Kumamoto City's third term end (2026-12-02) is stated
+        # directly in the Kumamoto Prefectural Election Commission's
+        # official list of mayoral term expiries (as of 2026-11-01);
+        # its start (2022-12-03) follows the Article 259 proviso
+        # chain anchored by that stated expiry, and the two agree.
+        # The fourth term's end is looked up by term id below: the
+        # mayor was re-elected on 2026-11-15 and the new term
+        # (2026-12-03 to 2030-12-02) started on 2026-12-03 and is
+        # registered under the Issue #706 cycle; its end follows the
+        # four-year arithmetic from its start, and the evidence
+        # packet keeps the cross-check against the updated
+        # prefectural list as an open question.
         "jp-local-431001": "2026-12-02",
         # Niigata City's end (2030-11-17) follows the Article 259
         # proviso chain: the prefectural election commission's
@@ -679,6 +684,7 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
     # expiry.
     expected_term_ends_by_term = {
         "jp-local-380008-executive-2026-12-01": "2030-11-30",
+        "jp-local-431001-executive-2026-12-03": "2030-12-02",
         "jp-local-102016-executive-2024-02-28": "2025-11-27",
     }
     for term in terms:
@@ -851,6 +857,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
     # by term id.
     expected_term_starts_by_term = {
         "jp-local-380008-executive-2026-12-01": "2026-12-01",
+        "jp-local-431001-executive-2026-12-03": "2026-12-03",
         "jp-local-102016-executive-2024-02-28": "2024-02-28",
     }
     for term in terms:
@@ -1108,6 +1115,15 @@ def test_manifesto_readiness_is_not_confused_with_progress() -> None:
     # on the 2022 election.
     assert by_municipality["jp-local-380008"]["manifesto_source_ids"] == [
         "ehime-pref-governor-election-2026-bulletin",
+    ]
+    # Kumamoto City registers the 2026 bulletin on the fourth
+    # term, which started 2026-12-03 (Issue #706). The list order
+    # puts the fourth term after the third, so the
+    # by_municipality lookup above resolves to the fourth term;
+    # the third term keeps no manifesto source because it rests
+    # on the 2022 election.
+    assert by_municipality["jp-local-431001"]["manifesto_source_ids"] == [
+        "kumamoto-city-mayor-election-2026-bulletin",
     ]
     # Gunma Prefecture registers the 2023 bulletin: it survives
     # on the prefectural election commission's official
