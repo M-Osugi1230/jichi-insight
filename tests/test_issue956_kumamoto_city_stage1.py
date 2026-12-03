@@ -277,8 +277,10 @@ def test_kumamoto_plan_review_unchanged_from_phase13() -> None:
 
 def test_kumamoto_mayor_term_and_votes() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
-    term = next(t for t in terms if t["municipality_id"] == MID)
-    assert term["id"] == "jp-local-431001-executive-2022-12-03"
+    term = next(
+        t for t in terms if t["id"] == "jp-local-431001-executive-2022-12-03"
+    )
+    assert term["municipality_id"] == MID
     assert term["person_name"] == "大西 一史"
     # The start follows the Article 259 proviso chain anchored by
     # the officially stated expiry (the 2022 election was a
@@ -289,13 +291,22 @@ def test_kumamoto_mayor_term_and_votes() -> None:
     # (as of 2026-11-01).
     assert term["term_end"] == "2026-12-02"
     assert term["election_date"] == "2022-11-13"
+    # The third term ended 2026-12-02; it is kept with status
+    # completed now that the fourth term has started (Issue #706).
+    assert term["status"] == "completed"
     # No manifesto connection at stage 1 (the 2022 election bulletin
     # is handled at the promise stage).
     assert term["manifesto_source_ids"] == []
-    # Only the current term is registered: the term won in the
-    # 2026-11-15 election (2026-12-03 to 2030-12-02) had not begun
-    # at registration and must not appear as a term yet.
-    assert len([t for t in terms if t["municipality_id"] == MID]) == 1
+    # The fourth term won in the 2026-11-15 election (2026-12-03
+    # to 2030-12-02) started on 2026-12-03 and is registered under
+    # the Issue #706 cycle.
+    assert len([t for t in terms if t["municipality_id"] == MID]) == 2
+    new_term = next(
+        t for t in terms if t["id"] == "jp-local-431001-executive-2026-12-03"
+    )
+    assert new_term["manifesto_source_ids"] == [
+        "kumamoto-city-mayor-election-2026-bulletin"
+    ]
 
     packets = load_json("data/entities/executives/evidence_packets.json")
     packet = next(p for p in packets if p["subject_id"] == term["id"])
@@ -310,7 +321,10 @@ def test_kumamoto_mayor_term_and_votes() -> None:
         "kumamoto-pref-mayor-term-expiry-list"
     ]
     assert packet["open_questions"]
-    assert "2026-12-03" in packet["open_questions"][0]
+    # The new-term open question is resolved now that the fourth
+    # term is registered (Issue #706); the remaining open question
+    # is the start-date documentation for the third term.
+    assert "2022年12月3日" in packet["open_questions"][0]
 
 
 def test_kumamoto_web_wiring() -> None:

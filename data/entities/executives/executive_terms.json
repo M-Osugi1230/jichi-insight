@@ -679,12 +679,32 @@
     "term_start": "2022-12-03",
     "term_end": "2026-12-02",
     "election_date": "2022-11-13",
-    "status": "current",
+    "status": "completed",
     "manifesto_source_ids": [],
     "review_status": "reviewed",
     "confidence": "high",
     "sources": [
       "kumamoto-city-mayor-election-results-2022",
+      "kumamoto-city-mayor-profile",
+      "kumamoto-pref-mayor-term-expiry-list"
+    ]
+  },
+  {
+    "id": "jp-local-431001-executive-2026-12-03",
+    "municipality_id": "jp-local-431001",
+    "office": "mayor",
+    "person_name": "大西 一史",
+    "term_start": "2026-12-03",
+    "term_end": "2030-12-02",
+    "election_date": "2026-11-15",
+    "status": "current",
+    "manifesto_source_ids": [
+      "kumamoto-city-mayor-election-2026-bulletin"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "kumamoto-city-mayor-election-results-2026",
       "kumamoto-city-mayor-profile",
       "kumamoto-pref-mayor-term-expiry-list"
     ]
