@@ -272,12 +272,11 @@ def test_manifesto_source_search_references_and_evidence_are_complete():
     }
 
     # Kumamoto City's 2026 search (Issue #975) references the term
-    # starting 2026-12-03, which is registered only once it starts
-    # (Issue #706); until then it is a permitted forward reference.
+    # starting 2026-12-03, which was registered once it started
+    # (Issue #706), so it is no longer a forward reference.
     # Ehime Prefecture's 2026 search (Issue #1113) likewise
     # references the term starting 2026-12-01.
     pending_term_ids = {
-        "jp-local-431001-executive-2026-12-03",
         "jp-local-380008-executive-2026-12-01",
     }
     assert {search["executive_term_id"] for search in searches} <= (

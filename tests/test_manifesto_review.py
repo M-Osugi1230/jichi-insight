@@ -20,7 +20,7 @@ def validate(schema_path, value):
 
 def test_manifesto_review_matches_contract_and_preserves_zero_records():
     reviews = load("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 62
+    assert len(reviews) == 64
     bulletin = next(
         review
         for review in reviews
@@ -62,12 +62,11 @@ def test_manifesto_review_has_evidence_and_known_references():
     sources = load("data/catalog/executive_sources.json")["records"]
 
     # Kumamoto City's 2026 review (Issue #975) references the term
-    # starting 2026-12-03, which is registered only once it starts
-    # (Issue #706); until then it is a permitted forward reference.
+    # starting 2026-12-03, which was registered once it started
+    # (Issue #706), so it is no longer a forward reference.
     # Ehime Prefecture's 2026 review (Issue #1129) likewise
     # references the term starting 2026-12-01.
     pending_term_ids = {
-        "jp-local-431001-executive-2026-12-03",
         "jp-local-380008-executive-2026-12-01",
     }
     assert {packet["subject_id"] for packet in packets} == {
