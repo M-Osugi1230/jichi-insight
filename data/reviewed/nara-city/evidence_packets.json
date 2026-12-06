@@ -63,5 +63,49 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-292010-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "奈良市公式の予算概要資料『令和8年度奈良市一般会計予算』の歳入総額欄。",
+        "review_note": "成立額（修正可決後）は登録済みの歳出総額レコードで確認済みであり、同資料の歳入総額が同額であることを確認した。",
+        "source_ids": [
+          "nara-budget-2026",
+          "nara-budget-2026-chart"
+        ],
+        "statement": "2026年度当初予算の一般会計歳入総額は193,425,597千円。"
+      }
+    ],
+    "id": "evidence-nara-city-2026-total-revenue",
+    "open_questions": [
+      "補正予算による変更は当初予算の記録とは別に扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-292010-fiscal-2026-total-revenue",
+    "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "同資料の歳入内訳の市税欄。",
+        "review_note": "資料は千円単位で印字され、歳入総額も登録済みの成立額と一致するため、市税の値を千円単位の確定値と判断した。",
+        "source_ids": [
+          "nara-budget-2026",
+          "nara-budget-2026-chart"
+        ],
+        "statement": "2026年度当初予算の市税は57,764,040千円。"
+      }
+    ],
+    "id": "evidence-nara-city-2026-local-tax",
+    "open_questions": [
+      "補正予算による変更は当初予算の記録とは別に扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-292010-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]

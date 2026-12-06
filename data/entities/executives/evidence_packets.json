@@ -4724,6 +4724,115 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-nara-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-290009-executive-2023-05-03",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "奈良県の現職知事が山下真（1期目）であることを県公式「知事 就任あいさつ」のプロフィール（「令和5年奈良県知事（1期）」）と県選挙管理委員会の開票結果で確認した。現職の荒井正吾らを破っての初当選であり、首長交代があった。",
+        "source_ids": [
+          "nara-pref-governor-profile",
+          "nara-pref-governor-election-2023-tally"
+        ],
+        "location_note": "県公式「知事 就任あいさつ」（県民だより奈良2023年6月号）のプロフィール欄、および県選管「開票結果（候補者別得票数）」の候補者欄。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と1期目であること、首長交代があったことを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は、前任期の満了に伴い2023年4月9日に執行された令和5年奈良県知事選挙（告示2023年3月23日、候補者6名）であり、山下真が266,404票で初当選した。県選挙管理委員会の開票結果（確定）で平木省196,729票・荒井正吾97,033票・尾口五三19,861票・西口伸子13,034票・羽多野貴至6,806票をあわせて照合し、候補者別得票の合計599,867票が総括表の有効投票数と一致することを検算した（無効投票10,060票、投票総数609,927票、投票者数609,947人、当日有権者数1,112,680人、投票率54.82%）。",
+        "source_ids": [
+          "nara-pref-governor-election-2023-tally",
+          "nara-pref-governor-election-2023-summary",
+          "nara-pref-governor-election-2023-page"
+        ],
+        "location_note": "県選管「開票結果（候補者別得票数）」および「開票結果総括表」の県計欄。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値で得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2023年5月3日。開始日を日単位で直接印字した県公式文書は段階1では特定できていない。本選挙は任期満了による選挙であり、前任期の満了日は2023年5月2日（奈良市選挙管理委員会の選挙の記録が「令和5年5月2日任期満了に伴う奈良県知事選挙」と明記）であるため、公職選挙法第259条ただし書により前任期満了日の翌日を開始日とする構成で確定し、その構成をここに記録する。安易な4年加算はしていない。",
+        "source_ids": [
+          "nara-city-gov-election-2023-record"
+        ],
+        "location_note": "奈良市選挙管理委員会「選挙の記録（令和5年4月9日執行 奈良県知事選挙）」の冒頭の記載、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "開始日は構成値であり、前任期満了日の公式明記と第259条ただし書に基づく。開始日を直接印字した文書が公表されれば出典を差し替える。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2027年5月2日である。",
+        "source_ids": [
+          "nara-pref-governor-term-federation-list"
+        ],
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」の奈良県知事欄（令和9年5月2日）。",
+        "decision": "accepted",
+        "review_note": "満了日は連合会一覧の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "当選人告示（県報）の掲載号は段階1では特定していない。得票・任期は県選管の確定資料・連合会一覧・市選管の記録で確定済みであり、告示が特定できれば出典に追加する。",
+      "任期開始日を日単位で直接印字した県公式文書は特定できていない（前任期満了日の明記＋第259条ただし書の構成で確定した）。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-nara-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-292010-executive-2025-07-31",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "奈良市の現職市長が仲川元庸（通称・仲川げん、5期目）であることを市公式「奈良しみんだより令和7年9月号」と市選挙管理委員会の当選者調べで確認した。首長交代はなく、現職が5選した。",
+        "source_ids": [
+          "nara-city-mayor-term-koho",
+          "nara-city-mayor-winners-list"
+        ],
+        "location_note": "市公式「奈良しみんだより令和7年9月号」の特集記事、および市選管「奈良市長選挙当選者調べ」の令和7年の行。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と5期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は、前任期の満了に伴い2025年7月20日に執行された奈良市長選挙（告示2025年7月13日、候補者5名）であり、仲川元庸が93,079票で5選した。市選挙管理委員会の開票結果で山本かずひろ57,141票・中村あつ子14,982票・野沢たくま6,663票・喜多浩子4,673票をあわせて照合し、候補者別得票の合計176,538票が有効投票数と一致することを検算した（無効投票7,482票、投票総数184,020票、当日有権者数292,710人、投票率62.87%）。",
+        "source_ids": [
+          "nara-city-mayor-election-2025-record",
+          "nara-city-mayor-term-koho"
+        ],
+        "location_note": "市選管「選挙の記録（令和7年7月20日執行 奈良市長選挙）」の開票結果、および市公式の選挙結果ページ。",
+        "decision": "accepted",
+        "review_note": "市選管の確定値で得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2025年7月31日。市公式「奈良しみんだより令和7年9月号」が「7月31日から仲川市政の五期目が始まりました」と開始日を直接報じる。本選挙は任期満了による選挙であり、前任期の満了日は2025年7月30日（市選管の選挙の記録が「令和7年7月30日任期満了に伴う奈良市長選挙」と明記）で、公職選挙法第259条ただし書による前任期満了日の翌日からの起算とも一致する。",
+        "source_ids": [
+          "nara-city-mayor-term-koho",
+          "nara-city-mayor-election-2025-record"
+        ],
+        "location_note": "市公式「奈良しみんだより令和7年9月号」の記載、市選管「選挙の記録」の冒頭の記載、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "開始日は市公式広報の日単位の記載があり、第259条ただし書の構成とも一致するため確定する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2029年7月30日である。",
+        "source_ids": [
+          "nara-city-mayor-winners-list"
+        ],
+        "location_note": "市選管「奈良市長選挙当選者調べ」の令和7年の行（任期満了日「令11.7.30」）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "当選人告示の掲載（市報等）は段階1では特定していない。得票・任期は市選管の確定資料と市公式広報で確定済みであり、告示が特定できれば出典に追加する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-wakayama-pref-current-governor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-300004-executive-2025-06-01",

@@ -1,0 +1,71 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "予算書「令和8年度奈良県一般会計予算」（議第1号）の第1条および第1表「歳入歳出予算」の歳入合計欄。",
+    "review_note": "議案説明要旨の概数ではなく予算書の千円単位の印字で確定した。歳入16款の合計が印字総額と一致することを検算した。議決（2026年3月25日「原案可決」、県議会公式の議決結果一覧表の印字どおり）も確認した。",
+    "source_ids": [
+     "nara-pref-budget-2026-book",
+     "nara-pref-assembly-2026-results",
+     "nara-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の一般会計歳入総額は621,987,000千円。"
+   }
+  ],
+  "id": "evidence-nara-prefecture-2026-initial-budget-total-revenue",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-290009-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "同予算書の第1表「歳入歳出予算」の第1款県税の欄および県税11項の内訳。",
+    "review_note": "予算書は千円単位で印字され、県税11項の合計が県税額と一致し、歳入16款の合計も総額と一致するため、県税の値も千円単位の確定値と判断した。議案説明要旨の概数（1,439億円）では登録していない。",
+    "source_ids": [
+     "nara-pref-budget-2026-book",
+     "nara-pref-assembly-2026-results",
+     "nara-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の県税は143,900,000千円。"
+   }
+  ],
+  "id": "evidence-nara-prefecture-2026-initial-budget-local-tax",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-290009-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "同予算書の第1条および第1表「歳入歳出予算」の歳出合計欄。",
+    "review_note": "歳入総額と同額であることを予算書の第1条・第1表で確認した。議決は議決結果一覧表で確認した。",
+    "source_ids": [
+     "nara-pref-budget-2026-book",
+     "nara-pref-assembly-2026-results",
+     "nara-pref-budget-2026-overview"
+    ],
+    "statement": "2026年度当初予算の一般会計歳出総額は621,987,000千円で、歳入総額と同額。"
+   }
+  ],
+  "id": "evidence-nara-prefecture-2026-initial-budget-total-expenditure",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-290009-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record"
+ }
+]

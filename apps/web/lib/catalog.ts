@@ -48,6 +48,8 @@ import wakayamaFinanceCatalog from "../../../data/catalog/wakayama_prefecture_fi
 import wakayamaCityFinanceCatalog from "../../../data/catalog/wakayama_city_finance_sources.json";
 import miePrefectureFinanceCatalog from "../../../data/catalog/mie_prefecture_finance_sources.json";
 import tsuCityFinanceCatalog from "../../../data/catalog/tsu_city_finance_sources.json";
+import naraPrefectureFinanceCatalog from "../../../data/catalog/nara_prefecture_finance_sources.json";
+import naraCityFinanceCatalog from "../../../data/catalog/nara_city_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -134,6 +136,8 @@ export type MunicipalityKey =
   | "tsu-city"
   | "shiga-prefecture"
   | "otsu-city"
+  | "nara-prefecture"
+  | "nara-city"
   | "wakayama-prefecture"
   | "wakayama-city";
 export type SourceRecord = {
@@ -654,6 +658,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "nara-prefecture": {
+    name: "奈良県", type: "都道府県",
+    summary: "奈良県政策集＜令和8年度版＞、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、山下真知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "nara-city": {
+    name: "奈良市", type: "中核市",
+    summary: "奈良市第5次総合計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、仲川元庸市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 56項目（財政レコード5件・決算51件）",
+  },
   "wakayama-prefecture": {
     name: "和歌山県", type: "都道府県",
     summary: "和歌山県総合計画（2025年12月策定、長期構想と前期実施計画2026〜2030年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、宮﨑泉知事の現任期を確認します。",
@@ -717,6 +733,8 @@ export const sourceCatalog = [
   ...(tsuCityFinanceCatalog.records as SourceRecord[]),
   ...(shigaFinanceCatalog.records as SourceRecord[]),
   ...(otsuCityFinanceCatalog.records as SourceRecord[]),
+  ...(naraPrefectureFinanceCatalog.records as SourceRecord[]),
+  ...(naraCityFinanceCatalog.records as SourceRecord[]),
   ...(wakayamaFinanceCatalog.records as SourceRecord[]),
   ...(wakayamaCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),

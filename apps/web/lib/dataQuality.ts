@@ -158,6 +158,14 @@ import otsuCityFiscalRecords from "../../../data/reviewed/otsu-city/fiscal_recor
 import otsuCitySettlementRecords from "../../../data/reviewed/otsu-city/settlement_records.json";
 import otsuCityFiscalEvidence from "../../../data/reviewed/otsu-city/evidence_packets.json";
 import otsuCitySettlementEvidence from "../../../data/reviewed/otsu-city/settlement_evidence_packets.json";
+import naraFiscalRecords from "../../../data/reviewed/nara-prefecture/fiscal_records.json";
+import naraFiscalEvidence from "../../../data/reviewed/nara-prefecture/evidence_packets.json";
+import naraSettlementRecords from "../../../data/reviewed/nara-prefecture/settlement_records.json";
+import naraSettlementEvidence from "../../../data/reviewed/nara-prefecture/settlement_evidence_packets.json";
+import naraCityFiscalRecords from "../../../data/reviewed/nara-city/fiscal_records.json";
+import naraCitySettlementRecords from "../../../data/reviewed/nara-city/settlement_records.json";
+import naraCityFiscalEvidence from "../../../data/reviewed/nara-city/evidence_packets.json";
+import naraCitySettlementEvidence from "../../../data/reviewed/nara-city/settlement_evidence_packets.json";
 import wakayamaFiscalRecords from "../../../data/reviewed/wakayama-prefecture/fiscal_records.json";
 import wakayamaFiscalEvidence from "../../../data/reviewed/wakayama-prefecture/evidence_packets.json";
 import wakayamaSettlementRecords from "../../../data/reviewed/wakayama-prefecture/settlement_records.json";
@@ -362,6 +370,8 @@ const municipalityNames: Record<MunicipalityKey, string> = {
   "gifu-city": "岐阜市",
   "shiga-prefecture": "滋賀県",
   "otsu-city": "大津市",
+  "nara-prefecture": "奈良県",
+  "nara-city": "奈良市",
   "wakayama-prefecture": "和歌山県",
   "wakayama-city": "和歌山市",
   "mie-prefecture": "三重県",
@@ -446,6 +456,8 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "gifu-city": [...gifuCityFiscalRecords, ...gifuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "shiga-prefecture": [...shigaFiscalRecords, ...shigaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "otsu-city": [...otsuCityFiscalRecords, ...otsuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "nara-prefecture": [...naraFiscalRecords, ...naraSettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "nara-city": [...naraCityFiscalRecords, ...naraCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "wakayama-prefecture": [...wakayamaFiscalRecords, ...wakayamaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "wakayama-city": [...wakayamaCityFiscalRecords, ...wakayamaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "mie-prefecture": [...mieFiscalRecords, ...mieSettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -529,6 +541,8 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "gifu-city": [...gifuCityFiscalEvidence, ...gifuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "shiga-prefecture": [...shigaFiscalEvidence, ...shigaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "otsu-city": [...otsuCityFiscalEvidence, ...otsuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "nara-prefecture": [...naraFiscalEvidence, ...naraSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "nara-city": [...naraCityFiscalEvidence, ...naraCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "wakayama-prefecture": [...wakayamaFiscalEvidence, ...wakayamaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "wakayama-city": [...wakayamaCityFiscalEvidence, ...wakayamaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "mie-prefecture": [...mieFiscalEvidence, ...mieSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

@@ -3413,6 +3413,90 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-manifesto-source-search-nara-pref-2023",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-nara-pref-2023",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県選管の投開票速報ページ、開票結果（候補者別得票数）、県公式の知事プロフィールを確認したが、いずれにも選挙公報への導線はない。",
+        "source_ids": [
+          "nara-pref-governor-election-2023-page",
+          "nara-pref-governor-election-2023-tally",
+          "nara-pref-governor-profile"
+        ],
+        "location_note": "各出典（2026-12-07に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報の紙面の複写は第三者サイト（政治山）に存在するが、県選管公式サイトに公報PDFは現存せず、公式URLのアーカイブ保存も特定できなかった。複写は原典として採用しない。",
+        "source_ids": [
+          "nara-pref-governor-election-2023-page"
+        ],
+        "location_note": "県選管の公式サイトおよび一般ウェブ検索の確認結果に基づく。",
+        "decision": "accepted",
+        "review_note": "公報の発行自体は複写で確認できるが、検証可能な公式原典は特定できていない。"
+      },
+      {
+        "field": "result_status",
+        "statement": "検証可能な原典を特定できなかったため、result_status を no_stable_primary_source_found とし、公約レコードは作成しない。",
+        "source_ids": [
+          "nara-pref-governor-election-2023-page"
+        ],
+        "location_note": "探索記録 manifesto-source-search-nara-pref-2023 の review_note に判断の詳細を記載。",
+        "decision": "accepted",
+        "review_note": "不存在の断定はしない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "紙の選挙公報の現物確認はオフライン経路が必要で、本探索の範囲外。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-nara-city-2025",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-nara-city-2025",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市選管の選挙の記録（令和7年7月20日執行 奈良市長選挙）と市公式の選挙結果ページを確認したが、選挙公報への導線はない。",
+        "source_ids": [
+          "nara-city-mayor-election-2025-record"
+        ],
+        "location_note": "各出典（2026-12-07に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "市公式サイトに市長選挙の選挙公報PDFは現存せず、一般ウェブ検索でも公式の公報は特定できなかった。",
+        "source_ids": [
+          "nara-city-mayor-election-2025-record"
+        ],
+        "location_note": "市公式サイトおよび一般ウェブ検索の確認結果に基づく。",
+        "decision": "accepted",
+        "review_note": "検証可能な公式原典は特定できていない。"
+      },
+      {
+        "field": "result_status",
+        "statement": "検証可能な原典を特定できなかったため、result_status を no_stable_primary_source_found とし、公約レコードは作成しない。",
+        "source_ids": [
+          "nara-city-mayor-election-2025-record"
+        ],
+        "location_note": "探索記録 manifesto-source-search-nara-city-2025 の review_note に判断の詳細を記載。",
+        "decision": "accepted",
+        "review_note": "不存在の断定はしない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "紙の選挙公報の現物確認はオフライン経路が必要で、本探索の範囲外。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-manifesto-source-search-wakayama-pref-2025",
     "subject_type": "manifesto_source_search",
     "subject_id": "manifesto-source-search-wakayama-pref-2025",

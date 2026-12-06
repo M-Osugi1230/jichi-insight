@@ -114,7 +114,9 @@ def test_nara_sources_match_the_reviewed_package():
 
 def test_nara_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    # Three Phase 15 records plus the FY2026 revenue total and city
+    # tax records appended at Nara stage 1 (Issue #1303).
+    assert len(records) == 5
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -169,7 +171,9 @@ def test_nara_fiscal_records_match_budget_and_settlement_sources():
 
 def test_nara_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    # Three Phase 15 packets plus the two appended at Nara stage 1
+    # (Issue #1303) for the FY2026 revenue total and city tax.
+    assert len(packets) == 5
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -179,6 +183,8 @@ def test_nara_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-292010-fiscal-2026-total-expenditure",
+        "jp-local-292010-fiscal-2026-total-revenue",
+        "jp-local-292010-fiscal-2026-local-tax",
         "jp-local-292010-fiscal-2024-total-revenue",
         "jp-local-292010-fiscal-2024-total-expenditure",
     }
@@ -280,6 +286,7 @@ def test_nara_finance_sources_are_staged_only():
     assert set(by_id) == {
         "nara-city-home",
         "nara-budget-2026",
+        "nara-budget-2026-chart",
         "nara-settlement-2024",
         "nara-city-mic-settlement-card-fy2022",
         "nara-city-mic-settlement-card-fy2023",

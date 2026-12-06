@@ -41,18 +41,20 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 407
-    assert len({record["id"] for record in catalog["records"]}) == 407
+    assert len(catalog["records"]) == 416
+    assert len({record["id"] for record in catalog["records"]}) == 416
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 84
+    assert len(terms) == 86
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-300004",
         "jp-local-302015",
+        "jp-local-290009",
+        "jp-local-292010",
         "jp-local-240001",
         "jp-local-242012",
         "jp-local-200000",
@@ -676,6 +678,14 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # the construction is recorded in the evidence packet.
         "jp-local-300004": "2029-05-31",
         "jp-local-302015": "2030-08-24",
+        # Nara cluster stage 1 (Issue #1303): the governor's term
+        # end (2027-05-02) is stated directly in the federation of
+        # prefectural election commissions' governor list
+        # (令和9年5月2日); the mayor's term end (2029-07-30) is
+        # stated directly in the city election commission's list
+        # of past winners (令11.7.30).
+        "jp-local-290009": "2027-05-02",
+        "jp-local-292010": "2029-07-30",
         # Kofu City's end (2027-02-01) is stated directly in
         # the Ministry of Internal Affairs and Communications'
         # term-expiry survey (Reiwa 8 edition); its start
@@ -875,6 +885,8 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # 2026-08-24.
         "jp-local-300004": "2025-06-01",
         "jp-local-302015": "2026-08-25",
+        "jp-local-290009": "2023-05-03",
+        "jp-local-292010": "2025-07-31",
         # Kofu City's start (2023-02-02) is the day after the
         # previous term's expiry (2023-02-01) under the
         # Article 259 proviso; the expiry is stated on the
