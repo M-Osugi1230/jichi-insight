@@ -194,3 +194,72 @@ checked at stage 4.
   promotion judgement rests on the owner's 2026-11-15
   delegation to Muse and is not recorded as the owner's own
   review.
+
+## Stage 4 (Issue #1284): prefectural assembly
+
+The assembly package registers the Mie Prefectural Assembly
+(48 statutory seats; term 2023-04-30 to 2027-04-29; the
+roster of 2026-11-16 lists eight groups totalling 47 members
+— Shinsei Mie 18, Liberal Democratic Party 16, LDP
+Prefectural Assembly Group 5, Somo 3, Komeito 2, Japanese
+Communist Party 1, Sanseito 1 and one unaffiliated member;
+eight committees — seven standing committees and the
+steering committee).
+
+Mie sits as a year-round assembly （通年議会）. The
+completed session of fiscal 2025 is the Reiwa 7 regular
+session, opened on 2025-01-20 and closed on 2025-12-22
+(337 days), and it is registered as a single session. All
+255 items decided in that session are registered: 202
+governor bills, six member bills, sixteen FY2024 settlement
+certifications, eighteen petitions, twelve opinion bills
+and one resolution. The printed outcomes are 211 可決，
+nine 同意， thirteen 採択， sixteen 認定， five 不採択 and
+one 否決. No decided item was left pending in the published
+results tables; petitions still under committee review do
+not appear in the tables and are therefore not registered
+(their existence cannot be confirmed from the tables, and
+the follow-up is tracked under Issue #706). The Reiwa 8
+regular session (opened 2026-01-19, still sitting, which
+holds the FY2026 initial budget) is not registered.
+
+Mie publishes per-member votes for every item in its
+monthly results tables (○ for, × against, 議 chair,
+除 recused, － not present, 欠 absent), with the printed
+attendance, voting and for/against totals. The plenary
+votes by push-button; the minutes of all ten vote days of
+the session record the chair announcing the push-button
+vote, and the announced counts agree with the tables, so
+every vote is registered with method "recorded". The
+printed totals were recomputed from the per-member marks
+for all 255 items and agree in every case. The chair
+(Inagaki Akiyoshi until March 2025; Hattori Tomio from
+2025-05-16) does not take part in the vote and is excluded
+from member_votes, following the printed form of the
+tables. Faction votes (1,543 records) are aggregated from
+the member votes; because the faction composition changed
+during the year — the LDP Prefectural Assembly Group split
+from the Liberal Democratic Party by May, Sanseito joined
+in the autumn, two members died in office (Mitani Tetsuo
+on 2025-08-09 and Hirahata Takeshi on 2025-11-14) and four
+by-election winners took their seats — each month's
+aggregation uses that month's faction blocks as printed in
+the tables. Submission dates are not printed in the results
+tables, so submitted_at is null throughout.
+
+FY2025 political activity expenses run on two tracks: a
+faction grant of 150,000 yen per member per month and a
+member grant of 180,000 yen per member per month. The
+registration follows the published units exactly — seven
+faction records and 49 member records (56 in total;
+totals: granted 181,590,000 yen, spent 140,017,104 yen,
+returned 43,070,611 yen). Every unit's category breakdown
+sums to its spent amount, and the returned amount follows
+the printed rule (zero where spending exceeded the grant).
+Sanseito declined the faction grant, which is printed as
+zero across the board and registered as printed. Receipts
+are published online per faction and per member, so
+receipt_access is "online". No committee inspection-trip
+reports could be found on the assembly's website, so no
+inspection trips are registered and the gap is disclosed
+in the disclosure profile.
