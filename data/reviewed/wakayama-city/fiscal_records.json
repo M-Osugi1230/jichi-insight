@@ -61,5 +61,27 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 62155253000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-302015-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-302015",
+    "note": "和歌山市公式『令和8年度 予算内示資料』（市の「一般会計」ページから「令和8年度当初予算」としてリンクされるPDF）p.7「歳入：款別予算額」の第1款市税62,155,253千円（構成比37.5%、前年度60,678,766千円）。歳入22款の合計が一般会計総額165,768,945千円と一致する（検算済み）。議案第31号「令和8年度和歌山市一般会計予算」として令和8年2月定例市議会で2026年3月13日に「可決」され成立した（登録済みの歳出総額レコードと同一議案）。公表精度は千円単位のため千円精度のまま記録する。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "wakayama-budget-2026",
+      "wakayama-budget-2026-naiji"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

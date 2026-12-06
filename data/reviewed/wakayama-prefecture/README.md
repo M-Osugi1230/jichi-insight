@@ -1,0 +1,131 @@
+# Wakayama Prefecture reviewed package
+
+Scope: Wakayama cluster stage 1 (Issue #1304) — entity identity,
+the identity review of the top-level plan (the Wakayama
+Prefecture Comprehensive Plan, adopted December 2025, with its
+long-term vision to 2040 and the first-period implementation
+plan, FY2026-FY2030), the FY2026 general-account initial budget,
+Governor Miyazaki Izumi's current term, the FY2022-FY2024
+ordinary-account settlements (the stage-1 extension), and
+Wakayama City's FY2026 city tax record and Mayor Ozaki Taro's
+current term (the terms live in the shared executive registry;
+the Wakayama City fiscal record itself is appended to the
+existing Phase 15 package under data/reviewed/wakayama-city/).
+Wakayama Prefecture had no earlier reviewed deep-dive package
+in this repository (the Phase 9 plan-target records and the
+prefecture-coverage entry exist separately and are untouched),
+so this package is a new registration standing on the
+prefecture's own published documents alone; nothing was
+replaced. The FY2025 settlement is not registered at this
+stage: its certification in the prefectural assembly is
+checked at stage 4.
+
+- Municipality: 和歌山県 (`jp-local-300004`, official code
+  300004, cross-checked at stage 0 against the corporate
+  number 4000020300004 on the National Tax Agency's
+  corporate-number site).
+- FY2026 initial budget: general account 649,850,951
+  thousand yen and prefectural tax revenue 100,626,400
+  thousand yen. Both exact thousand-yen values are printed
+  in Article 1 and Table 1 of the enacted budget volume
+  published as a supplement to the prefectural gazette
+  extra edition of 3 April 2026 (Notification No. 300,
+  "publication of the resolved budget"); the fifteen revenue
+  items sum to the printed total, and the ten prefectural-tax
+  items sum to the printed tax figure. The bill is Bill
+  No. 1, "FY2026 Wakayama Prefecture General Account
+  Budget"; the Budget Special Committee (16 March 2026)
+  decided unanimously that Bills No. 1-17 should be passed
+  as proposed, and the plenary of 17 March 2026 passed Bill
+  No. 1 as proposed by a standing majority
+  (「原案のとおり可決」, printed in the assembly minutes
+  No. 9). The budget outline is a proposal-stage document,
+  so it is not the source of the registered values.
+- Governor's current term: 2025-06-01 to 2029-05-31 (first
+  term). The election of 1 June 2025 was a vacancy election
+  following the death in office of Governor Kishimoto
+  Shuhei on 15 April 2025; Miyazaki Izumi won with 250,454
+  votes against Matsuzaka Michiko's 47,215 (ballot-paper
+  name; her registered name, Matsuzaka Michiko, is given
+  alongside in the Ministry of Internal Affairs and
+  Communications' results report), and the two candidates'
+  votes sum to the valid-vote total 297,669 (4,890 invalid
+  votes, 302,559 ballots cast, 302,562 voters, turnout
+  39.86 percent, 759,006 eligible voters), cross-checked
+  across the prefectural election commission's final tally,
+  its official election record (Table 15) and the ministry's
+  results report. Because the election filled a vacancy, the
+  term runs from the election day itself under the main text
+  of Article 259 of the Public Offices Election Act; the
+  winner notification and inauguration of 3 June 2025
+  (Election Commission Notification No. 63) are procedural
+  dates, not the term start. The expiry 2029-05-31 is
+  printed directly in the election commission's term-expiry
+  list (as of 1 May 2026) and agrees with the federation of
+  prefectural election commissions' governor list. The
+  acting-governor period served by the vice governor during
+  the vacancy is not registered as a term.
+- FY2022-FY2024 settlements: 51 ordinary-account records
+  (17 metrics x 3 years), each cross-checked between the
+  Ministry of Internal Affairs and Communications'
+  prefectural settlement cards (Wakayama sheet) and the
+  prefecture's fiscal situation collections as published on
+  the ministry's site; every metric agreed across both
+  systems for all three years, and the arithmetic checks
+  (revenue minus expenditure equals the formal balance, the
+  formal balance minus carryover resources equals the real
+  balance, and both breakdowns summing to total
+  expenditure) all pass. The population figures are the
+  Basic Resident Register populations as of 1 January of the
+  following calendar year (the settlement cards' first-row
+  values, matching the collections' summary-table headings).
+  Both systems rest on the same national settlement
+  statistics, so the cross-check detects transcription and
+  aggregation errors but is not an independent verification
+  of the statistics themselves; this limitation is recorded
+  in every settlement evidence packet.
+- Plan identity: the top-level plan is the Wakayama
+  Prefecture Comprehensive Plan, adopted in December 2025.
+  It has two layers: a long-term vision looking ahead to
+  2040 and implementation plans in five-year periods
+  (first period FY2026-FY2030, middle FY2031-FY2035, late
+  FY2036-FY2040), with six policy pillars and two stated
+  future visions. The previous plan was the Wakayama
+  Prefecture Long-term Comprehensive Plan (April 2017 to
+  December 2025). The Phase 9 programme registered 35
+  reviewed target statements under the name "Wakayama
+  Prefecture New Comprehensive Plan"; those records are a
+  separate layer and are untouched.
+- Wakayama City: the FY2026 city tax (62,155,253 thousand
+  yen) is printed in the revenue table by item (p.7) of the
+  city's official FY2026 initial-budget document; the 22
+  revenue items sum to the general-account total
+  165,768,945 thousand yen already registered at Phase 15.
+  Mayor Ozaki Taro's current term runs 2026-08-25 to
+  2030-08-24: the election of 9 August 2026 was a
+  term-expiry election (the incumbent Obana Masahiro retired
+  at the end of his third term), Ozaki won with 30,215 votes
+  in a six-candidate field, and the candidates' votes sum
+  to the valid-vote total 105,964 (2,846 invalid votes,
+  108,814 voters, turnout 37.04 percent, 293,770 eligible
+  voters) on the city election commission's official results
+  page. The start date is stated directly in the mayor's
+  official profile ("inaugurated 25 August") and follows
+  the proviso of Article 259 from the previous term's
+  expiry (24 August 2026, printed in the prefectural
+  election commission's term-expiry list); the expiry
+  2030-08-24 follows from the same construction and is
+  recorded as an open question for cross-checking against
+  the next edition of the term-expiry list, because no
+  post-election official document prints it directly yet.
+- The 2025 governor election bulletin was issued (Election
+  Commission Notifications No. 39 and No. 40 in the
+  prefectural gazette extra edition) but is no longer
+  published on the prefecture's site; it was located as the
+  Wayback Machine's capture of the official URL and its
+  content verified on the printed image, so the governor's
+  manifesto source search is source_registered (promise
+  extraction is stage 3). The 2026 Wakayama City mayoral
+  election bulletin is published on the city's official
+  site and was located at stage 1, so the mayor's search
+  is also source_registered.

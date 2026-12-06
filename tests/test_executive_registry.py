@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 394
-    assert len({record["id"] for record in catalog["records"]}) == 394
+    assert len(catalog["records"]) == 407
+    assert len({record["id"] for record in catalog["records"]}) == 407
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 82
+    assert len(terms) == 84
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-300004",
+        "jp-local-302015",
         "jp-local-240001",
         "jp-local-242012",
         "jp-local-200000",
@@ -663,6 +665,17 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # Commission's election-schedule list (as of 2026-12-04).
         "jp-local-240001": "2029-09-12",
         "jp-local-242012": "2027-04-25",
+        # Wakayama cluster stage 1 (Issue #1304): the governor's
+        # term end (2029-05-31) is stated directly in the
+        # prefectural election commission's term-expiry list
+        # (as of 2026-05-01, R11.5.31); the mayor's term end
+        # (2030-08-24) is constructed under the Article 259
+        # proviso from the previous term's expiry (2026-08-24),
+        # printed in the same list, because no post-election
+        # official document prints the new expiry directly yet;
+        # the construction is recorded in the evidence packet.
+        "jp-local-300004": "2029-05-31",
+        "jp-local-302015": "2030-08-24",
         # Kofu City's end (2027-02-01) is stated directly in
         # the Ministry of Internal Affairs and Communications'
         # term-expiry survey (Reiwa 8 edition); its start
@@ -850,6 +863,18 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # expiry the prefectural commission prints directly.
         "jp-local-240001": "2025-09-13",
         "jp-local-242012": "2023-04-26",
+        # Wakayama cluster stage 1 (Issue #1304): the governor's
+        # start (2025-06-01) is the election day itself: the
+        # 2025 election filled the vacancy left by the
+        # predecessor's death in office, so the main text of
+        # Article 259 applies; the winner notification and
+        # inauguration followed on 2025-06-03. The mayor's
+        # start (2026-08-25) is stated directly in the mayor's
+        # official profile and also follows Article 259's
+        # proviso after the previous term expired on
+        # 2026-08-24.
+        "jp-local-300004": "2025-06-01",
+        "jp-local-302015": "2026-08-25",
         # Kofu City's start (2023-02-02) is the day after the
         # previous term's expiry (2023-02-01) under the
         # Article 259 proviso; the expiry is stated on the
