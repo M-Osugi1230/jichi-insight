@@ -2494,6 +2494,63 @@
     "confidence": "high"
   },
   {
+    "id": "manifesto-source-search-tottori-pref-2023",
+    "executive_term_id": "jp-local-310000-executive-2023-04-13",
+    "searched_at": "2026-12-07",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "tottori-pref-governor-election-2023-bulletin"
+    ],
+    "checked_source_ids": [
+      "tottori-pref-governor-election-2023-record",
+      "tottori-pref-governor-election-2023-tally",
+      "tottori-pref-governor-election-2023-turnout",
+      "tottori-pref-governor-election-2023-winner",
+      "tottori-pref-governor-profile",
+      "tottori-pref-governor-election-2023-bulletin"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2023年4月9日執行の鳥取県知事選挙の選挙公報は、県選挙管理委員会公式「選挙の記録」ページに「知事選挙選挙公報」PDFとして現在も掲載されており、2026年12月7日に取得したファイル（1ページ、1,031,680バイト、SHA-256: b6e0407983619f5d27f12353e1034946bc089b88f3b58bfd477ae0005c374c40）に両候補（平井伸治・福住英行）の欄を確認した。よって result_status を source_registered とし、term の manifesto_source_ids へ接続した。Phase 10 の全国一括探索では本選挙の executive_manifesto ロールは no_stable_primary_source_found と記録されていたが、県選管公式の現存が判明したため、本探索でその記録を更新する。公約の抽出・登録は段階3で行う。候補者の詳細な政策資料が存在しないとは判定しない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "公約の抽出・登録は段階3で選挙公報から行う",
+      "県公式サイトで公報の掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-tottori-city-2026",
+    "executive_term_id": "jp-local-312010-executive-2026-04-15",
+    "searched_at": "2026-12-07",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "candidate_publication_search",
+      "general_web_search"
+    ],
+    "result_status": "no_stable_primary_source_found",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "tottori-city-mayor-election-2026-results",
+      "tottori-city-mayor-profile"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2026年3月29日執行の鳥取市長選挙の選挙公報については、とっとり市報令和8年3月号に「3月23日に本市公式ウェブサイトに掲載」と明記され、市選挙管理委員会も選挙公報の様式及び掲載文の掲載場所を決定しており（令和8年第1回市選挙管理委員会・議案第17号）、発行・掲載自体は確認できる。しかし現在の市公式サイト（選挙結果ページ・選挙管理委員会のページ群）には公報PDFへの導線がなく、選挙結果ページの Wayback Machine 保存版（2026年5月11日保存）にも公報へのリンクはなかった（Wayback の CDX 一括検索は一時障害のため完遂できていない）。以上により、検証可能な原典を現時点で特定できなかったものとして公約は未登録とする。これは選挙公報・公約が存在しないという主張ではない。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "紙の選挙公報の現物（選挙管理委員会の保管分・図書館所蔵）や公式の保存版が特定できれば、原典として登録し直す",
+      "市公式の「市長公約の取組状況」ページ群は補助ソースとして段階3で検討する（正本は選挙公報）"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
     "id": "manifesto-source-search-shimane-pref-2023",
     "executive_term_id": "jp-local-320005-executive-2023-04-30",
     "searched_at": "2026-12-07",

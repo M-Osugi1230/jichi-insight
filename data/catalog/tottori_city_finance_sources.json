@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-12-07",
   "scope": "phase15-core-capital-review",
   "records": [
     {
@@ -128,6 +128,20 @@
       "source_kind": "document",
       "title": "令和6年度 財政状況資料集",
       "url": "https://www.pref.tottori.lg.jp/secure/1420782/01tottori_R6zaiseishryou.xlsx"
+    },
+    {
+      "id": "tottori-budget-2026-overview",
+      "municipality_key": "tottori-city",
+      "organization": "鳥取市",
+      "category": "budget",
+      "title": "資料1 令和8年度予算（案）の概要（鳥取市）",
+      "url": "https://www.city.tottori.lg.jp/uploaded/attachment/43202.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-07",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "令和8年度当初予算（案）の概要資料。歳入表（千円単位）の第1項市税25,185,565千円を印字し、歳入10項目の合計が一般会計総額108,700,000千円と一致する。ファイルは109,044バイト、SHA-256: 0bd1dd916ace288cf3e9697d732b1f04dea97d4ba1fa08b7b92c5461a72a6cce（Issue #1317）。"
     }
   ]
 }

@@ -1,0 +1,68 @@
+[
+ {
+  "account_type": "general",
+  "amount_yen": 396087279000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-310000-fiscal-2026-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "municipality_id": "jp-local-310000",
+  "note": "令和8年度当初予算の一般会計歳入総額。県公式「令和8年度当初予算案の概要・分析」の歳入表（千円単位）に歳入合計396,087,279千円が印字され、歳入16款（県税62,281,800千円・利子割清算金317,000千円・地方消費税清算金34,299,510千円・地方譲与税13,787,267千円・地方特例交付金3,590,827千円・地方交付税159,565,000千円・交通安全対策特別交付金130,000千円・分担金及び負担金403,436千円・使用料及び手数料3,751,492千円・国庫支出金54,192,871千円・財産収入1,251,592千円・寄附金696,897千円・繰入金23,243,972千円・繰越金2,000,000千円・諸収入6,407,615千円・県債30,168,000千円）の合計が同額と一致する（検算済み）。同資料は当初予算案の資料だが、議案第1号「令和8年度鳥取県一般会計予算」は令和8年2月定例会で2026年3月25日に起立採決により賛成33・反対1で「可決」され（議長は採決に参加しない。県議会公式の議決結果で確認）、修正なく成立したため案の値がそのまま成立値となる。なお議案第1号関係の附帯意見は別件として同日に「決定」されているが、予算自体の議決は「可決」である。本予算は平井伸治知事が編成した当初予算である。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-pref-budget-2026-analysis",
+   "tottori-pref-assembly-2026-vote-results"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 62281800000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-310000-fiscal-2026-local-tax",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "municipality_id": "jp-local-310000",
+  "note": "同表の第1款県税62,281,800千円。県税の内訳表は概要・分析には掲載されていないため、内訳の検算は行っていない。議決は議案第1号として2026年3月25日（「可決」、起立採決・賛成33・反対1）。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-pref-budget-2026-analysis",
+   "tottori-pref-assembly-2026-vote-results"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 396087279000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-310000-fiscal-2026-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "municipality_id": "jp-local-310000",
+  "note": "同資料の歳出合計で、歳入総額と同額の396,087,279千円。議決は議案第1号として2026年3月25日（「可決」、起立採決・賛成33・反対1）。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-pref-budget-2026-analysis",
+   "tottori-pref-assembly-2026-vote-results"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]

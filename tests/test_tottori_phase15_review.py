@@ -110,7 +110,7 @@ def test_tottori_sources_match_the_reviewed_package():
 
 def test_tottori_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -165,7 +165,7 @@ def test_tottori_fiscal_records_match_budget_and_settlement_sources():
 
 def test_tottori_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -175,6 +175,8 @@ def test_tottori_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-312010-fiscal-2026-total-expenditure",
+        # Issue #1317 stage 1 gap fill: FY2026 city tax.
+        "jp-local-312010-fiscal-2026-local-tax",
         "jp-local-312010-fiscal-2024-total-revenue",
         "jp-local-312010-fiscal-2024-total-expenditure",
     }
@@ -279,13 +281,15 @@ def test_tottori_progress_review_keeps_annual_review_framework():
 def test_tottori_finance_sources_are_staged_only():
     finance = load(ROOT / "data/catalog/tottori_city_finance_sources.json")
     assert finance["version"] == "0.1.0"
-    assert finance["updated_at"] == "2026-11-19"
+    assert finance["updated_at"] == "2026-12-07"
     assert finance["scope"] == "phase15-core-capital-review"
 
     by_id = {record["id"]: record for record in finance["records"]}
     assert set(by_id) == {
         "tottori-city-home",
         "tottori-budget-2026",
+        # Issue #1317 stage 1 gap fill: FY2026 budget outline.
+        "tottori-budget-2026-overview",
         "tottori-settlement-2024",
         # Issue #691 fiscal-settlement expansion sources.
         "tottori-city-mic-settlement-card-fy2022",

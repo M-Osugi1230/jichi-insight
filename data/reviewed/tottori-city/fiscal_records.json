@@ -61,5 +61,27 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 25185565000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-312010-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-312010",
+    "note": "鳥取市公式「資料1 令和8年度予算（案）の概要」の歳入表（千円単位）の第1項市税25,185,565千円。歳入10項目（市税25,185,565千円・地方交付税26,029,382千円・地方特例交付金309,436千円・地方譲与税等7,306,086千円・分担金・負担金360,992千円・使用料・手数料1,017,618千円・国・県支出金25,724,789千円・財産収入230,588千円・市債4,116,700千円・その他18,418,844千円）の合計が一般会計総額108,700,000千円と一致する（検算済み）。当初予算は議案第6号「令和8年度鳥取市一般会計予算」として2026年3月19日に原案可決され成立しており（登録済みの当初予算総額レコード参照）、案の値がそのまま成立値となる。公表精度は千円単位のため千円精度のまま記録し、円単位を合成していない。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "tottori-budget-2026",
+      "tottori-budget-2026-overview"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

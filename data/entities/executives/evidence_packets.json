@@ -4947,6 +4947,119 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-tottori-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-310000-executive-2023-04-13",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "鳥取県の現職知事が平井伸治（5期目）であることを県公式の知事プロフィール、県選挙管理委員会の選挙の記録（当選人）および都道府県選挙管理委員会連合会の知事一覧で確認した。2007年4月13日の初就任以来の現職であり、首長交代はない。",
+        "source_ids": [
+          "tottori-pref-governor-profile",
+          "tottori-pref-governor-election-2023-winner",
+          "tottori-pref-governor-term-federation-list"
+        ],
+        "location_note": "県公式「知事プロフィール」、県選管「選挙の記録」の当選人欄、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と5期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2023年4月9日に執行された令和5年鳥取県知事選挙（第20回統一地方選挙）であり、平井伸治が200,442票で当選した。県選挙管理委員会「選挙の記録」の当選人・選挙会録で福住英行17,822票をあわせて照合し、候補者別得票の合計218,264票が有効投票数と一致することを検算した（無効投票2,897票（無効投票率1.31%）、投票総数221,161票、投票者数221,164人、投票率48.85%、当日有権者数452,764人、法定得票数54,566.000票）。投票結果の県計とも一致する。",
+        "source_ids": [
+          "tottori-pref-governor-election-2023-winner",
+          "tottori-pref-governor-election-2023-tally",
+          "tottori-pref-governor-election-2023-turnout"
+        ],
+        "location_note": "県選管「選挙の記録」の当選人・選挙会録、開票結果、および投票結果（p.33）の県計欄。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値で得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2023年4月13日である。県選挙管理委員会「県知事・県議会議員の任期満了日等」が知事の任期の起算日をR5.4.13と直接印字する。前任期の満了（2023年4月12日）に引き続く任期満了選挙の構成（公職選挙法第259条ただし書）とも一致する。",
+        "source_ids": [
+          "tottori-pref-term-expiry-list",
+          "tottori-pref-governor-election-2023-winner"
+        ],
+        "location_note": "県選管「県知事・県議会議員の任期満了日等」の知事行。",
+        "decision": "accepted",
+        "review_note": "開始日は県選管一覧の明記値であり、法定の起算とも整合する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2027年4月12日である。県選挙管理委員会「県知事・県議会議員の任期満了日等」が満了日をR9.4.12と直接印字し、都道府県選挙管理委員会連合会の知事一覧も同じ満了日（2027年4月12日）を示す。",
+        "source_ids": [
+          "tottori-pref-term-expiry-list",
+          "tottori-pref-governor-term-federation-list"
+        ],
+        "location_note": "県選管「県知事・県議会議員の任期満了日等」の知事行、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "満了日は県選管一覧の明記値である。"
+      }
+    ],
+    "open_questions": [
+      "平井知事は2026年10月21日に次期知事選挙への不出馬・任期満了での勇退を表明している（報道）。後継知事のtermは2027年の選挙後に別途登録する。",
+      "選挙公報は県選管公式「選挙の記録」ページに現存し登録済みである。公約の抽出・登録は段階3で行う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-tottori-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-312010-executive-2026-04-15",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "鳥取市の現職市長が深澤義彦（4期目）であることを市公式の市長プロフィールおよび市選挙管理委員会の開票結果で確認した。開票結果の候補者欄の表記は投票用紙名の「深沢 よしひこ」であり、市公式プロフィールの氏名表記「深澤 義彦」を登録名とする。",
+        "source_ids": [
+          "tottori-city-mayor-profile",
+          "tottori-city-mayor-election-2026-results"
+        ],
+        "location_note": "市公式「市長プロフィール」および市選管の開票結果の候補者欄。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と4期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2026年3月29日に執行された令和8年鳥取市長選挙（告示2026年3月22日、任期満了に伴う選挙）であり、深澤義彦が27,467票で当選した。市選挙管理委員会の開票結果で柳大地19,626票・大田まさゆき5,769票をあわせて照合し、候補者別得票の合計52,862票が有効投票数と一致することを検算した（無効投票658票（うち白紙402票）、投票者数53,520人（当日33,391人・期日前19,561人・不在者568人）、投票率36.27%、当日有権者数147,577人）。投票率は県選挙管理委員会の一覧の36.27%とも一致する。",
+        "source_ids": [
+          "tottori-city-mayor-election-2026-results",
+          "tottori-city-mayor-term-expiry-list"
+        ],
+        "location_note": "市選管「令和8年鳥取市長選挙の結果」の開票結果PDF、および県選管「市町村長・市町村議会議員の任期満了日等」。",
+        "decision": "accepted",
+        "review_note": "市選管の確定値で得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年4月15日である。市公式「深澤市長4期目就任挨拶」（2026年4月15日更新）が「令和8年4月15日より4期目の鳥取市政の舵取りを担わせていただく」と直接述べる。前任期の満了（2026年4月14日）に引き続く構成とも一致する。",
+        "source_ids": [
+          "tottori-city-mayor-inauguration-greeting",
+          "tottori-city-mayor-term-expiry-list"
+        ],
+        "location_note": "市公式「深澤市長4期目就任挨拶」の冒頭。",
+        "decision": "accepted",
+        "review_note": "開始日は市公式の就任挨拶の明記値である。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年4月14日である。県選挙管理委員会「市町村長・市町村議会議員の任期満了日等」が鳥取市長・深澤義彦（当選4回）の任期満了日をR12.4.14と直接印字する。",
+        "source_ids": [
+          "tottori-city-mayor-term-expiry-list"
+        ],
+        "location_note": "県選管「市町村長・市町村議会議員の任期満了日等」の鳥取市行。",
+        "decision": "accepted",
+        "review_note": "満了日は県選管一覧の明記値である。"
+      }
+    ],
+    "open_questions": [
+      "本市の団体コードはrepoに312010で登録されているが、正しくは312011である（段階0で国税庁法人番号9000020312011により裏取り済み）。是正はIssue #706の専用是正で行い、本termは既存登録の自治体キーjp-local-312010に合わせて登録した。",
+      "2026年市長選挙の選挙公報は発行され市公式ウェブサイトに掲載されたが、現在の公式現存は確認できなかった（探索レコード参照）。公約の登録は原典が特定できた場合に段階3で行う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-shimane-pref-current-governor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-320005-executive-2023-04-30",
