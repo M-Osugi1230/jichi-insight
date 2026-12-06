@@ -254,7 +254,7 @@ def test_review_and_term_connection() -> None:
         record["id"]: record
         for record in load_json("data/entities/executives/manifesto_reviews.json")
     }
-    assert len(reviews) == 65
+    assert len(reviews) == 66
     review = reviews[REVIEW_ID]
     assert_valid("schemas/manifesto_review.schema.json", review)
     assert review["executive_term_id"] == TERM_ID
@@ -270,7 +270,7 @@ def test_review_and_term_connection() -> None:
             "data/entities/executives/manifesto_review_evidence_packets.json"
         )
     }
-    assert len(review_packets) == 65
+    assert len(review_packets) == 66
     packet = review_packets[REVIEW_ID]
     assert_valid("schemas/evidence_packet.schema.json", packet)
     assert packet["id"] == "evidence-toyama-city-2025-manifesto-review"
