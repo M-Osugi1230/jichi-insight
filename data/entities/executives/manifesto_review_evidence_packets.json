@@ -2971,5 +2971,48 @@
       "候補者の政策の全容（二次元コードの案内先を含む）が安定した所在で確認できれば、登録済みの公約文と照合する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-otsu-city-2024-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-252018-2024",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "さとう健司候補欄は公報（全2ページ）の1ページ上部に配置され、全体見出し「夢まち大津 くらしを守り、未来をつくる」の下に5つのグループが置かれる。欄の下部は成田セイリュウ候補欄であり、佐藤候補の記載はない。2ページ目は見出しと候補者欄の枠のみで、候補者の記載はない。",
+        "source_ids": [
+          "otsu-city-mayor-election-2024-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ）の1ページ上部。",
+        "decision": "accepted",
+        "review_note": "候補者欄の位置と構成はPDFの描画画像で確認した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "5つのグループの◆印の箇条書き1件を各1レコードとし、公約レコード23件を作成した。全体見出し、グループ見出し、「4年間の取り組み」の○印の実績14件、略歴、スローガン、URL、氏名・顔写真は登録単位に含めていない。",
+        "source_ids": [
+          "otsu-city-mayor-election-2024-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・1ページ上部のさとう健司候補欄全体。",
+        "decision": "accepted",
+        "review_note": "登録単位は金沢市・富山市・岐阜市の段階3の先例（項目単位）に倣い、見出しの扱いは福岡県知事選挙の先例に倣った。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は大津市選挙管理委員会が発行した公式選挙公報そのものであり、出典優先順位の最上位にあたる。公報PDFは市公式サイトに現存し（2026年12月6日に取得、2,376,064バイト、SHA-256: f9b8fc98c90de0867d46423b94cea7258c7cd1052ecaf01a58109ac152d2c20f）、段階3の再取得でも段階1の登録時とダイジェストが一致した。候補者欄は画像形式でテキスト層からは判読できないため、登録文はPDFの描画画像（全体150dpi・候補者欄300dpi）の目視転記を正とし、複数解像度で照合した。",
+        "source_ids": [
+          "otsu-city-mayor-election-2024-bulletin"
+        ],
+        "location_note": "選挙公報PDF（市公式サイト掲載、全2ページ、SHA-256: f9b8fc98c90de0867d46423b94cea7258c7cd1052ecaf01a58109ac152d2c20f）。",
+        "decision": "accepted",
+        "review_note": "原典性が市選管の公式サイトに現存する公式ファイルで担保できたため confidence は high とした。"
+      }
+    ],
+    "open_questions": [
+      "大津市の総合計画の施策は個別の計画プロジェクトとして未登録のため事業接続は行っていない。対応する事業が登録されれば接続を検討する。（計画レビューは登録済みだが、施策単位のレコードはない。）",
+      "登録単位（グループ内の◆印の箇条書き単位）は金沢市・富山市・岐阜市の段階3の先例に倣った境界判断であり、資料上の項目境界の解釈が変われば見直す。",
+      "候補者の政策の全容（公式サイトに掲載された政策資料を含む）が安定した所在で確認できれば、登録済みの公約文と照合する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
