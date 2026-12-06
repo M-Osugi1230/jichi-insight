@@ -1,0 +1,101 @@
+{
+  "issue": 1304,
+  "municipality_id": "jp-local-300004",
+  "municipality_key": "wakayama-prefecture",
+  "population": {
+    "description": "和歌山県総合計画 実施計画【アクションプラン】（前期、2026〜2030年度）の政策の6つの柱を母集団とする。各柱の冒頭ページには「主な指標」が現在位置・目標位置（2030年度・2040年度）とともに印字され、指標は合計29件（柱別に3・6・6・3・4・7件）。施策は46件で、指標は施策ごとではなく柱ごとに対応づけられるため、登録単位は柱とした。長期構想（第1章）の記述と、施策ごとの詳細・事業は別レイヤーとして母集団に含めない。",
+    "fiscal_year": 2026,
+    "project_count": 6,
+    "source_ids": [
+      "wakayama-pref-plan-page",
+      "wakayama-pref-plan-overview",
+      "wakayama-pref-plan-ch2-action-plan",
+      "wakayama-pref-plan-ch3-promotion"
+    ]
+  },
+  "review_status": "reviewed",
+  "scope": "pilot",
+  "selection_rule": {
+    "description": "選定による抽出は行わず、母集団である6つの柱の全件を、計画の掲載順（柱1→柱6）に登録した。金額順・規模順では選んでいない。各柱のKPIは、その柱の冒頭ページの「主な指標」の全件とした。"
+  },
+  "selections": [
+    {
+      "official_title": "海外の活力を取り込む",
+      "policy_number": 1,
+      "project_id": "jp-local-300004-project-2026-pillar01-global-engagement",
+      "selection_basis": "登録単位は実施計画（前期）の政策の柱であり、母集団6柱の全てを登録対象とした。本柱は6つの柱の第1位（計画の掲載順）。KPIは3件を登録した。",
+      "series_id": "jp-local-300004-project-series-pillar01-global-engagement",
+      "source_ids": [
+        "wakayama-pref-plan-page",
+        "wakayama-pref-plan-overview",
+        "wakayama-pref-plan-ch2-action-plan",
+        "wakayama-pref-plan-ch3-promotion"
+      ]
+    },
+    {
+      "official_title": "人への投資を強化する",
+      "policy_number": 2,
+      "project_id": "jp-local-300004-project-2026-pillar02-human-investment",
+      "selection_basis": "登録単位は実施計画（前期）の政策の柱であり、母集団6柱の全てを登録対象とした。本柱は6つの柱の第2位（計画の掲載順）。KPIは6件を登録した。",
+      "series_id": "jp-local-300004-project-series-pillar02-human-investment",
+      "source_ids": [
+        "wakayama-pref-plan-page",
+        "wakayama-pref-plan-overview",
+        "wakayama-pref-plan-ch2-action-plan",
+        "wakayama-pref-plan-ch3-promotion"
+      ]
+    },
+    {
+      "official_title": "産業の創造力と生産性を高める",
+      "policy_number": 3,
+      "project_id": "jp-local-300004-project-2026-pillar03-industry-productivity",
+      "selection_basis": "登録単位は実施計画（前期）の政策の柱であり、母集団6柱の全てを登録対象とした。本柱は6つの柱の第3位（計画の掲載順）。KPIは6件を登録した。",
+      "series_id": "jp-local-300004-project-series-pillar03-industry-productivity",
+      "source_ids": [
+        "wakayama-pref-plan-page",
+        "wakayama-pref-plan-overview",
+        "wakayama-pref-plan-ch2-action-plan",
+        "wakayama-pref-plan-ch3-promotion"
+      ]
+    },
+    {
+      "official_title": "つながりを拡げて、暮らしを守る",
+      "policy_number": 4,
+      "project_id": "jp-local-300004-project-2026-pillar04-community-life",
+      "selection_basis": "登録単位は実施計画（前期）の政策の柱であり、母集団6柱の全てを登録対象とした。本柱は6つの柱の第4位（計画の掲載順）。KPIは3件を登録した。",
+      "series_id": "jp-local-300004-project-series-pillar04-community-life",
+      "source_ids": [
+        "wakayama-pref-plan-page",
+        "wakayama-pref-plan-overview",
+        "wakayama-pref-plan-ch2-action-plan",
+        "wakayama-pref-plan-ch3-promotion"
+      ]
+    },
+    {
+      "official_title": "誰にでも居場所がある社会をつくる",
+      "policy_number": 5,
+      "project_id": "jp-local-300004-project-2026-pillar05-inclusive-places",
+      "selection_basis": "登録単位は実施計画（前期）の政策の柱であり、母集団6柱の全てを登録対象とした。本柱は6つの柱の第5位（計画の掲載順）。KPIは4件を登録した。",
+      "series_id": "jp-local-300004-project-series-pillar05-inclusive-places",
+      "source_ids": [
+        "wakayama-pref-plan-page",
+        "wakayama-pref-plan-overview",
+        "wakayama-pref-plan-ch2-action-plan",
+        "wakayama-pref-plan-ch3-promotion"
+      ]
+    },
+    {
+      "official_title": "安全な社会基盤を築き、さまざまな脅威から命を守る",
+      "policy_number": 6,
+      "project_id": "jp-local-300004-project-2026-pillar06-safety-foundation",
+      "selection_basis": "登録単位は実施計画（前期）の政策の柱であり、母集団6柱の全てを登録対象とした。本柱は6つの柱の第6位（計画の掲載順）。KPIは7件を登録した。",
+      "series_id": "jp-local-300004-project-series-pillar06-safety-foundation",
+      "source_ids": [
+        "wakayama-pref-plan-page",
+        "wakayama-pref-plan-overview",
+        "wakayama-pref-plan-ch2-action-plan",
+        "wakayama-pref-plan-ch3-promotion"
+      ]
+    }
+  ]
+}

@@ -129,3 +129,68 @@ checked at stage 4.
   election bulletin is published on the city's official
   site and was located at stage 1, so the mayor's search
   is also source_registered.
+
+## Stage 2 (Issue #1304): the plan's policies and KPIs
+
+Stage 2 registers the first-period implementation plan's
+policy structure as projects: the six policy pillars of
+the Wakayama Prefecture Comprehensive Plan's
+Implementation Plan [Action Plan] (first period,
+FY2026-FY2030), each with the "main indicators" printed
+at the head of its chapter-2 section - 29 KPIs in total
+(per pillar: 3, 6, 6, 3, 4, 7). The plan's formal name is
+the Wakayama Prefecture Comprehensive Plan, confirmed by
+the prefecture's official plan page (which states that
+the Wakayama Prefecture Comprehensive Plan was adopted
+in December 2025 as the new guideline for prefectural
+administration), by the booklet's title, and by the
+governor's foreword dated April 2026. The Phase 9
+registration name "Wakayama Prefecture New
+Comprehensive Plan" rests on the plan's common name; it
+is a separate layer and is unchanged, as are its 35
+target statements. Each pillar's measures (46 in total
+across the six pillars) are recorded in full, with their
+fields, in the pillar project's purpose; they are not
+separate registration units because the plan prints its
+indicators per pillar, not per measure. The measure
+details (the 2040 aims and the main measures for the
+five years) and the individual projects under them are
+the annual-management layer, and the long-term vision
+(chapter 1) is the long-term layer - neither is a
+registration target at this stage.
+
+Each KPI's baseline is the printed "current position"
+(with its printed year), and its target is the printed
+2030 target position; the 2040 target position printed
+alongside is recorded in each KPI's definition as the
+long-term layer's target. The printed exceptions are
+registered exactly as printed: healthy life expectancy
+carries a 2035 target and its 2040 column is blank; the
+Sphere-standard stockpiling indicator prints no current
+value (a dash, with a footnote that the items and
+minimum required quantities are not yet settled
+following the July 2025 revision of the Disaster
+Countermeasures Basic Act), so its baseline is marked
+not_published and no value is filled in; and the waiting
+children count, the crime clearance rate and the traffic
+accident count carry verbal targets ("eliminated",
+"higher than the current position", "fewer than the
+current position"), registered as printed strings. The
+greenhouse-gas indicator's printed reduction figures
+are registered as signed values (-27.6 baseline, -46
+target). Composite indicators printed with paired values
+(elementary/junior-high school, male/female) are
+registered with the paired values as printed.
+
+The first-period implementation plan starts in FY2026,
+and the prefecture has published no progress or
+evaluation material for it yet (chapter 3 states the
+promotion framework - citizen participation and
+evaluation/verification - in general terms only). Every
+KPI is therefore registered with assessment
+not_assessable and no actual values, and no prefectural
+rating exists at pillar level; the absence is recorded
+in each project's official evaluation note rather than
+filled in. Pillar-level budgets and single responsible
+departments are not published for the pillars and are
+left unregistered rather than estimated.
