@@ -50,6 +50,8 @@ import miePrefectureFinanceCatalog from "../../../data/catalog/mie_prefecture_fi
 import tsuCityFinanceCatalog from "../../../data/catalog/tsu_city_finance_sources.json";
 import naraPrefectureFinanceCatalog from "../../../data/catalog/nara_prefecture_finance_sources.json";
 import naraCityFinanceCatalog from "../../../data/catalog/nara_city_finance_sources.json";
+import tottoriFinanceCatalog from "../../../data/catalog/tottori_prefecture_finance_sources.json";
+import tottoriCityFinanceCatalog from "../../../data/catalog/tottori_city_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -139,7 +141,9 @@ export type MunicipalityKey =
   | "nara-prefecture"
   | "nara-city"
   | "wakayama-prefecture"
-  | "wakayama-city";
+  | "wakayama-city"
+  | "tottori-prefecture"
+  | "tottori-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -682,6 +686,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "tottori-prefecture": {
+    name: "鳥取県", type: "都道府県",
+    summary: "鳥取県の将来ビジョンと輝く鳥取創造総合戦略（2024〜2027年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、平井伸治知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "tottori-city": {
+    name: "鳥取市", type: "中核市",
+    summary: "第12次鳥取市総合計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、深澤義彦市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -737,6 +753,8 @@ export const sourceCatalog = [
   ...(naraCityFinanceCatalog.records as SourceRecord[]),
   ...(wakayamaFinanceCatalog.records as SourceRecord[]),
   ...(wakayamaCityFinanceCatalog.records as SourceRecord[]),
+  ...(tottoriFinanceCatalog.records as SourceRecord[]),
+  ...(tottoriCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),

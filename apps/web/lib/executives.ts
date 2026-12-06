@@ -149,6 +149,8 @@ const municipalityIdToKey = {
   "jp-local-252018": "otsu-city",
   "jp-local-290009": "nara-prefecture",
   "jp-local-292010": "nara-city",
+  "jp-local-310000": "tottori-prefecture",
+  "jp-local-312010": "tottori-city",
   "jp-local-300004": "wakayama-prefecture",
   "jp-local-302015": "wakayama-city",
   "jp-local-240001": "mie-prefecture",

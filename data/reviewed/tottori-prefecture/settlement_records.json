@@ -1,0 +1,2065 @@
+[
+ {
+  "account_type": "ordinary",
+  "amount_yen": 405728488000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 383422974000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 73631922000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和4年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 22305514000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 8082262000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 14223252000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度繰越財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 6.5,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 218535827000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 62502585000,
+  "breakdown": [
+   {
+    "amount_yen": 4003418000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 10104560000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 48394607000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 616378144000,
+  "breakdown": [
+   {
+    "amount_yen": 368299993000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 248078151000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 87.4,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 8.9,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 129.4,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.27043,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）の住民基本台帳人口（2023年1月1日現在）の値を、鳥取県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 546558,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 838328000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 25049031000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 52342502000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 35918980000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1788242000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 28144279000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 24241531000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 60214680000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 16111871000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 68225188000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 4812046000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 50212379000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2354000,
+    "key": "miscellaneous_payments",
+    "label": "諸支出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 39764000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 310822000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 247239000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 13675098000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 75210000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 104000,
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 191219000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 982107000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 146135850000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 89682115000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 62426651000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 6292905000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 50160830000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 158638631000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 36441474000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 5683627000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 105505423000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 3947136000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 4783748000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 268157000,
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 2009066000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 78648493000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 73836447000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 53757806000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 16461013000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 4812046000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-310000-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和4年度都道府県決算カード』（鳥取県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2022",
+   "tottori-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 389626524000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 370967375000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 74007924000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和5年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 18659149000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 9255002000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 9404147000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度繰越財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 4.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 218367059000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 63541566000,
+  "breakdown": [
+   {
+    "amount_yen": 4003605000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 10138464000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 49399497000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 601478174000,
+  "breakdown": [
+   {
+    "amount_yen": 375986864000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 225491310000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 87.5,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 9.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 131.4,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.26812,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）の住民基本台帳人口（2024年1月1日現在）の値を、鳥取県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 540207,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 906867000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 28272794000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 53599733000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 18515143000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1934592000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 26384814000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 24956027000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 57546449000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 16242853000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 68262094000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 5852686000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 52703199000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1564000,
+    "key": "miscellaneous_payments",
+    "label": "諸支出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 38558000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 374331000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 433394000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 13587391000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 67925000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 22870000,
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 241894000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1022197000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 144806458000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 86112668000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 62983791000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 6043548000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 52650242000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 147509362000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 29638716000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 5608395000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 94236009000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 3993766000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 11867496000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 206881000,
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 1958099000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 78651555000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 72798869000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 50946084000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 17204194000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 5852686000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-310000-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和5年度都道府県決算カード』（鳥取県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2023",
+   "tottori-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 388615120000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 375323514000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 76972437000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和6年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 13291606000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 6811154000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 6480452000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度繰越財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 2.9,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 220592361000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の千円単位の値を円換算し、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 61466029000,
+  "breakdown": [
+   {
+    "amount_yen": 4010366000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 10212122000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 47243541000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 593448533000,
+  "breakdown": [
+   {
+    "amount_yen": 386440395000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 207008138000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 88.1,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 9.5,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 132.8,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の値を、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.28178,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）の住民基本台帳人口（2025年1月1日現在）の値を、鳥取県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 534003,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 1141573000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 27736262000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 53768557000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 17310548000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1590709000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 25656292000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 17779234000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 60001326000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 17153173000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 74880219000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 12660781000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 48435706000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 8671000,
+    "key": "miscellaneous_payments",
+    "label": "諸支出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 40143000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 581895000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 761683000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 14405867000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 64318000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 267581000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1078976000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 147997744000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 93335478000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 64770031000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 6277481000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 48384785000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 141395216000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 25770575000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 5785714000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 94102591000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 3798319000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 9842135000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 201756000,
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 1894126000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 85930554000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 73269773000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 51582491000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 16896122000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 12660781000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-310000-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-310000",
+  "note": "総務省『令和6年度都道府県決算カード』（鳥取県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-prefecture-mic-settlement-card-fy2024",
+   "tottori-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]

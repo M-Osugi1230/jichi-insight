@@ -62,5 +62,27 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-312010-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "市公式「資料1 令和8年度予算（案）の概要」の歳入表の市税欄。",
+        "review_note": "歳入10項目の合計が一般会計総額108,700,000千円と一致することを検算した。当初予算は議案第6号として2026年3月19日に原案可決され成立しているため、案の値を成立値として確定した。",
+        "source_ids": [
+          "tottori-budget-2026",
+          "tottori-budget-2026-overview"
+        ],
+        "statement": "2026年度当初予算の一般会計市税は25,185,565千円。"
+      }
+    ],
+    "id": "evidence-tottori-city-2026-local-tax",
+    "open_questions": [
+      "補正予算による変更は当初予算の記録とは別に扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-312010-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]
