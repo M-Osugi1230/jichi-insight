@@ -46,6 +46,8 @@ import shigaFinanceCatalog from "../../../data/catalog/shiga_prefecture_finance_
 import otsuCityFinanceCatalog from "../../../data/catalog/otsu_city_finance_sources.json";
 import wakayamaFinanceCatalog from "../../../data/catalog/wakayama_prefecture_finance_sources.json";
 import wakayamaCityFinanceCatalog from "../../../data/catalog/wakayama_city_finance_sources.json";
+import shimaneFinanceCatalog from "../../../data/catalog/shimane_prefecture_finance_sources.json";
+import matsueCityFinanceCatalog from "../../../data/catalog/matsue_city_finance_sources.json";
 import miePrefectureFinanceCatalog from "../../../data/catalog/mie_prefecture_finance_sources.json";
 import tsuCityFinanceCatalog from "../../../data/catalog/tsu_city_finance_sources.json";
 import naraPrefectureFinanceCatalog from "../../../data/catalog/nara_prefecture_finance_sources.json";
@@ -139,7 +141,9 @@ export type MunicipalityKey =
   | "nara-prefecture"
   | "nara-city"
   | "wakayama-prefecture"
-  | "wakayama-city";
+  | "wakayama-city"
+  | "shimane-prefecture"
+  | "matsue-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -682,6 +686,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "shimane-prefecture": {
+    name: "島根県", type: "都道府県",
+    summary: "第2期島根創生計画（2025〜2029年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、丸山達也知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "matsue-city": {
+    name: "松江市", type: "中核市",
+    summary: "松江市総合計画『MATSUE DREAMS 2030』、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、上定昭仁市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -737,6 +753,8 @@ export const sourceCatalog = [
   ...(naraCityFinanceCatalog.records as SourceRecord[]),
   ...(wakayamaFinanceCatalog.records as SourceRecord[]),
   ...(wakayamaCityFinanceCatalog.records as SourceRecord[]),
+  ...(shimaneFinanceCatalog.records as SourceRecord[]),
+  ...(matsueCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),

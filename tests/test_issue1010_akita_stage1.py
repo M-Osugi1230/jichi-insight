@@ -309,8 +309,8 @@ def test_source_catalog_registers_only_verified_prefecture_sources() -> None:
 
 def test_executive_catalog_includes_the_akita_sources() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.101.0"
-    assert len(catalog["records"]) == 416
+    assert catalog["version"] == "0.102.0"
+    assert len(catalog["records"]) == 428
     akita = [
         r for r in catalog["records"] if r["municipality_key"] == "akita-prefecture"
     ]
