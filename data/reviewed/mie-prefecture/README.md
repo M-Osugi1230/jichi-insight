@@ -12,6 +12,9 @@ tax record and Mayor Maeba Yasuyuki's current term (the terms
 live in the shared executive registry; the Tsu City fiscal
 record itself is appended to the existing Phase 15 package
 under data/reviewed/tsu-city/).
+Stage 2 (this package's projects / project_kpis /
+project_evidence_packets) registers the plan's measures and
+KPIs as described below.
 Mie Prefecture had no earlier reviewed deep-dive package in
 this repository (the Phase 9 plan-target records and the
 prefecture-coverage entry exist separately and are untouched),
@@ -119,3 +122,40 @@ checked at stage 4.
   mayor's search stays no_stable_primary_source_found with
   no nonexistence claim; stage 3 re-checks the city election
   commission's publications.
+- Stage 2 — the plan's measures and KPIs: all fifty-six
+  measures of the Mie Genki Plan's Chapter 3 policy system
+  (sixteen policies under the vision's four basic directions)
+  and all 198 KPIs printed in the plan book's per-measure KPI
+  tables were registered from the plan book itself (the
+  footnote line in measure 7-2's table is not an indicator
+  and is not counted). Each measure's lead department is
+  registered as printed in the plan book. FY2025 actual
+  values, the prefecture's per-measure overall ratings
+  (A 26 / B 27 / C 3) and its per-KPI evaluations are taken
+  from the FY2026 prefectural report (Reiwa 8 Kensei
+  Report): the evaluations were extracted from the
+  committee-draft full text (June 2026 standing-committee
+  material) as corrected by the prefecture's official change
+  sheet and errata notice — three indicators were corrected
+  (measure 13-2's group-home residents to the confirmed
+  2,944 persons, measure 15-2's waiting children confirmed
+  at 73, and measure 2-3's care-worker count corrected to
+  31,855) — because the formal edition is published in
+  instalments whose full set could not be located; this is
+  recorded in the project source catalog. Every KPI rating
+  was also reconciled with the report's official summary
+  list (all 198 agreed). The prefecture's KPI grades were
+  converted as documented in every KPI definition
+  (a=achieved, b=mostly_achieved, c=partially_achieved,
+  d=not_achieved, undetermined=not_assessable; converted
+  distribution: 122 / 50 / 10 / 11 / 5); no site evaluation
+  was added. The prefecture sets annual targets in each
+  year's report, and for 32 KPIs the current FY2026 target
+  differs from the plan book's printed target; the current
+  official value is registered and both values are
+  documented per KPI. Per-measure budget amounts are not
+  registered at this stage: the report publishes per-measure
+  budget tables and per-capita costs, but no published
+  mapping to individual projects or KPIs, so the amounts are
+  left unlinked with the reason recorded in every project
+  record and evidence packet.

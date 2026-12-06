@@ -1,0 +1,638 @@
+{
+ "issue": 1284,
+ "municipality_id": "jp-local-240001",
+ "municipality_key": "mie-prefecture",
+ "population": {
+  "description": "みえ元気プラン（中期戦略計画、2022年10月策定、計画期間2022年度〜2026年度）第3章「政策・施策」の政策体系を母集団とする。体系は長期ビジョン「強じんな美し国ビジョンみえ」の政策展開の基本方向「四本の柱」のもと16政策・56施策であり、各施策に「施策の目標（めざす姿）」とKPI表が印字される。KPIの母集団は計画書の各施策のKPI表に印字された全指標であり、実数は198件であった（施策7-2のKPI表の脚注行は指標ではないため数えない）。登録単位は施策とし（段階1の plan_review で方針を定め、段階2で計画書第3章により確定）、母集団の56施策の全件を登録した。第2章の「7つの挑戦」は施策を横断するテーマで独自のKPI表を持たないため登録単位としない。Phase 9で登録済みの目標文584件は目標文の登録であり、本登録（施策とKPIの構造化登録）とは重複しない。",
+  "fiscal_year": 2022,
+  "project_count": 56,
+  "source_ids": [
+   "mie-pref-plan-page",
+   "mie-pref-genki-plan-document",
+   "mie-pref-kensei-report-2026-draft"
+  ]
+ },
+ "review_status": "reviewed",
+ "scope": "pilot",
+ "selection_rule": {
+  "description": "選定による抽出は行わず、母集団である第3章の56施策の全件を、計画の掲載順（柱I→IV、政策1→16、施策の掲載順）に登録した。金額順・規模順では選んでいない。各施策のKPIは、計画書の当該施策のKPI表に印字された指標の全件とし、県政レポートの施策評価表と全件突合して198件を登録した（複合指標の構成要素への分割は行っていない）。令和7年度までの実績値・評価は県の令和8年版県政レポートの印字どおりに登録し、県が「未確定」「集計中」とする指標は欠損を明示した。"
+ },
+ "selections": [
+  {
+   "official_title": "災害対応力の充実・強化",
+   "policy_number": 1,
+   "project_id": "jp-local-240001-project-2022-disaster-response-capacity",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策1「防災・減災、県土の強靱化」の施策1-1で、計画の掲載順では第1位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-disaster-response-capacity",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "地域防災力の向上",
+   "policy_number": 2,
+   "project_id": "jp-local-240001-project-2022-community-disaster-resilience",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策1「防災・減災、県土の強靱化」の施策1-2で、計画の掲載順では第2位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-community-disaster-resilience",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "災害に強い県土づくり",
+   "policy_number": 3,
+   "project_id": "jp-local-240001-project-2022-disaster-resilient-land",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策1「防災・減災、県土の強靱化」の施策1-3で、計画の掲載順では第3位。KPIは6件を登録した。",
+   "series_id": "jp-local-240001-project-series-disaster-resilient-land",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "地域医療提供体制の確保",
+   "policy_number": 4,
+   "project_id": "jp-local-240001-project-2022-regional-medical-system",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策2「医療・介護・健康」の施策2-1で、計画の掲載順では第4位。KPIは7件を登録した。",
+   "series_id": "jp-local-240001-project-series-regional-medical-system",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "感染症対策の推進",
+   "policy_number": 5,
+   "project_id": "jp-local-240001-project-2022-infectious-disease-control",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策2「医療・介護・健康」の施策2-2で、計画の掲載順では第5位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-infectious-disease-control",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "介護の基盤整備と人材確保",
+   "policy_number": 6,
+   "project_id": "jp-local-240001-project-2022-long-term-care-foundation",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策2「医療・介護・健康」の施策2-3で、計画の掲載順では第6位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-long-term-care-foundation",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "健康づくりの推進",
+   "policy_number": 7,
+   "project_id": "jp-local-240001-project-2022-health-promotion",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策2「医療・介護・健康」の施策2-4で、計画の掲載順では第7位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-health-promotion",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "犯罪に強いまちづくり",
+   "policy_number": 8,
+   "project_id": "jp-local-240001-project-2022-crime-safe-community",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策3「暮らしの安全」の施策3-1で、計画の掲載順では第8位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-crime-safe-community",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "交通安全対策の推進",
+   "policy_number": 9,
+   "project_id": "jp-local-240001-project-2022-traffic-safety",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策3「暮らしの安全」の施策3-2で、計画の掲載順では第9位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-traffic-safety",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "消費生活の安全確保",
+   "policy_number": 10,
+   "project_id": "jp-local-240001-project-2022-consumer-safety",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策3「暮らしの安全」の施策3-3で、計画の掲載順では第10位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-consumer-safety",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "食の安全・安心と暮らしの衛生の確保",
+   "policy_number": 11,
+   "project_id": "jp-local-240001-project-2022-food-safety-hygiene",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策3「暮らしの安全」の施策3-4で、計画の掲載順では第11位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-food-safety-hygiene",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "脱炭素社会の実現",
+   "policy_number": 12,
+   "project_id": "jp-local-240001-project-2022-decarbonized-society",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策4「環境」の施策4-1で、計画の掲載順では第12位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-decarbonized-society",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "循環型社会の構築",
+   "policy_number": 13,
+   "project_id": "jp-local-240001-project-2022-circular-society",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策4「環境」の施策4-2で、計画の掲載順では第13位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-circular-society",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "自然環境の保全と活用",
+   "policy_number": 14,
+   "project_id": "jp-local-240001-project-2022-natural-environment",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策4「環境」の施策4-3で、計画の掲載順では第14位。KPIは2件を登録した。",
+   "series_id": "jp-local-240001-project-series-natural-environment",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "生活環境の保全",
+   "policy_number": 15,
+   "project_id": "jp-local-240001-project-2022-living-environment",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はI 安全・安心の確保の政策4「環境」の施策4-4で、計画の掲載順では第15位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-living-environment",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "持続可能な観光地づくり",
+   "policy_number": 16,
+   "project_id": "jp-local-240001-project-2022-sustainable-tourism-destinations",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策5「観光・魅力発信」の施策5-1で、計画の掲載順では第16位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-sustainable-tourism-destinations",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "戦略的な観光誘客",
+   "policy_number": 17,
+   "project_id": "jp-local-240001-project-2022-strategic-tourism-attraction",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策5「観光・魅力発信」の施策5-2で、計画の掲載順では第17位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-strategic-tourism-attraction",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "三重の魅力発信",
+   "policy_number": 18,
+   "project_id": "jp-local-240001-project-2022-mie-appeal-communication",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策5「観光・魅力発信」の施策5-3で、計画の掲載順では第18位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-mie-appeal-communication",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "農業の振興",
+   "policy_number": 19,
+   "project_id": "jp-local-240001-project-2022-agriculture-promotion",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策6「農林水産業」の施策6-1で、計画の掲載順では第19位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-agriculture-promotion",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "林業の振興と森林づくり",
+   "policy_number": 20,
+   "project_id": "jp-local-240001-project-2022-forestry-promotion",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策6「農林水産業」の施策6-2で、計画の掲載順では第20位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-forestry-promotion",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "水産業の振興",
+   "policy_number": 21,
+   "project_id": "jp-local-240001-project-2022-fisheries-promotion",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策6「農林水産業」の施策6-3で、計画の掲載順では第21位。KPIは5件を登録した。",
+   "series_id": "jp-local-240001-project-series-fisheries-promotion",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "農山漁村の振興",
+   "policy_number": 22,
+   "project_id": "jp-local-240001-project-2022-farming-mountain-fishing-villages",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策6「農林水産業」の施策6-4で、計画の掲載順では第22位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-farming-mountain-fishing-villages",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "中小企業・小規模企業の振興",
+   "policy_number": 23,
+   "project_id": "jp-local-240001-project-2022-sme-promotion",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策7「産業振興」の施策7-1で、計画の掲載順では第23位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-sme-promotion",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "ものづくり産業の振興",
+   "policy_number": 24,
+   "project_id": "jp-local-240001-project-2022-manufacturing-industry",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策7「産業振興」の施策7-2で、計画の掲載順では第24位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-manufacturing-industry",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "企業誘致の推進と県内再投資の促進",
+   "policy_number": 25,
+   "project_id": "jp-local-240001-project-2022-business-attraction-reinvestment",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策7「産業振興」の施策7-3で、計画の掲載順では第25位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-business-attraction-reinvestment",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "国際展開の推進",
+   "policy_number": 26,
+   "project_id": "jp-local-240001-project-2022-international-expansion",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策7「産業振興」の施策7-4で、計画の掲載順では第26位。KPIは2件を登録した。",
+   "series_id": "jp-local-240001-project-series-international-expansion",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "若者の就労支援・県内定着促進",
+   "policy_number": 27,
+   "project_id": "jp-local-240001-project-2022-youth-employment-retention",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策8「人材の育成・確保」の施策8-1で、計画の掲載順では第27位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-youth-employment-retention",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "多様で柔軟な働き方の推進",
+   "policy_number": 28,
+   "project_id": "jp-local-240001-project-2022-diverse-flexible-workstyles",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策8「人材の育成・確保」の施策8-2で、計画の掲載順では第28位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-diverse-flexible-workstyles",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "市町との連携による地域活性化",
+   "policy_number": 29,
+   "project_id": "jp-local-240001-project-2022-municipal-collaboration-regional-revitalization",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策9「地域づくり」の施策9-1で、計画の掲載順では第29位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-municipal-collaboration-regional-revitalization",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "移住の促進",
+   "policy_number": 30,
+   "project_id": "jp-local-240001-project-2022-migration-promotion",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策9「地域づくり」の施策9-2で、計画の掲載順では第30位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-migration-promotion",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "南部地域の活性化",
+   "policy_number": 31,
+   "project_id": "jp-local-240001-project-2022-southern-region-revitalization",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策9「地域づくり」の施策9-3で、計画の掲載順では第31位。KPIは2件を登録した。",
+   "series_id": "jp-local-240001-project-series-southern-region-revitalization",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "東紀州地域の活性化",
+   "policy_number": 32,
+   "project_id": "jp-local-240001-project-2022-higashi-kishu-revitalization",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策9「地域づくり」の施策9-4で、計画の掲載順では第32位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-higashi-kishu-revitalization",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "社会におけるDXの推進",
+   "policy_number": 33,
+   "project_id": "jp-local-240001-project-2022-societal-dx",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策10「デジタル社会の推進」の施策10-1で、計画の掲載順では第33位。KPIは2件を登録した。",
+   "series_id": "jp-local-240001-project-series-societal-dx",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "行政サービスのDX推進",
+   "policy_number": 34,
+   "project_id": "jp-local-240001-project-2022-administrative-dx",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策10「デジタル社会の推進」の施策10-2で、計画の掲載順では第34位。KPIは2件を登録した。",
+   "series_id": "jp-local-240001-project-series-administrative-dx",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "道路・港湾整備の推進",
+   "policy_number": 35,
+   "project_id": "jp-local-240001-project-2022-roads-ports-infrastructure",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策11「交通・暮らしの基盤」の施策11-1で、計画の掲載順では第35位。KPIは8件を登録した。",
+   "series_id": "jp-local-240001-project-series-roads-ports-infrastructure",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "公共交通の確保・充実",
+   "policy_number": 36,
+   "project_id": "jp-local-240001-project-2022-public-transport",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策11「交通・暮らしの基盤」の施策11-2で、計画の掲載順では第36位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-public-transport",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "安全で快適な住まいまちづくり",
+   "policy_number": 37,
+   "project_id": "jp-local-240001-project-2022-safe-comfortable-housing-towns",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策11「交通・暮らしの基盤」の施策11-3で、計画の掲載順では第37位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-safe-comfortable-housing-towns",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "水の安定供給と土地の適正な利用",
+   "policy_number": 38,
+   "project_id": "jp-local-240001-project-2022-stable-water-supply-land-use",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はII 活力ある産業・地域づくりの政策11「交通・暮らしの基盤」の施策11-4で、計画の掲載順では第38位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-stable-water-supply-land-use",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "人権が尊重される社会づくり",
+   "policy_number": 39,
+   "project_id": "jp-local-240001-project-2022-human-rights-society",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策12「人権・ダイバーシティ」の施策12-1で、計画の掲載順では第39位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-human-rights-society",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "ダイバーシティと女性活躍の推進",
+   "policy_number": 40,
+   "project_id": "jp-local-240001-project-2022-diversity-womens-advancement",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策12「人権・ダイバーシティ」の施策12-2で、計画の掲載順では第40位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-diversity-womens-advancement",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "多文化共生の推進",
+   "policy_number": 41,
+   "project_id": "jp-local-240001-project-2022-multicultural-coexistence",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策12「人権・ダイバーシティ」の施策12-3で、計画の掲載順では第41位。KPIは2件を登録した。",
+   "series_id": "jp-local-240001-project-series-multicultural-coexistence",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "地域福祉の推進",
+   "policy_number": 42,
+   "project_id": "jp-local-240001-project-2022-community-welfare",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策13「福祉」の施策13-1で、計画の掲載順では第42位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-community-welfare",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "障がい者福祉の推進",
+   "policy_number": 43,
+   "project_id": "jp-local-240001-project-2022-disability-welfare",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策13「福祉」の施策13-2で、計画の掲載順では第43位。KPIは5件を登録した。",
+   "series_id": "jp-local-240001-project-series-disability-welfare",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "未来の礎となる力の育成",
+   "policy_number": 44,
+   "project_id": "jp-local-240001-project-2022-foundational-skills",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策14「教育」の施策14-1で、計画の掲載順では第44位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-foundational-skills",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "未来を創造し社会の担い手となる力の育成",
+   "policy_number": 45,
+   "project_id": "jp-local-240001-project-2022-future-creating-skills",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策14「教育」の施策14-2で、計画の掲載順では第45位。KPIは5件を登録した。",
+   "series_id": "jp-local-240001-project-series-future-creating-skills",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "特別支援教育の推進",
+   "policy_number": 46,
+   "project_id": "jp-local-240001-project-2022-special-needs-education",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策14「教育」の施策14-3で、計画の掲載順では第46位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-special-needs-education",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "いじめや暴力のない学びの場づくり",
+   "policy_number": 47,
+   "project_id": "jp-local-240001-project-2022-bullying-free-learning",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策14「教育」の施策14-4で、計画の掲載順では第47位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-bullying-free-learning",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "誰もが安心して学べる教育の推進",
+   "policy_number": 48,
+   "project_id": "jp-local-240001-project-2022-secure-learning-for-all",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策14「教育」の施策14-5で、計画の掲載順では第48位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-secure-learning-for-all",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "学びを支える教育環境の整備",
+   "policy_number": 49,
+   "project_id": "jp-local-240001-project-2022-learning-environment",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIII 共生社会の実現の政策14「教育」の施策14-6で、計画の掲載順では第49位。KPIは6件を登録した。",
+   "series_id": "jp-local-240001-project-series-learning-environment",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "子どもが豊かに育つ環境づくり",
+   "policy_number": 50,
+   "project_id": "jp-local-240001-project-2022-child-rich-environment",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIV 未来を拓くひとづくりの政策15「子ども」の施策15-1で、計画の掲載順では第50位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-child-rich-environment",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "幼児教育・保育の充実",
+   "policy_number": 51,
+   "project_id": "jp-local-240001-project-2022-early-childhood-education-care",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIV 未来を拓くひとづくりの政策15「子ども」の施策15-2で、計画の掲載順では第51位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-early-childhood-education-care",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "児童虐待の防止と社会的養育の推進",
+   "policy_number": 52,
+   "project_id": "jp-local-240001-project-2022-child-abuse-prevention-social-care",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIV 未来を拓くひとづくりの政策15「子ども」の施策15-3で、計画の掲載順では第52位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-child-abuse-prevention-social-care",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "結婚・妊娠・出産の支援",
+   "policy_number": 53,
+   "project_id": "jp-local-240001-project-2022-marriage-pregnancy-childbirth-support",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIV 未来を拓くひとづくりの政策15「子ども」の施策15-4で、計画の掲載順では第53位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-marriage-pregnancy-childbirth-support",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "文化と生涯学習の振興",
+   "policy_number": 54,
+   "project_id": "jp-local-240001-project-2022-culture-lifelong-learning",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIV 未来を拓くひとづくりの政策16「文化・スポーツ」の施策16-1で、計画の掲載順では第54位。KPIは3件を登録した。",
+   "series_id": "jp-local-240001-project-series-culture-lifelong-learning",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "競技スポーツの推進",
+   "policy_number": 55,
+   "project_id": "jp-local-240001-project-2022-competitive-sports",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIV 未来を拓くひとづくりの政策16「文化・スポーツ」の施策16-2で、計画の掲載順では第55位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-competitive-sports",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  },
+  {
+   "official_title": "地域スポーツと障がい者スポーツの推進",
+   "policy_number": 56,
+   "project_id": "jp-local-240001-project-2022-community-and-para-sports",
+   "selection_basis": "登録単位はみえ元気プラン第3章の施策であり、母集団56施策の全てを登録対象とした。本施策はIV 未来を拓くひとづくりの政策16「文化・スポーツ」の施策16-3で、計画の掲載順では第56位。KPIは4件を登録した。",
+   "series_id": "jp-local-240001-project-series-community-and-para-sports",
+   "source_ids": [
+    "mie-pref-genki-plan-document",
+    "mie-pref-kensei-report-2026-draft"
+   ]
+  }
+ ]
+}
