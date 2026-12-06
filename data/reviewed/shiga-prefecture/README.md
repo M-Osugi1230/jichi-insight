@@ -190,3 +190,53 @@ Policy-level budgets and single responsible departments are
 not published per policy and are left unregistered rather
 than apportioned; the measures' departments are printed in
 the plan and are recorded in each project's purpose.
+
+## Stage 3 (Issue #1285): the governor's promises
+
+Stage 3 registers Governor Mikazuki Taizo's promises from
+the 2026 gubernatorial election bulletin and links them to
+the stage-2 plan policies.
+
+- Source and provenance: the bulletin is the printed-image
+  PDF the prefectural election commission publishes on its
+  candidate-information page (the candidates' submitted
+  manuscripts printed as submitted). The file was
+  re-downloaded at stage 3 and is byte-identical to the
+  stage-1 record (6,859,615 bytes, SHA-256:
+  59f59111c3e3a2cbbbe2803f3e34f88f669fc4a2c538912d9bc5060d68dfa5da).
+  The PDF carries no text layer, so the registered texts
+  were transcribed visually from the printed image and
+  re-checked against enlarged crops.
+- Registration unit: Mikazuki's panel (page 2, upper half)
+  states its commitments as bullet-marked items under six
+  section headings ("Health of people", "Health of society
+  and the economy", "Health of nature", "Developing
+  people", "Health of the next generation", and "Building
+  the foundations of 'Healthy Shiga, living together'") --
+  30 items in total, counting the two pairs of items printed
+  side by side on one line as two items each -- plus a
+  circular badge, "Emergency response for livelihoods and
+  the economy, in light of the Middle East situation and
+  price rises", which states a concrete response commitment
+  and is registered as one record with its preamble: 31
+  records in total. The panel's slogans, the website/QR
+  notice, the calligraphy and the career profile are not
+  records. No item states a numeric target, a deadline or
+  a funding method, so every record is a directional
+  commitment, and no official progress evaluation of the
+  individual bulletin items has been published (the plan's
+  implementation status report publishes progress
+  categories for the plan's policy targets, not for the
+  bulletin items; the term also began only on 2026-07-20),
+  so every record is not_assessable.
+- Plan links: 26 of the 31 promises are linked
+  bidirectionally to 12 of the plan's 13 policies (29
+  pairs), as inferred links from the item and policy
+  wording; no official promise-to-policy mapping has been
+  published. Policy 10 (sustainable agriculture, forestry
+  and fisheries) has no bulletin counterpart and stays
+  unlinked, as do five promises with no corresponding
+  policy (the peace item, the emergency-response badge,
+  and the three governance items of the foundations
+  section), with the positions recorded in the review
+  evidence packet.
