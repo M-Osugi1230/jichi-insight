@@ -240,3 +240,74 @@ the stage-2 plan policies.
   and the three governance items of the foundations
   section), with the positions recorded in the review
   evidence packet.
+
+## Stage 4 (Issue #1285): prefectural assembly
+
+The assembly package registers the Shiga Prefectural Assembly
+(44 statutory seats, 43 current members with one vacancy; term
+2023-04-30 to 2027-04-29; seven roster groups of
+21/10/3/2/2/2/3 members; eleven committees — five standing,
+the steering committee and five special committees including
+the settlement special committee) and two regular meetings
+of the 2026 annual session.
+
+The February 2026 regular meeting (2026-02-16 to 2026-03-19)
+is registered in full: 94 items — 79 governor bills (the
+sixteen FY2026 initial budgets including Bill No. 2, the
+general account budget; 28 ordinance bills; the FY2025
+supplementary budgets and other items; and three personnel
+consents), two member bills (the growth-industry ordinance
+proposed by a special committee chair and the assembly
+committee ordinance amendment added to the closing day's
+agenda), five opinion bills, one resolution and seven
+petitions, all seven rejected. The September 2026 regular
+meeting (2026-09-17 to 2026-10-15) adds 44 items — 34
+governor bills (three supplementary budgets, eight ordinance
+bills, sixteen other items, the six FY2025 settlement
+certifications, the surplus-disposal item and one personnel
+consent), five opinion bills and five petitions (one adopted).
+
+The six FY2025 settlement certifications and the
+surplus-disposal item were decided on 2026-11-27 at the
+November regular meeting, after the settlement special
+committee's review; their votes are registered under the
+September meeting's proposals (the Fukui model), so no
+proposal is pending. Because the November meeting is still
+in session and its minutes are unpublished, those seven
+votes carry method "unknown" and are tracked for
+confirmation under Issue #706.
+
+Shiga publishes a per-member vote table for every plenary
+decision day (marks for each member, with the chair shown as
+「議」 and non-participation as 「―」, plus the printed
+attendance, voter, for and against counts). All 138 items
+have a per-member vote record whose marks reconcile exactly
+with the printed counts, and faction votes are aggregated
+from the member votes. The plenary minutes of the four
+decision days of the two meetings (13 and 19 March, 25
+September and 15 October 2026) were cross-checked against
+the tables: every item was decided by standing vote
+（起立）, as the assembly's rules provide, so the 131 votes
+of those days are registered with method "standing".
+Petitions are voted on as committee reports; for the eleven
+rejected petitions the marks are converted to positions on
+the petition itself, as in the Gifu precedent.
+
+FY2025 political activity expenses are registered for all
+48 published units (six factions and 42 members). The grant
+is 300,000 yen per member per month for faction members,
+split between the faction and its members as each faction
+decides, and 200,000 yen per month for unaffiliated members.
+Every report reconciles: the category breakdown sums to the
+printed total, and income minus spending (floored at zero)
+equals the printed remainder, for all 48 units (totals:
+income 146,470,344 yen including 70,344 yen of interest,
+spent 127,774,280 yen, returned 20,946,074 yen; the
+difference between income minus spending and the returned
+total is the excess borne by members whose spending
+exceeded their grant). Reports and their receipts are
+published online in combined PDFs. One member who resigned
+in September 2025 filed a half-year report taken from the
+printed account book. No committee inspection-trip reports
+are published by the assembly, so no inspection trips are
+registered.
