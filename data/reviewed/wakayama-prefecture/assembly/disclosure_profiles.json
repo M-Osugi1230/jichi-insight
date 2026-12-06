@@ -1,0 +1,87 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-300004-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-300004-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "選挙区別議員名簿（令和8年9月29日現在）が公式サイトで公開されている（定数42人・現員42人、議長 堀龍雄・副議長 佐藤武治）。",
+    "source_url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213187.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派名簿（令和8年9月15日現在）で9区分42人の構成が公開されている。会期時点の構成は会派別賛否表の欄と会議録の出席記録で確認した（2月定例会は39人・8区分、9月定例会は42人・9区分）。",
+    "source_url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154525.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "委員会名簿で常任委員会6・議会運営委員会・予算特別委員会・決算特別委員会ほかの構成が公開されている。",
+    "source_url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00155208.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "会期ごとに議案一覧・採決結果のページで議案の件名・付託委員会・採決結果・採決月日が公表されている。本登録は令和8年2月定例会（2026-02-19〜2026-03-17）と令和8年9月定例会（2026-09-08〜2026-09-29）の議案等110件。",
+    "source_url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00221625.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会期ごとに「議案等に対する各会派の賛否の状況」（PDF）で会派別の賛否（○賛成・×反対・△一部賛成一部反対・－欠席）が公表されている。人事案件（議案第125号）は賛成多数とのみ表示され、継続審査の決算認定2件は掲載されていない。",
+    "source_url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00221625_d/fil/sanpi.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別の賛否は県議会から公表されていない。公表範囲は会派別の賛否までであるため、議員別賛否は登録せず、公表されていないこと自体を登録した（未公表の賛否の復元は行っていない）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度政務活動費の収支報告書が公式サイトで公開されている（会派分8会派・議員分42人）。議員分の交付額は月額27万円（年額324万円）が基本で、在職期間に応じた額の報告書がある。領収書の公表は確認できなかった。",
+    "source_url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00220641.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "政務活動費の領収書が県議会公式サイトで公表されていることは確認できなかった。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "視察報告書が県議会公式サイトで公表されていることは確認できなかったため、視察記録は登録していない（未公表であること自体を記録）。会議録には議員派遣の決定や視察報告への言及があるが、報告書自体の公表形式は確認できなかった。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "本会議の会議録全文が県議会公式サイト（gijiroku配下）で公開されている。本登録では対象2会期の全号を確認し、議決日の会議録（2月定例会第3号・第9号、9月定例会第7号ほか）と表決方法を突合した。",
+    "source_url": "https://www.pref.wakayama.lg.jp/prefg/200100/www/html/gijiroku/menu.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "wakayama-pref-assembly-roster-district",
+   "wakayama-pref-assembly-roster-factions",
+   "wakayama-pref-assembly-r8-feb-sanpi",
+   "wakayama-pref-assembly-seimu-2025-index"
+  ]
+ }
+]

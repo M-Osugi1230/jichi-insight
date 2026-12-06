@@ -277,3 +277,92 @@ election bulletin.
   following the Otsu mayor precedent; the position is
   recorded in each record's extraction note and in the
   review evidence packet.
+
+## Stage 4 (Issue #1304): prefectural assembly
+
+The assembly package registers the Wakayama Prefectural
+Assembly (42 statutory seats, 42 current members with no
+vacancy as of 29 September 2026; term 2023-04-30 to
+2027-04-29; the chair and vice-chair are as printed in the
+district roster (the February session's chair differed from
+the September session's); nine roster groups of
+27/5/3/2/1/1/1/1/1
+members as of 15 September 2026; nine committees — six
+standing committees, the steering committee, and the budget
+and settlement special committees) and two regular sessions
+of 2026, following the stage-4 precedents of the earlier
+clusters.
+
+The February 2026 regular session (2026-02-19 to
+2026-03-17, the initial-budget session) is registered in
+full: 80 items — 75 governor bills (the 31 FY2026 and
+supplementary budgets including Bill No. 1, the general
+account budget; 27 ordinance bills; and 17 other bills),
+one governor report (a sole-decision disposition), one
+member bill (the assembly-rules amendment) and three member
+opinion bills. The 20 items decided on 3 March 2026 passed
+by a unanimous standing vote; the rest were decided on
+17 March 2026. The September 2026 regular session
+(2026-09-08 to 2026-09-29) adds 30 items — 21 governor
+bills (one supplementary budget, seven ordinance bills, the
+two FY2025 settlement certifications, one personnel consent
+and ten other bills), one governor report and eight member
+opinion bills, all acted on 29 September 2026 except the
+personnel consent submitted on 28 September. The two FY2025
+settlement certifications (Bills No. 123 and 124) were
+referred to the newly set-up settlement special committee
+for continued examination during the recess and are
+registered as pending, not as certified. No petitions were
+referred or decided in either session (the official item
+lists and the full minutes of both sessions were checked),
+and petitions are the only citizen submissions the assembly
+votes on. A member-dispatch decision taken by voice vote on
+29 September 2026 is not part of the official item list and
+is recorded in the evidence packet only, not as a proposal.
+
+Wakayama does not publish per-member votes. What the
+assembly publishes per item is a faction table (○ for,
+× against, △ partly for and partly against, － absent), so
+faction votes are registered as printed (883 records) and
+every vote record carries member_vote_availability
+"not_published" with an empty member-vote list; no
+unpublished vote has been reconstructed. The personnel
+consent (Bill No. 125) is shown in the faction table only as
+carried by a majority, so it has no faction records; its
+secret-ballot result is printed in the minutes (41 ballots
+cast by the members other than the chair, 40 valid, one
+invalid, 40 for and none against) and is registered as the
+vote totals. The faction composition at the February
+session (39 members in eight groups, with three seats
+vacant) is derived in the evidence packet from the official
+faction roster of 9 September 2025 (41 members) minus the
+two members whose FY2025 expense reports cover April to
+February only, and it agrees with the minutes' attendance
+record (39 present, three seats vacant) and with the
+columns of the February faction table; the September
+session sat with all 42 members in nine groups. The plenary
+minutes of the decision days were cross-checked item by
+item: 99 items were decided by standing vote, eight by
+voice vote (no objection) and one by secret ballot, so no
+item carries method "unknown". One table/minutes
+difference is preserved as printed in both places: opinion
+bill Wagi No. 44 shows ○ for every group in the faction
+table while the minutes record a majority standing vote.
+
+FY2025 political activity expenses are registered for all
+50 published units (eight faction units and 42 member
+units). The member grant is 270,000 yen a month
+(3,240,000 yen for a full year, paid to 38 members); four
+member reports carry part-period grants (1,080,000 yen,
+2,430,000 yen and twice 2,970,000 yen) and two faction
+reports are part-period as well (a group dissolved during
+the year and a group formed in September 2025). Every
+report reconciles: the category breakdown sums to the
+printed total, and the grant minus spending equals the
+printed remainder — where spending exceeded the grant, the
+printed remainder is zero and the record keeps it as
+printed (totals: granted 146,850,000 yen, spent
+140,608,320 yen, returned 10,732,001 yen). Receipts are not
+published with the reports. No inspection-trip reports are
+published by the assembly, so no inspection trips are
+registered.
