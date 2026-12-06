@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "29", area: "奈良県・奈良市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "奈良県政策集＜令和8年度版＞と奈良市第5次総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["奈良県", "奈良市", "計画・財政・議会"],
+    href: "/municipalities/nara-prefecture", action: "奈良クラスターを見る",
+  },
+  {
+    code: "30", area: "和歌山県・和歌山市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "和歌山県総合計画と第5次和歌山市長期総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["和歌山県", "和歌山市", "計画・財政・議会"],
+    href: "/municipalities/wakayama-prefecture", action: "和歌山クラスターを見る",
+  },
+  {
     code: "24", area: "三重県・津市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "強じんな美し国ビジョンみえ・みえ元気プランと津市総合計画。",

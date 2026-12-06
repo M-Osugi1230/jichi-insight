@@ -47,9 +47,9 @@ def test_all_four_assemblies_registered_with_stage4_catalogs():
 
 
 def test_assembly_counts_and_attention_notes_match_stage4_records():
-    assert "79議会" in ASSEMBLIES
-    assert "長野・岐阜・三重・滋賀の79議会" in ASSEMBLIES
-    assert "79議会の一覧に戻る" in ASSEMBLY_DETAIL
+    assert "83議会" in ASSEMBLIES
+    assert "長野・岐阜・三重・滋賀・奈良・和歌山の83議会" in ASSEMBLIES
+    assert "83議会の一覧に戻る" in ASSEMBLY_DETAIL
     for phrase in (
         "議案185件分の議決結果のみ登録し、賛否は復元しません",
         "令和7年度決算認定2件と陳情15件は継続審査中",
@@ -122,7 +122,7 @@ def test_prefecture_pages_discovery_and_sitemap():
 def test_export_validator_covers_cluster29():
     assert "def validate_cluster29_export()" in EXPORT_VALIDATOR
     assert "failures.extend(validate_cluster29_export())" in EXPORT_VALIDATOR
-    assert "79議会" in EXPORT_VALIDATOR
+    assert "83議会" in EXPORT_VALIDATOR
     for slug in SLUGS:
         assert f'"municipalities/{slug}/index.html"' in EXPORT_VALIDATOR
         assert f'"assemblies/{slug}/index.html"' in EXPORT_VALIDATOR

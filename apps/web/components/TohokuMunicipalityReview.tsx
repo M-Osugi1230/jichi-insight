@@ -18,6 +18,14 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "nara-prefecture":
+    "議員別の賛否は全議案分を登録し、会派別の賛否は議員別からの集計です。" +
+    " 表決方法は会議録と突合済みで起立採決12件・異議なし採決109件です。" +
+    " 令和7年度決算2件は認定済みです。",
+  "wakayama-prefecture":
+    "議員別の賛否は公表されておらず、会派別の賛否のみ登録しています。" +
+    " 表決方法は会議録と突合済みで起立採決99件・異議なし8件・無記名投票1件です。" +
+    " 令和7年度決算2件は継続審査中です。",
   "mie-prefecture":
     "議員別の賛否は全議案分を登録し、会派別の賛否は議員別からの集計です。" +
     " 表決方法は会議録と突合済みで、全件押しボタン式投票による記録表決です。" +
