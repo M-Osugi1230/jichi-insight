@@ -1,0 +1,102 @@
+[
+  {
+    "as_of": "2026-12-06",
+    "assembly_id": "jp-local-240001-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-240001-assembly-2023-disclosure-profile",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "議案審議結果一覧（月別PDF）で全議案の議員別賛否（○賛成・×反対・議議長・除除斥・－不在・欠欠席）を公表し、出席者数・表決者数・賛成・反対の合計も印字されている。本会議の表決は押しボタン式投票で行われ（会議録で確認）、議長は表決に加わらないため member_votes から除外した。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/07976009017.htm"
+      },
+      {
+        "availability": "not_published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "県議会は会派別の賛否集計値を公表していない。本データの会派別表決は、各月の審議結果一覧の会派表示に基づき議員別賛否から集計したものである（会派構成は会期中に変動したため月ごとに判定した）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "選挙区別名簿・会派別名簿が県議会公式サイトで公開されている。定数48人。令和7年定例会の会期中は議員の死亡（2人）と補欠選挙による当選（4人）があり現員が変動した。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/08096011310.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "会派別名簿（令和8年11月16日現在）に8区分47人の構成が掲載されている。令和7年度末（令和8年3月31日現在）の構成は政務活動費収支報告に新政みえ19人・自由民主党16人・自民党県議団5人・草莽3人・公明党2人・日本共産党1人・参政党1人の計47人と印字されている。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/89264000001.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "委員会別名簿（令和8年11月26日現在）で議会運営委員会と常任委員会7の構成を確認できる。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/000273075_00017.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "本会議録はPDF版が県議会公式サイトで公開され、会議録検索システムでも検索できる。令和7年定例会の全議決日（10日）の会議録で、議長が表決を押しボタン式投票により行う旨を宣告していることと、宣告された賛否数が審議結果一覧の印字と一致することを確認したため、votes の method は recorded とした。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/51097008511.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "本会議のインターネット中継（ライブ・録画）が県議会公式サイトから提供されている。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "proposals_and_results",
+        "note": "議案審議結果一覧で月別に議案ごとの件名・議決日・結果・議員別賛否が公表されている。本登録は令和7年定例会（通年議会、令和7年1月20日〜12月22日）の全議決分255件。議案の提出日は一覧に印字されないため submitted_at は null とした。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/07976009017.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "political_activity_expense_reports",
+        "note": "政務活動費のページで年度ごとに収支報告状況（会派分・議員分）と経費内訳が公表されている。三重県は会派分（月額15万円/人）と議員分（月額18万円/人）の二本立てで、本登録は令和7年度の会派分7会派・議員分49人を公式公開単位どおりに登録した。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/09466011762.htm"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書は年度ごとの領収書ページから会派別・議員別のPDFで Web 公表されているため、receipt_access は online とした。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/000181199_00019.htm"
+      },
+      {
+        "availability": "not_published",
+        "granularity": "assembly",
+        "item": "inspection_trip_reports",
+        "note": "委員会の県外視察等の報告書が県議会公式サイトで公表されていることは確認できなかったため、視察記録は登録していない（未公表であること自体を記録）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "petition_results",
+        "note": "請願の結果（採択・不採択）は議案審議結果一覧に議案とともに掲載され、議員別賛否も公表されている。令和7年定例会で議決された請願は18件。継続審査中の請願は一覧に掲載されない。陳情は議決の対象とならないため登録対象外。",
+        "source_url": "https://www.pref.mie.lg.jp/KENGIKAI/08114011760.htm"
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "mie-pref-assembly-roster-factions",
+      "mie-pref-assembly-roster-districts",
+      "mie-pref-assembly-committees",
+      "mie-pref-assembly-results-index",
+      "mie-pref-assembly-seimu-index"
+    ]
+  }
+]

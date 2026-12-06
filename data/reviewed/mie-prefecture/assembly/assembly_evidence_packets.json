@@ -1,0 +1,83 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term_and_seats",
+        "location_note": "選挙区別名簿・会派別名簿",
+        "review_note": null,
+        "source_ids": [
+          "mie-pref-assembly-roster-districts",
+          "mie-pref-assembly-roster-factions"
+        ],
+        "statement": "三重県議会の定数は48人。議員の任期は2023年4月30日から2027年4月29日まで（2023年統一地方選挙で選出）。令和7年定例会の会期中は、議員死亡（三谷哲央議員が令和7年8月9日、平畑武議員が同年11月14日に死去）と補欠選挙による当選（市野修平・曽我正彦・市川岳人・難波聖子の各議員）があり、現員は46人（1月）から48人（10月）の間で変動した。議長は稲垣昭義議員（令和7年1〜3月）、令和7年5月16日以降は服部富男議員。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": "会派別名簿（令和8年11月16日現在）",
+        "review_note": null,
+        "source_ids": [
+          "mie-pref-assembly-roster-factions"
+        ],
+        "statement": "会派別名簿（令和8年11月16日現在）では、新政みえ18人・自由民主党16人・自民党県議団5人・草莽3人・公明党2人・日本共産党1人・参政党1人・無所属1人（伊藤雅慶議員）の計47人。令和7年定例会の会期中は会派構成が変動しており（令和7年5月までに自由民主党から自民党県議団が分離、同年秋に参政党が加わった）、表決データの会派別集計は各月の審議結果一覧の会派表示に基づく。伊藤雅慶議員は令和7年度中は新政みえに所属していた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": "委員会別名簿（令和8年11月26日現在）",
+        "review_note": null,
+        "source_ids": [
+          "mie-pref-assembly-committees"
+        ],
+        "statement": "委員会別名簿で、議会運営委員会と常任委員会7（総務地域連携交通・政策企画雇用経済観光・環境生活農林水産・医療保健子ども福祉病院・防災県土整備企業・教育警察・予算決算）を確認した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "member_votes",
+        "location_note": "議案審議結果一覧・本会議録",
+        "review_note": null,
+        "source_ids": [
+          "mie-pref-assembly-results-index",
+          "mie-pref-assembly-r7-minutes-index"
+        ],
+        "statement": "三重県議会は本会議の表決を押しボタン式投票で行い、議案審議結果一覧で全議案の議員別賛否（○賛成・×反対・議議長・除除斥・－不在・欠欠席）と出席者数・表決者数・賛成・反対の合計を公表している。本登録では印字合計と議員別マークの集計が全255件で一致することを検算したうえで登録した。"
+      }
+    ],
+    "id": "evidence-jp-local-240001-assembly-2023",
+    "open_questions": [],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-240001-assembly-2023",
+    "subject_type": "assembly"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "session",
+        "location_note": "会議録一覧（令和7年定例会）・議案審議結果一覧",
+        "review_note": null,
+        "source_ids": [
+          "mie-pref-assembly-r7-minutes-index",
+          "mie-pref-assembly-results-index"
+        ],
+        "statement": "三重県議会は通年議会制で、令和7年定例会は令和7年1月20日に開会し同年12月22日に閉会した（会期337日間）。本登録はこの令和7年定例会で議決された全件（議案202件・議員提出議案6件・認定16件・請願18件・意見書案12件・決議案1件の計255件）を対象とする。令和8年定例会（令和8年1月19日開会、会期中）の分は未登録で、次回更新の対象。"
+      },
+      {
+        "decision": "accepted",
+        "field": "counts",
+        "location_note": "議案審議結果一覧（月別PDF 8点）の集計",
+        "review_note": null,
+        "source_ids": [
+          "mie-pref-assembly-results-index"
+        ],
+        "statement": "登録した議案等は255件で、全件に議員別の表決記録がある。結果の内訳は可決211件・同意9件・採択13件・認定16件・不採択5件・否決1件。継続審査とされた議案・請願は審議結果一覧に掲載されないため本登録には含まれない（未議決の請願の有無は一覧からは確認できない）。"
+      }
+    ],
+    "id": "evidence-jp-local-240001-assembly-2023-session-2025",
+    "open_questions": [],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-240001-assembly-2023-session-2025",
+    "subject_type": "session"
+  }
+]
