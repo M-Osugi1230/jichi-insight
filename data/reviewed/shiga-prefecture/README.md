@@ -116,3 +116,77 @@ prefectural assembly is checked at stage 4.
   bulletin is likewise published on the city's official
   site and was located at stage 1, so the mayor's search
   is also source_registered.
+
+## Stage 2 (Issue #1285): the plan's policies and KPIs
+
+Stage 2 registers the current plan's policy structure as
+projects: the thirteen policies of the Basic Concept
+Implementation Plan (2nd period, FY2023-FY2026, adopted
+March 2023 and partly revised July 2024), each with the
+policy targets printed in its policy-target table — 80 KPIs
+in total on a listing basis (per policy: 9, 5, 6, 5, 10, 2,
+6, 3, 4, 10, 10, 5, 5). Twelve indicators are listed under
+more than one policy (for example the share of residents who
+feel that Lake Biwa and the nearby natural environment are
+protected, listed under four policies) and are registered
+under each listing, as printed; the 80 listings cover 65
+unique indicators. Each policy's measures (the plan's
+"development of measures", 61 in total) are recorded in
+full, with their responsible departments, in the policy
+project's purpose; they are not separate registration units
+because the policy targets attach to the policies, not to
+the individual measures. The Basic Concept's three overall
+goals are plan-wide goals, not policy KPIs; the Basic
+Concept monitoring indicators belong to the Basic Concept
+layer; and the main projects with their annual project
+targets are the annual-management layer — none of these are
+registration targets at this stage. The Phase 9 target
+statements (1,500) are a separate layer and are untouched.
+
+Baselines, targets and FY2023/FY2024 actual values are
+registered from the prefecture's FY2024 implementation
+status report (the latest published progress report), whose
+policy-target tables print, per indicator, the baseline, the
+annual targets, the FY2023 and FY2024 actuals and the
+prefecture's own progress category: an arrow showing whether
+the latest actual has moved closer to the final-year target
+than at plan adoption (up), is unchanged (level), or has
+moved away (down). Every indicator's name, baseline and
+final target was cross-checked against the prefecture's
+policy-targets snapshot as of April 2026. The categories
+are converted as up = in_progress and down = not_achieved,
+documented in each KPI definition; they are not the site's
+own evaluation. No indicator carries the "unchanged"
+category in the FY2024 report, so the registered assessments
+are 43 in_progress and 37 not_achieved. For the two
+composite indicators whose components fall in different
+categories (objective healthy life expectancy, and the
+national academic-achievement gap), the slowest component's
+category is adopted and documented. Where a statistic's
+data year lags the fiscal-year column (suicide mortality,
+rail and bus ridership, value added, and similar), the
+actual is registered under its data year as annotated in
+the report. The opinion-survey indicators follow the
+prefecture's convention of recording a survey's result in
+the previous fiscal year's column.
+
+Seven listings carry target revisions between the FY2024
+status report and the April 2026 snapshot, and are
+registered at the revised values with the revision
+documented per KPI: the wastewater coverage rate (99.81
+percent to 99.35 percent, listed under two policies), total
+tourism visitors for 2027 (59,000,000 to 60,000,000) and
+tourism consumption for 2027 (2,227 to 2,514 hundred
+million yen), the planted area of the new rice variety
+"Kiramizuki" (1,000 ha to 320 ha), and the horticultural
+specialty output and the Omi beef herd, whose FY2026
+targets were left for the FY2025 review of the agriculture
+and fisheries basic plan and are set in the April 2026
+snapshot (16.7 billion yen for 2025 and 17,250 head). Three
+indicators print no baseline value (the road and river
+improvement lengths and the Kiramizuki area) and are
+registered with the baseline marked not_published.
+Policy-level budgets and single responsible departments are
+not published per policy and are left unregistered rather
+than apportioned; the measures' departments are printed in
+the plan and are recorded in each project's purpose.

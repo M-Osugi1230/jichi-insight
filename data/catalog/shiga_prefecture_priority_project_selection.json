@@ -1,0 +1,192 @@
+{
+  "issue": 1285,
+  "municipality_id": "jp-local-250007",
+  "municipality_key": "shiga-prefecture",
+  "population": {
+    "description": "滋賀県基本構想実施計画（第2期）（2023年3月策定、2024年7月一部改訂、計画期間2023年度〜2026年度）の13の政策の柱を母集団とする。各政策には政策目標表が公表され、政策目標は掲載ベースで80件（指標としては65件、重複掲載15件）。基本構想の総合目標（3指標）・モニタリング指標と、主な事業・事業目標は別レイヤーとして母集団に含めない。",
+    "fiscal_year": 2023,
+    "project_count": 13,
+    "source_ids": [
+      "shiga-pref-plan-page",
+      "shiga-pref-plan2-book",
+      "shiga-pref-plan2-targets-202604",
+      "shiga-pref-progress-fy2024"
+    ]
+  },
+  "review_status": "reviewed",
+  "scope": "pilot",
+  "selection_rule": {
+    "description": "選定による抽出は行わず、母集団である13政策の全件を、計画の掲載順（政策1→政策13）に登録した。金額順・規模順では選んでいない。各政策のKPIは、その政策目標表に掲載された政策目標の全件とした。"
+  },
+  "selections": [
+    {
+      "official_title": "からだとこころの健康づくり",
+      "policy_number": 1,
+      "project_id": "jp-local-250007-project-2023-policy01-health",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第1位（計画の掲載順）。KPIは9件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy01-health",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "子どもを真ん中においた社会づくり",
+      "policy_number": 2,
+      "project_id": "jp-local-250007-project-2023-policy02-children",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第2位（計画の掲載順）。KPIは5件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy02-children",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "生きる力・確かな学力の向上と笑顔あふれる学校づくり",
+      "policy_number": 3,
+      "project_id": "jp-local-250007-project-2023-policy03-education",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第3位（計画の掲載順）。KPIは6件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy03-education",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "「自分らしさ」が大切にされ、誰もが活躍できる共生社会づくり",
+      "policy_number": 4,
+      "project_id": "jp-local-250007-project-2023-policy04-coexistence",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第4位（計画の掲載順）。KPIは5件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy04-coexistence",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "暮らしを支え豊かにする基盤づくり",
+      "policy_number": 5,
+      "project_id": "jp-local-250007-project-2023-policy05-infrastructure",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第5位（計画の掲載順）。KPIは10件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy05-infrastructure",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "人々の幸せと地域の健康を支える交通まちづくり",
+      "policy_number": 6,
+      "project_id": "jp-local-250007-project-2023-policy06-transport",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第6位（計画の掲載順）。KPIは2件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy06-transport",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "安全・安心な地域づくり",
+      "policy_number": 7,
+      "project_id": "jp-local-250007-project-2023-policy07-safety",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第7位（計画の掲載順）。KPIは6件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy07-safety",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "経営基盤の強化と次世代の産業の創出",
+      "policy_number": 8,
+      "project_id": "jp-local-250007-project-2023-policy08-industry",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第8位（計画の掲載順）。KPIは3件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy08-industry",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "滋賀ならではのツーリズム「シガリズム」の推進と地域の活力づくり",
+      "policy_number": 9,
+      "project_id": "jp-local-250007-project-2023-policy09-tourism",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第9位（計画の掲載順）。KPIは4件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy09-tourism",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "持続可能な農林水産業の確立と農山漁村の多面的価値の発揮",
+      "policy_number": 10,
+      "project_id": "jp-local-250007-project-2023-policy10-agriculture",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第10位（計画の掲載順）。KPIは10件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy10-agriculture",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "琵琶湖をとりまく環境の保全再生と自然の恵みの活用",
+      "policy_number": 11,
+      "project_id": "jp-local-250007-project-2023-policy11-lake-environment",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第11位（計画の掲載順）。KPIは10件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy11-lake-environment",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "気候変動への対応と環境負荷の低減",
+      "policy_number": 12,
+      "project_id": "jp-local-250007-project-2023-policy12-climate",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第12位（計画の掲載順）。KPIは5件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy12-climate",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    },
+    {
+      "official_title": "持続可能な社会を支える学びと暮らしの定着、国際的な協調と協力",
+      "policy_number": 13,
+      "project_id": "jp-local-250007-project-2023-policy13-learning",
+      "selection_basis": "登録単位は第2期実施計画の政策であり、母集団13政策の全てを登録対象とした。本政策は13の政策の柱の第13位（計画の掲載順）。KPIは5件を登録した。",
+      "series_id": "jp-local-250007-project-series-policy13-learning",
+      "source_ids": [
+        "shiga-pref-plan-page",
+        "shiga-pref-plan2-book",
+        "shiga-pref-plan2-targets-202604",
+        "shiga-pref-progress-fy2024"
+      ]
+    }
+  ]
+}

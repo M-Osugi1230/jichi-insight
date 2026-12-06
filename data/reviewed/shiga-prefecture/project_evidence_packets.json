@@ -1,0 +1,1393 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策1の節（PDF 9ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策1とし、その政策目標表に掲載された政策目標9件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「からだとこころの健康づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策1の施策の展開は12件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策1の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標9件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 2件・not_achieved 7件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy01-health",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy01-health",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策2の節（PDF 17ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策2とし、その政策目標表に掲載された政策目標5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「子どもを真ん中においた社会づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策2の施策の展開は4件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策2の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標5件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 1件・not_achieved 4件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy02-children",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy02-children",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策3の節（PDF 22ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策3とし、その政策目標表に掲載された政策目標6件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「生きる力・確かな学力の向上と笑顔あふれる学校づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策3の施策の展開は3件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策3の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標6件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 4件・not_achieved 2件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy03-education",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy03-education",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策4の節（PDF 26ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策4とし、その政策目標表に掲載された政策目標5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「「自分らしさ」が大切にされ、誰もが活躍できる共生社会づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策4の施策の展開は8件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策4の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標5件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 3件・not_achieved 2件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy04-coexistence",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy04-coexistence",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策5の節（PDF 32ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策5とし、その政策目標表に掲載された政策目標10件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「暮らしを支え豊かにする基盤づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策5の施策の展開は5件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策5の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標10件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 4件・not_achieved 6件。目標の相違が1件あり、いずれも2026年4月時点の政策目標・事業で改定（または見直しを経て確定）された値として記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy05-infrastructure",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy05-infrastructure",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策6の節（PDF 37ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策6とし、その政策目標表に掲載された政策目標2件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「人々の幸せと地域の健康を支える交通まちづくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策6の施策の展開は3件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策6の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標2件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 1件・not_achieved 1件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy06-transport",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy06-transport",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策7の節（PDF 40ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策7とし、その政策目標表に掲載された政策目標6件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「安全・安心な地域づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策7の施策の展開は4件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策7の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標6件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 1件・not_achieved 5件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy07-safety",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy07-safety",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策8の節（PDF 45ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策8とし、その政策目標表に掲載された政策目標3件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「経営基盤の強化と次世代の産業の創出」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策8の施策の展開は6件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策8の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標3件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 2件・not_achieved 1件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy08-industry",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy08-industry",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策9の節（PDF 52ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策9とし、その政策目標表に掲載された政策目標4件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「滋賀ならではのツーリズム「シガリズム」の推進と地域の活力づくり」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策9の施策の展開は4件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策9の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標4件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 4件・not_achieved 0件。目標の相違が2件あり、いずれも2026年4月時点の政策目標・事業で改定（または見直しを経て確定）された値として記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy09-tourism",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy09-tourism",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策10の節（PDF 55ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策10とし、その政策目標表に掲載された政策目標10件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「持続可能な農林水産業の確立と農山漁村の多面的価値の発揮」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策10の施策の展開は4件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策10の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標10件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 7件・not_achieved 3件。目標の相違が3件あり、いずれも2026年4月時点の政策目標・事業で改定（または見直しを経て確定）された値として記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy10-agriculture",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy10-agriculture",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策11の節（PDF 61ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策11とし、その政策目標表に掲載された政策目標10件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「琵琶湖をとりまく環境の保全再生と自然の恵みの活用」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策11の施策の展開は3件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策11の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標10件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 5件・not_achieved 5件。目標の相違が1件あり、いずれも2026年4月時点の政策目標・事業で改定（または見直しを経て確定）された値として記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy11-lake-environment",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy11-lake-environment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策12の節（PDF 65ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策12とし、その政策目標表に掲載された政策目標5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「気候変動への対応と環境負荷の低減」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策12の施策の展開は3件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策12の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標5件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 4件・not_achieved 1件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy12-climate",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy12-climate",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策13の節（PDF 69ページ）および【2026.4時点】政策目標・事業の政策目標表",
+        "review_note": "段階1の plan_review の方針（第2期実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "登録単位は第2期実施計画の政策13とし、その政策目標表に掲載された政策目標5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子（2024年7月改訂版）の政策章見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の正式名称は実施計画書の章見出しどおり「持続可能な社会を支える学びと暮らしの定着、国際的な協調と協力」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開および政策目標等の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策13の施策の展開は2件で、プロジェクトの目的に担当部局とともに全件記録した。主な事業とその事業目標は年次管理のレイヤーであり登録単位としない。基本構想のモニタリング指標は基本構想のレイヤーであり登録対象外とした。基本構想の総合目標（3指標）は計画全体の目標であり、政策のKPIではないため登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の「政策の目指す方向」",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "政策の目指す方向は実施計画書の記載を要約し、プロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "滋賀県基本構想実施計画（第2期）冊子の施策の展開（担当部局の印字）",
+        "review_note": "担当部局の情報自体は目的欄に保持し、欠落させていない。",
+        "source_ids": [
+          "shiga-pref-plan2-book"
+        ],
+        "statement": "県は政策単位の担当部局を単一に定めて公表していない。施策の展開ごとに担当部局が実施計画に印字されており、プロジェクトの目的に全件記録したため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策目標・事業および実施状況の公表範囲（政策単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "shiga-pref-plan2-targets-202604",
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）の評価区分の公表範囲",
+        "review_note": "KPI単位の評価区分は各KPIに換算して登録した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024"
+        ],
+        "statement": "県は政策単位の総合評価を公表していないため、official_evaluationのratingとdirectionはnullとした。指標ごとの評価区分のみが公表されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "滋賀県基本構想実施状況（令和6年度）政策13の政策目標表（評価区分・実績）と【2026.4時点】政策目標・事業の政策目標表（策定時値・目標）の全件突合",
+        "review_note": "換算方法は各KPIの定義に明記した。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "政策目標5件を全件登録した。評価は県の評価区分の換算（↗＝in_progress、↘＝not_achieved）で、内訳はin_progress 5件・not_achieved 0件。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "上記2資料の政策目標表の突合（2026年12月6日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "shiga-pref-progress-fy2024",
+          "shiga-pref-plan2-targets-202604"
+        ],
+        "statement": "抽出は令和6年度実施状況の政策目標表から行い、指標名・策定時値・最終年度目標を2026年4月時点の政策目標・事業と全件突合した。相違は目標改定として各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-250007-project-2023-policy13-learning",
+    "open_questions": [
+      "政策単位の予算額は県の公表資料に政策と対応づけて掲載されておらず、未登録のままである。担当部局は施策の展開ごとに公表されており、プロジェクトの目的に記録した。",
+      "政策単位の公式な総合評価は県が公表していないため、KPI単位の評価区分の換算のみを登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-250007-project-2023-policy13-learning",
+    "subject_type": "project"
+  }
+]
