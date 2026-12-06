@@ -624,9 +624,9 @@ export const municipalityMeta: Record<
   },
   "shiga-prefecture": {
     name: "滋賀県", type: "都道府県",
-    summary: "滋賀県基本構想「変わる滋賀 続く幸せ」（2019〜2030年度）と第2期実施計画、FY2026一般会計当初予算と三日月大造知事の現任期を確認します。決算の登録は今後の段階で行います。",
+    summary: "滋賀県基本構想「変わる滋賀 続く幸せ」（2019〜2030年度）と第2期実施計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、三日月大造知事の現任期を確認します。",
     status: "財政データ公開", href: null,
-    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
   },
   "otsu-city": {
     name: "大津市", type: "中核市",

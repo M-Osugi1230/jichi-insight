@@ -5,7 +5,9 @@ the identity review of the top-level plan (Shiga Prefecture
 Basic Concept "Changing Shiga, Continuing Happiness",
 FY2019-FY2030, with its second-period implementation plan,
 FY2023-FY2026), the FY2026 general-account initial budget,
-Governor Mikazuki Taizo's current term, and Otsu City's FY2026
+Governor Mikazuki Taizo's current term, the FY2022-FY2024
+ordinary-account settlements (the stage-1 extension,
+registered in PR #1289), and Otsu City's FY2026
 city tax record and Mayor Sato Kenji's current term (the terms
 live in the shared executive registry; the Otsu City fiscal
 record itself is appended to the existing Phase 15 package
@@ -15,8 +17,7 @@ this repository (the Phase 9 plan-target records and the
 prefecture-coverage entry exist separately and are untouched),
 so this package is a new registration standing on the
 prefecture's own published documents alone; nothing was
-replaced. FY2022-FY2024 settlements are registered as the
-stage-1 extension, and the FY2025 settlement is not
+replaced. The FY2025 settlement is not
 registered at this stage: its certification in the
 prefectural assembly is checked at stage 4.
 
@@ -63,6 +64,22 @@ prefectural assembly is checked at stage 4.
   Masaaki 16,245) sum to the valid-vote total 449,243
   (6,151 invalid votes, 455,412 voters, turnout 40.41
   percent, 1,127,000 eligible voters).
+- FY2022-FY2024 settlements: 51 ordinary-account records
+  (17 metrics x 3 years), each cross-checked between the
+  Ministry of Internal Affairs and Communications'
+  prefectural settlement cards (Shiga sheet) and the
+  prefecture's own fiscal situation collections as
+  published on the ministry's site; every metric agreed
+  across both systems for all three years, and the
+  arithmetic checks (revenue minus expenditure equals the
+  formal balance, the formal balance minus carryover
+  resources equals the real balance, and both breakdowns
+  summing to total expenditure) all pass. Both systems
+  rest on the same national settlement statistics, so the
+  cross-check detects transcription and aggregation
+  errors but is not an independent verification of the
+  statistics themselves; this limitation is recorded in
+  every settlement evidence packet.
 - Plan identity: the top-level plan is the Shiga Prefecture
   Basic Concept "Changing Shiga, Continuing Happiness"
   (FY2019-FY2030), adopted in March 2019. Its
