@@ -2,7 +2,8 @@
 
 原典は市の公式URLの Wayback Machine 保存コピー（単一保存）のみで、原典性は
 保存元URL・ファイルサイズと段階0記録の一致・候補者と公式開票結果との一致で担保する。
-公約は2026年12月3日開始の新任期（未登録）のIDを参照し、現任期 term の
+公約は2026年12月3日開始の新任期のIDを参照し、新任期の term レコードは
+Issue #706 の更新サイクルで登録済みであること、旧任期 term の
 manifesto_source_ids は空のまま維持されることをあわせて検証する。
 """
 
@@ -76,15 +77,26 @@ def test_bulletin_source_registered_from_single_wayback_capture() -> None:
 
 def test_current_term_keeps_empty_manifesto_sources() -> None:
     terms = load_json(EXECUTIVES / "executive_terms.json")
-    assert len(terms) == 77
+    assert len(terms) == 78
     by_id = {term["id"]: term for term in terms}
-    # 新任期は開始前（2026-12-03）のため term レコード自体を登録しない。
-    assert TERM_ID not in by_id
+    # 新任期は2026年12月3日に開始し、Issue #706 の更新サイクルで
+    # term レコードを登録済み。2026年公報は新任期へ接続する。
+    new_term = by_id[TERM_ID]
+    assert new_term["person_name"] == "大西 一史"
+    assert new_term["term_start"] == "2026-12-03"
+    assert new_term["term_end"] == "2030-12-02"
+    assert new_term["election_date"] == "2026-11-15"
+    assert new_term["status"] == "current"
+    assert new_term["manifesto_source_ids"] == [BULLETIN_ID]
+    assert new_term["review_status"] == "reviewed"
+    assert new_term["confidence"] == "high"
+    # 旧任期は completed で保持し、2022年選挙に基づくため
+    # 2026年公報は接続しない。
     current = by_id[CURRENT_TERM_ID]
     assert current["person_name"] == "大西 一史"
     assert current["term_start"] == "2022-12-03"
     assert current["term_end"] == "2026-12-02"
-    # 現任期は2022年選挙に基づくため、2026年公報は接続しない。
+    assert current["status"] == "completed"
     assert current["manifesto_source_ids"] == []
 
 
@@ -103,7 +115,7 @@ def test_search_and_review_records() -> None:
     assert "manifesto_source_ids へ接続する" in search["review_note"]
 
     reviews = load_json(EXECUTIVES / "manifesto_reviews.json")
-    assert len(reviews) == 62
+    assert len(reviews) == 65
     review = {record["id"]: record for record in reviews}[
         "manifesto-review-jp-local-431001-2026"
     ]
@@ -120,7 +132,7 @@ def test_search_and_review_records() -> None:
 
 def test_promises_registered_from_bulletin_panel() -> None:
     promises = load_json(EXECUTIVES / "promises.json")
-    assert len(promises) == 773
+    assert len(promises) == 798
     own = [p for p in promises if p["executive_term_id"] == TERM_ID]
     assert [p["id"] for p in own] == [promise_id(i) for i in range(1, 10)]
     for index, promise in enumerate(own, start=1):
@@ -130,7 +142,7 @@ def test_promises_registered_from_bulletin_panel() -> None:
         assert promise["review_status"] == "reviewed"
         assert promise["confidence"] == "high"
         assert promise["related_project_ids"] == EXPECTED_LINKS[index]
-        # 新任期は開始前のため、全件 not_started とする。
+        # 新任期は開始したばかりのため、全件 not_started とする。
         assert promise["progress_state"] == "not_started"
         # deadline は全公約で未使用の項目であり、任期満了日も期限として登録しない。
         assert promise["deadline"] is None
@@ -154,7 +166,7 @@ def test_promises_registered_from_bulletin_panel() -> None:
 
 def test_promise_evidence_packets_document_provenance_and_term_handover() -> None:
     packets = load_json(EXECUTIVES / "promise_evidence_packets.json")
-    assert len(packets) == 773
+    assert len(packets) == 798
     own = {p["subject_id"]: p for p in packets if p["subject_id"].startswith(TERM_ID)}
     assert set(own) == {promise_id(i) for i in range(1, 10)}
     for index, packet in own.items():
@@ -193,7 +205,7 @@ def test_search_and_review_evidence_packets() -> None:
     assert any("manifesto_source_ids へ接続する" in q for q in packet["open_questions"])
 
     review_packets = load_json(EXECUTIVES / "manifesto_review_evidence_packets.json")
-    assert len(review_packets) == 62
+    assert len(review_packets) == 65
     review_packet = {p["id"]: p for p in review_packets}[
         "evidence-kumamoto-city-2026-manifesto-review"
     ]

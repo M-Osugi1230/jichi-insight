@@ -309,6 +309,32 @@ EXPECTED = [
     ),
 ]
 
+# Governor promises were registered at stage 3 (Issue #1265) and
+# linked bidirectionally to nineteen of the thirty-four measures
+# (twenty-one pairs); the stage-3 test pins the promise side.
+_TERM = "jp-local-200000-executive-2026-09-01"
+EXPECTED_PROMISE_LINKS = {
+    "decarbonization": [f"{_TERM}-promise-006"],
+    "nature-coexistence": [f"{_TERM}-promise-005", f"{_TERM}-promise-006"],
+    "disaster-resilience": [f"{_TERM}-promise-004"],
+    "public-transport": [f"{_TERM}-promise-004"],
+    "medical-care-system": [f"{_TERM}-promise-004"],
+    "growth-industries": [f"{_TERM}-promise-002", f"{_TERM}-promise-005"],
+    "earning-power-brand": [f"{_TERM}-promise-002"],
+    "industrial-human-resources": [f"{_TERM}-promise-002"],
+    "regional-vitality": [f"{_TERM}-promise-005"],
+    "mountain-tourism": [f"{_TERM}-promise-007"],
+    "culture-arts": [f"{_TERM}-promise-007"],
+    "sports-promotion": [f"{_TERM}-promise-007"],
+    "fair-society": [f"{_TERM}-promise-003"],
+    "women-empowerment": [f"{_TERM}-promise-003"],
+    "senior-participation": [f"{_TERM}-promise-003"],
+    "children-youth-dreams": [f"{_TERM}-promise-003"],
+    "self-directed-learning": [f"{_TERM}-promise-001"],
+    "inclusive-learning": [f"{_TERM}-promise-001"],
+    "lifelong-learning": [f"{_TERM}-promise-001"],
+}
+
 
 def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -410,8 +436,11 @@ def test_projects_register_all_34_measures() -> None:
         assert p["official_evaluation"]["rating"] is None
         assert "進捗区分" in p["official_evaluation"]["note"]
         assert p["responsible_department"] is None
-        # Governor promises are registered at stage 3.
-        assert p["related_promise_ids"] == []
+        # Governor promises were registered at stage 3 and linked
+        # bidirectionally (see EXPECTED_PROMISE_LINKS).
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            EXPECTED[i][0], []
+        )
 
 
 def test_kpis_register_all_128_plan_kpis() -> None:

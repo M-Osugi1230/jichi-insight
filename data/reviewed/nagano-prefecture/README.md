@@ -195,3 +195,41 @@ marked not_published, with the evaluation's judgement
 baseline recorded in the definition. Measure-level budgets
 and responsible departments are not published per measure
 and are left unregistered rather than apportioned.
+
+## Stage 3 (Issue #1265): governor's promises
+
+Stage 3 registers Governor Abe Shuichi's promises from the
+2026 election bulletin: seven records, one for each numbered
+item of the "Seven Futures — Shinshu 2030 Vision" section of
+his panel (a heading plus its body text, following the Miyagi
+and Fukui heading-plus-body precedents). The panel's headline,
+subtitle, vertical slogan and closing statement are statements
+of intent, not itemised promises, and are not registered; nor
+are the candidate name, photograph or website notice. No item
+states a numeric target, a deadline or a funding method, so
+all seven are directional commitments, and no official
+per-item progress evaluation has been published (the
+prefecture's policy evaluation grades the plan's achievement
+targets, not the bulletin items), so all seven are
+not_assessable.
+
+The bulletin is a single two-page PDF published on the
+prefectural election commission's special election site (both
+candidates' panels on page 1; page 2 is voting information).
+The PDF is the visual (printed) version itself — the
+bulletin prints the candidates' submitted manuscripts as-is —
+but it is an image PDF with no text layer, so the texts were
+transcribed from rendered images with the bodies' line wraps
+joined. At stage 3 the file was retrieved again and matched
+the stage-1 record exactly (1,870,217 bytes, SHA-256:
+5c737f1726053e75ca36b4f0d27dbc23b48c26e7bb41eb862a61d7722f41840d).
+
+All seven promises are linked bidirectionally to nineteen of
+the stage-2 plan measures (twenty-one link pairs), inferred
+from the item and measure wording; no official
+promise-to-measure mapping has been published. Item 5
+(investment in the region) is linked for its agriculture /
+forestry, nature and farming-village aspects, but its
+culture-and-landscape wording has no corresponding measure
+and stays unlinked in that part; fifteen measures have no
+bulletin counterpart.
