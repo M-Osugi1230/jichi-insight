@@ -1,0 +1,71 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "三重県公式「令和8年度当初予算の概要」（資料4）の「1. 会計別予算規模」および「2. 一般会計歳入予算の状況」（単位：千円、％）。",
+        "review_note": "当初予算の概要は千円単位の表を収録するため、検証基準に従いこの表で確定した。歳入15区分の合計が印字総額と一致し、公表時の概数（8,928億5,900万円）とも整合する。議決（2026年3月23日「可決」）は県議会の議案等の審議結果で確認した。同資料の12月補正等を含むベースの総額（938,871,396千円）は当初予算ではないため採用しない。",
+        "source_ids": [
+          "mie-pref-budget-2026-overview",
+          "mie-pref-assembly-2026-bill-results"
+        ],
+        "statement": "2026年度当初予算の一般会計歳入総額は892,859,132千円。"
+      }
+    ],
+    "id": "evidence-mie-prefecture-2026-initial-budget-total-revenue",
+    "open_questions": [
+      "当初予算議案書（議案第5号）本体の第1条・第1表との最終突合は未了であり、今後の照合課題とする。",
+      "補正予算による変更は当初予算の記録とは別に扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-240001-fiscal-2026-total-revenue",
+    "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "同資料「2. 一般会計歳入予算の状況」の令和8年度当初欄の県税行。",
+        "review_note": "同表は千円単位で印字され、県税を含む歳入15区分の合計が総額と一致するため、県税の値も千円単位の確定値と判断した。",
+        "source_ids": [
+          "mie-pref-budget-2026-overview",
+          "mie-pref-assembly-2026-bill-results"
+        ],
+        "statement": "2026年度当初予算の県税は315,255,000千円。"
+      }
+    ],
+    "id": "evidence-mie-prefecture-2026-initial-budget-local-tax",
+    "open_questions": [
+      "県税の税目別内訳との突合は未了であり、今後の照合課題とする。",
+      "補正予算による変更は当初予算の記録とは別に扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-240001-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "同資料「1. 会計別予算規模」の令和8年度当初欄の一般会計行。",
+        "review_note": "会計別予算規模表の一般会計額が歳入総額と同額であることを確認した。議決は県議会の議案等の審議結果で確認した。",
+        "source_ids": [
+          "mie-pref-budget-2026-overview",
+          "mie-pref-assembly-2026-bill-results"
+        ],
+        "statement": "2026年度当初予算の一般会計歳出総額は892,859,132千円で、歳入総額と同額。"
+      }
+    ],
+    "id": "evidence-mie-prefecture-2026-initial-budget-total-expenditure",
+    "open_questions": [
+      "当初予算議案書本体の第1表歳出との最終突合は未了であり、今後の照合課題とする。",
+      "補正予算による変更は当初予算の記録とは別に扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-240001-fiscal-2026-total-expenditure",
+    "subject_type": "fiscal_record"
+  }
+]
