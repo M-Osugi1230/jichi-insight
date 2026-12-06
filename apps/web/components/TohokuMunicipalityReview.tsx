@@ -18,6 +18,13 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "nagano-prefecture":
+    "議員別・会派別の賛否は公表されておらず、復元しません。" +
+    " 表決方法は会議録と突合しても判定できず未確定（unknown）です。" +
+    " 令和7年度決算認定2件と陳情15件は継続審査中です。",
+  "gifu-prefecture":
+    "会派別の賛否のみ公表されており、議員別の賛否は復元しません。" +
+    " 令和7年度決算等17件は継続審査中です。",
   "fukui-prefecture":
     "会派別の賛否のみ公表されており、議員別の賛否は復元しません。" +
     " 表決方法は会議録と突合済みです（起立採決21件）。" +
