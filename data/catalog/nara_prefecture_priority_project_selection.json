@@ -1,0 +1,238 @@
+{
+  "issue": 1303,
+  "municipality_id": "jp-local-290009",
+  "municipality_key": "nara-prefecture",
+  "population": {
+    "description": "奈良県政策集＜令和8年度版＞（現行版、全体版PDFは2026年9月25日作成の現行ファイル）の18分野を母集団とする。各分野には目標指標（図表）が1件ずつあり、「主な施策と指標」表に施策ごとの指標が掲載される。KPIは掲載ベースで107件（分野5の目標指標は表に再掲されるため1件に統合。分野をまたぐ再掲5件は掲載単位で双方に登録）。Phase 9の目標文は別レイヤーとして母集団に含めない。",
+    "fiscal_year": 2026,
+    "project_count": 18,
+    "source_ids": [
+      "nara-pref-seisakushu-page",
+      "nara-pref-seisakushu-r8",
+      "nara-pref-seisakushu-r7"
+    ]
+  },
+  "review_status": "reviewed",
+  "scope": "pilot",
+  "selection_rule": {
+    "description": "選定による抽出は行わず、母集団である18分野の全件を、政策集の掲載順（分野1→分野18）に登録した。金額順・規模順では選んでいない。各分野のKPIは、その分野の目標指標と「主な施策と指標」表に掲載された指標の全件とした。"
+  },
+  "selections": [
+    {
+      "field_number": 1,
+      "official_title": "安全・安心の確保",
+      "project_id": "jp-local-290009-project-2026-field01-safety",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第1位。KPIは7件を登録した。",
+      "series_id": "jp-local-290009-project-series-field01-safety",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 2,
+      "official_title": "福祉の充実",
+      "project_id": "jp-local-290009-project-2026-field02-welfare",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第2位。KPIは6件を登録した。",
+      "series_id": "jp-local-290009-project-series-field02-welfare",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 3,
+      "official_title": "医療の充実",
+      "project_id": "jp-local-290009-project-2026-field03-medical-care",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第3位。KPIは5件を登録した。",
+      "series_id": "jp-local-290009-project-series-field03-medical-care",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 4,
+      "official_title": "こども・子育て支援の充実、女性活躍の推進",
+      "project_id": "jp-local-290009-project-2026-field04-children-women",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第4位。KPIは10件を登録した。",
+      "series_id": "jp-local-290009-project-series-field04-children-women",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 5,
+      "official_title": "教育の充実",
+      "project_id": "jp-local-290009-project-2026-field05-education",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第5位。KPIは5件を登録した。",
+      "series_id": "jp-local-290009-project-series-field05-education",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 6,
+      "official_title": "脱炭素社会の実現",
+      "project_id": "jp-local-290009-project-2026-field06-decarbonization",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第6位。KPIは6件を登録した。",
+      "series_id": "jp-local-290009-project-series-field06-decarbonization",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 7,
+      "official_title": "工業・商業の振興",
+      "project_id": "jp-local-290009-project-2026-field07-industry-commerce",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第7位。KPIは9件を登録した。",
+      "series_id": "jp-local-290009-project-series-field07-industry-commerce",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 8,
+      "official_title": "観光の振興",
+      "project_id": "jp-local-290009-project-2026-field08-tourism",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第8位。KPIは5件を登録した。",
+      "series_id": "jp-local-290009-project-series-field08-tourism",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 9,
+      "official_title": "食と農の振興",
+      "project_id": "jp-local-290009-project-2026-field09-food-agriculture",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第9位。KPIは7件を登録した。",
+      "series_id": "jp-local-290009-project-series-field09-food-agriculture",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 10,
+      "official_title": "林業の振興",
+      "project_id": "jp-local-290009-project-2026-field10-forestry",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第10位。KPIは5件を登録した。",
+      "series_id": "jp-local-290009-project-series-field10-forestry",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 11,
+      "official_title": "文化の振興",
+      "project_id": "jp-local-290009-project-2026-field11-culture",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第11位。KPIは6件を登録した。",
+      "series_id": "jp-local-290009-project-series-field11-culture",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 12,
+      "official_title": "スポーツの振興",
+      "project_id": "jp-local-290009-project-2026-field12-sports",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第12位。KPIは5件を登録した。",
+      "series_id": "jp-local-290009-project-series-field12-sports",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 13,
+      "official_title": "南部東部地域の振興",
+      "project_id": "jp-local-290009-project-2026-field13-southern-eastern",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第13位。KPIは5件を登録した。",
+      "series_id": "jp-local-290009-project-series-field13-southern-eastern",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 14,
+      "official_title": "県発展のための基盤整備",
+      "project_id": "jp-local-290009-project-2026-field14-infrastructure",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第14位。KPIは7件を登録した。",
+      "series_id": "jp-local-290009-project-series-field14-infrastructure",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 15,
+      "official_title": "まちづくりの推進",
+      "project_id": "jp-local-290009-project-2026-field15-machizukuri",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第15位。KPIは8件を登録した。",
+      "series_id": "jp-local-290009-project-series-field15-machizukuri",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 16,
+      "official_title": "広域での連携",
+      "project_id": "jp-local-290009-project-2026-field16-wide-area-cooperation",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第16位。KPIは3件を登録した。",
+      "series_id": "jp-local-290009-project-series-field16-wide-area-cooperation",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 17,
+      "official_title": "県庁の働き方・職場環境改革の推進",
+      "project_id": "jp-local-290009-project-2026-field17-work-style",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第17位。KPIは4件を登録した。",
+      "series_id": "jp-local-290009-project-series-field17-work-style",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    },
+    {
+      "field_number": 18,
+      "official_title": "徹底した行財政改革",
+      "project_id": "jp-local-290009-project-2026-field18-administrative-reform",
+      "selection_basis": "登録単位は政策集の分野であり、母集団18分野の全てを登録対象とした。本分野は政策集の掲載順で第18位。KPIは4件を登録した。",
+      "series_id": "jp-local-290009-project-series-field18-administrative-reform",
+      "source_ids": [
+        "nara-pref-seisakushu-page",
+        "nara-pref-seisakushu-r8",
+        "nara-pref-seisakushu-r7"
+      ]
+    }
+  ]
+}

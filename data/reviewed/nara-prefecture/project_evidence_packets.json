@@ -1,0 +1,1877 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野1の節（PDF 4ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野1とし、分野の目標指標と「主な施策と指標」表の指標を合わせて7件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「安全・安心の確保」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野1の主な施策は6件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野1の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて7件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field01-safety",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field01-safety",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野2の節（PDF 5ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野2とし、分野の目標指標と「主な施策と指標」表の指標を合わせて6件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「福祉の充実」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野2の主な施策は5件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野2の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて6件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field02-welfare",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field02-welfare",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野3の節（PDF 6ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野3とし、分野の目標指標と「主な施策と指標」表の指標を合わせて5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「医療の充実」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野3の主な施策は4件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野3の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて5件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field03-medical-care",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field03-medical-care",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野4の節（PDF 7ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野4とし、分野の目標指標と「主な施策と指標」表の指標を合わせて10件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「こども・子育て支援の充実、女性活躍の推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野4の主な施策は9件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野4の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて10件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field04-children-women",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field04-children-women",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野5の節（PDF 8ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野5とし、分野の目標指標と「主な施策と指標」表の指標を合わせて5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「教育の充実」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野5の主な施策は5件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野5の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて5件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field05-education",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field05-education",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野6の節（PDF 9ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野6とし、分野の目標指標と「主な施策と指標」表の指標を合わせて6件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「脱炭素社会の実現」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野6の主な施策は5件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野6の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて6件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field06-decarbonization",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。",
+      "温室効果ガス排出削減率は2013年度比の指標であり、政策集に基準値の数値は印字されていないため、基準値はnot_publishedとして登録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field06-decarbonization",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野7の節（PDF 10ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野7とし、分野の目標指標と「主な施策と指標」表の指標を合わせて9件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「工業・商業の振興」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野7の主な施策は8件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野7の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて9件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field07-industry-commerce",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。",
+      "県内総生産の見出し目標は前年度版（名目・令和9年度・4兆4,000億円）から現行版（実質・令和11年度・4.1兆円）に改定されており、改定後の値で登録し旧目標をKPIの定義に記録した。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field07-industry-commerce",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野8の節（PDF 11ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野8とし、分野の目標指標と「主な施策と指標」表の指標を合わせて5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「観光の振興」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野8の主な施策は4件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野8の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて5件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field08-tourism",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field08-tourism",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野9の節（PDF 12ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野9とし、分野の目標指標と「主な施策と指標」表の指標を合わせて7件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「食と農の振興」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野9の主な施策は6件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野9の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて7件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field09-food-agriculture",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field09-food-agriculture",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野10の節（PDF 13ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野10とし、分野の目標指標と「主な施策と指標」表の指標を合わせて5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「林業の振興」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野10の主な施策は4件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野10の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて5件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field10-forestry",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field10-forestry",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野11の節（PDF 14ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野11とし、分野の目標指標と「主な施策と指標」表の指標を合わせて6件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「文化の振興」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野11の主な施策は4件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野11の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて6件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field11-culture",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field11-culture",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野12の節（PDF 15ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野12とし、分野の目標指標と「主な施策と指標」表の指標を合わせて5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「スポーツの振興」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野12の主な施策は3件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野12の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて5件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field12-sports",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field12-sports",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野13の節（PDF 16ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野13とし、分野の目標指標と「主な施策と指標」表の指標を合わせて5件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「南部東部地域の振興」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野13の主な施策は3件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野13の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて5件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field13-southern-eastern",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field13-southern-eastern",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野14の節（PDF 17ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野14とし、分野の目標指標と「主な施策と指標」表の指標を合わせて7件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「県発展のための基盤整備」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野14の主な施策は5件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野14の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて7件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field14-infrastructure",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field14-infrastructure",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野15の節（PDF 18ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野15とし、分野の目標指標と「主な施策と指標」表の指標を合わせて8件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「まちづくりの推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野15の主な施策は5件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野15の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて8件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field15-machizukuri",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field15-machizukuri",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野16の節（PDF 19ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野16とし、分野の目標指標と「主な施策と指標」表の指標を合わせて3件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「広域での連携」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野16の主な施策は2件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野16の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて3件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field16-wide-area-cooperation",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field16-wide-area-cooperation",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野17の節（PDF 20ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野17とし、分野の目標指標と「主な施策と指標」表の指標を合わせて4件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「県庁の働き方・職場環境改革の推進」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野17の主な施策は3件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野17の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて4件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field17-work-style",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field17-work-style",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野18の節（PDF 21ページ）",
+        "review_note": "段階1の plan_review の方針（政策集自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "登録単位は奈良県政策集＜令和8年度版＞の分野18とし、分野の目標指標と「主な施策と指標」表の指標を合わせて4件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野見出しおよび目次",
+        "review_note": "政策集の印字どおり。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野の正式名称は政策集の見出しどおり「徹底した行財政改革」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「主な施策と指標」の構成",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "分野18の主な施策は3件で、プロジェクトの目的に全件記録した。施策自体は登録単位とせず、指標は施策に対応づけてKPIに記録した。表に「再掲」「【再掲】」と付記される指標は掲載単位で双方の分野に登録した。Phase 9の目標文登録は別レイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの「目指す姿」「目標」",
+        "review_note": "政策集の印字どおりであり、創作はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目指す姿と目標は政策集の記載をそのままプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野ページの構成",
+        "review_note": "図表の出典として課名（「〜調べ」）が印字される場合があるが、これは指標の出典であり分野の担当部局の指定ではない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の担当部局を単一に定めて政策集に印字していない。担当は施策・指標ごとに県の所管課が担うため、responsible_departmentはnullとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "政策集の公表範囲（分野単位の金額の公表なし）",
+        "review_note": "金額の按分・推測はしていない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "県は分野単位の予算額・決算額を公表していないため、金額は登録せず、未公表である旨の記録のみを置いた。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "政策集および県公式ページの評価公表の範囲",
+        "review_note": "別の枠組みである「重点課題に関する評価」は対象課題の母集団が政策集の指標と異なるため、本登録には取り込んでいない。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-page"
+        ],
+        "statement": "県は分野単位の総合評価も政策集の指標ごとの進捗評価区分も公表していないため、official_evaluationのratingとdirectionはnullとし、KPIの評価は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "奈良県政策集＜令和8年度版＞全体版PDFの分野18の目標図表と「主な施策と指標」表の全件",
+        "review_note": "評価をnot_assessableとする理由は各KPIの定義に明記した。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8"
+        ],
+        "statement": "目標指標と表の指標を合わせて4件を全件登録した。評価は県の評価区分が公表されていないため全件not_assessableである。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "現行版全体版PDFの全ページの視認と前年度版（令和7年度版）との突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。段階1で記録した全体版PDF（令和8年3月ファイル）は県サイトで差し替えられていたため、県公式ページからリンクされる現行ファイルを正本とした。",
+        "source_ids": [
+          "nara-pref-seisakushu-r8",
+          "nara-pref-seisakushu-r7"
+        ],
+        "statement": "抽出は現行版（令和8年度版）全体版PDFの実物から行い、全分野のページを視認して図表の系列と表の値を確定した。前年度版との突合では、令和7年度版に基準値・現状値・目標値の指標表が存在しないため指標単位の改定差分は作成できず、版レベルの変更のみを各KPIの定義に記録した。"
+      }
+    ],
+    "id": "evidence-jp-local-290009-project-2026-field18-administrative-reform",
+    "open_questions": [
+      "分野単位の予算額は県の公表資料に分野と対応づけて掲載されておらず、未登録のままである。担当部局は政策集に分野単位では印字されていない。",
+      "県は政策集の指標ごとの進捗評価区分を公表していないため、評価は全件not_assessableとした。進捗は次年度版（令和9年度版）の現状値更新で確認する。",
+      "見出し指標の現状値（令和8年度）は当初予算案に基づく値であり、最新の現在高は基準と同じ令和6年度である。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-290009-project-2026-field18-administrative-reform",
+    "subject_type": "project"
+  }
+]

@@ -121,3 +121,83 @@ prefectural assembly is checked at stage 4.
   copy is not adopted as a primary source; this is not a
   claim that the bulletins or the candidates' pledges do
   not exist.
+
+## Stage 2 (Issue #1303): the policy collection's fields and indicators
+
+Stage 2 registers the current policy framework's structure
+as projects. Nara has no conventional comprehensive plan:
+the top-level framework is the Nara Prefecture Policy
+Collection, published in fiscal-year editions, and the
+registration unit was fixed from the collection itself.
+The FY2026 edition is organised in four parts — the
+governor's "three responsibilities" (I: safety and daily
+life; II: children and young people; III: a rich and vibrant
+Nara) plus "IV: to fulfil the three responsibilities" —
+with eighteen fields beneath them. Each field prints an
+intended state ("目指す姿"), a headline target with a chart,
+and a "main measures and indicators" table whose rows give,
+per measure, an indicator with a baseline, a current value
+and a target. The eighteen fields are therefore the
+registration unit (as projects), and each field's KPIs are
+its headline target indicator plus every row of its table:
+107 KPIs in total on a listing basis (per field: 7, 6, 5,
+10, 5, 6, 9, 5, 7, 5, 6, 5, 5, 7, 8, 3, 4, 4). Each field's
+measures (84 in total) are recorded in full in the field
+project's purpose; they are not separate registration units
+because the indicators attach to the measures only as table
+rows, and the headline target attaches to the field. This
+differs from the Mie/Shiga pattern (policy → measures →
+policy targets) only in that the collection's own structure
+is field → measures-and-indicators table, with the headline
+target standing above the table; the registration follows
+the document as printed. Five indicators are listed under
+two fields each, marked as re-listings in the collection
+(the mixed-forest guidance area in fields 6 and 10; the
+barrier-free rate of park facilities in fields 4 and 15; the
+existing-mound survey rate in fields 1 and 15; and the
+community-bus introduction count and the public-transport
+blank-area population in fields 14 and 15) and are
+registered under each listing. The education field's
+headline indicator is repeated in its own table (marked
+再掲） and is registered once. The Phase 9 target statements
+are a separate layer and are untouched.
+
+Every value was read from the current whole-volume PDF
+(24 pages, created 2026-09-25) linked from the prefecture's
+official policy-collection pages, and every field page was
+checked visually, because several headline charts print
+multi-year series whose year alignment cannot be recovered
+from text extraction alone (this caught, for example, the
+gross prefectural product baseline: FY2019 is 3.81 trillion
+yen, not the FY2020 dip of 3.64). The whole-volume PDF
+recorded at stage 1 (the March 2026 file) has since been
+replaced on the prefecture's site and its URL now returns
+404; stage 2 registers from the current file and records
+the replacement in the source catalog. One in-file
+correction is printed in the current file: the FY2024
+baseline and current values of the company-visit count in
+field 7 carry a "corrected 2026-09-28" note, and the
+corrected values are registered.
+
+The prefecture publishes no per-indicator progress
+category for the collection (progress is shown by the
+current values in each new annual edition), and the
+separate "priority issues" evaluation covers a different
+population of issues, so it is not imported; every KPI
+assessment is therefore not_assessable, and no assessment
+of the site's own is substituted. Against the FY2025
+edition, no indicator-level revision difference can be
+constructed: the FY2025 edition has no baseline/current/
+target indicator table (the table format is new in the
+FY2026 edition). One headline target was re-set between
+editions and is registered at the revised value with the
+old target documented in the KPI definition: gross
+prefectural product, from "nominal, 4.4 trillion yen by
+FY2027" (FY2025 edition) to "real, 4.1 trillion yen by
+FY2029" (FY2026 edition). The greenhouse-gas reduction
+rate prints no baseline value (it is measured against
+FY2013) and is registered with the baseline marked
+not_published. Field-level budgets and single responsible
+departments are not published per field and are left
+unregistered rather than apportioned; the measures
+themselves are recorded in each project's purpose.
