@@ -1,0 +1,68 @@
+[
+  {
+    "account_type": "general",
+    "amount_yen": 892859132000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-240001-fiscal-2026-total-revenue",
+    "metric": "total_revenue",
+    "metric_label": "一般会計歳入総額",
+    "municipality_id": "jp-local-240001",
+    "note": "三重県公式「令和8年度当初予算の概要」（資料4）の「1. 会計別予算規模」および「2. 一般会計歳入予算の状況」に印字された令和8年度当初（当初ベース）の一般会計歳入総額892,859,132千円。歳入15区分（県税315,255,000千円・清算金100,530,000千円・地方譲与税42,271,000千円・地方特例交付金13,229,000千円・地方交付税173,320,000千円・交通安全対策特別交付金270,000千円・分担金及び負担金1,993,352千円・使用料及び手数料8,045,347千円・国庫支出金94,927,443千円・財産収入1,309,119千円・寄附金72,806千円・繰入金40,422,031千円・繰越金0千円・諸収入16,637,034千円・県債84,577,000千円）の合計が印字総額と一致する（検算済み）。公表時の概数（8,928億5,900万円）とも整合する。議決は県議会「令和8年定例会（3月）議案等の審議結果」で、議案第5号「令和8年度三重県一般会計予算」が2026年3月23日に「可決」（賛成44・反対1）と印字されたことによる。本予算は一見勝之知事（2期目）が編成した当初予算である。同資料には12月補正等を含むベースの総額938,871,396千円も併記されるが、これは当初予算の額ではないため採用しない。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "mie-pref-budget-2026-overview",
+      "mie-pref-assembly-2026-bill-results"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 315255000000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-240001-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計県税",
+    "municipality_id": "jp-local-240001",
+    "note": "同資料「2. 一般会計歳入予算の状況」の令和8年度当初欄の県税315,255,000千円。歳入15区分の合計が印字総額892,859,132千円と一致するため、県税の値も千円単位の確定値と判断した（検算済み）。議決は2026年3月23日「可決」。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "mie-pref-budget-2026-overview",
+      "mie-pref-assembly-2026-bill-results"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 892859132000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-240001-fiscal-2026-total-expenditure",
+    "metric": "total_expenditure",
+    "metric_label": "一般会計歳出総額",
+    "municipality_id": "jp-local-240001",
+    "note": "同資料「1. 会計別予算規模」の令和8年度当初欄の一般会計892,859,132千円で、歳入総額と同額。議決は2026年3月23日「可決」。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "mie-pref-budget-2026-overview",
+      "mie-pref-assembly-2026-bill-results"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
+  }
+]

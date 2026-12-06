@@ -51,6 +51,7 @@ SOURCE_CATALOG_PATHS = [
     ROOT / "data" / "catalog" / "nagano_city_finance_sources.json",
     ROOT / "data" / "catalog" / "gifu_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "gifu_city_finance_sources.json",
+    ROOT / "data" / "catalog" / "mie_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "tokushima_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "ibaraki_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "yamagata_prefecture_finance_sources.json",
