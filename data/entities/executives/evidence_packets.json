@@ -4831,5 +4831,119 @@
       "当選人告示の掲載（市報等）は段階1では特定していない。得票・任期は市選管の確定資料と市公式広報で確定済みであり、告示が特定できれば出典に追加する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-wakayama-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-300004-executive-2025-06-01",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "和歌山県の現職知事が宮﨑泉（1期目）であることを県公式の知事プロフィール、県選挙管理委員会の開票結果および都道府県選挙管理委員会連合会の知事一覧で確認した。前知事・岸本周平が2025年4月15日に在職中死去したことに伴う欠員選挙で当選した。欠員期間に副知事が務めた知事職務代理は任期として登録しない。",
+        "source_ids": [
+          "wakayama-pref-governor-profile",
+          "wakayama-pref-governor-election-2025-tally",
+          "wakayama-pref-governor-term-federation-list"
+        ],
+        "location_note": "県公式「知事プロフィール」、県選管「開票結果」の候補者欄、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と1期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は、前知事の死去に伴い2025年6月1日に執行された令和7年和歌山県知事選挙（告示2025年5月15日）であり、宮﨑泉が250,454票で当選した。県選挙管理委員会の開票結果（県計）で松坂みち子47,215票をあわせて照合し、候補者別得票の合計297,669票が有効投票数と一致することを検算した（無効投票4,890票、投票総数302,559票、持ち帰りその他3票、投票者数302,562人、投票率39.86%、当日有権者数759,006人）。選挙の記録（第15表）および総務省の都道府県知事選挙結果調とも一致する。対立候補の氏名は公式資料の投票用紙名「松坂みち子」とし、総務省結果調は本名の松坂美知子を併記する。",
+        "source_ids": [
+          "wakayama-pref-governor-election-2025-tally",
+          "wakayama-pref-governor-election-2025-turnout",
+          "wakayama-pref-governor-election-2025-record",
+          "wakayama-pref-governor-election-2025-mic-results"
+        ],
+        "location_note": "県選管「開票結果」の県計欄、「投票結果」の県計欄、選挙の記録の第5表・第15表、および総務省結果調。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値で得票の合計と有効投票数が一致することを検算し、3系統で一致を確認した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2025年6月1日。本選挙は知事の欠員に伴う選挙であるため、公職選挙法第259条本文により任期は選挙の日から起算する。当選人告示と就任は2025年6月3日（県選挙管理委員会告示第63号）だが、これは就任手続の日付であり任期開始日ではない。",
+        "source_ids": [
+          "wakayama-pref-governor-election-2025-page",
+          "wakayama-pref-governor-election-2025-record"
+        ],
+        "location_note": "県選管の知事選挙ポータル（選挙期日2025年6月1日）、選挙の記録の告示編、および公職選挙法第259条本文の起算。",
+        "decision": "accepted",
+        "review_note": "欠員選挙のため第259条本文の構成で確定し、構成をここに記録する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2029年5月31日である。県選挙管理委員会「長及び議会の議員の任期満了日」（令和8年5月1日現在）が和歌山県知事の任期満了日を「R11. 5.31」と印字し、都道府県選挙管理委員会連合会の知事一覧も同じ満了日を示す。第259条本文の起算（2025年6月1日から4年）とも一致する。",
+        "source_ids": [
+          "wakayama-pref-term-expiry-list",
+          "wakayama-pref-governor-term-federation-list"
+        ],
+        "location_note": "県選管「長及び議会の議員の任期満了日」（令和8年5月1日現在）の和歌山県行、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "満了日は県選管一覧の明記値であり、法定の起算とも整合する。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報の原典PDFは県公式サイトから削除されており（原典URLは404）、Wayback Machineに保存された公式URLの複写で登録した。県が再公開した場合は現行URLへ差し替える。",
+      "同日に執行された県議会議員補欠選挙（日高郡選挙区）の詳細は本termの範囲外であり、議会データは段階4で扱う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-wakayama-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-302015-executive-2026-08-25",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "和歌山市の現職市長が尾﨑太郎であることを市公式の市長プロフィールと市選挙管理委員会の選挙結果で確認した。前市長・尾花正啓は3期務め、任期満了により退任した（膵臓がんの治療のため市長選挙には立候補しなかった）。",
+        "source_ids": [
+          "wakayama-city-mayor-profile",
+          "wakayama-city-mayor-election-2026-results"
+        ],
+        "location_note": "市公式「市長プロフィール」および市選管「選挙の結果（和歌山市長選挙）」。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名を保持する。当選者の氏名は本名「尾﨑太郎」とし、選挙結果の投票用紙名は「おざき太郎」である。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は、前任期の満了に伴い2026年8月9日に執行された令和8年和歌山市長選挙（告示2026年8月2日、候補者6名）であり、おざき太郎（尾﨑太郎）が30,215票で当選した。市選挙管理委員会の公式結果で、かたぎり章浩22,998票・浜田しんすけ22,431票・タビタ卓宗14,039票・芝本かずき9,145票・幸前そら7,136票をあわせて照合し、候補者別得票の合計105,964票が有効投票数と一致することを検算した（無効投票2,846票、投票総数108,810票、持ち帰り・その他4票、投票者数108,814人、投票率37.04%、当日有権者数293,770人）。候補者名はいずれも投票用紙名の表記である。",
+        "source_ids": [
+          "wakayama-city-mayor-election-2026-results"
+        ],
+        "location_note": "市選管「選挙の結果（和歌山市長選挙）」（令和8年9月25日更新）の得票表。",
+        "decision": "accepted",
+        "review_note": "市選管の公式結果で得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年8月25日。市公式の市長プロフィールが「令和8年8月 和歌山市長に就任（第16代）（8月25日）」と就任日を明記する。本選挙は任期満了による選挙であり、前任期の満了日は2026年8月24日（県選挙管理委員会の任期満了一覧に印字）で、公職選挙法第259条ただし書による前任期満了日の翌日からの起算とも一致する。",
+        "source_ids": [
+          "wakayama-city-mayor-profile",
+          "wakayama-pref-term-expiry-list"
+        ],
+        "location_note": "市公式「市長プロフィール」、県選管「長及び議会の議員の任期満了日」（令和8年5月1日現在）の和歌山市行、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "開始日は市公式プロフィールの日単位の明記があり、第259条ただし書の構成とも一致するため確定する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年8月24日である。開始日2026年8月25日から4年（地方自治法の任期4年と第259条ただし書の起算）により構成される。満了日を直接印字した選挙後の公式文書は現時点で未公表（県選管の任期満了一覧の現行版は選挙前の時点版）ため、構成をここに記録し、一覧の次回更新で裏取りする。",
+        "source_ids": [
+          "wakayama-city-mayor-profile",
+          "wakayama-pref-term-expiry-list"
+        ],
+        "location_note": "市公式「市長プロフィール」の就任日、県選管の任期満了一覧（前任期の満了日2026年8月24日）、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "満了日は直接印字した選挙後の公式文書が未公表のため、法定の構成で確定し、裏取りを open_questions に残す。"
+      }
+    ],
+    "open_questions": [
+      "任期満了日（2030年8月24日）を直接印字した選挙後の公式文書は未確認であり、県選挙管理委員会の任期満了一覧の次回更新で裏取りする。",
+      "同日に執行された市議会議員補欠選挙の詳細は本termの範囲外であり、議会データは段階4で扱う。"
+    ],
+    "review_status": "reviewed"
   }
 ]

@@ -33,7 +33,7 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 81
+    assert len(searches) == 83
     assert {search["executive_term_id"] for search in searches} == {
         "jp-local-200000-executive-2026-09-01",
         "jp-local-202011-executive-2025-11-11",
@@ -114,6 +114,8 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-212016-executive-2026-02-24",
         "jp-local-240001-executive-2025-09-13",
         "jp-local-242012-executive-2023-04-26",
+        "jp-local-300004-executive-2025-06-01",
+        "jp-local-302015-executive-2026-08-25",
         "jp-local-290009-executive-2023-05-03",
         "jp-local-292010-executive-2025-07-31",
     }
@@ -217,18 +219,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # official pages at stage 1 — the city election commission's
     # current pages carry no bulletin link and the election-period
     # candidate pages are no longer extant; the full search is
-    # stage 3) and Nara Prefecture
-    # (the 2023 bulletin was issued and a copy exists on a
-    # third-party site, but no bulletin PDF survives on the
-    # prefectural election commission's official site and no
-    # official original can be collated against the copy; the
-    # full search is re-run if a stable primary source surfaces)
-    # and Nara City
-    # (the 2025 bulletin could not be located on the city's
-    # current official pages at stage 1 — the election results
-    # page and the commission's election record carry no
-    # bulletin link; the full search is re-run if a stable
-    # primary source surfaces); in all fourteen
+    # stage 3); in all fourteen
     # cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any

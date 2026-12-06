@@ -62,5 +62,27 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-302015-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "和歌山市公式『令和8年度 予算内示資料』p.7「歳入：款別予算額」の第1款市税および歳入22款の一覧。",
+        "review_note": "内示資料は千円単位で印字され、歳入22款の合計が一般会計総額165,768,945千円（登録済みの歳出総額と同額）と一致するため、市税の値を千円単位の確定値と判断した。議決は登録済みレコードで確認済みの議案第31号「可決」（2026年3月13日）と同一議案である。",
+        "source_ids": [
+          "wakayama-budget-2026",
+          "wakayama-budget-2026-naiji"
+        ],
+        "statement": "2026年度当初予算の市税は62,155,253千円。"
+      }
+    ],
+    "id": "evidence-wakayama-city-2026-initial-budget-local-tax",
+    "open_questions": [
+      "補正予算による変更は当初予算の記録とは別に扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-302015-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]

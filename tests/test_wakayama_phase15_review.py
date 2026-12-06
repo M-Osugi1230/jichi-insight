@@ -114,7 +114,8 @@ def test_wakayama_sources_match_the_reviewed_package():
 
 def test_wakayama_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    # Stage 1 (Issue #1304) appended the FY2026 city tax record.
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -128,6 +129,21 @@ def test_wakayama_fiscal_records_match_budget_and_settlement_sources():
     assert budget["metric_label"] == "一般会計当初予算総額"
     assert budget["stage"] == "initial_budget"
     assert budget["sources"] == ["wakayama-budget-2026"]
+
+    # The FY2026 city tax record appended at stage 1 (Issue #1304):
+    # 62,155,253 thousand yen, printed in the revenue-by-item table
+    # (p.7) of the same official initial-budget document; the 22
+    # revenue items sum to the general-account total above.
+    tax = next(
+        record
+        for record in records
+        if record["id"] == "jp-local-302015-fiscal-2026-local-tax"
+    )
+    assert tax["amount_yen"] == 62_155_253_000
+    assert tax["metric"] == "local_tax"
+    assert tax["stage"] == "initial_budget"
+    assert tax["sources"] == ["wakayama-budget-2026", "wakayama-budget-2026-naiji"]
+    assert "62,155,253千円" in tax["note"]
 
     text = json.dumps(records, ensure_ascii=False)
     # Bill 議案第31号 was recorded with the council's published result
@@ -167,7 +183,8 @@ def test_wakayama_fiscal_records_match_budget_and_settlement_sources():
 
 def test_wakayama_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    # Stage 1 (Issue #1304) appended the FY2026 city tax packet.
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -177,6 +194,7 @@ def test_wakayama_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-302015-fiscal-2026-total-expenditure",
+        "jp-local-302015-fiscal-2026-local-tax",
         "jp-local-302015-fiscal-2024-total-revenue",
         "jp-local-302015-fiscal-2024-total-expenditure",
     }
@@ -284,6 +302,7 @@ def test_wakayama_finance_sources_are_staged_only():
     assert set(by_id) == {
         "wakayama-city-home",
         "wakayama-budget-2026",
+        "wakayama-budget-2026-naiji",
         "wakayama-settlement-2024",
         "wakayama-city-mic-settlement-card-fy2022",
         "wakayama-city-mic-settlement-card-fy2023",

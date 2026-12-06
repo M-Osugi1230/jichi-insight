@@ -3495,5 +3495,94 @@
       "紙の選挙公報の現物確認はオフライン経路が必要で、本探索の範囲外。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-wakayama-pref-2025",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-wakayama-pref-2025",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県選管の知事選挙ポータル、開票結果、選挙の記録（全体版）、県公式の知事プロフィール、および選挙公報（Wayback Machine保存）を確認した。",
+        "source_ids": [
+          "wakayama-pref-governor-election-2025-page",
+          "wakayama-pref-governor-election-2025-tally",
+          "wakayama-pref-governor-election-2025-record",
+          "wakayama-pref-governor-profile",
+          "wakayama-pref-governor-election-2025-bulletin"
+        ],
+        "location_note": "各出典（2026-12-07に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報の原典は県公式サイトから削除されているが、公式URLのWayback Machine保存（2025年5月19日）が存在し、2025年知事選挙の選挙公報であることをファイルの内容（両候補の欄）で特定した。同ファイルは2026年12月7日に取得し、1,269,020バイト、SHA-256: 6041321cedd9acb4a1ef433186b3a0584dd24f96000c379a423645e20ce24dfd である。",
+        "source_ids": [
+          "wakayama-pref-governor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報PDF（県選管告示で発行を確認し、公式URLのWayback Machine保存から取得）。",
+        "decision": "accepted",
+        "review_note": "原典URLの保存複写であり内容を実物で確認したため、所在の確度は high とする。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報を登録し term へ接続したため、result_status を source_registered とした。公約の抽出・登録は段階3で行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "wakayama-pref-governor-election-2025-bulletin"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-wakayama-city-2026",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-wakayama-city-2026",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市選管の選挙に関するデータページ、選挙の結果（和歌山市長選挙）、市公式の市長プロフィール、および選挙公報PDFを確認した。",
+        "source_ids": [
+          "wakayama-city-election-data-page",
+          "wakayama-city-mayor-election-2026-results",
+          "wakayama-city-mayor-profile",
+          "wakayama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "各出典（2026-12-07に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "市選管の選挙に関するデータページに選挙公報PDFが現存し、2026年市長選挙の選挙公報であることを特定した。同ファイルは市公式サイトに現存する（2026年12月7日に取得、5,174,631バイト、SHA-256: 8567318f02c468bacebdbc54fefc5a04833b2f828e7ad55bed836f3a7ff851d2）。",
+        "source_ids": [
+          "wakayama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報PDF（市選管の公式ページから到達）。",
+        "decision": "accepted",
+        "review_note": "公式ファイルが現行サイトに現存するため、所在の確度は high とする。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報を登録し term へ接続したため、result_status を source_registered とした。公約の抽出・登録は段階3で行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "wakayama-city-mayor-election-2026-bulletin"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
   }
 ]

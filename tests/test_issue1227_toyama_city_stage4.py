@@ -131,17 +131,17 @@ def test_catalog_is_valid_and_unique():
 
 def test_shared_executive_ledgers_unchanged():
     # Stage 4 assembly work must not disturb the shared executive
-    # ledgers; pin their measured state (403 sources v0.100.0,
+    # ledgers; pin their measured state (407 sources v0.100.0,
     # 84 terms, 860 promises, 68 reviews; counts updated at
-    # Nara stage 1, Issue #1303).
+    # Otsu City stage 3, Issue #1285).
     catalog = json.loads(
         (ROOT / "data/catalog/executive_sources.json").read_text(
             encoding="utf-8"))
-    assert len(catalog["records"]) == 403
-    assert catalog["version"] == "0.100.0"
+    assert len(catalog["records"]) == 416
+    assert catalog["version"] == "0.101.0"
     base = ROOT / "data/entities/executives"
     assert len(json.loads(
-        (base / "executive_terms.json").read_text(encoding="utf-8"))) == 84
+        (base / "executive_terms.json").read_text(encoding="utf-8"))) == 86
     assert len(json.loads(
         (base / "promises.json").read_text(encoding="utf-8"))) == 860
     assert len(json.loads(
