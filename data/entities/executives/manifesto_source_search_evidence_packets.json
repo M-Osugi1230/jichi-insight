@@ -3359,11 +3359,11 @@
         ],
         "location_note": "選挙公報PDF（県選管の候補者情報・選挙公報ページからリンク）。",
         "decision": "accepted",
-        "review_note": "公式PDFが現行サイトに現存するため、所在の確度は high とする。公約文の転記は段階3で公報原典から行う。"
+        "review_note": "公式PDFが現行サイトに現存するため、所在の確度は high とする。段階3では同PDFを再取得してバイト数（3,771,963バイト）とSHA-256（4b6cdbd353566e14c3b63bc8cbf3bb422805a3286fd66659fbf54a2a7aee217f）が段階1の記録と一致することを確認したうえで、描画画像から公約文を転記した。"
       },
       {
         "field": "result_status",
-        "statement": "選挙公報を登録し term へ接続したため、result_status を source_registered とした。公約の抽出・登録は段階3で行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "statement": "選挙公報を登録し term へ接続したため、result_status を source_registered とした。公約の抽出・登録は段階3（Issue #1284）で2026年12月6日に完了した。候補者の詳細な政策資料が存在しないとは判定しない。",
         "source_ids": [
           "mie-pref-governor-election-2025-bulletin"
         ],
@@ -3373,6 +3373,7 @@
       }
     ],
     "open_questions": [
+      "公報は画像PDFでテキスト層を持たないため、登録文は段階3で描画画像により照合した（再取得ファイルのSHA-256は段階1の記録と一致）。",
       "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"

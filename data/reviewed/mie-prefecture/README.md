@@ -116,12 +116,13 @@ checked at stage 4.
   official PDF on the prefectural election commission's
   candidate-information page and was located at stage 1, so
   the governor's manifesto source search is source_registered
-  (promise extraction is stage 3). The web publication of
-  the 2023 Tsu mayoral election bulletin could not be
-  confirmed from the city's current official site, so the
-  mayor's search stays no_stable_primary_source_found with
-  no nonexistence claim; stage 3 re-checks the city election
-  commission's publications.
+  (the promise extraction was completed at stage 3; see the
+  last bullet). The web publication of the 2023 Tsu mayoral
+  election bulletin could not be confirmed from the city's
+  current official site, so the mayor's search stays
+  no_stable_primary_source_found with no nonexistence claim;
+  stage 3 re-checks the city election commission's
+  publications.
 - Stage 2 — the plan's measures and KPIs: all fifty-six
   measures of the Mie Genki Plan's Chapter 3 policy system
   (sixteen policies under the vision's four basic directions)
@@ -159,3 +160,37 @@ checked at stage 4.
   mapping to individual projects or KPIs, so the amounts are
   left unlinked with the reason recorded in every project
   record and evidence packet.
+- Stage 3 — the governor's promises: the eight numbered
+  items of Governor Ichimi's bulletin panel (page 2 of the
+  official four-page bulletin PDF, which carries all three
+  candidates) under the heading "the Mie we will realise in
+  the next four years (main items) 2025-" were registered as
+  eight promise records, each item's heading and its
+  sub-headings and bullet body transcribed together (the
+  Miyagi / Fukui / Nagano heading-plus-body precedents). The
+  bulletin is an image PDF with no text layer, so the texts
+  were transcribed from rendered images with the bullets'
+  line wraps joined; the file retrieved again at stage 3 is
+  byte-identical to the stage-1 record (3,771,963 bytes,
+  SHA-256 4b6cdbd353566e14c3b63bc8cbf3bb422805a3286fd66659
+  fbf54a2a7aee217f). The panel's headline, vertical slogan,
+  first-term statement, name, photograph, profile and website
+  notice are stances or apparatus, not itemised promises, and
+  were not registered; the other two candidates' panels are
+  out of scope. Item 5's rideshare bullet prints a numeric
+  expansion (9 municipalities to 15 or more), which is
+  recorded in the record's target field, but every item as a
+  whole is a directional commitment. No official progress
+  evaluation of the individual bulletin items has been
+  published (the prefectural report grades the plan's
+  measures, not the bulletin items), so every record is
+  not_assessable. The eight promises were linked to
+  twenty-five of the stage-2 measures bidirectionally
+  (twenty-eight pairs), inferred from the item and measure
+  wording; item 8 (the round-table dialogues with residents)
+  has no corresponding measure and stays unlinked, as does
+  the construction-industry part of item 5, and thirty-one
+  measures have no bulletin counterpart. The review and
+  promotion judgement rests on the owner's 2026-11-15
+  delegation to Muse and is not recorded as the owner's own
+  review.
