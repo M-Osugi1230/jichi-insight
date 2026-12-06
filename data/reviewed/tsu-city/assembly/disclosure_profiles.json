@@ -1,0 +1,99 @@
+[
+ {
+  "as_of": "2026-12-06",
+  "assembly_id": "jp-local-242012-assembly-2026",
+  "confidence": "high",
+  "id": "jp-local-242012-assembly-2026-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議会だよりが、賛成多数となった議案について「賛成しなかった議員」の氏名のみを公表する（意見書第2号では退席の注記付き）。賛成した議員の個別の賛否は公表されず、全会一致の議案には議員別賛否がない。本データでは公表された範囲のみを登録し、未公表の賛否は復元していない。",
+    "source_url": "https://www.gikai.city.tsu.mie.jp/htm/pdf/083/83-16.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。賛成しなかった議員のみの公表からは会派別表決を導出できないため、本データでは会派別表決を登録していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "「議員名簿」で現議員30人の氏名等を公表。",
+    "source_url": "https://www.gikai.city.tsu.mie.jp/htm/shoukai.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議会だより第83号（2ページ）が令和8年第3回定例会時点の会派別の所属議員（全議員名付き）を公表。",
+    "source_url": "https://www.gikai.city.tsu.mie.jp/htm/pdf/083/83-02.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "「委員会名簿」で各委員会の所属議員を公表（令和8年11月17日現在）。",
+    "source_url": "https://www.gikai.city.tsu.mie.jp/htm/iinkai.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システムで本会議・委員会の会議録を公開。",
+    "source_url": "https://ssp.kaigiroku.net/tenant/tsu/pg/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の映像配信（ライブ中継・録画配信）を市議会公式サイトで実施。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "「議会のうごき」と議会だよりで議案と議決結果を公表。",
+    "source_url": "https://www.gikai.city.tsu.mie.jp/htm/ugoki.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "収支報告書を会派単位で公式サイトに公表。令和7年度分は令和7年4月〜令和8年2月分15単位と令和8年3月分8単位の計23単位。",
+    "source_url": "https://www.gikai.city.tsu.mie.jp/htm/seimu-r07.htm"
+   },
+   {
+    "availability": "restricted",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書は公開される収支報告書PDFに含まれず、議会図書室・情報公開室で閲覧する。",
+    "source_url": "https://www.gikai.city.tsu.mie.jp/htm/seimu.htm"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "議会だより第83号が議会運営委員会の行政視察（令和8年10月）を報じているが、視察報告書の体系的な公開状況は未確認。本段階では個別の視察レコードを登録していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "議会だより・議会のうごきで請願の採否を公表（令和8年第3回定例会では請願第2〜5号が採択）。",
+    "source_url": "https://www.gikai.city.tsu.mie.jp/htm/ugoki.htm"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "tsu-city-assembly-roster",
+   "tsu-city-assembly-seimu-index"
+  ]
+ }
+]
