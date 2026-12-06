@@ -1,0 +1,632 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "和歌山県総合計画 第2章冒頭の実施計画の考え方（冊子68頁）および柱1の冒頭ページ（冊子69頁）",
+        "review_note": "第2章は「政策の6つの柱ごとに主な指標における現在位置と目標位置をお示しする」と明記しており、指標の対応づけは柱単位である。段階1の plan_review の方針（実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "登録単位は実施計画（前期）の政策の柱1とし、その冒頭ページに掲載された主な指標3件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "和歌山県総合計画 第2章の柱1冒頭ページ（冊子69頁）の柱見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱の正式名称は冊子の見出しどおり「海外の活力を取り込む」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "和歌山県総合計画 第2章の6つの柱の構成および第3章の施策一覧（SDGs関連表）",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "政策の柱は6つで、その全件を登録対象とした。本柱の施策は3件で、プロジェクトの目的に分野とともに全件記録した。施策ごとの詳細（2040年にめざす姿・5年間で実施する主な施策）と事業は年次管理のレイヤーであり登録単位としない。長期構想（第1章）の記述は長期構想のレイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "和歌山県総合計画 第2章の柱1冒頭ページ（冊子69頁）の柱の説明と施策の一覧",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。施策名は第3章の施策一覧とも突合した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "柱の説明は冒頭ページの印字を要約し、施策の一覧は冒頭ページと第3章の施策一覧の双方で確認してプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "和歌山県総合計画 第2章の柱・施策の記載",
+        "review_note": "推測で補っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "第2章は柱・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "和歌山県総合計画 第2章の柱の構成",
+        "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "計画は柱単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "和歌山県総合計画 第3章 計画の推進（冊子131〜138頁）",
+        "review_note": "評価の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "県は柱単位の総合評価を公表しておらず、前期実施計画は2026年度開始で進捗・評価の公表は現時点でない。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "和歌山県総合計画 第2章の柱1冒頭ページ（冊子69頁）の「主な指標」表",
+        "review_note": "指標名・現在位置・目標位置は冊子の印字どおり。数値でない目標（文字列の目標）は印字どおり文字列で登録した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱1の主な指標は3件で、全件をKPIとして登録した。目標は前期実施計画の最終年度である2030年度の目標位置を登録し、2040年度の目標位置は長期構想の目標として各KPIの定義に記録した（健康寿命のみ目標位置が2035年の値で印字され、その印字どおり登録した）。実績は未公表のため登録していない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "第2章冊子PDFと第3章冊子PDFの突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "抽出は第2章の柱の冒頭ページの「主な指標」表から行い、指標名・現在位置・目標位置を冊子の印字で確認した。施策名は第3章の施策一覧（SDGs関連表）と全件突合した。"
+      }
+    ],
+    "id": "evidence-jp-local-300004-project-2026-pillar01-global-engagement",
+    "open_questions": [
+      "県が実施計画（前期）の進捗・評価を公表した時点で、KPIの実績値と評価区分を更新する。現時点では進捗資料の公表はない。",
+      "政策の柱単位の予算額は県の公表資料に柱と対応づけて掲載されておらず、未登録のままである。担当部局は第2章に柱・施策単位で印字されておらず、未登録のままである。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-300004-project-2026-pillar01-global-engagement",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "和歌山県総合計画 第2章冒頭の実施計画の考え方（冊子68頁）および柱2の冒頭ページ（冊子73頁）",
+        "review_note": "第2章は「政策の6つの柱ごとに主な指標における現在位置と目標位置をお示しする」と明記しており、指標の対応づけは柱単位である。段階1の plan_review の方針（実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "登録単位は実施計画（前期）の政策の柱2とし、その冒頭ページに掲載された主な指標6件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "和歌山県総合計画 第2章の柱2冒頭ページ（冊子73頁）の柱見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱の正式名称は冊子の見出しどおり「人への投資を強化する」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "和歌山県総合計画 第2章の6つの柱の構成および第3章の施策一覧（SDGs関連表）",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "政策の柱は6つで、その全件を登録対象とした。本柱の施策は8件で、プロジェクトの目的に分野とともに全件記録した。施策ごとの詳細（2040年にめざす姿・5年間で実施する主な施策）と事業は年次管理のレイヤーであり登録単位としない。長期構想（第1章）の記述は長期構想のレイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "和歌山県総合計画 第2章の柱2冒頭ページ（冊子73頁）の柱の説明と施策の一覧",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。施策名は第3章の施策一覧とも突合した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "柱の説明は冒頭ページの印字を要約し、施策の一覧は冒頭ページと第3章の施策一覧の双方で確認してプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "和歌山県総合計画 第2章の柱・施策の記載",
+        "review_note": "推測で補っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "第2章は柱・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "和歌山県総合計画 第2章の柱の構成",
+        "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "計画は柱単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "和歌山県総合計画 第3章 計画の推進（冊子131〜138頁）",
+        "review_note": "評価の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "県は柱単位の総合評価を公表しておらず、前期実施計画は2026年度開始で進捗・評価の公表は現時点でない。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "和歌山県総合計画 第2章の柱2冒頭ページ（冊子73頁）の「主な指標」表",
+        "review_note": "指標名・現在位置・目標位置は冊子の印字どおり。数値でない目標（文字列の目標）は印字どおり文字列で登録した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱2の主な指標は6件で、全件をKPIとして登録した。目標は前期実施計画の最終年度である2030年度の目標位置を登録し、2040年度の目標位置は長期構想の目標として各KPIの定義に記録した（健康寿命のみ目標位置が2035年の値で印字され、その印字どおり登録した）。実績は未公表のため登録していない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "第2章冊子PDFと第3章冊子PDFの突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "抽出は第2章の柱の冒頭ページの「主な指標」表から行い、指標名・現在位置・目標位置を冊子の印字で確認した。施策名は第3章の施策一覧（SDGs関連表）と全件突合した。"
+      }
+    ],
+    "id": "evidence-jp-local-300004-project-2026-pillar02-human-investment",
+    "open_questions": [
+      "県が実施計画（前期）の進捗・評価を公表した時点で、KPIの実績値と評価区分を更新する。現時点では進捗資料の公表はない。",
+      "政策の柱単位の予算額は県の公表資料に柱と対応づけて掲載されておらず、未登録のままである。担当部局は第2章に柱・施策単位で印字されておらず、未登録のままである。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-300004-project-2026-pillar02-human-investment",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "和歌山県総合計画 第2章冒頭の実施計画の考え方（冊子68頁）および柱3の冒頭ページ（冊子83〜84頁）",
+        "review_note": "第2章は「政策の6つの柱ごとに主な指標における現在位置と目標位置をお示しする」と明記しており、指標の対応づけは柱単位である。段階1の plan_review の方針（実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "登録単位は実施計画（前期）の政策の柱3とし、その冒頭ページに掲載された主な指標6件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "和歌山県総合計画 第2章の柱3冒頭ページ（冊子83〜84頁）の柱見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱の正式名称は冊子の見出しどおり「産業の創造力と生産性を高める」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "和歌山県総合計画 第2章の6つの柱の構成および第3章の施策一覧（SDGs関連表）",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "政策の柱は6つで、その全件を登録対象とした。本柱の施策は14件で、プロジェクトの目的に分野とともに全件記録した。施策ごとの詳細（2040年にめざす姿・5年間で実施する主な施策）と事業は年次管理のレイヤーであり登録単位としない。長期構想（第1章）の記述は長期構想のレイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "和歌山県総合計画 第2章の柱3冒頭ページ（冊子83〜84頁）の柱の説明と施策の一覧",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。施策名は第3章の施策一覧とも突合した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "柱の説明は冒頭ページの印字を要約し、施策の一覧は冒頭ページと第3章の施策一覧の双方で確認してプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "和歌山県総合計画 第2章の柱・施策の記載",
+        "review_note": "推測で補っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "第2章は柱・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "和歌山県総合計画 第2章の柱の構成",
+        "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "計画は柱単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "和歌山県総合計画 第3章 計画の推進（冊子131〜138頁）",
+        "review_note": "評価の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "県は柱単位の総合評価を公表しておらず、前期実施計画は2026年度開始で進捗・評価の公表は現時点でない。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "和歌山県総合計画 第2章の柱3冒頭ページ（冊子83〜84頁）の「主な指標」表",
+        "review_note": "指標名・現在位置・目標位置は冊子の印字どおり。数値でない目標（文字列の目標）は印字どおり文字列で登録した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱3の主な指標は6件で、全件をKPIとして登録した。目標は前期実施計画の最終年度である2030年度の目標位置を登録し、2040年度の目標位置は長期構想の目標として各KPIの定義に記録した（健康寿命のみ目標位置が2035年の値で印字され、その印字どおり登録した）。実績は未公表のため登録していない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "第2章冊子PDFと第3章冊子PDFの突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "抽出は第2章の柱の冒頭ページの「主な指標」表から行い、指標名・現在位置・目標位置を冊子の印字で確認した。施策名は第3章の施策一覧（SDGs関連表）と全件突合した。"
+      }
+    ],
+    "id": "evidence-jp-local-300004-project-2026-pillar03-industry-productivity",
+    "open_questions": [
+      "県が実施計画（前期）の進捗・評価を公表した時点で、KPIの実績値と評価区分を更新する。現時点では進捗資料の公表はない。",
+      "政策の柱単位の予算額は県の公表資料に柱と対応づけて掲載されておらず、未登録のままである。担当部局は第2章に柱・施策単位で印字されておらず、未登録のままである。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-300004-project-2026-pillar03-industry-productivity",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "和歌山県総合計画 第2章冒頭の実施計画の考え方（冊子68頁）および柱4の冒頭ページ（冊子101頁）",
+        "review_note": "第2章は「政策の6つの柱ごとに主な指標における現在位置と目標位置をお示しする」と明記しており、指標の対応づけは柱単位である。段階1の plan_review の方針（実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "登録単位は実施計画（前期）の政策の柱4とし、その冒頭ページに掲載された主な指標3件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "和歌山県総合計画 第2章の柱4冒頭ページ（冊子101頁）の柱見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱の正式名称は冊子の見出しどおり「つながりを拡げて、暮らしを守る」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "和歌山県総合計画 第2章の6つの柱の構成および第3章の施策一覧（SDGs関連表）",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "政策の柱は6つで、その全件を登録対象とした。本柱の施策は11件で、プロジェクトの目的に分野とともに全件記録した。施策ごとの詳細（2040年にめざす姿・5年間で実施する主な施策）と事業は年次管理のレイヤーであり登録単位としない。長期構想（第1章）の記述は長期構想のレイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "和歌山県総合計画 第2章の柱4冒頭ページ（冊子101頁）の柱の説明と施策の一覧",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。施策名は第3章の施策一覧とも突合した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "柱の説明は冒頭ページの印字を要約し、施策の一覧は冒頭ページと第3章の施策一覧の双方で確認してプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "和歌山県総合計画 第2章の柱・施策の記載",
+        "review_note": "推測で補っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "第2章は柱・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "和歌山県総合計画 第2章の柱の構成",
+        "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "計画は柱単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "和歌山県総合計画 第3章 計画の推進（冊子131〜138頁）",
+        "review_note": "評価の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "県は柱単位の総合評価を公表しておらず、前期実施計画は2026年度開始で進捗・評価の公表は現時点でない。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "和歌山県総合計画 第2章の柱4冒頭ページ（冊子101頁）の「主な指標」表",
+        "review_note": "指標名・現在位置・目標位置は冊子の印字どおり。数値でない目標（文字列の目標）は印字どおり文字列で登録した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱4の主な指標は3件で、全件をKPIとして登録した。目標は前期実施計画の最終年度である2030年度の目標位置を登録し、2040年度の目標位置は長期構想の目標として各KPIの定義に記録した（健康寿命のみ目標位置が2035年の値で印字され、その印字どおり登録した）。実績は未公表のため登録していない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "第2章冊子PDFと第3章冊子PDFの突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "抽出は第2章の柱の冒頭ページの「主な指標」表から行い、指標名・現在位置・目標位置を冊子の印字で確認した。施策名は第3章の施策一覧（SDGs関連表）と全件突合した。"
+      }
+    ],
+    "id": "evidence-jp-local-300004-project-2026-pillar04-community-life",
+    "open_questions": [
+      "県が実施計画（前期）の進捗・評価を公表した時点で、KPIの実績値と評価区分を更新する。現時点では進捗資料の公表はない。",
+      "政策の柱単位の予算額は県の公表資料に柱と対応づけて掲載されておらず、未登録のままである。担当部局は第2章に柱・施策単位で印字されておらず、未登録のままである。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-300004-project-2026-pillar04-community-life",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "和歌山県総合計画 第2章冒頭の実施計画の考え方（冊子68頁）および柱5の冒頭ページ（冊子116頁）",
+        "review_note": "第2章は「政策の6つの柱ごとに主な指標における現在位置と目標位置をお示しする」と明記しており、指標の対応づけは柱単位である。段階1の plan_review の方針（実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "登録単位は実施計画（前期）の政策の柱5とし、その冒頭ページに掲載された主な指標4件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "和歌山県総合計画 第2章の柱5冒頭ページ（冊子116頁）の柱見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱の正式名称は冊子の見出しどおり「誰にでも居場所がある社会をつくる」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "和歌山県総合計画 第2章の6つの柱の構成および第3章の施策一覧（SDGs関連表）",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "政策の柱は6つで、その全件を登録対象とした。本柱の施策は4件で、プロジェクトの目的に分野とともに全件記録した。施策ごとの詳細（2040年にめざす姿・5年間で実施する主な施策）と事業は年次管理のレイヤーであり登録単位としない。長期構想（第1章）の記述は長期構想のレイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "和歌山県総合計画 第2章の柱5冒頭ページ（冊子116頁）の柱の説明と施策の一覧",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。施策名は第3章の施策一覧とも突合した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "柱の説明は冒頭ページの印字を要約し、施策の一覧は冒頭ページと第3章の施策一覧の双方で確認してプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "和歌山県総合計画 第2章の柱・施策の記載",
+        "review_note": "推測で補っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "第2章は柱・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "和歌山県総合計画 第2章の柱の構成",
+        "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "計画は柱単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "和歌山県総合計画 第3章 計画の推進（冊子131〜138頁）",
+        "review_note": "評価の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "県は柱単位の総合評価を公表しておらず、前期実施計画は2026年度開始で進捗・評価の公表は現時点でない。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "和歌山県総合計画 第2章の柱5冒頭ページ（冊子116頁）の「主な指標」表",
+        "review_note": "指標名・現在位置・目標位置は冊子の印字どおり。数値でない目標（文字列の目標）は印字どおり文字列で登録した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱5の主な指標は4件で、全件をKPIとして登録した。目標は前期実施計画の最終年度である2030年度の目標位置を登録し、2040年度の目標位置は長期構想の目標として各KPIの定義に記録した（健康寿命のみ目標位置が2035年の値で印字され、その印字どおり登録した）。実績は未公表のため登録していない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "第2章冊子PDFと第3章冊子PDFの突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "抽出は第2章の柱の冒頭ページの「主な指標」表から行い、指標名・現在位置・目標位置を冊子の印字で確認した。施策名は第3章の施策一覧（SDGs関連表）と全件突合した。"
+      }
+    ],
+    "id": "evidence-jp-local-300004-project-2026-pillar05-inclusive-places",
+    "open_questions": [
+      "県が実施計画（前期）の進捗・評価を公表した時点で、KPIの実績値と評価区分を更新する。現時点では進捗資料の公表はない。",
+      "政策の柱単位の予算額は県の公表資料に柱と対応づけて掲載されておらず、未登録のままである。担当部局は第2章に柱・施策単位で印字されておらず、未登録のままである。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-300004-project-2026-pillar05-inclusive-places",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "registration_unit",
+        "location_note": "和歌山県総合計画 第2章冒頭の実施計画の考え方（冊子68頁）および柱6の冒頭ページ（冊子122頁）",
+        "review_note": "第2章は「政策の6つの柱ごとに主な指標における現在位置と目標位置をお示しする」と明記しており、指標の対応づけは柱単位である。段階1の plan_review の方針（実施計画自体の構造から登録単位を確定する）とも一致する。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "登録単位は実施計画（前期）の政策の柱6とし、その冒頭ページに掲載された主な指標7件をKPIとして全件登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_title",
+        "location_note": "和歌山県総合計画 第2章の柱6冒頭ページ（冊子122頁）の柱見出し",
+        "review_note": "計画書の印字どおり。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱の正式名称は冊子の見出しどおり「安全な社会基盤を築き、さまざまな脅威から命を守る」である。"
+      },
+      {
+        "decision": "accepted",
+        "field": "selection",
+        "location_note": "和歌山県総合計画 第2章の6つの柱の構成および第3章の施策一覧（SDGs関連表）",
+        "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "政策の柱は6つで、その全件を登録対象とした。本柱の施策は6件で、プロジェクトの目的に分野とともに全件記録した。施策ごとの詳細（2040年にめざす姿・5年間で実施する主な施策）と事業は年次管理のレイヤーであり登録単位としない。長期構想（第1章）の記述は長期構想のレイヤーであり登録対象外とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "purpose",
+        "location_note": "和歌山県総合計画 第2章の柱6冒頭ページ（冊子122頁）の柱の説明と施策の一覧",
+        "review_note": "計画書の印字に基づく要約であり、創作はしていない。施策名は第3章の施策一覧とも突合した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "柱の説明は冒頭ページの印字を要約し、施策の一覧は冒頭ページと第3章の施策一覧の双方で確認してプロジェクトの目的に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "responsible_department",
+        "location_note": "和歌山県総合計画 第2章の柱・施策の記載",
+        "review_note": "推測で補っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "第2章は柱・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "budget_records",
+        "location_note": "和歌山県総合計画 第2章の柱の構成",
+        "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "計画は柱単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "official_evaluation",
+        "location_note": "和歌山県総合計画 第3章 計画の推進（冊子131〜138頁）",
+        "review_note": "評価の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "県は柱単位の総合評価を公表しておらず、前期実施計画は2026年度開始で進捗・評価の公表は現時点でない。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "kpis",
+        "location_note": "和歌山県総合計画 第2章の柱6冒頭ページ（冊子122頁）の「主な指標」表",
+        "review_note": "指標名・現在位置・目標位置は冊子の印字どおり。数値でない目標（文字列の目標）は印字どおり文字列で登録した。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan"
+        ],
+        "statement": "柱6の主な指標は7件で、全件をKPIとして登録した。目標は前期実施計画の最終年度である2030年度の目標位置を登録し、2040年度の目標位置は長期構想の目標として各KPIの定義に記録した（健康寿命のみ目標位置が2035年の値で印字され、その印字どおり登録した）。実績は未公表のため登録していない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "review_basis",
+        "location_note": "第2章冊子PDFと第3章冊子PDFの突合（2026年12月7日実施）",
+        "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+        "source_ids": [
+          "wakayama-pref-plan-ch2-action-plan",
+          "wakayama-pref-plan-ch3-promotion"
+        ],
+        "statement": "抽出は第2章の柱の冒頭ページの「主な指標」表から行い、指標名・現在位置・目標位置を冊子の印字で確認した。施策名は第3章の施策一覧（SDGs関連表）と全件突合した。"
+      }
+    ],
+    "id": "evidence-jp-local-300004-project-2026-pillar06-safety-foundation",
+    "open_questions": [
+      "県が実施計画（前期）の進捗・評価を公表した時点で、KPIの実績値と評価区分を更新する。現時点では進捗資料の公表はない。",
+      "政策の柱単位の予算額は県の公表資料に柱と対応づけて掲載されておらず、未登録のままである。担当部局は第2章に柱・施策単位で印字されておらず、未登録のままである。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-300004-project-2026-pillar06-safety-foundation",
+    "subject_type": "project"
+  }
+]
