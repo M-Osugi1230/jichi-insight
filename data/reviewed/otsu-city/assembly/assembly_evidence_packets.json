@@ -1,0 +1,56 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "otsu-city-election-term-list"
+        ],
+        "statement": "議員任期は2023年5月1日から2027年4月30日まで（総務省「地方公共団体の議会の議員及び長の任期満了に関する調」）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "seat_count",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "otsu-city-assembly-roster",
+          "otsu-city-assembly-member-votes-2026-02"
+        ],
+        "statement": "議員定数38人（議員名簿ページ）。令和8年2月通常会議の賛否の公表は38列で、議長・草野聖地議員は「／」表示。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "otsu-city-assembly-roster",
+          "otsu-city-assembly-member-votes-2026-09"
+        ],
+        "statement": "会派構成は議員名簿（2026年10月13日更新）および令和8年9月通常会議の賛否の公表により、新和会7人・湖誠会7人・市民ネット21 6人・大津市議会公明党議員団5人・日本共産党大津市会議員団4人・大津維新の会2人・協生会1人・清正会1人・平和と市民自治1人・立志会1人・廉正会1人の現員36人で登録した。なお令和8年2月通常会議時点では現員38人（新和会8人、地域政党滋賀・大津党の会1人を含む）で、議長は草野聖地議員だったが、令和8年招集会議（2026年5月18日）で議長が辞職し、9月通常会議時点では議長は川口正徳議員となっている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "vote_method",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "otsu-city-assembly-minutes-2026-03-25",
+          "otsu-city-assembly-minutes-2026-05-18"
+        ],
+        "statement": "本会議の表決は、賛否の分かれた案件は電子採決（賛成ボタンを押す方式）で行われ、会議録に議長の認定（賛成多数・全員等）が記録されている。賛否の公表はこの電子採決の結果を議員別に表示したものであるため、令和8年2月通常会議および招集会議の該当案件は method を recorded とした。異議なしで決定した案件は会議録で確認し voice とした。令和8年9月通常会議の会議録は2026年12月6日時点で未公開のため、同会議の案件は method を unknown とし、会議録公開後の追認を課題として残す。"
+      }
+    ],
+    "id": "evidence-jp-local-252018-assembly-2023",
+    "open_questions": [
+      "令和8年9月通常会議の会議録の公開後、同会議の賛否表の性質と表決方法（電子採決か）を追認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-252018-assembly-2023",
+    "subject_type": "assembly"
+  }
+]
