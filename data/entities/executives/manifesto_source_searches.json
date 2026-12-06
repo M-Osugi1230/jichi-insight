@@ -2267,5 +2267,63 @@
     ],
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-mie-pref-2025",
+    "executive_term_id": "jp-local-240001-executive-2025-09-13",
+    "searched_at": "2026-12-06",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "mie-pref-governor-election-2025-bulletin"
+    ],
+    "checked_source_ids": [
+      "mie-pref-governor-profile",
+      "mie-pref-governor-election-2025-results-mic",
+      "mie-pref-governor-election-2025-results",
+      "mie-pref-governor-election-2025-winner-notice",
+      "mie-pref-governor-term-federation-list",
+      "mie-pref-governor-election-2025-bulletin"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2025年9月7日執行の三重県知事選挙の選挙公報は、県選挙管理委員会の候補者情報・選挙公報ページから公式PDF（全4ページ）が現在も掲載されており、2026年12月6日に直接取得した（3,771,963バイト、SHA-256: 4b6cdbd353566e14c3b63bc8cbf3bb422805a3286fd66659fbf54a2a7aee217f）。よって result_status を source_registered とし、term の manifesto_source_ids へ接続した。公約の抽出・登録は段階3で行う。候補者の詳細な政策資料が存在しないとは判定しない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "段階3で一見勝之候補欄から公約を抽出・登録する",
+      "公報PDFの掲載が終了した場合は、登録済みSHA-256と照合できる複写を探索する",
+      "公約の進捗評価が公式に公表されれば progress_state を見直す"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-tsu-city-2023",
+    "executive_term_id": "jp-local-242012-executive-2023-04-26",
+    "searched_at": "2026-12-06",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "no_stable_primary_source_found",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "tsu-city-mayor-profile",
+      "tsu-city-mayor-election-2023-results",
+      "mie-pref-election-schedule-list"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2026年12月6日に、市公式サイトの選挙結果ページ・選挙管理委員会ページおよび市長の部屋を確認したが、2023年4月23日執行の津市長選挙の選挙公報への掲載・導線はなく、選挙期間中の候補者情報ページも現行サイトに現存しない。公報が存在しないとは判定しない（nonexistence_claim は false）。段階3で市選挙管理委員会の公表（選挙の記録の刊行状況を含む）を再確認する。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "段階3で市選挙管理委員会の公表を確認し、公報の所在を特定する",
+      "所在が特定できれば公報原典から公約を抽出・登録する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "medium"
   }
 ]
