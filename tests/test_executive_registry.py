@@ -41,18 +41,20 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 428
-    assert len({record["id"] for record in catalog["records"]}) == 428
+    assert len(catalog["records"]) == 440
+    assert len({record["id"] for record in catalog["records"]}) == 440
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 88
+    assert len(terms) == 90
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-310000",
         "jp-local-312010",
+        "jp-local-320005",
+        "jp-local-322016",
         "jp-local-300004",
         "jp-local-302015",
         "jp-local-290009",
@@ -687,6 +689,17 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # (R12.4.14) in the municipal list.
         "jp-local-310000": "2027-04-12",
         "jp-local-312010": "2030-04-14",
+        # Shimane cluster stage 1 (Issue #1318): the governor's
+        # term end (2027-04-29) is stated directly in the
+        # federation of prefectural election commissions'
+        # governor list (令和9年4月29日); the Matsue mayor's
+        # term end (2029-04-23) is constructed under the
+        # Article 259 proviso from the previous term's expiry
+        # (2025-04-23), because no post-election official
+        # document prints the new expiry directly yet; the
+        # construction is recorded in the evidence packet.
+        "jp-local-320005": "2027-04-29",
+        "jp-local-322016": "2029-04-23",
         # Nara cluster stage 1 (Issue #1303): the governor's term
         # end (2027-05-02) is stated directly in the federation of
         # prefectural election commissions' governor list
@@ -894,6 +907,17 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # 2026-08-24.
         "jp-local-300004": "2025-06-01",
         "jp-local-302015": "2026-08-25",
+        # Shimane cluster stage 1 (Issue #1318): the
+        # governor's start (2023-04-30) follows Article 259's
+        # proviso after the previous term expired on
+        # 2023-04-29 (the prefectural gazette extra No. 34
+        # states the election was held on term expiry); the
+        # Matsue mayor's start (2025-04-24) follows the same
+        # proviso after the previous term expired on
+        # 2025-04-23. Both constructions are recorded in the
+        # evidence packets.
+        "jp-local-320005": "2023-04-30",
+        "jp-local-322016": "2025-04-24",
         "jp-local-290009": "2023-05-03",
         "jp-local-292010": "2025-07-31",
         # Tottori cluster stage 1 (Issue #1317): the governor's

@@ -174,6 +174,14 @@ import wakayamaCityFiscalRecords from "../../../data/reviewed/wakayama-city/fisc
 import wakayamaCitySettlementRecords from "../../../data/reviewed/wakayama-city/settlement_records.json";
 import wakayamaCityFiscalEvidence from "../../../data/reviewed/wakayama-city/evidence_packets.json";
 import wakayamaCitySettlementEvidence from "../../../data/reviewed/wakayama-city/settlement_evidence_packets.json";
+import shimaneFiscalRecords from "../../../data/reviewed/shimane-prefecture/fiscal_records.json";
+import shimaneFiscalEvidence from "../../../data/reviewed/shimane-prefecture/evidence_packets.json";
+import shimaneSettlementRecords from "../../../data/reviewed/shimane-prefecture/settlement_records.json";
+import shimaneSettlementEvidence from "../../../data/reviewed/shimane-prefecture/settlement_evidence_packets.json";
+import matsueCityFiscalRecords from "../../../data/reviewed/matsue-city/fiscal_records.json";
+import matsueCitySettlementRecords from "../../../data/reviewed/matsue-city/settlement_records.json";
+import matsueCityFiscalEvidence from "../../../data/reviewed/matsue-city/evidence_packets.json";
+import matsueCitySettlementEvidence from "../../../data/reviewed/matsue-city/settlement_evidence_packets.json";
 import tottoriFiscalRecords from "../../../data/reviewed/tottori-prefecture/fiscal_records.json";
 import tottoriFiscalEvidence from "../../../data/reviewed/tottori-prefecture/evidence_packets.json";
 import tottoriSettlementRecords from "../../../data/reviewed/tottori-prefecture/settlement_records.json";
@@ -382,6 +390,8 @@ const municipalityNames: Record<MunicipalityKey, string> = {
   "nara-city": "奈良市",
   "wakayama-prefecture": "和歌山県",
   "wakayama-city": "和歌山市",
+  "shimane-prefecture": "島根県",
+  "matsue-city": "松江市",
   "tottori-prefecture": "鳥取県",
   "tottori-city": "鳥取市",
   "mie-prefecture": "三重県",
@@ -470,6 +480,8 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "nara-city": [...naraCityFiscalRecords, ...naraCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "wakayama-prefecture": [...wakayamaFiscalRecords, ...wakayamaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "wakayama-city": [...wakayamaCityFiscalRecords, ...wakayamaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "shimane-prefecture": [...shimaneFiscalRecords, ...shimaneSettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "matsue-city": [...matsueCityFiscalRecords, ...matsueCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tottori-prefecture": [...tottoriFiscalRecords, ...tottoriSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tottori-city": [...tottoriCityFiscalRecords, ...tottoriCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "mie-prefecture": [...mieFiscalRecords, ...mieSettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -557,6 +569,8 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "nara-city": [...naraCityFiscalEvidence, ...naraCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "wakayama-prefecture": [...wakayamaFiscalEvidence, ...wakayamaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "wakayama-city": [...wakayamaCityFiscalEvidence, ...wakayamaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "shimane-prefecture": [...shimaneFiscalEvidence, ...shimaneSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "matsue-city": [...matsueCityFiscalEvidence, ...matsueCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tottori-prefecture": [...tottoriFiscalEvidence, ...tottoriSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tottori-city": [...tottoriCityFiscalEvidence, ...tottoriCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "mie-prefecture": [...mieFiscalEvidence, ...mieSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

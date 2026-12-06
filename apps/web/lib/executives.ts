@@ -153,6 +153,8 @@ const municipalityIdToKey = {
   "jp-local-312010": "tottori-city",
   "jp-local-300004": "wakayama-prefecture",
   "jp-local-302015": "wakayama-city",
+  "jp-local-320005": "shimane-prefecture",
+  "jp-local-322016": "matsue-city",
   "jp-local-240001": "mie-prefecture",
   "jp-local-242012": "tsu-city",
   "jp-local-362018": "tokushima-city",

@@ -61,5 +61,27 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 35553212000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-322016-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-322016",
+    "note": "松江市公式『令和8年度一般会計・特別会計予算書』の第1表（歳入）第1款市税35,553,212千円。市税の内訳（市民税13,908,939千円・固定資産税18,189,602千円・軽自動車税722,645千円・市たばこ税1,097,183千円・入湯税115,920千円・都市計画税1,215,323千円・宿泊税303,600千円）の合計が市税額と一致する（検算済み）。同書第1条の総額119,391,000千円は登録済みの歳出総額レコードと同一であり、歳入合計・歳出合計とも同額である。議第56号「令和8年度松江市一般会計予算」として2026年3月26日に「原案可決」され成立した（登録済みの歳出総額レコードと同一議案）。公表精度は千円単位のため千円精度のまま記録する。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "matsue-budget-2026",
+      "matsue-budget-2026-book"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

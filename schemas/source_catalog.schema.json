@@ -4,7 +4,12 @@
   "title": "Jichi Insight Official Source Catalog",
   "type": "object",
   "additionalProperties": false,
-  "required": ["version", "updated_at", "scope", "records"],
+  "required": [
+    "version",
+    "updated_at",
+    "scope",
+    "records"
+  ],
   "properties": {
     "version": {
       "type": "string",
@@ -16,7 +21,10 @@
     },
     "scope": {
       "type": "string",
-      "enum": ["pilot", "national"]
+      "enum": [
+        "pilot",
+        "national"
+      ]
     },
     "records": {
       "type": "array",
@@ -45,7 +53,97 @@
           },
           "municipality_key": {
             "type": "string",
-            "enum": ["enum", "enum", "fukuoka-prefecture", "fukuoka-city", "kitakyushu-city", "aichi-prefecture", "nagoya-city", "toyota-city", "hokkaido-prefecture", "sapporo-city", "asahikawa-city", "osaka-prefecture", "osaka-city", "sakai-city", "kanagawa-prefecture", "kawasaki-city", "yokohama-city", "saitama-prefecture", "saitama-city", "kawaguchi-city", "chiba-prefecture", "chiba-city", "hyogo-prefecture", "kobe-city", "miyagi-prefecture", "sendai-city", "shizuoka-prefecture", "hamamatsu-city", "shizuoka-city", "hiroshima-city", "hiroshima-prefecture", "kyoto-city", "kyoto-prefecture", "niigata-city", "kumamoto-city", "okayama-prefecture", "kumamoto-prefecture", "niigata-prefecture", "okayama-city", "fukushima-prefecture", "yamagata-prefecture", "akita-prefecture", "fukushima-city", "akita-city", "yamagata-city", "morioka-city", "aomori-prefecture", "aomori-city", "iwate-prefecture", "kagawa-prefecture", "matsuyama-city", "takamatsu-city", "ehime-prefecture", "kochi-prefecture", "kochi-city", "tokushima-city", "tokushima-prefecture", "ibaraki-prefecture", "mito-city", "tochigi-prefecture", "utsunomiya-city", "tokyo-prefecture", "shinjuku-city", "gunma-prefecture", "maebashi-city", "ishikawa-prefecture", "kanazawa-city", "toyama-prefecture", "toyama-city", "yamanashi-prefecture", "kofu-city", "fukui-prefecture", "fukui-city", "nagano-prefecture", "nagano-city", "gifu-prefecture", "gifu-city", "mie-prefecture", "tsu-city", "shiga-prefecture", "otsu-city", "wakayama-prefecture", "wakayama-city", "nara-prefecture", "nara-city", "tottori-prefecture", "tottori-city"]
+            "enum": [
+              "enum",
+              "enum",
+              "fukuoka-prefecture",
+              "fukuoka-city",
+              "kitakyushu-city",
+              "aichi-prefecture",
+              "nagoya-city",
+              "toyota-city",
+              "hokkaido-prefecture",
+              "sapporo-city",
+              "asahikawa-city",
+              "osaka-prefecture",
+              "osaka-city",
+              "sakai-city",
+              "kanagawa-prefecture",
+              "kawasaki-city",
+              "yokohama-city",
+              "saitama-prefecture",
+              "saitama-city",
+              "kawaguchi-city",
+              "chiba-prefecture",
+              "chiba-city",
+              "hyogo-prefecture",
+              "kobe-city",
+              "miyagi-prefecture",
+              "sendai-city",
+              "shizuoka-prefecture",
+              "hamamatsu-city",
+              "shizuoka-city",
+              "hiroshima-city",
+              "hiroshima-prefecture",
+              "kyoto-city",
+              "kyoto-prefecture",
+              "niigata-city",
+              "kumamoto-city",
+              "okayama-prefecture",
+              "kumamoto-prefecture",
+              "niigata-prefecture",
+              "okayama-city",
+              "fukushima-prefecture",
+              "yamagata-prefecture",
+              "akita-prefecture",
+              "fukushima-city",
+              "akita-city",
+              "yamagata-city",
+              "morioka-city",
+              "aomori-prefecture",
+              "aomori-city",
+              "iwate-prefecture",
+              "kagawa-prefecture",
+              "matsuyama-city",
+              "takamatsu-city",
+              "ehime-prefecture",
+              "kochi-prefecture",
+              "kochi-city",
+              "tokushima-city",
+              "tokushima-prefecture",
+              "ibaraki-prefecture",
+              "mito-city",
+              "tochigi-prefecture",
+              "utsunomiya-city",
+              "tokyo-prefecture",
+              "shinjuku-city",
+              "gunma-prefecture",
+              "maebashi-city",
+              "ishikawa-prefecture",
+              "kanazawa-city",
+              "toyama-prefecture",
+              "toyama-city",
+              "yamanashi-prefecture",
+              "kofu-city",
+              "fukui-prefecture",
+              "fukui-city",
+              "nagano-prefecture",
+              "nagano-city",
+              "gifu-prefecture",
+              "gifu-city",
+              "mie-prefecture",
+              "tsu-city",
+              "shiga-prefecture",
+              "otsu-city",
+              "wakayama-prefecture",
+              "wakayama-city",
+              "nara-prefecture",
+              "nara-city",
+              "tottori-prefecture",
+              "tottori-city",
+              "shimane-prefecture",
+              "matsue-city"
+            ]
           },
           "organization": {
             "type": "string",
@@ -86,11 +184,22 @@
           },
           "source_kind": {
             "type": "string",
-            "enum": ["landing_page", "document", "dataset", "search_system"]
+            "enum": [
+              "landing_page",
+              "document",
+              "dataset",
+              "search_system"
+            ]
           },
           "availability": {
             "type": "string",
-            "enum": ["published", "not_published", "not_found", "restricted", "unknown"]
+            "enum": [
+              "published",
+              "not_published",
+              "not_found",
+              "restricted",
+              "unknown"
+            ]
           },
           "indexed_at": {
             "type": "string",
@@ -98,11 +207,22 @@
           },
           "review_status": {
             "type": "string",
-            "enum": ["verified", "reviewed", "extracted", "inferred", "missing"]
+            "enum": [
+              "verified",
+              "reviewed",
+              "extracted",
+              "inferred",
+              "missing"
+            ]
           },
           "confidence": {
             "type": "string",
-            "enum": ["high", "medium", "low", "not_assessable"]
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "not_assessable"
+            ]
           },
           "notes": {
             "type": "string",

@@ -108,7 +108,8 @@ def test_matsue_sources_match_the_reviewed_package():
 
 def test_matsue_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    # Stage 1 (Issue #1318) appended the FY2026 city tax record.
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -122,6 +123,21 @@ def test_matsue_fiscal_records_match_budget_and_settlement_sources():
     assert budget["metric_label"] == "一般会計当初予算総額"
     assert budget["stage"] == "initial_budget"
     assert budget["sources"] == ["matsue-budget-2026"]
+
+    # The FY2026 city tax record appended at stage 1 (Issue #1318):
+    # 35,553,212 thousand yen, printed in Table 1 (revenue) of the
+    # city's official FY2026 budget book; the seven tax items sum
+    # to the printed tax figure.
+    tax = next(
+        record
+        for record in records
+        if record["id"] == "jp-local-322016-fiscal-2026-local-tax"
+    )
+    assert tax["amount_yen"] == 35_553_212_000
+    assert tax["metric"] == "local_tax"
+    assert tax["stage"] == "initial_budget"
+    assert tax["sources"] == ["matsue-budget-2026", "matsue-budget-2026-book"]
+    assert "35,553,212千円" in tax["note"]
 
     text = json.dumps(records, ensure_ascii=False)
     # Bill 議第56号 was passed as proposed (原案可決) on 2026-03-26 and
@@ -159,7 +175,8 @@ def test_matsue_fiscal_records_match_budget_and_settlement_sources():
 
 def test_matsue_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    # Stage 1 (Issue #1318) appended the FY2026 city tax packet.
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -169,6 +186,7 @@ def test_matsue_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-322016-fiscal-2026-total-expenditure",
+        "jp-local-322016-fiscal-2026-local-tax",
         "jp-local-322016-fiscal-2024-total-revenue",
         "jp-local-322016-fiscal-2024-total-expenditure",
     }
@@ -278,6 +296,8 @@ def test_matsue_finance_sources_are_staged_only():
     assert set(by_id) == {
         "matsue-city-home",
         "matsue-budget-2026",
+        # Issue #1318 stage 1: the FY2026 budget book itself.
+        "matsue-budget-2026-book",
         "matsue-settlement-2024",
         # Issue #691 fiscal-settlement expansion sources.
         "matsue-city-mic-settlement-card-fy2022",

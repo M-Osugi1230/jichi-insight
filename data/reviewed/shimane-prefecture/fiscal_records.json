@@ -1,0 +1,71 @@
+[
+ {
+  "account_type": "general",
+  "amount_yen": 492402590000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-320005-fiscal-2026-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "municipality_id": "jp-local-320005",
+  "note": "令和8年度当初予算の一般会計歳入総額。県公式「令和8年度当初予算 科目別・目的別内訳一覧表（一般会計）」に一般会計総額492,402,590千円が印字され、歳入15款（県税84,438,801千円・地方消費税清算金38,095,373千円・地方譲与税16,908,000千円・地方特例交付金3,075,000千円・地方交付税187,372,290千円・交通安全対策特別交付金155,000千円・分担金及び負担金1,966,196千円・使用料及び手数料4,071,507千円・国庫支出金76,246,844千円・財産収入2,635,856千円・寄附金78,566千円・繰入金14,203,313千円・繰越金5,208,441千円・諸収入15,428,403千円・県債42,519,000千円）の合計が同額と一致する（検算済み）。議案は第3号議案「令和8年度島根県一般会計予算」で、2026年3月12日の本会議で「原案可決」された（県議会「第498回島根県議会（令和8年2月定例会）議決結果一覧」）。議員別採決結果一覧では賛成30・反対3（議長は採決に加わらない）。本予算は丸山達也知事が編成した当初予算である。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "shimane-pref-budget-2026-breakdown",
+   "shimane-pref-assembly-2026-vote-results",
+   "shimane-pref-assembly-2026-member-votes"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 84438801000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-320005-fiscal-2026-local-tax",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "municipality_id": "jp-local-320005",
+  "note": "同内訳一覧表の第1款県税84,438,801千円。歳入15款の合計が一般会計総額と一致する（検算済み）。令和8年度6月補正予算の内訳表でも当初予算の県税額84,438,801千円が不変で示され、裏付けられる。議決は第3号議案として2026年3月12日に「原案可決」（賛成30・反対3）。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "shimane-pref-budget-2026-breakdown",
+   "shimane-pref-assembly-2026-vote-results",
+   "shimane-pref-assembly-2026-member-votes"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 492402590000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-320005-fiscal-2026-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "municipality_id": "jp-local-320005",
+  "note": "同内訳一覧表の目的別内訳の歳出合計で、歳入総額と同額の492,402,590千円。議決は第3号議案として2026年3月12日（「原案可決」、賛成30・反対3）。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "shimane-pref-budget-2026-breakdown",
+   "shimane-pref-assembly-2026-vote-results",
+   "shimane-pref-assembly-2026-member-votes"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]
