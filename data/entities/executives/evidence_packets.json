@@ -4502,6 +4502,116 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-shiga-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-250007-executive-2026-07-20",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "滋賀県の現職知事が三日月大造（第56代、4期目）であることを県公式の知事プロフィール、県選挙管理委員会の開票結果および都道府県選挙管理委員会連合会の知事一覧で確認した。首長交代はなく、現職が4選した。",
+        "source_ids": [
+          "shiga-pref-governor-profile",
+          "shiga-pref-governor-election-2026-tally",
+          "shiga-pref-governor-term-federation-list"
+        ],
+        "location_note": "県公式「プロフィール」の略歴、県選管「開票結果（23時59分確定）」の候補者欄、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と4期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は、前任期の満了に伴い2026年7月5日に執行された令和8年滋賀県知事選挙（告示2026年6月18日、候補者は現職と新人3名の4名）であり、三日月大造が297,036票で4選した。県選挙管理委員会の開票結果（確定）で大隅元侍96,918票・坪田五久男39,044票・坂本正明16,245票をあわせて照合し、候補者別得票の合計449,243票が有効投票数と一致することを検算した（無効投票6,151票、投票者数455,412人、投票率40.41%、当日有権者数1,127,000人）。連合会の知事一覧でも選挙期日と297,036票が一致する。",
+        "source_ids": [
+          "shiga-pref-governor-election-2026-tally",
+          "shiga-pref-governor-election-2026-turnout",
+          "shiga-pref-governor-term-federation-list"
+        ],
+        "location_note": "県選管「開票結果 23時59分確定」の県計欄、「投票状況 20時00分確定」の県計欄、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値で得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年7月20日。県公式の知事プロフィールが「令和8年（2026年）7月 第56代滋賀県知事（4期目）就任（任期:7月20日〜4年間）」と開始日を日単位で明記する。本選挙は任期満了による選挙であり、前任期の満了日は2026年7月19日（県選管の日程プレスリリースが明記）で、公職選挙法第259条ただし書による前任期満了日の翌日からの起算とも一致する。",
+        "source_ids": [
+          "shiga-pref-governor-profile",
+          "shiga-pref-governor-election-2026-schedule"
+        ],
+        "location_note": "県公式「プロフィール」の略歴、県選管「令和8年7月19日任期満了による滋賀県知事選挙の日程について」、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "開始日は県公式プロフィールの日単位の明記があり、第259条ただし書の構成とも一致するため確定する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年7月19日である。",
+        "source_ids": [
+          "shiga-pref-governor-term-federation-list",
+          "shiga-pref-governor-profile"
+        ],
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」の滋賀県知事欄（令和12年7月19日）、および県公式プロフィールの「任期:7月20日〜4年間」の記載。",
+        "decision": "accepted",
+        "review_note": "満了日は連合会一覧の明記値であり、プロフィールの任期記載（2026年7月20日から4年間）とも整合する。"
+      }
+    ],
+    "open_questions": [
+      "当選人告示（県報）の掲載号は段階1では特定していない。得票・任期は県選管の確定資料と県公式プロフィールで確定済みであり、告示が公表されれば出典に追加する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-otsu-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-252018-executive-2024-01-25",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "大津市の現職市長が佐藤健司（第24代、2期目）であることを市公式「広報おおつ」（2024年2月15日号）の市長プロフィールと選挙公報で確認した。首長交代はなく、現職が再選した。",
+        "source_ids": [
+          "otsu-city-mayor-profile-koho",
+          "otsu-city-mayor-election-2024-bulletin"
+        ],
+        "location_note": "市公式「広報おおつ」2024年2月15日号の「佐藤市長プロフィール」欄、および市選管の選挙公報。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は、任期満了に伴い2024年1月21日に執行された大津市長選挙（告示2024年1月14日、候補者は現職と新人の2名）であり、佐藤健司が54,970票で再選した。成田政隆47,122票との合計102,092票が得票率（佐藤53.84%・成田46.16%）と整合する。ただし市選挙管理委員会の公式開票結果ページは現在は公表されておらず（選挙直後には市公式サイトに「令和6年01月 大津市長選挙 開票結果」が存在した）、得票は確定得票として報道各社が一致して報じる値で確認した。無効投票数・投票者数の選管印字は未確認であり、推測で補っていない。",
+        "source_ids": [
+          "otsu-city-mayor-profile-koho"
+        ],
+        "location_note": "市公式「広報おおつ」2024年2月15日号の選挙実施の記載、および確定得票の報道（朝日新聞・中日新聞）。",
+        "decision": "accepted",
+        "review_note": "任期の開始日・満了日は市公式の明記で確定する。得票は報道一致値であり、選管の公式開票結果の再公表・統計年鑑での確認を open question として残す。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2024年1月25日。市公式「広報おおつ」（2024年2月15日号）が「任期は令和6年1月25日から同10年1月24日の4年間となります」と開始日と満了日を日単位で明記する。",
+        "source_ids": [
+          "otsu-city-mayor-profile-koho"
+        ],
+        "location_note": "市公式「広報おおつ」2024年2月15日号（No.1467）の「第2期 佐藤市政始まる」。",
+        "decision": "accepted",
+        "review_note": "開始日は市公式文書の日単位の明記であるため確定する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2028年1月24日である。",
+        "source_ids": [
+          "otsu-city-mayor-profile-koho"
+        ],
+        "location_note": "市公式「広報おおつ」2024年2月15日号の任期の記載（同10年1月24日まで）。",
+        "decision": "accepted",
+        "review_note": "満了日は資料の明記値であり、計算値ではない。"
+      }
+    ],
+    "open_questions": [
+      "市選挙管理委員会の公式開票結果（有効・無効投票数、投票者数、当日有権者数282,527人とされる値の確定）は、市公式サイトで現在公表されておらず段階1では未確認である。統計年鑑等で公式値が確認できれば出典を差し替える。",
+      "現行の市長専用プロフィールページのURLは段階1では特定できていない（市公式「広報おおつ」のプロフィール掲載で代替した）。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-mie-pref-current-governor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-240001-executive-2025-09-13",

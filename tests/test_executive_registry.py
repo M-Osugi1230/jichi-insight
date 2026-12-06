@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 385
-    assert len({record["id"] for record in catalog["records"]}) == 385
+    assert len(catalog["records"]) == 394
+    assert len({record["id"] for record in catalog["records"]}) == 394
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 80
+    assert len(terms) == 82
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-240001",
         "jp-local-242012",
@@ -69,6 +69,8 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-182010",
         "jp-local-210005",
         "jp-local-212016",
+        "jp-local-250007",
+        "jp-local-252018",
         "jp-local-092010",
         "jp-local-090000",
         "jp-local-082015",
@@ -646,6 +648,13 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # municipal-executives list (2030-02-23).
         "jp-local-210005": "2029-02-05",
         "jp-local-212016": "2030-02-23",
+        # Shiga cluster stage 1 (Issue #1285): the governor's term end
+        # is stated in the federation of prefectural election
+        # commissions' governor list (2030-07-19); the mayor's term
+        # end is stated directly in the city's official newsletter
+        # "Koho Otsu" (2028-01-24).
+        "jp-local-250007": "2030-07-19",
+        "jp-local-252018": "2028-01-24",
         # Mie cluster stage 1 (Issue #1284): the governor's term
         # end (2029-09-12) is stated directly in the federation
         # of prefectural election commissions' governor list
@@ -825,6 +834,13 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # term expired (2026-02-23) in a term-expiry election.
         "jp-local-210005": "2025-02-06",
         "jp-local-212016": "2026-02-24",
+        # Shiga cluster stage 1 (Issue #1285): the governor's profile
+        # states the inauguration date (2026-07-20), which also follows
+        # Article 259's proviso after the previous term expired on
+        # 2026-07-19; the mayor's start is stated directly in the
+        # city's official newsletter "Koho Otsu" (2024-01-25).
+        "jp-local-250007": "2026-07-20",
+        "jp-local-252018": "2024-01-25",
         # Mie cluster stage 1 (Issue #1284): both starts are
         # constructions under the Article 259 proviso in
         # term-expiry elections — the governor's from the

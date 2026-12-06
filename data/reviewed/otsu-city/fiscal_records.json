@@ -61,5 +61,27 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 56674001000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-252018-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-252018",
+    "note": "大津市公式予算書『令和8年度大津市各会計予算及び予算説明書』の議案第3号「令和8年度大津市一般会計予算」第1表（歳入）の第1款市税56,674,001千円。市民税27,517,800千円・固定資産税20,856,000千円・軽自動車税810,400千円・市たばこ税1,873,000千円・鉱産税1千円・入湯税85,600千円・事業所税1,473,600千円・都市計画税4,057,600千円の8項の合計が市税額と一致する（検算済み）。議案第3号は令和8年2月通常会議で2026年3月25日に「可決（多数）」と議決された（登録済みの歳出総額レコードと同一議案）。公表精度は千円単位のため千円精度のまま記録する。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "otsu-budget-2026",
+      "otsu-budget-2026-book"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

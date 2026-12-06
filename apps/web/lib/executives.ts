@@ -145,6 +145,8 @@ const municipalityIdToKey = {
   "jp-local-202011": "nagano-city",
   "jp-local-210005": "gifu-prefecture",
   "jp-local-212016": "gifu-city",
+  "jp-local-250007": "shiga-prefecture",
+  "jp-local-252018": "otsu-city",
   "jp-local-240001": "mie-prefecture",
   "jp-local-242012": "tsu-city",
   "jp-local-362018": "tokushima-city",
