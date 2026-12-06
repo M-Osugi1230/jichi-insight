@@ -1,0 +1,70 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nara-pref-assembly-roster-factions"
+    ],
+    "statement": "奈良県議会は定数43人、議員の任期は2023-04-30から2027-04-29までで、現員は40人（欠員3人）。議員名簿（令和8年4月24日現在、五十音順）に全議員の氏名・選挙区・会派が印字されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nara-pref-assembly-roster-factions"
+    ],
+    "statement": "令和8年4月24日現在の会派構成は、自由民主党・無所属の会15人、日本維新の会11人、自由民主党7人、公明党3人、改新なら2人、無所属（日本共産党）1人、無所属1人の計40人。対象会期時点の構成は議員別表決結果の印字による（2月定例会時点では藤野良次が立憲民主党、阪口保が無所属で、改新ならは令和8年4月24日に結成届が出された）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nara-pref-assembly-committees",
+     "nara-pref-assembly-session-schedule-feb",
+     "nara-pref-assembly-session-schedule-sep"
+    ],
+    "statement": "常任委員会は総務警察・厚生・経済労働・建設・文教くらしの5委員会と議会運営委員会。特別委員会は会期ごとに設置され、令和8年2月定例会では予算審査特別委員会、9月定例会では決算審査特別委員会が設置された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "sessions_in_scope",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nara-pref-assembly-session-schedule-feb",
+     "nara-pref-assembly-session-schedule-sep",
+     "nara-pref-assembly-r8-feb-results",
+     "nara-pref-assembly-r8-sep-results"
+    ],
+    "statement": "登録対象は令和8年2月定例会（第366回、2026-02-24〜2026-03-25）と令和8年9月定例会（第368回、2026-09-14〜2026-10-23）の2定例会で、議決は2026-03-25、2026-10-08、2026-10-23の3本会議日に行われた。"
+   },
+   {
+    "decision": "accepted",
+    "field": "petitions_and_inspection",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nara-pref-assembly-petitions-list"
+    ],
+    "statement": "請願一覧（令和5年6月以降受理分）によれば対象会期に議決された請願はなく、3本会議日の会議録にも請願・陳情の議題はない。委員会の視察報告書に相当する公表資料は公式サイトで確認できなかったため視察は登録していない。"
+   }
+  ],
+  "id": "evidence-jp-local-290009-assembly-2023",
+  "open_questions": [
+   "委員会の視察報告書に相当する公表資料が公式サイトで確認できなかったため視察は登録していない。公表が確認できれば追加登録すること。",
+   "対象外とした令和8年の他の会議（6月定例会・臨時会等）の議案・表決は未登録であり、更新サイクルで扱うこと。",
+   "議員別表決結果の「―」は凡例上「不在（除斥、欠席及び表決を棄権した場合を除く）」であり、登録では欠席（absent）に含めて集計した。「欠」と「―」の内訳は各票の証拠パケットではなく表決結果表の原表による。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-290009-assembly-2023",
+  "subject_type": "assembly"
+ }
+]

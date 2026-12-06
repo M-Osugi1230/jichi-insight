@@ -201,3 +201,67 @@ not_published. Field-level budgets and single responsible
 departments are not published per field and are left
 unregistered rather than apportioned; the measures
 themselves are recorded in each project's purpose.
+
+## Stage 4 (Issue #1303): prefectural assembly
+
+The assembly package registers the Nara Prefectural Assembly
+(43 statutory seats, 40 current members with three
+vacancies; term 2023-04-30 to 2027-04-29; seven roster
+groups of 15/11/7/3/2/1/1 members as of 24 April 2026;
+eight committees — the steering committee, five standing
+committees and the budget and settlement special committees
+set up for the respective sessions) and two regular
+sessions of 2026.
+
+The February 2026 regular session (the 366th session,
+2026-02-24 to 2026-03-25) is registered in full: 88 items —
+81 governor items (the 21 FY2026 and supplementary budgets
+including Bill No. 1, the general account budget; 31
+ordinance bills; two personnel consents; the other
+governor bills and three reports) and seven member items
+(three member bills, one resolution and three opinion
+bills), all decided on 2026-03-25. The September 2026
+regular session (the 368th session, 2026-09-14 to
+2026-10-23) adds 33 items — 25 governor items (one
+supplementary budget, three ordinance bills, the two
+FY2025 settlement certifications, one personnel consent,
+the other governor bills and eight reports) and eight
+member items (the assembly-rules bill, one resolution and
+six opinion bills). Both FY2025 settlement certifications
+were decided on 2026-10-23 and certified as proposed, so
+no proposal in scope is pending; the settlement that was
+not certified is the FY2023 one, which is outside this
+scope (see the stage 1 note above). No petitions were
+decided in either session: the official petition list and
+the minutes of the three decision days show none.
+
+Nara publishes a per-member vote table for every plenary
+decision day (marks for each member with a printed legend:
+○ for, × against, 議 for the chair, 欠 for absence, 退
+for abstention and ― for non-presence, the last counted
+as absent in the registered totals). All 121 items have a
+per-member vote record (the 39 members other than the
+chair), and faction votes are aggregated from the member
+votes. The faction composition differs between the two
+sessions: the February table still shows one member under
+the Constitutional Democratic Party and one unaffiliated
+member who together formed a new two-member group (filed
+24 April 2026) before the September session. The plenary minutes of the three decision
+days (25 March, 8 and 23 October 2026) were cross-checked
+against the tables: twelve items were decided by standing
+vote and the remaining 109 by voice vote (no objection),
+so no item carries method "unknown".
+
+FY2025 political activity expenses are registered for all
+44 published units (eight faction units and 36 member
+units). The member grant is uniformly 3,360,000 yen for
+the year; four members declined the
+member grant, one of them receiving only the grant of his
+one-person faction unit. Every report reconciles: the
+category breakdown sums to the printed total, and the
+grant minus spending equals the printed remainder, for all
+44 units (totals: granted 130,560,000 yen, spent
+91,247,091 yen, returned 39,312,909 yen). Reports, account
+books and receipts are published online. No committee
+inspection-trip reports are published by the assembly, so
+no inspection trips are registered.

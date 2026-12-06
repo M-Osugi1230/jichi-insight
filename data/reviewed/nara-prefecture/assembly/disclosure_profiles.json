@@ -1,0 +1,101 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-290009-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-290009-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "令和8年4月24日現在の議員名簿（五十音順）が公式サイトで公開されている（現員40人・欠員3人、任期2023-04-30〜2027-04-29）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議員名簿に会派が併記され、会派別構成が公開されている。現行は自由民主党・無所属の会15、日本維新の会11、自由民主党7、公明党3、改新なら2、無所属（日本共産党）1、無所属1。会期時点の構成は議員別表決結果の会派ラベルによる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "議会運営委員会と常任委員会5（総務警察・厚生・経済労働・建設・文教くらし）の委員名簿が公開されている（令和8年7月2日現在）。特別委員会は会期ごとに設置される（2月定例会は予算審査、9月定例会は決算審査）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに提出議案一覧と提出議案と議決結果が公式サイトで公開されている。決議・意見書は議員別表決結果と可決された意見書・決議の一覧で確認できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "議員別表決結果に会派ラベルが併記されており、会派別の賛否は議員別表決から集計できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別の議案等に対する表決結果が議決日ごとにPDFで公開されている（凡例：○賛成、×反対、議＝議長、副＝副議長の議長職務代行、除＝除斥、欠＝欠席、退＝表決を棄権、―＝不在）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度分の収支報告書が会派分8単位・議員分36単位で公開されている（議員4名は交付を辞退）。収支報告書・会計帳簿・領収書等がオンラインで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等（上半期・下半期）が収支報告書とともにオンラインで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "委員会視察の報告書は公式サイトで公開されていない（2026-12-07確認）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "会議録検索システムで本会議・委員会の会議録が公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議のライブ中継と録画配信が議会公式サイトで行われている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願一覧が公式サイトで公開されている（令和5年6月以降の受理分）。対象会期に議決された請願はない。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "nara-pref-assembly-roster-factions",
+   "nara-pref-assembly-petitions-list",
+   "nara-pref-assembly-minutes-system",
+   "nara-pref-assembly-seimu-2025-index"
+  ]
+ }
+]
