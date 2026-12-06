@@ -4945,5 +4945,118 @@
       "同日に執行された市議会議員補欠選挙の詳細は本termの範囲外であり、議会データは段階4で扱う。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-shimane-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-320005-executive-2023-04-30",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "島根県の現職知事が丸山達也（2期目）であることを県公式の知事プロフィール、県選挙管理委員会の開票確定（県計）および都道府県選挙管理委員会連合会の知事一覧で確認した。知事プロフィールは「平成31年4月 島根県知事（1期目）」「令和5年4月 島根県知事（2期目）」と印字する。",
+        "source_ids": [
+          "shimane-pref-governor-profile",
+          "shimane-pref-governor-election-2023-tally",
+          "shimane-pref-governor-term-federation-list"
+        ],
+        "location_note": "県公式「知事プロフィール」、県選管「開票確定（県計）」の候補者欄、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は、任期満了に伴い2023年4月9日に執行された令和5年島根県知事選挙であり、丸山たつや（丸山達也）が251,545票で当選した。県選挙管理委員会の開票確定（県計）で、むこせ慎一29,964票・森谷まさあき10,083票をあわせて照合し、候補者別得票の合計291,592票が同資料の得票総数（有効投票数）と一致することを検算した（無効投票6,844票、投票総数298,436票、持ち帰り3票・その他−1票、投票者総数298,438人、投票率54.96%、当日有権者数543,020人）。県選管の「知事選挙の記録」および都道府県選挙管理委員会連合会の知事一覧とも一致する。当選人は県報号外第60号（令和5年4月12日）の選挙管理委員会告示第47号で告示された。候補者名は開票資料の投票用紙名の表記である。",
+        "source_ids": [
+          "shimane-pref-governor-election-2023-tally",
+          "shimane-pref-governor-election-2023-record",
+          "shimane-pref-governor-election-2023-gazette-winner",
+          "shimane-pref-governor-term-federation-list"
+        ],
+        "location_note": "県選管「開票確定（県計）」、「知事選挙の記録」、県報号外第60号の選管告示第47号、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値で得票の合計と有効投票数が一致することを検算し、複数系統で一致を確認した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2023年4月30日。本選挙が任期満了による選挙であることは県報号外第34号の選挙管理委員会告示第11号が示し、前任期の満了日は2023年4月29日であるため、公職選挙法第259条ただし書により任期は前任期満了日の翌日から起算する。開始日を直接印字した選挙後の公式文書は現時点で確認できていないため、構成をここに記録する。段階0調査で確認した知事の就任あいさつ（「4月30日からの次の4年間」）、1期目の就任が2019年4月30日であったこと、および連合会の知事一覧が示す任期満了日（2027年4月29日）と整合する。",
+        "source_ids": [
+          "shimane-pref-governor-election-2023-gazette-notice",
+          "shimane-pref-governor-profile",
+          "shimane-pref-governor-term-federation-list"
+        ],
+        "location_note": "県報号外第34号の選管告示第11号、県公式「知事プロフィール」、連合会「知事一覧」、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "開始日は第259条ただし書の構成で確定し、構成と傍証をここに記録する。直接印字の裏取りは open_questions に残す。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2027年4月29日である。都道府県選挙管理委員会連合会の知事一覧が島根県知事の任期満了日を「令和9年4月29日」と印字する。開始日2023年4月30日から4年の起算とも一致する。",
+        "source_ids": [
+          "shimane-pref-governor-term-federation-list"
+        ],
+        "location_note": "連合会「知事一覧」の島根県行。",
+        "decision": "accepted",
+        "review_note": "満了日は連合会一覧の明記値であり、法定の起算とも整合する。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2023年4月30日）を直接印字した選挙後の公式文書は未確認であり、県選挙管理委員会の任期満了一覧等の今後の公表で裏取りする。",
+      "同日に執行された島根県議会議員一般選挙の詳細は本termの範囲外であり、議会データは段階4で扱う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsue-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-322016-executive-2025-04-24",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "松江市の現職市長が上定昭仁（2期目）であることを市公式の市長プロフィールと市選挙管理委員会の候補者別得票数で確認した。市長プロフィールは「令和3年4月 松江市長就任」「令和7年4月 松江市長再任（2期目）」と印字する（2025年4月28日更新）。",
+        "source_ids": [
+          "matsue-city-mayor-profile",
+          "matsue-city-mayor-election-2025-tally"
+        ],
+        "location_note": "市公式「松江市長プロフィール」（WEB市長室）および市選管「候補者別得票数（市長）」。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と2期目であることを保持する。当選者の氏名は本名「上定昭仁」とし、選挙資料の投票用紙名は「うえさだ あきひと」である。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は、任期満了に伴い2025年4月20日に執行された令和7年松江市長選挙であり、うえさだあきひと（上定昭仁）が61,756票で当選した。市選挙管理委員会の候補者別得票数で、むらほえりこ（村穂江利子）10,004票・中澄政彦9,433票をあわせて照合し、候補者別得票の合計81,193票が同資料の合計欄と一致することを検算した。開票速報では当日有権者数159,354人・投票者数83,060人・投票率52.12%が示される。無効投票数は市の公表資料に印字がないため登録しない（投票者数と有効投票数の差には持ち帰り等が含まれうるため、差分を無効投票数とは断定しない）。",
+        "source_ids": [
+          "matsue-city-mayor-election-2025-tally",
+          "matsue-city-mayor-election-2025-flash"
+        ],
+        "location_note": "市選管「候補者別得票数（市長）」および「開票速報」（Wayback Machine保存）。",
+        "decision": "accepted",
+        "review_note": "市選管の確定値で得票の合計と合計欄が一致することを検算した。無効投票数は印字がないため断定しない。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2025年4月24日。前任期は2021年4月24日から2025年4月23日であり、公職選挙法第259条ただし書により任期は前任期満了日の翌日から起算する。2025年4月24日に2期目の就任記者会見が行われている（段階0調査で確認）。市長プロフィールの記載は月単位（令和7年4月再任）までであり、日単位の開始日は構成により確定し、ここに記録する。",
+        "source_ids": [
+          "matsue-city-mayor-profile"
+        ],
+        "location_note": "市公式「松江市長プロフィール」、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "開始日は第259条ただし書の構成で確定し、構成をここに記録する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2029年4月23日である。開始日2025年4月24日から4年（地方自治法の任期4年と第259条ただし書の起算）により構成される。満了日を直接印字した選挙後の公式文書は現時点で未公表のため、構成をここに記録し、任期満了一覧等の今後の公表で裏取りする。",
+        "source_ids": [
+          "matsue-city-mayor-profile"
+        ],
+        "location_note": "市公式「松江市長プロフィール」の再任記載、および公職選挙法第259条ただし書の起算。",
+        "decision": "accepted",
+        "review_note": "満了日は直接印字した選挙後の公式文書が未公表のため、法定の構成で確定し、裏取りを open_questions に残す。"
+      }
+    ],
+    "open_questions": [
+      "任期満了日（2029年4月23日）および開始日（2025年4月24日）を日単位で直接印字した選挙後の公式文書は未確認であり、任期満了一覧等の今後の公表で裏取りする。",
+      "同日に執行された松江市議会議員一般選挙の詳細は本termの範囲外であり、議会データは段階4で扱う。"
+    ],
+    "review_status": "reviewed"
   }
 ]
