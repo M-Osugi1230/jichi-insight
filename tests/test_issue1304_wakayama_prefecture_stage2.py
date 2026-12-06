@@ -42,6 +42,24 @@ EXPECTED = [
      "安全な社会基盤を築き、さまざまな脅威から命を守る", "safety", 7),
 ]
 
+# Governor promises registered at stage 3 (Issue #1304) and
+# linked bidirectionally, keyed by pillar slug. Pillar 1 has
+# no bulletin counterpart and stays unlinked.
+GOV_TERM = "jp-local-300004-executive-2025-06-01"
+EXPECTED_PROMISE_LINKS = {
+    "pillar02-human-investment": [f"{GOV_TERM}-promise-003"],
+    "pillar03-industry-productivity": [
+        f"{GOV_TERM}-promise-002",
+        f"{GOV_TERM}-promise-004",
+    ],
+    "pillar04-community-life": [
+        f"{GOV_TERM}-promise-005",
+        f"{GOV_TERM}-promise-006",
+    ],
+    "pillar05-inclusive-places": [f"{GOV_TERM}-promise-003"],
+    "pillar06-safety-foundation": [f"{GOV_TERM}-promise-005"],
+}
+
 
 def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -173,8 +191,13 @@ def test_projects_register_all_6_pillars() -> None:
         # Departments are not printed per pillar in chapter 2.
         assert p["responsible_department"] is None
         assert "KPIは柱単位で登録した" in p["purpose"]
-        # Promises are linked at stage 3, not yet.
-        assert p["related_promise_ids"] == []
+        # Governor promises were registered at stage 3 (Issue
+        # #1304) and linked bidirectionally (see
+        # EXPECTED_PROMISE_LINKS); the stage-3 test pins the
+        # promise side.
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            EXPECTED[i][0], []
+        )
 
 
 def test_kpis_register_all_29_main_indicators() -> None:

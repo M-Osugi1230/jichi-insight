@@ -194,3 +194,86 @@ in each project's official evaluation note rather than
 filled in. Pillar-level budgets and single responsible
 departments are not published for the pillars and are
 left unregistered rather than estimated.
+
+## Stage 3 (Issue #1304): the governor's and the mayor's promises
+
+Stage 3 registers Governor Miyazaki Izumi's promises from
+the 2025 gubernatorial election bulletin and Wakayama
+City Mayor Ozaki Taro's promises from the 2026 mayoral
+election bulletin.
+
+### The governor's promises
+
+- Source and provenance: the bulletin is the printed-image
+  PDF the prefectural election commission published at its
+  official URL (the candidates' submitted manuscripts
+  printed as submitted). The original has been removed
+  from the prefectural site and the original URL returns
+  404, so the record rests on the Wayback Machine save of
+  the official URL (19 May 2025), the Utsunomiya mayor
+  precedent form. The file was re-downloaded at stage 3
+  and is byte-identical to the stage-1 record (1,269,020
+  bytes, SHA-256:
+  6041321cedd9acb4a1ef433186b3a0584dd24f96000c379a423645e20ce24dfd).
+  The PDF carries no text layer, so the registered texts
+  were transcribed visually from the printed image and
+  re-checked against enlarged crops.
+- Registration unit: Miyazaki's panel (page 1, lower
+  half) states its commitments as a boxed "Miyazaki
+  Izumi's promises" of two sentences and four numbered
+  items under the heading "For Wakayama". The two boxed
+  sentences differ in subject (a society-wide vision;
+  industry and a society where everyone can keep
+  working), so each sentence is one record, and each
+  numbered item is one record: 6 records in total. The
+  panel's headlines, greeting text, party endorsements
+  and career profile are not records. No item states a
+  numeric target, a deadline or a funding method, so
+  every record is a directional commitment, and no
+  official progress evaluation of the individual bulletin
+  items has been published (the implementation plan's
+  first period starts in FY2026, and its evaluations, when
+  published, will address the plan's pillars, not the
+  bulletin items), so every record is not_assessable.
+- Plan links: 5 of the 6 promises are linked
+  bidirectionally to 5 of the plan's 6 pillars (7 pairs),
+  as inferred links from the item and pillar wording; no
+  official promise-to-policy mapping has been published.
+  Pillar 1 (drawing on overseas vitality) has no bulletin
+  counterpart and stays unlinked, as does the boxed first
+  sentence, the panel-wide vision statement, with the
+  positions recorded in the review evidence packet.
+
+### The mayor's promises
+
+- Source and provenance: the bulletin is the printed-image
+  PDF the city election commission publishes on its
+  election-data page (the candidates' submitted
+  manuscripts printed as submitted), still live on the
+  city site. The file was re-downloaded at stage 3 and is
+  byte-identical to the stage-1 record (5,174,631 bytes,
+  SHA-256:
+  8567318f02c468bacebdbc54fefc5a04833b2f828e7ad55bed836f3a7ff851d2).
+  The PDF carries no text layer, so the registered texts
+  were transcribed visually from the printed image and
+  re-checked against enlarged crops.
+- Registration unit: Ozaki's panel (page 2, middle) states
+  five numbered proposals under the heading "Ozaki Taro's
+  proposals". Each numbered item is registered as one
+  record with its heading and body together (the Mie
+  governor precedent): 5 records in total. The panel's
+  headline, greeting text and profile are not records.
+  Item 1's body carries the quantified phrase "double the
+  hometown-tax donations", which is recorded as the
+  record's target; every item is otherwise a directional
+  statement with no deadline or funding method, so every
+  record is a directional commitment, and every record is
+  not_assessable (the term began on 25 August 2026 and no
+  official progress evaluation of the bulletin items has
+  been published).
+- Plan links: none. Wakayama City's comprehensive-plan
+  measures are not registered as plan projects at stage-2
+  level, so the mayor's promises carry no project links,
+  following the Otsu mayor precedent; the position is
+  recorded in each record's extraction note and in the
+  review evidence packet.
