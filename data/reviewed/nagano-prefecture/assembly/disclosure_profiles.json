@@ -1,0 +1,103 @@
+[
+  {
+    "as_of": "2026-12-06",
+    "assembly_id": "jp-local-200000-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-200000-assembly-2023-disclosure-profile",
+    "items": [
+      {
+        "availability": "not_published",
+        "key": "member_votes",
+        "notes": "議案の議決結果は各議案ページと会議録（議案等の部）に議案ごとの結果（可決・同意・原案可決・採択・継続審査等）のみが掲載され、議員ごとの賛否は公表されていない。そのため議員別賛否は復元せず、未公表であること自体を登録した（富山県議会と同型の欠損明示）。",
+        "source_url": null,
+        "subject_type": "member"
+      },
+      {
+        "availability": "not_published",
+        "key": "faction_votes",
+        "notes": "会派別の賛否も公表されていないため、会派別賛否は登録していない。",
+        "source_url": null,
+        "subject_type": "faction"
+      },
+      {
+        "availability": "published",
+        "key": "member_roster",
+        "notes": "選挙区別議員名簿と党派別議員名簿が県議会公式サイトで公開されている。定数57人・現員57人。議員の任期は2023年4月30日から2027年4月29日まで（選挙区別議員名簿に明記）。",
+        "source_url": null,
+        "subject_type": "member"
+      },
+      {
+        "availability": "published",
+        "key": "faction_composition",
+        "notes": "党派別議員名簿（令和8年8月12日現在）に6区分の構成が掲載されている（自由民主党県議団24人・改革信州13人・新政策議員団7人・日本共産党県議団6人・公明党長野県議団5人・無所属2人、計57人）。",
+        "source_url": null,
+        "subject_type": "faction"
+      },
+      {
+        "availability": "published",
+        "key": "committee_composition",
+        "notes": "委員会別議員名簿で常任委員会6・議会運営委員会・特別委員会2の構成と各委員会の定数を確認できる。",
+        "source_url": null,
+        "subject_type": "assembly"
+      },
+      {
+        "availability": "published",
+        "key": "meeting_minutes",
+        "notes": "会議録はPDFデータ版が県議会公式サイトで公開されている（第443回・第445回の議案等の部を含む）。議案等の部には議案ごとの結果のみが記録され、賛否表や表決方法の記録はないため、会議録との突合でも表決方法は判定できず、votes の method は unknown とした。",
+        "source_url": null,
+        "subject_type": "document"
+      },
+      {
+        "availability": "published",
+        "key": "session_broadcast",
+        "notes": "本会議のインターネット中継（ライブ・録画）が県議会公式サイトから提供されている。",
+        "source_url": null,
+        "subject_type": "assembly"
+      },
+      {
+        "availability": "published",
+        "key": "proposals_and_results",
+        "notes": "会期ごとに知事提出議案・議員提出議案・委員会提出議案・請願・陳情の各ページが公表され、議案ごとの件名・上程日・議決日・結果を確認できる。本登録は令和8年2月定例会（第443回）と令和8年9月定例会（第445回）分。専決処分の報告（報第）は議決を要しないため登録対象外とした。",
+        "source_url": null,
+        "subject_type": "document"
+      },
+      {
+        "availability": "published",
+        "key": "political_activity_expense_reports",
+        "notes": "会派別の収支報告書と政務活動費の概要がオンラインで公表されている。交付は会派単位（所属議員1人の会派を含む）で、議員1人当たり月額31万円（政務活動費の交付に関する条例第3条）。",
+        "source_url": null,
+        "subject_type": "faction"
+      },
+      {
+        "availability": "not_published",
+        "key": "political_activity_expense_receipts",
+        "notes": "領収書その他の証拠書類の写しは収支報告書に添付して議長に提出されるが、ウェブサイトでは公表されていない（閲覧・情報公開請求による開示）。そのため receipt_access は in_person_only とした。",
+        "source_url": null,
+        "subject_type": "faction"
+      },
+      {
+        "availability": "not_published",
+        "key": "inspection_trip_reports",
+        "notes": "委員会の県外視察等は実施され、広報紙「こんにちは県議会です」や委員長報告で言及されるが、委員会ごとの視察報告書の一覧は公式サイトで公表されていないため、視察レコードは登録していない。",
+        "source_url": null,
+        "subject_type": "assembly"
+      },
+      {
+        "availability": "published",
+        "key": "petition_results",
+        "notes": "請願・陳情は会期ごとのページで受理番号・件名・審査結果（採択・継続審査・取下げ）が公表されている。令和8年2月定例会では請願はなく陳情6件が全て採択された。令和8年9月定例会では請願1件が採択され、陳情は新規40件（採択25件・継続審査15件）の決定と過去会期付託分12件の取下げ許可があった。",
+        "source_url": null,
+        "subject_type": "document"
+      }
+    ],
+    "municipality_id": "jp-local-200000",
+    "review_status": "reviewed",
+    "sources": [
+      "nagano-pref-assembly-roster-factions",
+      "nagano-pref-assembly-roster-districts",
+      "nagano-pref-assembly-committees",
+      "nagano-pref-assembly-minutes-pdf-index",
+      "nagano-pref-assembly-seimu-about"
+    ]
+  }
+]

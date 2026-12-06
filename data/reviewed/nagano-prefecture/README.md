@@ -233,3 +233,75 @@ forestry, nature and farming-village aspects, but its
 culture-and-landscape wording has no corresponding measure
 and stays unlinked in that part; fifteen measures have no
 bulletin counterpart.
+
+## Stage 4 (Issue #1265): prefectural assembly
+
+The assembly package registers the Nagano Prefectural Assembly
+(57 statutory seats, 57 current members; term 2023-04-30 to
+2027-04-29 as printed on the assembly's own district roster;
+six roster groups of 24/13/7/6/5/2 members including the two
+unaffiliated members; nine committees — six standing, the
+steering committee and two special committees) and two regular
+sessions of 2026.
+
+The February 2026 regular session (443rd, 2026-02-13 to
+2026-03-16) is registered in full: 97 items — 79 governor
+bills (the sixteen FY2026 initial budgets including Bill
+No. 1, the general account budget passed with the official
+wording "可決" on 2026-03-12; 26 ordinance bills; 21 other
+items; the school-consolidation consent; twelve FY2025
+supplementary budgets; and the audit-commissioner consent),
+eleven member bills (one resolution and ten opinion bills,
+all passed on 2026-03-02), one committee bill (the assembly
+rules amendment) and six petitions (陳情）, all adopted.
+The session's official page states there were no petitions
+（請願）. The nine reports on executive decisions （報第）
+require no vote and are out of scope.
+
+The September 2026 regular session (445th, 2026-09-24 to
+2026-10-14) is registered in full: 88 items — sixteen
+governor bills (one supplementary budget, four ordinance
+bills, eight other items, the two FY2025 settlement
+certifications and one personnel consent), sixteen member
+opinion bills, three committee opinion bills, one adopted
+petition （請願第18号）, forty newly received petitions
+（陳情， 25 adopted and 15 continued) and twelve petitions
+referred by earlier sessions whose withdrawal was permitted
+on 2026-10-06. The twelve reports （報第） are out of scope
+for the same reason as in February.
+
+The two FY2025 settlement certifications (September session
+Bills No. 14 and No. 15) were continued for further review
+on 2026-10-14, so they are registered as pending with no
+decision date and no vote record; they are not recorded as
+certified. The fifteen continued petitions are likewise
+pending. Both groups are tracked for a status update under
+Issue #706 once their conclusions are published.
+
+Nagano publishes only the outcome of each vote. The
+assembly's bill pages and the minutes (the "議案等の部"
+volumes of the 443rd and 445th sessions, full-text searched)
+contain no per-member or per-faction vote table and no
+record of the voting method, so votes are registered in the
+explicit not-published form (Toyama model): one plenary vote
+record per decided item, method unknown, totals null, member
+votes empty. 168 vote records cover the 168 decided items.
+
+FY2025 political activity expenses are registered for the
+seven factions that published reports (grants are made to
+factions, including one-member factions, at 310,000 yen per
+member per month under Article 3 of the prefectural
+ordinance). Every report reconciles: the nine-category
+breakdown sums to the amount charged to the grant, and
+granted minus spent equals the printed remainder, for all
+seven factions (totals: granted 208,320,000 yen, spent
+200,426,218 yen, returned 7,893,782 yen). The registered
+spent figure is the amount charged to the grant; for two
+factions the reports print a higher total cost, the excess
+being self-funded, as documented in their evidence packets.
+Receipts are attached to the reports submitted to the chair
+but are not published online, so receipt access is recorded
+as in-person only. Committee inspections are mentioned in
+the assembly's PR magazine and committee chair reports, but
+no per-committee inspection report list is published, so no
+inspection trips are registered.
