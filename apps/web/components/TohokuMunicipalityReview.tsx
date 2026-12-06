@@ -18,6 +18,14 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "mie-prefecture":
+    "議員別の賛否は全議案分を登録し、会派別の賛否は議員別からの集計です。" +
+    " 表決方法は会議録と突合済みで、全件押しボタン式投票による記録表決です。" +
+    " 令和6年度決算16件は全件認定済みです。",
+  "shiga-prefecture":
+    "議員別の賛否は全議案分を登録し、会派別の賛否は議員別からの集計です。" +
+    " 表決方法は会議録と突合済みで起立採決131件、2026年11月27日議決分7件は会議録未公表のため未確定（unknown）です。" +
+    " 令和7年度決算6件と剰余金処分1件は認定・可決済みです。",
   "nagano-prefecture":
     "議員別・会派別の賛否は公表されておらず、復元しません。" +
     " 表決方法は会議録と突合しても判定できず未確定（unknown）です。" +

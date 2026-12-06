@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "24", area: "三重県・津市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "強じんな美し国ビジョンみえ・みえ元気プランと津市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["三重県", "津市", "計画・財政・議会"],
+    href: "/municipalities/mie-prefecture", action: "三重クラスターを見る",
+  },
+  {
+    code: "25", area: "滋賀県・大津市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "滋賀県基本構想「変わる滋賀 続く幸せ」と大津市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["滋賀県", "大津市", "計画・財政・議会"],
+    href: "/municipalities/shiga-prefecture", action: "滋賀クラスターを見る",
+  },
+  {
     code: "20", area: "長野県・長野市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "しあわせ信州創造プラン3.0と第五次長野市総合計画。",

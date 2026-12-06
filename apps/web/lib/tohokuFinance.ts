@@ -1,5 +1,19 @@
 import type { FiscalRecord, EvidencePacket } from "./finance";
 import type { SourceRecord } from "./catalog";
+import miePrefectureMunicipality from "../../../data/reviewed/mie-prefecture/municipality.json";
+import miePrefecturePlan from "../../../data/reviewed/mie-prefecture/plan_review.json";
+import miePrefectureFiscal from "../../../data/reviewed/mie-prefecture/fiscal_records.json";
+import miePrefectureSettlement from "../../../data/reviewed/mie-prefecture/settlement_records.json";
+import miePrefectureBudgetEvidence from "../../../data/reviewed/mie-prefecture/evidence_packets.json";
+import miePrefectureSettlementEvidence from "../../../data/reviewed/mie-prefecture/settlement_evidence_packets.json";
+import miePrefectureSources from "../../../data/catalog/mie_prefecture_finance_sources.json";
+import shigaPrefectureMunicipality from "../../../data/reviewed/shiga-prefecture/municipality.json";
+import shigaPrefecturePlan from "../../../data/reviewed/shiga-prefecture/plan_review.json";
+import shigaPrefectureFiscal from "../../../data/reviewed/shiga-prefecture/fiscal_records.json";
+import shigaPrefectureSettlement from "../../../data/reviewed/shiga-prefecture/settlement_records.json";
+import shigaPrefectureBudgetEvidence from "../../../data/reviewed/shiga-prefecture/evidence_packets.json";
+import shigaPrefectureSettlementEvidence from "../../../data/reviewed/shiga-prefecture/settlement_evidence_packets.json";
+import shigaPrefectureSources from "../../../data/catalog/shiga_prefecture_finance_sources.json";
 import naganoPrefectureMunicipality from "../../../data/reviewed/nagano-prefecture/municipality.json";
 import naganoPrefecturePlan from "../../../data/reviewed/nagano-prefecture/plan_review.json";
 import naganoPrefectureFiscal from "../../../data/reviewed/nagano-prefecture/fiscal_records.json";
@@ -196,9 +210,35 @@ import matsuyamaCitySettlement from "../../../data/reviewed/matsuyama-city/settl
 import matsuyamaCityBudgetEvidence from "../../../data/reviewed/matsuyama-city/evidence_packets.json";
 import matsuyamaCitySettlementEvidence from "../../../data/reviewed/matsuyama-city/settlement_evidence_packets.json";
 import matsuyamaCitySources from "../../../data/catalog/matsuyama_city_finance_sources.json";
-export type TohokuSlug = "nagano-prefecture" | "gifu-prefecture" | "fukui-prefecture" | "yamanashi-prefecture" | "toyama-prefecture" | "ishikawa-prefecture" | "gunma-prefecture" | "tokyo-prefecture" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
+export type TohokuSlug = "mie-prefecture" | "shiga-prefecture" | "nagano-prefecture" | "gifu-prefecture" | "fukui-prefecture" | "yamanashi-prefecture" | "toyama-prefecture" | "ishikawa-prefecture" | "gunma-prefecture" | "tokyo-prefecture" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
 export type TohokuFinance = { municipality: {id:string; official_code:string;name_ja:string;last_verified_at:string;data_status:string}; records: FiscalRecord[]; evidencePackets: EvidencePacket[]; sources: SourceRecord[]; plan: {records: Array<{id:string;title:string;statement:string;decision:string;source_url?:string;evidence_location?:string}>; reviewed_at?:string; quality_boundary?:string} };
 export const tohokuFinance: Record<TohokuSlug, TohokuFinance> = {
+  "mie-prefecture": {
+    municipality: miePrefectureMunicipality,
+    plan: miePrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(miePrefectureFiscal as FiscalRecord[]),
+      ...(miePrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(miePrefectureBudgetEvidence as EvidencePacket[]),
+      ...(miePrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: miePrefectureSources.records as SourceRecord[],
+  },
+  "shiga-prefecture": {
+    municipality: shigaPrefectureMunicipality,
+    plan: shigaPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(shigaPrefectureFiscal as FiscalRecord[]),
+      ...(shigaPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(shigaPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(shigaPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: shigaPrefectureSources.records as SourceRecord[],
+  },
   "nagano-prefecture": {
     municipality: naganoPrefectureMunicipality,
     plan: naganoPrefecturePlan as TohokuFinance["plan"],
