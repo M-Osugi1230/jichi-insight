@@ -1,3 +1,5 @@
+import naganoPrefectureMunicipality from "../../../data/reviewed/nagano-prefecture/municipality.json";
+import gifuPrefectureMunicipality from "../../../data/reviewed/gifu-prefecture/municipality.json";
 import fukuiPrefectureMunicipality from "../../../data/reviewed/fukui-prefecture/municipality.json";
 import yamanashiPrefectureMunicipality from "../../../data/reviewed/yamanashi-prefecture/municipality.json";
 import toyamaPrefectureMunicipality from "../../../data/reviewed/toyama-prefecture/municipality.json";
@@ -128,6 +130,8 @@ const staticRoutes = [
   "/municipalities/aomori-prefecture",
   "/municipalities/kagawa-prefecture",
   "/municipalities/ehime-prefecture",
+  "/municipalities/nagano-prefecture",
+  "/municipalities/gifu-prefecture",
   "/municipalities/fukui-prefecture",
   "/municipalities/yamanashi-prefecture",
   "/municipalities/toyama-prefecture",
@@ -201,6 +205,8 @@ lastModifiedByRoute.set("/municipalities/iwate-prefecture", iwatePrefectureMunic
 lastModifiedByRoute.set("/municipalities/morioka-city", moriokaCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-prefecture", aomoriPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-city", aomoriCityMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/nagano-prefecture", naganoPrefectureMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/gifu-prefecture", gifuPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/fukui-prefecture", fukuiPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/yamanashi-prefecture", yamanashiPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/toyama-prefecture", toyamaPrefectureMunicipality.last_verified_at);

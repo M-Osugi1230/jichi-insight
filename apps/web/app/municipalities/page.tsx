@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "20", area: "長野県・長野市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "しあわせ信州創造プラン3.0と第五次長野市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["長野県", "長野市", "計画・財政・議会"],
+    href: "/municipalities/nagano-prefecture", action: "長野クラスターを見る",
+  },
+  {
+    code: "21", area: "岐阜県・岐阜市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "「清流の国ぎふ」創生総合戦略と岐阜市未来のまちづくり構想。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["岐阜県", "岐阜市", "計画・財政・議会"],
+    href: "/municipalities/gifu-prefecture", action: "岐阜クラスターを見る",
+  },
+  {
     code: "18", area: "福井県・福井市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "福井県長期ビジョンと第八次福井市総合計画。",
