@@ -28,6 +28,51 @@ SRC_TARGETS = "shiga-pref-plan2-targets-202604"
 SRC_PROGRESS = "shiga-pref-progress-fy2024"
 PARENT = "滋賀県基本構想実施計画（第2期）「健康しが」の13の政策の柱"
 
+# Governor promises were registered at stage 3 (Issue #1285)
+# and linked bidirectionally to 12 of the 13 policies (29
+# pairs); the stage-3 test pins the promise side. Policy 10
+# (agriculture) has no bulletin counterpart.
+_TERM = "jp-local-250007-executive-2026-07-20"
+EXPECTED_PROMISE_LINKS = {
+    "policy01-health": [
+        f"{_TERM}-promise-001",
+        f"{_TERM}-promise-002",
+        f"{_TERM}-promise-003",
+        f"{_TERM}-promise-004",
+        f"{_TERM}-promise-005",
+        f"{_TERM}-promise-006",
+        f"{_TERM}-promise-020",
+        f"{_TERM}-promise-027",
+    ],
+    "policy02-children": [f"{_TERM}-promise-018", f"{_TERM}-promise-019"],
+    "policy03-education": [f"{_TERM}-promise-019"],
+    "policy04-coexistence": [
+        f"{_TERM}-promise-021",
+        f"{_TERM}-promise-022",
+        f"{_TERM}-promise-023",
+    ],
+    "policy05-infrastructure": [f"{_TERM}-promise-009"],
+    "policy06-transport": [f"{_TERM}-promise-007"],
+    "policy07-safety": [f"{_TERM}-promise-012"],
+    "policy08-industry": [
+        f"{_TERM}-promise-008",
+        f"{_TERM}-promise-020",
+        f"{_TERM}-promise-026",
+    ],
+    "policy09-tourism": [
+        f"{_TERM}-promise-004",
+        f"{_TERM}-promise-010",
+        f"{_TERM}-promise-011",
+    ],
+    "policy11-lake-environment": [
+        f"{_TERM}-promise-013",
+        f"{_TERM}-promise-014",
+        f"{_TERM}-promise-015",
+    ],
+    "policy12-climate": [f"{_TERM}-promise-016", f"{_TERM}-promise-017"],
+    "policy13-learning": [f"{_TERM}-promise-025"],
+}
+
 # (slug, official title, policy area, KPI count) in plan order.
 EXPECTED = [
     ("policy01-health", "からだとこころの健康づくり", "health", 9),
@@ -183,8 +228,13 @@ def test_projects_register_all_13_policies() -> None:
         # the purpose text.
         assert p["responsible_department"] is None
         assert "施策の展開" in p["purpose"]
-        # Governor promises are stage 3; nothing is linked yet.
-        assert p["related_promise_ids"] == []
+        # Governor promises were registered at stage 3 (Issue
+        # #1285) and linked bidirectionally (see
+        # EXPECTED_PROMISE_LINKS); the stage-3 test pins the
+        # promise side.
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            EXPECTED[i][0], []
+        )
 
 
 def test_kpis_register_all_80_listed_targets() -> None:
