@@ -1,0 +1,103 @@
+[
+ {
+  "as_of": "2026-12-06",
+  "assembly_id": "jp-local-202011-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-202011-disclosure-assembly",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "賛否が分かれた議案等について、定例会ごとに議員別賛否一覧（PDF）を公式公表。令和8年3月定例会は15件、令和8年9月定例会は7件が対象。記号は〇賛成・×反対・除除斥・退退席・欠欠席で、議長（若林祥）は裁決に加わらないため「／」と表示される。本サイトでは会議録で押しボタン表決を確認し、賛否表の記号をそのまま議員別賛否として登録した（請願は請願自体に対する賛否として公表されている）。",
+    "source_url": "https://www.city.nagano.nagano.jp/documents/22850/r0803teireikaisinngikkekkaitiran.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否から集計して登録した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿・会派別名簿を公式公表（定数36名）。",
+    "source_url": "https://www.city.nagano.nagano.jp/n440500/shigikai/p005269.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別名簿（令和8年10月1日現在）で構成を公表。長野市議会新友会18人・公明党長野市議員団5人・日本共産党長野市会議員団4人・改革ながの市民ネット3人・次世代長野3人・無所属3人。",
+    "source_url": "https://www.city.nagano.nagano.jp/n440500/shigikai/p005269.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会（総務・福祉環境・経済文教・建設企業）と議会運営委員会の構成を公式公表。",
+    "source_url": "https://www.city.nagano.nagano.jp/shigikai/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（ssp.kaigiroku.net、テナント長野市）で本会議会議録を公開。令和8年3月定例会・9月定例会の採決状況を突合した。",
+    "source_url": "https://ssp.kaigiroku.net/tenant/nagano/"
+   },
+   {
+    "availability": "unknown",
+    "granularity": null,
+    "item": "session_broadcast",
+    "note": "本会議の映像配信の有無は本段階では確認していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに議案の審議状況（議案番号・件名・上程月日・付託先・議決月日・議決の状況）を公式公表。",
+    "source_url": "https://www.city.nagano.nagano.jp/n440500/contents/p005627.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "会派（1人会派を含む）ごとの収支報告書を公式公表。月額85,000円×所属議員数で交付。令和7年度分は9単位（5会派＋無所属4人）すべて公表済みで、本サイトの登録も令和7年度分とした。小泉一真議員分は年度途中の提出（令和7年9月30日、6か月分）である。",
+    "source_url": "https://www.city.nagano.nagano.jp/n440500/shigikai/p005496.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等の証拠書類を年度ごとに公式公表（令和7年度分も公表済み）。",
+    "source_url": "https://www.city.nagano.nagano.jp/n440500/shigikai/p005496.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": null,
+    "item": "inspection_trip_reports",
+    "note": "視察報告書の公開状況は本段階では確認していない。個別の視察レコードの登録は行わなかった。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "審議状況ページに請願の議決結果（採択・不採択）を掲載。陳情は報告のみで本会議の議決対象ではないため、本サイトでも議案として登録していない。",
+    "source_url": "https://www.city.nagano.nagano.jp/n440500/contents/p005627.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "nagano-city-assembly-results-2026-03",
+   "nagano-city-assembly-results-2026-09",
+   "nagano-city-assembly-member-votes-2026-03",
+   "nagano-city-assembly-member-votes-2026-09",
+   "nagano-city-assembly-roster",
+   "nagano-city-assembly-activity-expense-reports"
+  ]
+ }
+]

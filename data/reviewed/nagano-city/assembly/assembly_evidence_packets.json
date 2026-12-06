@@ -1,0 +1,54 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagano-city-assembly-roster"
+    ],
+    "statement": "議員任期は2023年10月1日から2027年9月30日まで（公式名簿）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagano-city-assembly-roster",
+     "nagano-city-assembly-member-votes-2026-03"
+    ],
+    "statement": "条例定数36人。議員別賛否一覧の議員列は36列で、議長・若林祥議員は「／」表示。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagano-city-assembly-roster",
+     "nagano-city-assembly-member-votes-2026-09"
+    ],
+    "statement": "会派構成は会派別名簿（令和8年10月1日現在）により長野市議会新友会18人・公明党長野市議員団5人・日本共産党長野市会議員団4人・改革ながの市民ネット3人・次世代長野3人・無所属3人で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_method",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagano-city-assembly-minutes-2026-03-23",
+     "nagano-city-assembly-minutes-2026-09-30"
+    ],
+    "statement": "本会議の表決は押しボタン方式（賛成・反対のボタンを押す）で行われ、会議録にその旨と議長の認定（全員賛成・賛成多数・賛成少数）が記録されている。賛否表はこのボタン表決の結果を議員別に公表したものであるため、賛否が分かれた議案の method は recorded とした。異議なしで決定した案件（再議・委員会設置・辞職許可等）は会議録で確認し voice とした。"
+   }
+  ],
+  "id": "evidence-jp-local-202011-assembly-2023",
+  "open_questions": [],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-202011-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
