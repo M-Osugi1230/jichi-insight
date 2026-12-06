@@ -1,0 +1,100 @@
+[
+  {
+    "as_of": "2026-12-07",
+    "assembly_id": "jp-local-302015-assembly-2023",
+    "confidence": "high",
+    "id": "jp-local-302015-disclosure-assembly",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "全議案について議員別採決状況（賛成○・反対×・退席―・欠席欠、議長は／）を公式公表。令和8年2月定例会は66件（議案第48号を除く全議件）、9月臨時会は3件、9月定例会は19件が対象。議員派遣の件は採決状況表に掲載されない。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/066/601/R8.2saiketuzyouk.pdf"
+      },
+      {
+        "availability": "not_published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否から集計して登録した。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "議員名簿（令和8年9月7日現在）を公式公表。議員定数38人・現員37人（議席6番が欠員）。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/001/003/R8.9.7meibo.pdf"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "会派別議員名簿（令和8年8月19日現在）および議員別採決状況表の会派欄で構成を公表。令和8年9月定例会時点では創和クラブ13人・公明党議員団8人・民主クラブ5人・和歌山興志クラブ3人・日本共産党和歌山市会議員団3人・日本維新の会3人・無所属（自由民主クラブ）1人・無所属（国民民主クラブ）1人の現員37人。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/001/003/R8.8.19kaihabetumeibo.pdf"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "議会運営委員会・各常任委員会委員名簿（令和8年9月7日現在）で総務・厚生・経済文教・建設企業の各常任委員会および議会運営委員会の構成を公表。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/001/003/R8.9.7giunzyonin.pdf"
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "meeting_minutes",
+        "note": "会議録検索システムで本会議・委員会の会議録を公開。ただしシステムはJavaScript駆動で、今回の作業環境では本文を取得して賛否表と突合できなかったため、表決方法（method）は全件unknownとした。",
+        "source_url": "https://ssp.kaigiroku.net/tenant/wakayama/"
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "session_broadcast",
+        "note": "本会議のライブ配信・録画配信（YouTube等）を公式公表。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/gikai/1000434/1009017/index.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "proposals_and_results",
+        "note": "会期ごとの審議結果（議件番号・件名・結果）を公式公表。報告（報第○号）は受理のみで議決対象ではないため登録対象外とした。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/gikai/1000432/1066601/index.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "political_activity_expense_reports",
+        "note": "政務活動費は会派単位で交付（月額100,000円／人）。令和7年度は8会派分（1人会派2件を含む）の収支報告書が1つのPDFにまとめてオンライン公開されている。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/036/506/R7.pdf"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書等の写しも年度ごとにオンライン公開されている（令和7年度分ページあり）。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/gikai/1000437/1025071/1036509.html"
+      },
+      {
+        "availability": "not_published",
+        "granularity": "faction",
+        "item": "inspection_trip_reports",
+        "note": "市議会公式サイトに議員の視察報告書の公開ページは確認できなかった（行政視察の受入れ案内のみ）。個別の視察レコードは登録していない。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "document",
+        "item": "petition_results",
+        "note": "請願・陳情の制度案内を公表し、審査結果は会期ごとの審議結果に含めて公表される形式。対象会期（令和8年2月定例会・9月臨時会・9月定例会）では請願・陳情の議件はなかった。",
+        "source_url": "https://www.city.wakayama.wakayama.jp/gikai/1000430/1000438.html"
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "wakayama-city-assembly-top",
+      "wakayama-city-assembly-roster-2026-09",
+      "wakayama-city-assembly-expenses-index"
+    ]
+  }
+]

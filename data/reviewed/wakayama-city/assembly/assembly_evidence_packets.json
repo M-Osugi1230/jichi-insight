@@ -1,0 +1,102 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "wakayama-city-election-term-list"
+        ],
+        "statement": "議員任期は2023年5月2日から2027年5月1日まで。和歌山県選挙管理委員会「長及び議会の議員の任期満了日」（令和8年3月26日現在）で和歌山市議会議員の任期満了日は令和9年5月1日と印字されており、任期4年から開始日を2023年5月2日（前任期満了日の翌日）とした。"
+      },
+      {
+        "decision": "accepted",
+        "field": "seat_count",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "wakayama-city-assembly-roster-2026-09"
+        ],
+        "statement": "議員定数38人。令和8年9月7日現在の現員は37人（議席6番が欠員）。2月定例会時点の現員は36人（議席6番・36番が欠員）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "wakayama-city-assembly-factions-2026-08",
+          "wakayama-city-assembly-roster-2026-09",
+          "wakayama-city-assembly-member-votes-2026-09"
+        ],
+        "statement": "会派構成は会派別議員名簿（令和8年8月19日現在）および議員名簿（令和8年9月7日現在）により、創和クラブ13人・公明党議員団8人・民主クラブ5人・和歌山興志クラブ3人・日本共産党和歌山市会議員団3人・日本維新の会3人・無所属（自由民主クラブ）1人・無所属（国民民主クラブ）1人で登録した。採決状況表の見出しでは共産党は「共産党議員団」と略記される。2月定例会時点では日本維新の会は2人、井上直樹議員の所属表示は「無所属」だった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "chair",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "wakayama-city-assembly-member-votes-2026-02",
+          "wakayama-city-assembly-member-votes-2026-09"
+        ],
+        "statement": "議長は2月定例会では芝本和己議員（創和クラブ）だったが、2026年8月2日付で議員を失職した（9月臨時会審議結果の参考欄。市長選挙立候補に伴うもの）。9月臨時会・9月定例会の議長は中谷謙二議員（創和クラブ）。いずれの採決状況表でも議長は「／」で、議員別賛否には含めていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "sessions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "wakayama-city-assembly-results-2026-02",
+          "wakayama-city-assembly-results-2026-09",
+          "wakayama-city-assembly-results-2026-09-extra"
+        ],
+        "statement": "対象会期は現任期の直近の確定済み会期として、令和8年2月定例会（2026年2月19日〜3月13日）、令和8年9月臨時会（2026年9月7日、補欠選挙後の委員選任と副市長選任等）、令和8年9月定例会（2026年9月18日〜10月9日）の3会期とした。6月定例会は議案第48号の継続確認のためにのみ参照し、登録対象には含めていない。"
+      },
+      {
+        "decision": "accepted",
+        "field": "vote_method",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "wakayama-city-assembly-minutes-search"
+        ],
+        "statement": "会議録は会議録検索システム（DNP製）で公開されるが、JavaScript駆動のため今回の作業環境では本文を取得できず、賛否表の性質（電子採決か起立採決か等）を会議録で判定できなかった。よって全議案の method は unknown とし、会議録で確認できた段階で更新する追跡事項とする。"
+      },
+      {
+        "decision": "accepted",
+        "field": "exclusions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "wakayama-city-assembly-results-2026-02",
+          "wakayama-city-assembly-results-2026-09",
+          "wakayama-city-assembly-results-2026-09-extra"
+        ],
+        "statement": "報告（報第○号）は議決対象ではないため登録していない。9月臨時会の常任委員会委員の定数変更・補充選任は番号のない議会内部の組織議件で採決状況表にも掲載されないため登録対象外とした（補充選任された委員は末吉亜矢・加勢田城豪・森川佳紀）。対象会期に請願・陳情の議件はなかった。"
+      },
+      {
+        "decision": "accepted",
+        "field": "mayor_change_effect",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "wakayama-city-assembly-results-2026-09-extra"
+        ],
+        "statement": "2026年8月9日の市長選挙で尾﨑太郎が当選し市長が交代したことに伴い、芝本和己議員が市長選立候補のため2026年8月2日付で失職、浜田真輔議員も9月名簿にない。2026年8月9日の市議補欠選挙（定数3）で森川佳紀・末吉亜矢・加勢田城豪が当選し、9月臨時会から加わった。"
+      }
+    ],
+    "id": "evidence-jp-local-302015-assembly-2023",
+    "open_questions": [
+      "議案第48号（和歌山市職員給与条例の一部改正）の結論（継続審査中）。",
+      "認第1号〜第17号（令和7年度決算）の認定結論（12月定例会で議決見込み）。",
+      "会議録の本文が取得できるようになった段階で、全議案の method を会議録と突合して更新する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-302015-assembly-2023",
+    "subject_type": "assembly"
+  }
+]
