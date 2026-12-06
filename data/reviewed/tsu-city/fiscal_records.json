@@ -61,5 +61,27 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 43929473000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-242012-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-242012",
+    "note": "津市公式「令和8年度当初予算の概要」に印字された一般会計当初予算の市税43,929,473千円。本文（歳入の状況）に「市税全体で439億2,947万3千円を計上」と千円単位まで明記され、歳入総額124,187,000千円は登録済みの一般会計当初予算総額と一致する。当初予算の成立は議案第39号『令和8年度津市一般会計予算』の2026年3月26日原案可決による（登録済みの歳出総額レコードで確認済み）。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "tsu-budget-2026",
+      "tsu-budget-2026-overview-document"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

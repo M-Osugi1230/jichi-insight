@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 376
-    assert len({record["id"] for record in catalog["records"]}) == 376
+    assert len(catalog["records"]) == 385
+    assert len({record["id"] for record in catalog["records"]}) == 385
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 78
+    assert len(terms) == 80
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-240001",
+        "jp-local-242012",
         "jp-local-200000",
         "jp-local-202011",
         "jp-local-170003",
@@ -644,6 +646,14 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # municipal-executives list (2030-02-23).
         "jp-local-210005": "2029-02-05",
         "jp-local-212016": "2030-02-23",
+        # Mie cluster stage 1 (Issue #1284): the governor's term
+        # end (2029-09-12) is stated directly in the federation
+        # of prefectural election commissions' governor list
+        # (令和11年9月12日); the Tsu mayor's term end (2027-04-25)
+        # is stated directly in the Mie Prefectural Election
+        # Commission's election-schedule list (as of 2026-12-04).
+        "jp-local-240001": "2029-09-12",
+        "jp-local-242012": "2027-04-25",
         # Kofu City's end (2027-02-01) is stated directly in
         # the Ministry of Internal Affairs and Communications'
         # term-expiry survey (Reiwa 8 edition); its start
@@ -815,6 +825,15 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # term expired (2026-02-23) in a term-expiry election.
         "jp-local-210005": "2025-02-06",
         "jp-local-212016": "2026-02-24",
+        # Mie cluster stage 1 (Issue #1284): both starts are
+        # constructions under the Article 259 proviso in
+        # term-expiry elections — the governor's from the
+        # previous term's expiry (2025-09-12), the Tsu mayor's
+        # from the previous term's expiry (2023-04-25), the
+        # latter derived by counting back four years from the
+        # expiry the prefectural commission prints directly.
+        "jp-local-240001": "2025-09-13",
+        "jp-local-242012": "2023-04-26",
         # Kofu City's start (2023-02-02) is the day after the
         # previous term's expiry (2023-02-01) under the
         # Article 259 proviso; the expiry is stated on the
