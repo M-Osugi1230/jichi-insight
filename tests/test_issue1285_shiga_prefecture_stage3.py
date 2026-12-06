@@ -412,12 +412,12 @@ def test_search_review_and_term_connection() -> None:
 
 
 def test_registry_totals_after_stage3() -> None:
-    assert len(load_json("data/entities/executives/promises.json")) == 829
-    assert len(load_json("data/entities/executives/promise_evidence_packets.json")) == 829
-    assert len(load_json("data/entities/executives/manifesto_reviews.json")) == 66
+    assert len(load_json("data/entities/executives/promises.json")) == 852
+    assert len(load_json("data/entities/executives/promise_evidence_packets.json")) == 852
+    assert len(load_json("data/entities/executives/manifesto_reviews.json")) == 67
     assert (
         len(load_json("data/entities/executives/manifesto_review_evidence_packets.json"))
-        == 66
+        == 67
     )
 
 
