@@ -286,8 +286,8 @@ def test_review_and_term_connection() -> None:
 
 def test_new_source_record() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.99.0"
-    assert len(catalog["records"]) == 394
+    assert catalog["version"] == "0.100.0"
+    assert len(catalog["records"]) == 403
     by_id = {record["id"]: record for record in catalog["records"]}
     bulletin = by_id[BULLETIN_ID]
     assert bulletin["url"] == BULLETIN_URL

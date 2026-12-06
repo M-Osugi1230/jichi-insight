@@ -61,5 +61,49 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 193425597000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-292010-fiscal-2026-total-revenue",
+    "metric": "total_revenue",
+    "metric_label": "一般会計歳入総額",
+    "municipality_id": "jp-local-292010",
+    "note": "奈良市公式の予算概要資料『令和8年度奈良市一般会計予算』（歳入・歳出の構成資料）に歳入総額193,425,597千円が印字され、登録済みの歳出総額と同額である。当初予算は議案第16号『令和8年度奈良市一般会計予算』として令和8年3月定例会で2026年3月26日に修正可決され成立した（登録済みの歳出総額レコードで確認済みであり、成立額は修正後の額）。公表精度は千円単位のため千円精度のまま記録する。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "nara-budget-2026",
+      "nara-budget-2026-chart"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 57764040000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-292010-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-292010",
+    "note": "同資料の歳入内訳に市税57,764,040千円（構成比29.9%、対前年度比2.9%増）が印字される。奈良しみんだより令和8年5月号の特集が示す市税577.6億円とも整合する。議決は議案第16号の修正可決（2026年3月26日、登録済みの歳出総額レコードで確認済み）と同一議案である。公表精度は千円単位のため千円精度のまま記録する。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "nara-budget-2026",
+      "nara-budget-2026-chart"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

@@ -46,6 +46,8 @@ import shigaFinanceCatalog from "../../../data/catalog/shiga_prefecture_finance_
 import otsuCityFinanceCatalog from "../../../data/catalog/otsu_city_finance_sources.json";
 import miePrefectureFinanceCatalog from "../../../data/catalog/mie_prefecture_finance_sources.json";
 import tsuCityFinanceCatalog from "../../../data/catalog/tsu_city_finance_sources.json";
+import naraPrefectureFinanceCatalog from "../../../data/catalog/nara_prefecture_finance_sources.json";
+import naraCityFinanceCatalog from "../../../data/catalog/nara_city_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -131,7 +133,9 @@ export type MunicipalityKey =
   | "mie-prefecture"
   | "tsu-city"
   | "shiga-prefecture"
-  | "otsu-city";
+  | "otsu-city"
+  | "nara-prefecture"
+  | "nara-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -650,6 +654,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "nara-prefecture": {
+    name: "奈良県", type: "都道府県",
+    summary: "奈良県政策集＜令和8年度版＞、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、山下真知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "nara-city": {
+    name: "奈良市", type: "中核市",
+    summary: "奈良市第5次総合計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、仲川元庸市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 56項目（財政レコード5件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -701,6 +717,8 @@ export const sourceCatalog = [
   ...(tsuCityFinanceCatalog.records as SourceRecord[]),
   ...(shigaFinanceCatalog.records as SourceRecord[]),
   ...(otsuCityFinanceCatalog.records as SourceRecord[]),
+  ...(naraPrefectureFinanceCatalog.records as SourceRecord[]),
+  ...(naraCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),

@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 394
-    assert len({record["id"] for record in catalog["records"]}) == 394
+    assert len(catalog["records"]) == 403
+    assert len({record["id"] for record in catalog["records"]}) == 403
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 82
+    assert len(terms) == 84
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-240001",
         "jp-local-242012",
@@ -71,6 +71,8 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-212016",
         "jp-local-250007",
         "jp-local-252018",
+        "jp-local-290009",
+        "jp-local-292010",
         "jp-local-092010",
         "jp-local-090000",
         "jp-local-082015",
@@ -663,6 +665,14 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # Commission's election-schedule list (as of 2026-12-04).
         "jp-local-240001": "2029-09-12",
         "jp-local-242012": "2027-04-25",
+        # Nara cluster stage 1 (Issue #1303): the governor's term
+        # end (2027-05-02) is stated directly in the federation of
+        # prefectural election commissions' governor list
+        # (令和9年5月2日); the mayor's term end (2029-07-30) is
+        # stated directly in the city election commission's list
+        # of past winners (令11.7.30).
+        "jp-local-290009": "2027-05-02",
+        "jp-local-292010": "2029-07-30",
         # Kofu City's end (2027-02-01) is stated directly in
         # the Ministry of Internal Affairs and Communications'
         # term-expiry survey (Reiwa 8 edition); its start
@@ -850,6 +860,17 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # expiry the prefectural commission prints directly.
         "jp-local-240001": "2025-09-13",
         "jp-local-242012": "2023-04-26",
+        # Nara cluster stage 1 (Issue #1303): the governor's start
+        # (2023-05-03) is a construction under the Article 259
+        # proviso in a term-expiry election, from the previous
+        # term's expiry (2023-05-02) stated in the Nara City
+        # election commission's official election record; the
+        # mayor's start (2025-07-31) is stated directly in the
+        # city newsletter "Nara Shimindayori" (September 2025
+        # issue) and also follows the proviso from the previous
+        # expiry (2025-07-30) stated in the commission's record.
+        "jp-local-290009": "2023-05-03",
+        "jp-local-292010": "2025-07-31",
         # Kofu City's start (2023-02-02) is the day after the
         # previous term's expiry (2023-02-01) under the
         # Article 259 proviso; the expiry is stated on the
