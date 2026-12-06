@@ -1,0 +1,61 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-pref-assembly-roster-factions",
+     "gifu-pref-assembly-chair"
+    ],
+    "statement": "岐阜県議会の定数は46人（26選挙区）、現員は45人で欠員1人がある（会派別議員名簿、令和8年5月1日現在）。議員の任期は2023年4月30日から2027年4月29日まで。議長は松岡正人（第135代、2026年5月就任）、副議長は長屋光征。なお令和8年第1回定例会時点の議長は小原尚であった（同会期の会議録で確認）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-pref-assembly-roster-factions"
+    ],
+    "statement": "会派は5会派（県政自民クラブ34人・県民クラブ5人・岐阜県議会公明党2人・日本共産党1人・無所属3人）で、合計45人が現員数と一致する（会派別議員名簿、令和8年5月1日現在）。賛否等状況では無所属の3人はA・B・Cとして個別に表示される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-pref-assembly-committees-standing",
+     "gifu-pref-assembly-committees-operations",
+     "gifu-pref-assembly-committees-special"
+    ],
+    "statement": "常任委員会6（総務・企画経済・厚生環境・農林・土木・教育警察）、議会運営委員会（委員長・水野正敏）、特別委員会5（決算特別・こども未来・女性若者活躍対策・農山村振興・環境保全対策・危機事案・暮らしの安心対策・岐阜県の魅力発信・向上対策）の計12委員会を公式名簿で確認した。決算特別委員会は2026年10月2日に設置され、委員長は伊藤秀光。"
+   },
+   {
+    "decision": "accepted",
+    "field": "member_votes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-pref-assembly-s1-faction-votes-gian",
+     "gifu-pref-assembly-minutes-s1-final",
+     "gifu-pref-assembly-minutes-s4-final"
+    ],
+    "statement": "議員別の賛否は公表されておらず、県議会が公表するのは賛多（賛成多数）案件についての会派別の賛否等状況（○＝議決結果に賛成、×＝議決結果に反対、人数の公表なし）のみである。第1回定例会の閉会日（2026年3月25日）と第4回定例会の2026年10月8日の本会議会議録と突合し、賛多案件（議第1・4・9・10・28・38・40号、請願第39〜41号、県議第2・3号、議第86号、請願第44号）はいずれも起立により一括採決され起立多数で議決されたことを確認したため、賛否等状況は本会議の表決結果の会派別表示と判定し method は standing とした。全一案件は会議録で「異議なし」の採決を確認した日（2026年3月25日、10月2日、10月8日）については voice_vote とし、会議録の追認が未了の2026年2月26日・3月18日議決分14件は unanimous とした。"
+   }
+  ],
+  "id": "evidence-jp-local-210005-assembly-2023",
+  "open_questions": [
+   "令和7年度決算14件と未処分利益剰余金の処分3件（議第87〜100号・議第109〜111号）は継続審査中であり、第5回定例会以降に結論が公表され次第、outcome と議決日・method を更新する（Issue #706）。",
+   "令和8年第1回定例会の2026年2月26日・3月18日に議決された全一案件14件について、当該日の会議録で採決方法（異議なし）を追認する（Issue #706）。",
+   "令和8年の他の会期（第2回臨時会・第3回定例会・第5回定例会）の議案・賛否は未登録であり、順次登録する（Issue #706）。",
+   "第1回定例会の県議第用賛否等状況PDFでは県民クラブの所属議員名一覧が4名のみの表記（他の賛否等状況PDFでは5名）となっており、公明党議員の欠席注記（氏名は伏字）もある。会派の position のみの登録のため登録内容への影響はないが、公表表の揺れとして記録する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-210005-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
