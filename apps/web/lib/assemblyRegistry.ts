@@ -1,3 +1,55 @@
+import naraPrefectureAssembly from "../../../data/reviewed/nara-prefecture/assembly/assembly_records.json";
+import naraPrefectureDisclosure from "../../../data/reviewed/nara-prefecture/assembly/disclosure_profiles.json";
+import naraPrefectureSessions from "../../../data/reviewed/nara-prefecture/assembly/sessions.json";
+import naraPrefectureProposals from "../../../data/reviewed/nara-prefecture/assembly/proposals.json";
+import naraPrefectureVotes from "../../../data/reviewed/nara-prefecture/assembly/votes.json";
+import naraPrefectureFactionVotes from "../../../data/reviewed/nara-prefecture/assembly/faction_votes.json";
+import naraPrefectureExpenses from "../../../data/reviewed/nara-prefecture/assembly/political_activity_expenses.json";
+import naraPrefectureTrips from "../../../data/reviewed/nara-prefecture/assembly/inspection_trips.json";
+import naraPrefectureAssemblyEvidence from "../../../data/reviewed/nara-prefecture/assembly/assembly_evidence_packets.json";
+import naraPrefectureVoteEvidence from "../../../data/reviewed/nara-prefecture/assembly/proposal_vote_evidence_packets.json";
+import naraPrefectureExpenseEvidence from "../../../data/reviewed/nara-prefecture/assembly/expense_evidence_packets.json";
+import naraPrefectureTripEvidence from "../../../data/reviewed/nara-prefecture/assembly/inspection_evidence_packets.json";
+import naraPrefectureSources from "../../../data/catalog/nara_prefecture_assembly_sources.json";
+import naraCityAssembly from "../../../data/reviewed/nara-city/assembly/assembly_records.json";
+import naraCityDisclosure from "../../../data/reviewed/nara-city/assembly/disclosure_profiles.json";
+import naraCitySessions from "../../../data/reviewed/nara-city/assembly/sessions.json";
+import naraCityProposals from "../../../data/reviewed/nara-city/assembly/proposals.json";
+import naraCityVotes from "../../../data/reviewed/nara-city/assembly/votes.json";
+import naraCityFactionVotes from "../../../data/reviewed/nara-city/assembly/faction_votes.json";
+import naraCityExpenses from "../../../data/reviewed/nara-city/assembly/political_activity_expenses.json";
+import naraCityTrips from "../../../data/reviewed/nara-city/assembly/inspection_trips.json";
+import naraCityAssemblyEvidence from "../../../data/reviewed/nara-city/assembly/assembly_evidence_packets.json";
+import naraCityVoteEvidence from "../../../data/reviewed/nara-city/assembly/proposal_vote_evidence_packets.json";
+import naraCityExpenseEvidence from "../../../data/reviewed/nara-city/assembly/expense_evidence_packets.json";
+import naraCityTripEvidence from "../../../data/reviewed/nara-city/assembly/inspection_evidence_packets.json";
+import naraCitySources from "../../../data/catalog/nara_city_assembly_sources.json";
+import wakayamaPrefectureAssembly from "../../../data/reviewed/wakayama-prefecture/assembly/assembly_records.json";
+import wakayamaPrefectureDisclosure from "../../../data/reviewed/wakayama-prefecture/assembly/disclosure_profiles.json";
+import wakayamaPrefectureSessions from "../../../data/reviewed/wakayama-prefecture/assembly/sessions.json";
+import wakayamaPrefectureProposals from "../../../data/reviewed/wakayama-prefecture/assembly/proposals.json";
+import wakayamaPrefectureVotes from "../../../data/reviewed/wakayama-prefecture/assembly/votes.json";
+import wakayamaPrefectureFactionVotes from "../../../data/reviewed/wakayama-prefecture/assembly/faction_votes.json";
+import wakayamaPrefectureExpenses from "../../../data/reviewed/wakayama-prefecture/assembly/political_activity_expenses.json";
+import wakayamaPrefectureTrips from "../../../data/reviewed/wakayama-prefecture/assembly/inspection_trips.json";
+import wakayamaPrefectureAssemblyEvidence from "../../../data/reviewed/wakayama-prefecture/assembly/assembly_evidence_packets.json";
+import wakayamaPrefectureVoteEvidence from "../../../data/reviewed/wakayama-prefecture/assembly/proposal_vote_evidence_packets.json";
+import wakayamaPrefectureExpenseEvidence from "../../../data/reviewed/wakayama-prefecture/assembly/expense_evidence_packets.json";
+import wakayamaPrefectureTripEvidence from "../../../data/reviewed/wakayama-prefecture/assembly/inspection_evidence_packets.json";
+import wakayamaPrefectureSources from "../../../data/catalog/wakayama_prefecture_assembly_sources.json";
+import wakayamaCityAssembly from "../../../data/reviewed/wakayama-city/assembly/assembly_records.json";
+import wakayamaCityDisclosure from "../../../data/reviewed/wakayama-city/assembly/disclosure_profiles.json";
+import wakayamaCitySessions from "../../../data/reviewed/wakayama-city/assembly/sessions.json";
+import wakayamaCityProposals from "../../../data/reviewed/wakayama-city/assembly/proposals.json";
+import wakayamaCityVotes from "../../../data/reviewed/wakayama-city/assembly/votes.json";
+import wakayamaCityFactionVotes from "../../../data/reviewed/wakayama-city/assembly/faction_votes.json";
+import wakayamaCityExpenses from "../../../data/reviewed/wakayama-city/assembly/political_activity_expenses.json";
+import wakayamaCityTrips from "../../../data/reviewed/wakayama-city/assembly/inspection_trips.json";
+import wakayamaCityAssemblyEvidence from "../../../data/reviewed/wakayama-city/assembly/assembly_evidence_packets.json";
+import wakayamaCityVoteEvidence from "../../../data/reviewed/wakayama-city/assembly/proposal_vote_evidence_packets.json";
+import wakayamaCityExpenseEvidence from "../../../data/reviewed/wakayama-city/assembly/expense_evidence_packets.json";
+import wakayamaCityTripEvidence from "../../../data/reviewed/wakayama-city/assembly/inspection_evidence_packets.json";
+import wakayamaCitySources from "../../../data/catalog/wakayama_city_assembly_sources.json";
 import miePrefectureAssembly from "../../../data/reviewed/mie-prefecture/assembly/assembly_records.json";
 import miePrefectureDisclosure from "../../../data/reviewed/mie-prefecture/assembly/disclosure_profiles.json";
 import miePrefectureSessions from "../../../data/reviewed/mie-prefecture/assembly/sessions.json";
@@ -1037,7 +1089,7 @@ import chibaCityExpenseEvidence from "../../../data/reviewed/chiba-city/assembly
 import chibaCityTripEvidence from "../../../data/reviewed/chiba-city/assembly/inspection_evidence_packets.json";
 import chibaCitySources from "../../../data/catalog/chiba_city_assembly_sources.json";
 
-export type AssemblySlug = "mie-prefecture" | "tsu-city" | "shiga-prefecture" | "otsu-city" | "nagano-prefecture" | "nagano-city" | "gifu-prefecture" | "gifu-city" | "fukui-prefecture" | "fukui-city" | "yamanashi-prefecture" | "kofu-city" | "toyama-prefecture" | "toyama-city" | "ishikawa-prefecture" | "kanazawa-city" | "gunma-prefecture" | "maebashi-city" | "tokyo-prefecture" | "shinjuku-city" | "ibaraki-prefecture" | "mito-city" | "tochigi-prefecture" | "utsunomiya-city" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city" | "kumamoto-prefecture" | "kumamoto-city" | "okayama-prefecture" | "okayama-city" | "niigata-prefecture" | "niigata-city" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "fukuoka-prefecture" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city";
+export type AssemblySlug = "nara-prefecture" | "nara-city" | "wakayama-prefecture" | "wakayama-city" | "mie-prefecture" | "tsu-city" | "shiga-prefecture" | "otsu-city" | "nagano-prefecture" | "nagano-city" | "gifu-prefecture" | "gifu-city" | "fukui-prefecture" | "fukui-city" | "yamanashi-prefecture" | "kofu-city" | "toyama-prefecture" | "toyama-city" | "ishikawa-prefecture" | "kanazawa-city" | "gunma-prefecture" | "maebashi-city" | "tokyo-prefecture" | "shinjuku-city" | "ibaraki-prefecture" | "mito-city" | "tochigi-prefecture" | "utsunomiya-city" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city" | "kumamoto-prefecture" | "kumamoto-city" | "okayama-prefecture" | "okayama-city" | "niigata-prefecture" | "niigata-city" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "fukuoka-prefecture" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city";
 export type Assembly = {
   id: string; name: string; seat_count: number;
   term_start: string; term_end: string;
@@ -1159,6 +1211,33 @@ function normalizeDisclosureProfiles(records: unknown[]): Disclosure[] {
     review_status: profile.review_status,
   }));
 }
+/** Nara Prefecture omits report_status on its expense records: fill
+ * it from the assembly's own registered disclosure profile, which
+ * records the FY2025 expense reports as published. */
+function normalizeNaraPrefectureExpenses(records: unknown[]): Expense[] {
+  type RawExpense = Omit<Expense, "report_status">;
+  return (records as RawExpense[]).map((record) => ({
+    ...record,
+    report_status: "published",
+  }));
+}
+/** Wakayama Prefecture records expense amounts under grant_yen /
+ * expenditure_yen and omits the access/status fields: map the amounts
+ * onto the canonical fields and fill the two fields from the
+ * assembly's own registered disclosure profile (expense reports
+ * published, receipts not published) instead of inventing values. */
+function normalizeWakayamaPrefectureExpenses(records: unknown[]): Expense[] {
+  type RawExpense = Omit<Expense, "granted_yen" | "spent_yen" | "receipt_access" | "report_status"> & {
+    grant_yen: number | null; expenditure_yen: number | null;
+  };
+  return (records as RawExpense[]).map((record) => ({
+    ...record,
+    granted_yen: record.grant_yen,
+    spent_yen: record.expenditure_yen,
+    receipt_access: "not_published",
+    report_status: "published",
+  }));
+}
 /** Fill the schema-optional fiscal linkage with an empty list when absent. */
 function normalizeProposals(records: unknown[]): Proposal[] {
   type RawProposal = Omit<Proposal, "related_fiscal_record_ids"> & {
@@ -1183,6 +1262,46 @@ function normalizeReviewedTrips(records: unknown[]): Trip[] {
   }));
 }
 export const assemblies: Record<AssemblySlug, Registry> = {
+  "nara-prefecture": registry(
+    naraPrefectureAssembly, naraPrefectureDisclosure, naraPrefectureSessions,
+    naraPrefectureProposals, naraPrefectureVotes, naraPrefectureFactionVotes,
+    normalizeNaraPrefectureExpenses(naraPrefectureExpenses), normalizeReviewedTrips(naraPrefectureTrips),
+    shizuokaAssemblyEvidence([
+      ...naraPrefectureAssemblyEvidence, ...naraPrefectureVoteEvidence,
+      ...naraPrefectureExpenseEvidence, ...naraPrefectureTripEvidence,
+    ]),
+    naraPrefectureSources.records,
+  ),
+  "nara-city": registry(
+    naraCityAssembly, naraCityDisclosure, naraCitySessions,
+    naraCityProposals, naraCityVotes, naraCityFactionVotes,
+    naraCityExpenses, normalizeReviewedTrips(naraCityTrips),
+    shizuokaAssemblyEvidence([
+      ...naraCityAssemblyEvidence, ...naraCityVoteEvidence,
+      ...naraCityExpenseEvidence, ...naraCityTripEvidence,
+    ]),
+    naraCitySources.records,
+  ),
+  "wakayama-prefecture": registry(
+    wakayamaPrefectureAssembly, wakayamaPrefectureDisclosure, wakayamaPrefectureSessions,
+    wakayamaPrefectureProposals, wakayamaPrefectureVotes, wakayamaPrefectureFactionVotes,
+    normalizeWakayamaPrefectureExpenses(wakayamaPrefectureExpenses), normalizeReviewedTrips(wakayamaPrefectureTrips),
+    shizuokaAssemblyEvidence([
+      ...wakayamaPrefectureAssemblyEvidence, ...wakayamaPrefectureVoteEvidence,
+      ...wakayamaPrefectureExpenseEvidence, ...wakayamaPrefectureTripEvidence,
+    ]),
+    wakayamaPrefectureSources.records,
+  ),
+  "wakayama-city": registry(
+    wakayamaCityAssembly, wakayamaCityDisclosure, wakayamaCitySessions,
+    wakayamaCityProposals, wakayamaCityVotes, wakayamaCityFactionVotes,
+    wakayamaCityExpenses, normalizeReviewedTrips(wakayamaCityTrips),
+    shizuokaAssemblyEvidence([
+      ...wakayamaCityAssemblyEvidence, ...wakayamaCityVoteEvidence,
+      ...wakayamaCityExpenseEvidence, ...wakayamaCityTripEvidence,
+    ]),
+    wakayamaCitySources.records,
+  ),
   "mie-prefecture": registry(
     miePrefectureAssembly, miePrefectureDisclosure, miePrefectureSessions,
     miePrefectureProposals, miePrefectureVotes, miePrefectureFactionVotes,
@@ -1951,6 +2070,10 @@ export const assemblies: Record<AssemblySlug, Registry> = {
   ),
 };
 export const assemblySlugs: AssemblySlug[] = [
+  "nara-prefecture",
+  "nara-city",
+  "wakayama-prefecture",
+  "wakayama-city",
   "mie-prefecture",
   "tsu-city",
   "shiga-prefecture",

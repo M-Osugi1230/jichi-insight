@@ -1,3 +1,5 @@
+import naraPrefectureMunicipality from "../../../data/reviewed/nara-prefecture/municipality.json";
+import wakayamaPrefectureMunicipality from "../../../data/reviewed/wakayama-prefecture/municipality.json";
 import miePrefectureMunicipality from "../../../data/reviewed/mie-prefecture/municipality.json";
 import shigaPrefectureMunicipality from "../../../data/reviewed/shiga-prefecture/municipality.json";
 import naganoPrefectureMunicipality from "../../../data/reviewed/nagano-prefecture/municipality.json";
@@ -132,6 +134,8 @@ const staticRoutes = [
   "/municipalities/aomori-prefecture",
   "/municipalities/kagawa-prefecture",
   "/municipalities/ehime-prefecture",
+  "/municipalities/nara-prefecture",
+  "/municipalities/wakayama-prefecture",
   "/municipalities/mie-prefecture",
   "/municipalities/shiga-prefecture",
   "/municipalities/nagano-prefecture",
@@ -209,6 +213,8 @@ lastModifiedByRoute.set("/municipalities/iwate-prefecture", iwatePrefectureMunic
 lastModifiedByRoute.set("/municipalities/morioka-city", moriokaCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-prefecture", aomoriPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/aomori-city", aomoriCityMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/nara-prefecture", naraPrefectureMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/wakayama-prefecture", wakayamaPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/mie-prefecture", miePrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/shiga-prefecture", shigaPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/nagano-prefecture", naganoPrefectureMunicipality.last_verified_at);
