@@ -1,0 +1,101 @@
+[
+ {
+  "as_of": "2026-12-06",
+  "assembly_id": "jp-local-250007-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-250007-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "会派別議員名簿が県議会公式サイトで公開されている（2026年12月6日確認、現員43人）。議員の任期は2023年4月30日から2027年4月29日まで。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別名簿では自由民主党滋賀県議会議員団21人・チームしが県議団10人・滋賀維新の会3人・公明党滋賀県議団2人・日本共産党滋賀県議会議員団2人・さざなみ倶楽部2人・無所属3人（定数44人、欠員1人）。会期時点の構成は各賛否一覧の印字による（2月定例会議は自民19人・チームしが10人等）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会5・議会運営委員会・特別委員会5の計11委員会の構成が公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "議案一覧データベースで議案名・分類・議決結果が会期ごとに公開されている。意見書・決議と請願は各専用一覧で公開される。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "議員別賛否一覧から会派別に集計できる。本登録では議員別賛否を集計して会派別賛否を作成した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "本会議の議案等賛否一覧（PDF）が議決日ごとに公開され、議員別の賛成（○）・反対（×）・議長（議）・表決不参加（―）が印字される。出席者数・表決者数・賛成数・反対数も併記され検算できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度分は会派別6件・議員別42件の収支報告書が公式サイトで公開されている。収入額には利息が含まれ、報告書にその旨が印字される。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書と一体の合冊PDFに領収書等の証拠書類が収録され、オンラインで閲覧できる（令和5年度分から領収書もネット公開）。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "委員会の視察報告書に相当する公表資料は公式サイトで確認できなかった（2026年12月6日確認）。委員会の活動状況ページは日程・会議の一覧にとどまるため、本登録では視察を登録しない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "本会議会議録が公式閲覧システムで公開されている。令和8年2月定例会議（3月13日・19日）と9月定例会議（9月25日・10月15日）の議決日の会議録と賛否一覧を突合し、いずれも起立による表決であることを確認した。11月定例会議（11月27日の決算認定）の会議録は会期中のため未公表で、methodはunknownとした。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の録画映像が公式サイトで公開されている（賛否一覧にも録画への案内がある）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願一覧で件名・受理年月日・本会議議決結果が公開されている。陳情は議長が関係委員会に送付する取扱いで本会議の採決は行われないため、登録対象外とした。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "shiga-pref-assembly-roster-factions",
+   "shiga-pref-assembly-petition-guide",
+   "shiga-pref-assembly-seimu-guide",
+   "shiga-pref-assembly-minutes-system"
+  ]
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shiga-pref-assembly-roster-factions",
+     "shiga-pref-assembly-chair",
+     "shiga-pref-assembly-minutes-0319"
+    ],
+    "statement": "滋賀県議会の定数は44人、現員は43人で欠員1人がある（会派別議員名簿、2026年12月6日確認）。議員の任期は2023年4月30日から2027年4月29日まで。議長は加藤誠一（第106代）、副議長は海東英和（第117代）。令和8年2月定例会議時点の議長は目片信悟であった（同会期の会議録および賛否一覧の「議」印字で確認）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shiga-pref-assembly-roster-factions",
+     "shiga-pref-assembly-member-votes-0319",
+     "shiga-pref-assembly-member-votes-1015"
+    ],
+    "statement": "会派は7会派（自由民主党滋賀県議会議員団21人・チームしが県議団10人・滋賀維新の会3人・公明党滋賀県議団2人・日本共産党滋賀県議会議員団2人・さざなみ倶楽部2人・無所属3人）で、合計43人が現員数と一致する。会期時点の構成は賛否一覧の印字により、2月定例会議では自民19人・チームしが10人・さざなみ2人・維新3人・公明2人・共産2人・無所属2人（出席40人）、9月定例会議では自民20人・チームしが9人・さざなみ2人・維新3人・公明2人・共産2人・無所属3人（出席41人）であった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shiga-pref-assembly-committees"
+    ],
+    "statement": "常任委員会5（総務・企画・公室、観光文スポ・県土・交通、環境・農水・企業、厚生・産業、教育・子ども若者・警察）、議会運営委員会、特別委員会5（琵琶湖・森林・防災対策、地方創生・先端技術振興対策、行財政・医療福祉対策、教育改革・DX・GX推進対策、決算特別）の計11委員会を公式の委員会構成ページで確認した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "sessions_in_scope",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "shiga-pref-assembly-session-schedule-feb",
+     "shiga-pref-assembly-session-schedule-sep",
+     "shiga-pref-assembly-member-votes-1127"
+    ],
+    "statement": "本登録の対象は令和8年2月定例会議（2026年2月16日〜3月19日）と9月定例会議（2026年9月17日〜10月15日）の2会期である。滋賀県議会は通年議会で、令和8年定例会にはこのほか1月臨時会議・4月招集会議・6月臨時会議・7月定例会議・11月定例会議があるが、先行クラスターの登録範囲（当初予算の2月会議と決算の9月会議）に合わせ対象外とした。ただし9月定例会議に提出された令和7年度決算認定6件と剰余金処分1件は、11月定例会議の2026年11月27日に議決されたため、その表決を9月定例会議の議案の表決として登録した（福井県議会の先例と同型）。"
+   }
+  ],
+  "id": "evidence-jp-local-250007-assembly-2023",
+  "open_questions": [
+   "令和7年度決算認定6件・剰余金処分1件の表決（2026年11月27日）は、11月定例会議の会議録が未公表（会期中）のため会議録との突合ができておらず、methodをunknownとした。会議録公表後に起立表決を確認して追認すること（Issue #706）。",
+   "対象外とした令和8年定例会の他の会議（1月臨時会議・4月招集会議・6月臨時会議・7月定例会議・11月定例会議）の議案・表決は未登録であり、更新サイクル（Issue #706）で扱うこと。",
+   "委員会の視察報告書に相当する公表資料が公式サイトで確認できなかったため視察は登録していない。公表が確認できれば追加登録すること。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-250007-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
