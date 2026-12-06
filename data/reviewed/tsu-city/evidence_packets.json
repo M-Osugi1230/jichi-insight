@@ -60,5 +60,27 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-242012-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "津市公式『令和8年度当初予算の概要』本文（歳入の状況）の「市税全体で439億2,947万3千円」の記載、および歳入総額124,187,000千円の表示。成立は議案第39号『令和8年度津市一般会計予算』の2026年3月26日原案可決（登録済みの歳出総額レコードで確認済み）。",
+        "review_note": "成立した当初予算の市税額を公式の当初予算の概要の千円単位の記載から抽出し、歳入総額と登録済み総額との一致を確認したレビュー済みレコード。",
+        "source_ids": [
+          "tsu-budget-2026",
+          "tsu-budget-2026-overview-document"
+        ],
+        "statement": "令和8年度一般会計当初予算の市税は43,929,473千円（43,929,473,000円）である。"
+      }
+    ],
+    "id": "evidence-tsu-city-2026-local-tax",
+    "open_questions": [
+      "予算書（議案書）に収録された議案第39号第1表歳入の市税行との最終突合は未実施であり、残件として保持する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-242012-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-12-06",
   "scope": "phase15-core-capital-review",
   "records": [
     {
@@ -128,6 +128,20 @@
       "source_kind": "document",
       "title": "令和6年度 財政状況資料集",
       "url": "https://www.pref.mie.lg.jp/common/content/001217361.xlsx"
+    },
+    {
+      "id": "tsu-budget-2026-overview-document",
+      "municipality_key": "tsu-city",
+      "organization": "津市",
+      "category": "budget",
+      "title": "令和8年度当初予算の概要（津市）",
+      "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/005/574/r8_toushoyosangaiyou.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-06",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "当初予算の概要ページ（tsu-budget-2026）からリンクされる公式PDF（全49ページ）。本文（歳入の状況）に市税全体43,929,473千円（439億2,947万3千円）を千円単位まで明記し、一般会計総額124,187,000千円と一致する。ファイルは3,063,027バイト、SHA-256: b7b9dde62d97566e1a115c1cf64f6bb4034f469e5b132631535706aa748e1811（Issue #1284）。"
     }
   ]
 }
