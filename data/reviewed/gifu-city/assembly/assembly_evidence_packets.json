@@ -1,0 +1,82 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-city-election-term-list"
+    ],
+    "statement": "議員任期は2023年5月2日から2027年5月1日まで（総務省「地方公共団体の議会の議員及び長の任期満了に関する調」で岐阜市議会議員の任期満了日が令和9年5月1日であることを確認）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-city-assembly-roster",
+     "gifu-city-assembly-votes-2026-03",
+     "gifu-city-assembly-votes-2026-09"
+    ],
+    "statement": "条例定数38人（市公式「議員の紹介（一覧表）」に「条例定数38人」と明記）。現員数は変動しており、2026年3月27日時点では37人（議席35番欠員）、2026年9月25日時点では36人（箕輪光顕議員が2026年9月17日に逝去し議席17番欠員）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-city-assembly-factions",
+     "gifu-city-assembly-votes-2026-09",
+     "gifu-city-assembly-votes-2026-03"
+    ],
+    "statement": "会派構成は議決時点の賛否表と会派別名簿で確認した。2026年9月25日時点:自民岐阜16人・岐阜市議会公明党5人・岐阜市民クラブ4人・健やか緑政3人・日本共産党岐阜市議会議員団2人・にじいろ1人・日本維新の会岐阜市議会1人・無所属4人の36人。2026年3月27日時点は自民岐阜17人で37人だった。議会記録の会派構成には9月25日時点の値を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-city-assembly-committees"
+    ],
+    "statement": "常任委員会は総務・経済環境・厚生・建設・文教の5委員会（令和8年5月14日選任の構成を市公式ページで確認）。これに議会運営委員会を加えた6委員会を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "session",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-city-assembly-dayori-2026-04",
+     "gifu-city-assembly-dayori-2026-10",
+     "gifu-city-assembly-results-2026-03",
+     "gifu-city-assembly-results-2026-09"
+    ],
+    "statement": "登録対象は令和8年第1回（3月）定例会（会期2026年3月5日~3月27日、FY2026当初予算を議決）と令和8年第4回（9月）定例会（会期2026年9月1日~9月25日、令和7年度決算を認定）の2会期。議案等83件（3月55件・9月28件）を登録した。報告のみの事項（報第4・5・12号、監査結果報告等）は議決対象でないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "political_activity_expenses",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "gifu-city-assembly-expenses-index"
+    ],
+    "statement": "政務活動費は月額150,000円を議員個人または会派に交付。令和7年度の収支報告書は市公式ページに議員個人36人分と日本共産党岐阜市議会議員団（会派）分1件の計37件が公開され、全件で「内訳8区分の合計=支出額」「収入-支出=残額」の検算を行った。報告書PDFには領収書の写しも含まれオンラインで公開されている。"
+   }
+  ],
+  "id": "evidence-jp-local-212016-assembly-2023",
+  "open_questions": [
+   "会議録検索システム（dbsr）がHTTP 429を返し内容を確認できなかったため、賛否表の性質（事後の表決記録か採決前の態度集約か）の会議録突合と method の確定は Issue #706 で追跡する。",
+   "道家康生議員（2026年2月1日の市議会議員補欠選挙で当選）の令和7年度政務活動費収支報告書が市の公開一覧に掲載されていない。交付の有無・理由は未確認。",
+   "行政視察報告書の公開状況は本段階では確認できておらず、個別の視察レコードは登録していない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-212016-assembly-2023",
+  "subject_type": "assembly"
+ }
+]

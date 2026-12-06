@@ -1,0 +1,103 @@
+[
+ {
+  "as_of": "2026-12-06",
+  "assembly_id": "jp-local-212016-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-212016-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "両定例会とも「議案等に対する賛否の状況」で議員別の賛否（○賛成・×反対・欠欠席、議長は「－」）を公表。対象は2026年3月27日議決の52件と9月10日・9月25日議決の28件。3月16日に承認された報第1~3号は対象に含まれず、議員別賛否は公表されていない。",
+    "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r803sanpi2.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データの会派別表決は議員別賛否表からの集計である。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "「議員の紹介（一覧表）」で議員氏名・会派・条例定数38人・現員数36人を公表（令和8年9月24日更新）。",
+    "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021215.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "「議会の構成（会派別名簿）」で会派別の所属議員を公表（令和8年9月24日更新）。",
+    "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1015351.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "「議会の構成（常任委員会）」で5常任委員会の委員構成を公表（令和8年5月14日選任）。",
+    "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1021218.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "本会議録は会議録検索システム（dbsr）で公開されているが、本段階の確認時はHTTP 429のため内容を閲覧できず、賛否表との突合は未了（Issue #706で追跡）。",
+    "source_url": "https://www.city.gifu.gifu.dbsr.jp/"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議中継の公開状況は本段階では確認していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "各定例会の「議決結果・報告一覧」で議案番号・件名・提出日・議決日・結果を公表。",
+    "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r803giketsu3.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度収支報告書を議員個人36人分と日本共産党岐阜市議会議員団（会派）分1件公表。道家康生議員分は掲載されていない。",
+    "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009447/1036575.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書の写しは収支報告書PDFに添付され、同じPDFでオンライン公開されている。",
+    "source_url": "https://www.city.gifu.lg.jp/info/shigikai/1009447/1036575.html"
+   },
+   {
+    "availability": "unknown",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "行政視察報告書の公開状況は本段階では確認していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願第1号の結果（不採択）は議決結果・報告一覧と賛否の状況で公表。陳情は議決対象とされていない。",
+    "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/432/r803giketsu3.pdf"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "gifu-city-assembly-results-2026-03",
+   "gifu-city-assembly-votes-2026-03",
+   "gifu-city-assembly-results-2026-09",
+   "gifu-city-assembly-votes-2026-09",
+   "gifu-city-assembly-roster",
+   "gifu-city-assembly-expenses-index"
+  ]
+ }
+]
