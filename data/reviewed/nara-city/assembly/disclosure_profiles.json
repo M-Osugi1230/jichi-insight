@@ -1,0 +1,100 @@
+[
+  {
+    "as_of": "2026-12-07",
+    "assembly_id": "jp-local-292010-assembly-2025",
+    "confidence": "high",
+    "id": "jp-local-292010-disclosure-assembly",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "各定例会の「議決結果・賛否一覧表」で、賛否の分かれた議案等は議員別賛否（○賛成・×反対・欠欠席）、全会一致の議案は「全会一致」と表示して公式公表。議長は採決に加わらないため斜線。令和8年3月定例会は28件（うち分割表決2件を含む）、9月定例会は9件に議員別賛否がある。本サイトでは会議録と突合し、ボタン表決の案件は method=recorded、異議なしで決定した案件は method=voice とした。議案第48・49号と諮問第1〜4号は異議なしで決定したが賛否表に記号が表示されているため、表示どおり登録し method は voice とした。",
+        "source_url": "https://www.city.nara.lg.jp/uploaded/attachment/209444.pdf"
+      },
+      {
+        "availability": "not_published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否から集計して登録した（無所属は賛否一覧表の表示どおり1グループとして集計）。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "議員名簿（議席順・会派別）を公式公表（議員定数39人・現員39人）。",
+        "source_url": "https://www.city.nara.lg.jp/site/narasigikai/115225.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "会派別議員名簿（令和8年6月29日現在）で構成を公表。自由民主党6人・公明党奈良市議会議員団6人・日本維新の会奈良市議団6人・日本共産党奈良市会議員団4人・自民党・無所属の会4人・市民ひろば3人・未来の会3人・無所属7人。",
+        "source_url": "https://www.city.nara.lg.jp/site/narasigikai/114364.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "委員会別議員名簿（令和8年6月29日現在）で常任委員会・予算決算委員会・議会運営委員会・広報広聴委員会の構成を公表。",
+        "source_url": "https://www.city.nara.lg.jp/site/narasigikai/10334.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "meeting_minutes",
+        "note": "会議録検索システムで本会議・委員会の会議録を公式公表。本段階では令和8年3月定例会（第1号・第5号）と9月定例会（第1号・第5号）の本会議録と賛否表を突合した。",
+        "source_url": "https://ssp.kaigiroku.net/tenant/narashi/pg/index.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "議会中継（録画配信）を公式公表。",
+        "source_url": "https://smart.discussvision.net/smart/tenant/nara/WebView/rd/council_1.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "proposals_and_results",
+        "note": "各定例会ページで提出議案・議決結果一覧表・賛否一覧表を公式公表。ただし請願は議決結果一覧表に掲載されず、賛否一覧表と会議録でのみ結果が確認できる。",
+        "source_url": "https://www.city.nara.lg.jp/site/narasigikai/10314.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "political_activity_expense_reports",
+        "note": "令和7年度は市議会議員選挙のため「7月分まで」（旧議会）と「8月分以降」（現議会）に分けて公式公表。交付方式は混在で、公明党奈良市議会議員団・日本共産党奈良市会議員団は会派交付、その他の会派・無所属議員は議員交付。収支報告書はスキャンPDFで、領収書等を含む。",
+        "source_url": "https://www.city.nara.lg.jp/site/narasigikai/268465.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書等は収支報告書と同一のPDF内に収録して公開されている。",
+        "source_url": "https://www.city.nara.lg.jp/site/narasigikai/268465.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "inspection_trip_reports",
+        "note": "視察・研修の報告書は政務活動費の収支報告PDF内に「調査研究・研修報告書」等として含まれて公開されている。視察のみの一覧公表は確認できなかったため、本段階では個別登録していない。",
+        "source_url": "https://www.city.nara.lg.jp/site/narasigikai/268465.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "petition_results",
+        "note": "請願の結果は賛否一覧表と会議録で公表（議決結果一覧表には掲載されない）。陳情は本会議で配付される扱いで、議決の対象とはならない（令和8年9月定例会では陳情第32〜48号が配付）。",
+        "source_url": "https://www.city.nara.lg.jp/uploaded/attachment/209444.pdf"
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "nara-city-assembly-top",
+      "nara-city-assembly-roster-factions",
+      "nara-city-assembly-expenses-2025-latter"
+    ]
+  }
+]
