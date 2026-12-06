@@ -1969,59 +1969,6 @@
     "review_status": "reviewed"
   },
   {
-    "id": "evidence-kumamoto-city-mayor-term-2026",
-    "subject_type": "executive_term",
-    "subject_id": "jp-local-431001-executive-2026-12-03",
-    "claims": [
-      {
-        "field": "person_name",
-        "statement": "熊本市の現職市長が大西一史であることを市公式「市長のプロフィール」で確認した（4期目）。",
-        "source_ids": [
-          "kumamoto-city-mayor-profile",
-          "kumamoto-city-mayor-election-results-2026"
-        ],
-        "location_note": "熊本市公式サイト「市長のプロフィール」の略歴。",
-        "decision": "accepted",
-        "review_note": "現職市長の氏名と4期目であることを保持する。"
-      },
-      {
-        "field": "election_date",
-        "statement": "現任期に対応する市長選挙は2026年11月15日に執行された熊本市長選挙（任期満了に伴う選挙）であり、大西一史が133,988票で当選した（有効投票233,087票、投票率39.40%）。",
-        "source_ids": [
-          "kumamoto-city-mayor-election-results-2026"
-        ],
-        "location_note": "熊本市選挙管理委員会「令和8年11月15日執行 熊本市長選挙 投・開票状況」の開票結果。",
-        "decision": "accepted",
-        "review_note": "得票数は市選管自身の公表資料の値を採用した。報道の値は用いていない。"
-      },
-      {
-        "field": "term_start",
-        "statement": "任期の開始は2026年12月3日。前任期の満了日（2026年12月2日）が熊本県選挙管理委員会「市町村長・議会議員の任期満了日一覧」（令和8年11月1日現在）に明記されており、2026年の市長選挙はその満了日より前に執行された任期満了選挙であるため、公職選挙法259条ただし書により任期は満了日の翌日から起算される。4年周期（満了日2030年12月2日）とも整合する。",
-        "source_ids": [
-          "kumamoto-pref-mayor-term-expiry-list"
-        ],
-        "location_note": "熊本県選挙管理委員会「市町村長の任期満了日について」の一覧表（熊本市長の欄）が示す前任期の満了日からの法定の起算構成。",
-        "decision": "accepted",
-        "review_note": "開始日を日にちまで直接印字する公式文書は確認できていないため、満了日の公式明記と法定の起算構成で確定した。"
-      },
-      {
-        "field": "term_end",
-        "statement": "任期満了日は2030年12月2日。開始日（2026年12月3日）からの公職選挙法第259条ただし書と地方自治法第140条の任期4年の算定による。",
-        "source_ids": [
-          "kumamoto-pref-mayor-term-expiry-list"
-        ],
-        "location_note": "熊本県選挙管理委員会「市町村長の任期満了日について」の一覧表（熊本市長の欄）。前任期の満了日（2026年12月2日）が明記される。",
-        "decision": "accepted",
-        "review_note": "満了日を日にちまで直接明記する県選管一覧の更新時の照合は open question に残す。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づき Muse が実施した委任レビューであり、所有者本人のレビューではない。"
-      }
-    ],
-    "open_questions": [
-      "新任期の開始日（2026年12月3日）を日にちまで直接印字する市公式文書は確認できていない。満了日の公式明記と公職選挙法259条ただし書の起算構成で確定している。",
-      "県選管の任期満了日一覧の更新時に、新任期の満了日（2030年12月2日）の明記を照合する。"
-    ],
-    "review_status": "reviewed"
-  },
-  {
     "id": "evidence-niigata-city-current-mayor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-151009-executive-2026-11-18",
@@ -4373,10 +4320,20 @@
         "location_note": "市公式「歴代長野市長」（「任期は令和11年11月10日まで」）および長野県選挙管理委員会「市町村長の任期満了一覧」（令和8年9月29日現在）の長野市欄（令和11年11月10日）。",
         "decision": "accepted",
         "review_note": "満了日は両資料の明記値であり、計算値ではない。"
+      },
+      {
+        "field": "manifesto_source_ids",
+        "statement": "2025年長野市長選挙の選挙公報は、市公式URL（documents/21680/sichokoho.pdf）の選挙期間中の Wayback Machine 捕捉（2025年10月23日）で特定した。おぎわら健司候補欄（2ページ目中段）に見出し「おぎわら健司 〜第二章〜 政策と取り組み」と4つのテーマ（各テーマに「1期目の取り組み」欄と2期目の政策を並べるUPDATE欄）を確認した。段階3（2026年12月2日）でこの公報を原典として出典登録し（公報PDFは全2ページ、2,168,079バイト、SHA-256: f35858f972ecb30176c631bc00299f6574f72bc0152ab99d6c399c036a8f37da）、UPDATE欄の項目36件を公約レコード36件として登録した。公報の市公式サイトでの現行掲載は終了している（公式URLはHTTP 404）。",
+        "source_ids": [
+          "nagano-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報（全2ページ）・2ページ目中段のおぎわら健司候補欄。",
+        "decision": "accepted",
+        "review_note": "公報そのものは選管発行の公式文書であり、公式URLの Wayback Machine 保存コピーを原典として格付けした（検証基準の経路(2)）。所在と取得ファイルの検証値は出典レコードに明記した。"
       }
     ],
     "open_questions": [
-      "2025年市長選挙の選挙公報の市公式サイトへの掲載は確認できなかった（公報探索レコードを参照）。公報の安定した一次資料が特定できれば出典に追加する。"
+      "公報の市公式サイトでの現行掲載は確認できていない（公式URLはHTTP 404。安定した所在は Wayback Machine の選挙期間中の捕捉）。市が再掲載すれば現行URLを再確認する。"
     ],
     "review_status": "reviewed"
   },
@@ -4488,6 +4445,59 @@
     ],
     "open_questions": [
       "現任期の開始日（2026年2月24日）を日単位で直接印字した市公式文書は未確認であり、開始日は前任期満了日の翌日としての構成で記録した。直接の明記が公表されれば出典を差し替える。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kumamoto-city-mayor-term-2026",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-431001-executive-2026-12-03",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "熊本市の現職市長が大西一史であることを市公式「市長のプロフィール」で確認した（4期目）。",
+        "source_ids": [
+          "kumamoto-city-mayor-profile",
+          "kumamoto-city-mayor-election-results-2026"
+        ],
+        "location_note": "熊本市公式サイト「市長のプロフィール」の略歴。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と4期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2026年11月15日に執行された熊本市長選挙（任期満了に伴う選挙）であり、大西一史が133,988票で当選した（有効投票233,087票、投票率39.40%）。",
+        "source_ids": [
+          "kumamoto-city-mayor-election-results-2026"
+        ],
+        "location_note": "熊本市選挙管理委員会「令和8年11月15日執行 熊本市長選挙 投・開票状況」の開票結果。",
+        "decision": "accepted",
+        "review_note": "得票数は市選管自身の公表資料の値を採用した。報道の値は用いていない。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期の開始は2026年12月3日。前任期の満了日（2026年12月2日）が熊本県選挙管理委員会「市町村長・議会議員の任期満了日一覧」（令和8年11月1日現在）に明記されており、2026年の市長選挙はその満了日より前に執行された任期満了選挙であるため、公職選挙法259条ただし書により任期は満了日の翌日から起算される。4年周期（満了日2030年12月2日）とも整合する。",
+        "source_ids": [
+          "kumamoto-pref-mayor-term-expiry-list"
+        ],
+        "location_note": "熊本県選挙管理委員会「市町村長の任期満了日について」の一覧表（熊本市長の欄）が示す前任期の満了日からの法定の起算構成。",
+        "decision": "accepted",
+        "review_note": "開始日を日にちまで直接印字する公式文書は確認できていないため、満了日の公式明記と法定の起算構成で確定した。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年12月2日。開始日（2026年12月3日）からの公職選挙法第259条ただし書と地方自治法第140条の任期4年の算定による。",
+        "source_ids": [
+          "kumamoto-pref-mayor-term-expiry-list"
+        ],
+        "location_note": "熊本県選挙管理委員会「市町村長の任期満了日について」の一覧表（熊本市長の欄）。前任期の満了日（2026年12月2日）が明記される。",
+        "decision": "accepted",
+        "review_note": "満了日を日にちまで直接明記する県選管一覧の更新時の照合は open question に残す。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づき Muse が実施した委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "新任期の開始日（2026年12月3日）を日にちまで直接印字する市公式文書は確認できていない。満了日の公式明記と公職選挙法259条ただし書の起算構成で確定している。",
+      "県選管の任期満了日一覧の更新時に、新任期の満了日（2030年12月2日）の明記を照合する。"
     ],
     "review_status": "reviewed"
   }

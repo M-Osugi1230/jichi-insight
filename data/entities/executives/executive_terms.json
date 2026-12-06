@@ -690,26 +690,6 @@
     ]
   },
   {
-    "id": "jp-local-431001-executive-2026-12-03",
-    "municipality_id": "jp-local-431001",
-    "office": "mayor",
-    "person_name": "大西 一史",
-    "term_start": "2026-12-03",
-    "term_end": "2030-12-02",
-    "election_date": "2026-11-15",
-    "status": "current",
-    "manifesto_source_ids": [
-      "kumamoto-city-mayor-election-2026-bulletin"
-    ],
-    "review_status": "reviewed",
-    "confidence": "high",
-    "sources": [
-      "kumamoto-city-mayor-election-results-2026",
-      "kumamoto-city-mayor-profile",
-      "kumamoto-pref-mayor-term-expiry-list"
-    ]
-  },
-  {
     "id": "jp-local-151009-executive-2026-11-18",
     "municipality_id": "jp-local-151009",
     "office": "mayor",
@@ -1567,14 +1547,17 @@
     "term_end": "2029-11-10",
     "election_date": "2025-10-26",
     "status": "current",
-    "manifesto_source_ids": [],
+    "manifesto_source_ids": [
+      "nagano-city-mayor-election-2025-bulletin"
+    ],
     "review_status": "reviewed",
     "confidence": "high",
     "sources": [
       "nagano-city-mayor-profile",
       "nagano-city-mayor-term-history",
       "nagano-city-mayor-election-2025-results",
-      "nagano-pref-term-expiry-list"
+      "nagano-pref-term-expiry-list",
+      "nagano-city-mayor-election-2025-bulletin"
     ]
   },
   {
@@ -1619,6 +1602,26 @@
       "gifu-city-mayor-election-2026-results",
       "gifu-pref-municipal-executives-list",
       "gifu-city-mayor-election-2026-bulletin"
+    ]
+  },
+  {
+    "id": "jp-local-431001-executive-2026-12-03",
+    "municipality_id": "jp-local-431001",
+    "office": "mayor",
+    "person_name": "大西 一史",
+    "term_start": "2026-12-03",
+    "term_end": "2030-12-02",
+    "election_date": "2026-11-15",
+    "status": "current",
+    "manifesto_source_ids": [
+      "kumamoto-city-mayor-election-2026-bulletin"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high",
+    "sources": [
+      "kumamoto-city-mayor-election-results-2026",
+      "kumamoto-city-mayor-profile",
+      "kumamoto-pref-mayor-term-expiry-list"
     ]
   }
 ]

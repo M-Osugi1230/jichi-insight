@@ -1,5 +1,5 @@
 {
-  "version": "0.96.0",
+  "version": "0.97.0",
   "updated_at": "2026-12-02",
   "scope": "pilot",
   "records": [
@@ -5251,6 +5251,20 @@
       "indexed_at": "2026-12-02",
       "review_status": "reviewed",
       "notes": "市選管が市公式サイトに掲載する令和8年2月1日執行の岐阜市長選挙の選挙公報（候補者から提出された掲載文をそのまま印刷したもの）。市公式サイトに現存する（2026年12月2日に取得、2,899,147バイト、SHA-256: ab128b1770b3cd0072dd69bef4608f16e99df81ee0fc0c9378de9b7ceac6b7f5）。段階3（2026年12月2日）で柴橋正直候補欄の番号付き項目8件（見出し＋説明文）を公約レコード8件として登録した（Issue #1266）。",
+      "confidence": "high"
+    },
+    {
+      "id": "nagano-city-mayor-election-2025-bulletin",
+      "municipality_key": "nagano-city",
+      "organization": "長野市選挙管理委員会",
+      "category": "election",
+      "title": "長野市長選挙 選挙公報（令和7年10月26日執行）",
+      "url": "https://web.archive.org/web/20251023222937/https://www.city.nagano.nagano.jp/documents/21680/sichokoho.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-02",
+      "review_status": "reviewed",
+      "notes": "長野市選挙管理委員会が発行した選挙公報の原典PDF（全2ページ、2,168,079バイト、SHA-256: f35858f972ecb30176c631bc00299f6574f72bc0152ab99d6c399c036a8f37da）。段階1（2026年12月2日）では市の現行公式サイトで公報PDFへの導線を確認できず、Wayback Machine の CDX 索引でも選挙関係文書フォルダ（documents/21740・21741。投票状況速報と開票結果のみ収録）に公報ファイルは含まれなかった。段階3（2026年12月2日）の再探索で、Wayback Machine の CDX 索引により市公式ドメインの文書ファイルをファイル名で列挙し、市公式URL（https://www.city.nagano.nagano.jp/documents/21680/sichokoho.pdf）を特定した。同URLの選挙期間中（2025年10月23日）の Wayback Machine 捕捉（HTTP 200）を原典とし、紙面の標題（長野市長選挙公報・長野市選挙管理委員会）で発行者を確認した。市公式URLは現在HTTP 404で掲載を終了しているため、本レコードのURLは市公式URLの Wayback Machine 捕捉とした。候補者欄は画像形式であり、段階3でおぎわら健司候補欄の4つのテーマのUPDATE欄の項目36件を公約レコード36件として登録した（Issue #1265）。",
       "confidence": "high"
     }
   ]

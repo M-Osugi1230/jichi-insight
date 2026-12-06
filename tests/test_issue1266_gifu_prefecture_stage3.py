@@ -413,12 +413,12 @@ def test_search_review_and_term_connection() -> None:
 
 
 def test_registry_totals_after_stage3() -> None:
-    assert len(load_json("data/entities/executives/promises.json")) == 762
-    assert len(load_json("data/entities/executives/promise_evidence_packets.json")) == 762
-    assert len(load_json("data/entities/executives/manifesto_reviews.json")) == 64
+    assert len(load_json("data/entities/executives/promises.json")) == 798
+    assert len(load_json("data/entities/executives/promise_evidence_packets.json")) == 798
+    assert len(load_json("data/entities/executives/manifesto_reviews.json")) == 65
     assert (
         len(load_json("data/entities/executives/manifesto_review_evidence_packets.json"))
-        == 64
+        == 65
     )
 
 
@@ -426,8 +426,8 @@ def test_bulletin_source_registered_from_the_official_page() -> None:
     # The bulletin source was registered at stage 1; stage 3
     # adds no catalog record.
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.96.0"
-    assert len(catalog["records"]) == 375
+    assert catalog["version"] == "0.97.0"
+    assert len(catalog["records"]) == 376
     by_id = {record["id"]: record for record in catalog["records"]}
     source = by_id[BULLETIN_ID]
     assert source["url"] == BULLETIN_URL

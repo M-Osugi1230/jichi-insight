@@ -3115,12 +3115,13 @@
     "claims": [
       {
         "field": "checked_source_ids",
-        "statement": "市選管の開票結果、県選管の任期満了一覧、市公式の市長あいさつ・歴代長野市長を確認した。あわせて市公式サイトの選挙関係文書フォルダ（documents/21740・21741）の Wayback Machine 捕捉一覧を確認したが、収録は投票状況速報と開票結果のみで公報ファイルは含まれなかった。",
+        "statement": "段階1では市選管の開票結果、県選管の任期満了一覧、市公式の市長あいさつ・歴代長野市長を確認し、あわせて市公式サイトの選挙関係文書フォルダ（documents/21740・21741）の Wayback Machine 捕捉一覧を確認したが、収録は投票状況速報と開票結果のみで公報ファイルは含まれなかった。段階3では Wayback Machine の CDX 索引で市公式ドメインの文書ファイルをファイル名で列挙し、documents/21680/sichokoho.pdf（市長選挙公報）と同フォルダの sigihokoho.pdf（市議会議員補欠選挙公報）の捕捉を特定した。",
         "source_ids": [
           "nagano-city-mayor-election-2025-results",
           "nagano-pref-term-expiry-list",
           "nagano-city-mayor-profile",
-          "nagano-city-mayor-term-history"
+          "nagano-city-mayor-term-history",
+          "nagano-city-mayor-election-2025-bulletin"
         ],
         "location_note": "各出典（2026-12-02に確認）および Wayback Machine の CDX 索引。",
         "decision": "accepted",
@@ -3128,19 +3129,19 @@
       },
       {
         "field": "manifesto_source_ids_found",
-        "statement": "2025年長野市長選挙の選挙公報の安定した一次資料（市公式サイト掲載の公報PDF等）は特定できなかった。公報が存在しないとは判定しない。",
+        "statement": "2025年長野市長選挙の選挙公報は、市公式URL（https://www.city.nagano.nagano.jp/documents/21680/sichokoho.pdf）の選挙期間中の Wayback Machine 捕捉（2025年10月23日、HTTP 200）として特定し、出典 nagano-city-mayor-election-2025-bulletin として登録した（全2ページ、2,168,079バイト、SHA-256: f35858f972ecb30176c631bc00299f6574f72bc0152ab99d6c399c036a8f37da）。",
         "source_ids": [
-          "nagano-city-mayor-election-2025-results"
+          "nagano-city-mayor-election-2025-bulletin"
         ],
-        "location_note": "市公式サイト・市選管の公表ページ・検索エンジン・Wayback Machine CDX 索引の探索範囲全体。",
+        "location_note": "市公式URLの Wayback Machine 捕捉（2025年10月23日）。",
         "decision": "accepted",
-        "review_note": "所在が確認できないため manifesto_source_ids_found は空とし、確度は medium とする。"
+        "review_note": "原典性は検証基準の経路(2)（公式URLの Wayback Machine 保存コピー）で担保されるため、確度は high とする。"
       },
       {
         "field": "result_status",
-        "statement": "安定した一次資料が特定できないため、result_status を no_stable_primary_source_found とした。公約レコードは作成していない。",
+        "statement": "公報の原典が特定できたため、result_status を source_registered とした。おぎわら健司候補欄の4つのテーマのUPDATE欄の項目36件を公約レコード36件として登録した。",
         "source_ids": [
-          "nagano-city-mayor-election-2025-results"
+          "nagano-city-mayor-election-2025-bulletin"
         ],
         "location_note": "本探索レコード全体。",
         "decision": "accepted",
@@ -3148,8 +3149,8 @@
       }
     ],
     "open_questions": [
-      "市長選挙の選挙公報の公表形式（市公式サイトへの掲載の有無）自体が未確認であり、市の選挙特設ページの再公開時に再確認する。",
-      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+      "市公式URLは現在HTTP 404であり、公報の安定した所在は Wayback Machine の選挙期間中の捕捉である。市が再掲載すれば現行URLを再確認する。",
+      "長野市の第五次総合計画の施策・事業単位の計画プロジェクトは未登録のため、公約の事業接続は行っていない。対応する事業が登録されれば接続を検討する。"
     ],
     "review_status": "reviewed"
   },
