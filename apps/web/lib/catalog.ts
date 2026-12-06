@@ -42,6 +42,8 @@ import naganoPrefectureFinanceCatalog from "../../../data/catalog/nagano_prefect
 import naganoCityFinanceCatalog from "../../../data/catalog/nagano_city_finance_sources.json";
 import gifuFinanceCatalog from "../../../data/catalog/gifu_prefecture_finance_sources.json";
 import gifuCityFinanceCatalog from "../../../data/catalog/gifu_city_finance_sources.json";
+import shigaFinanceCatalog from "../../../data/catalog/shiga_prefecture_finance_sources.json";
+import otsuCityFinanceCatalog from "../../../data/catalog/otsu_city_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -123,7 +125,9 @@ export type MunicipalityKey =
   | "nagano-prefecture"
   | "nagano-city"
   | "gifu-prefecture"
-  | "gifu-city";
+  | "gifu-city"
+  | "shiga-prefecture"
+  | "otsu-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -618,6 +622,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "shiga-prefecture": {
+    name: "滋賀県", type: "都道府県",
+    summary: "滋賀県基本構想「変わる滋賀 続く幸せ」（2019〜2030年度）と第2期実施計画、FY2026一般会計当初予算と三日月大造知事の現任期を確認します。決算の登録は今後の段階で行います。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 3項目（当初予算3件）",
+  },
+  "otsu-city": {
+    name: "大津市", type: "中核市",
+    summary: "大津市総合計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、佐藤健司市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -665,6 +681,8 @@ export const sourceCatalog = [
   ...(naganoCityFinanceCatalog.records as SourceRecord[]),
   ...(gifuFinanceCatalog.records as SourceRecord[]),
   ...(gifuCityFinanceCatalog.records as SourceRecord[]),
+  ...(shigaFinanceCatalog.records as SourceRecord[]),
+  ...(otsuCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),
