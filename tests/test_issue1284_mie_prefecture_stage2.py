@@ -41,6 +41,54 @@ ROOT = Path(__file__).resolve().parents[1]
 PKG = ROOT / "data" / "reviewed" / "mie-prefecture"
 MID = "jp-local-240001"
 PREFIX = "jp-local-240001-project-2022-"
+TERM_ID = "jp-local-240001-executive-2025-09-13"
+
+# Stage 3 (Issue #1284) linked the governor's eight bulletin
+# promises to twenty-five of the fifty-six measures (twenty-
+# eight pairs), inferred from the item and measure wording;
+# the remaining thirty-one measures have no bulletin
+# counterpart. Item 8 (the round-table dialogues) has no
+# corresponding measure and stays unlinked.
+EXPECTED_PROMISE_LINKS = {
+    PREFIX + "disaster-response-capacity": [f"{TERM_ID}-promise-001"],
+    PREFIX + "community-disaster-resilience": [f"{TERM_ID}-promise-001"],
+    PREFIX + "regional-medical-system": [f"{TERM_ID}-promise-001"],
+    PREFIX + "long-term-care-foundation": [f"{TERM_ID}-promise-001"],
+    PREFIX + "health-promotion": [
+        f"{TERM_ID}-promise-001",
+        f"{TERM_ID}-promise-006",
+    ],
+    PREFIX + "child-rich-environment": [f"{TERM_ID}-promise-002"],
+    PREFIX + "early-childhood-education-care": [f"{TERM_ID}-promise-002"],
+    PREFIX + "agriculture-promotion": [
+        f"{TERM_ID}-promise-002",
+        f"{TERM_ID}-promise-003",
+    ],
+    PREFIX + "bullying-free-learning": [f"{TERM_ID}-promise-002"],
+    PREFIX + "secure-learning-for-all": [f"{TERM_ID}-promise-002"],
+    PREFIX + "sme-promotion": [f"{TERM_ID}-promise-003"],
+    PREFIX + "decarbonized-society": [f"{TERM_ID}-promise-003"],
+    PREFIX + "fisheries-promotion": [f"{TERM_ID}-promise-003"],
+    PREFIX + "strategic-tourism-attraction": [f"{TERM_ID}-promise-004"],
+    PREFIX + "sustainable-tourism-destinations": [f"{TERM_ID}-promise-004"],
+    PREFIX + "public-transport": [
+        f"{TERM_ID}-promise-004",
+        f"{TERM_ID}-promise-005",
+    ],
+    PREFIX + "disaster-resilient-land": [f"{TERM_ID}-promise-005"],
+    PREFIX + "roads-ports-infrastructure": [f"{TERM_ID}-promise-005"],
+    PREFIX + "human-rights-society": [f"{TERM_ID}-promise-006"],
+    PREFIX + "culture-lifelong-learning": [f"{TERM_ID}-promise-006"],
+    PREFIX + "community-and-para-sports": [f"{TERM_ID}-promise-006"],
+    PREFIX + "competitive-sports": [f"{TERM_ID}-promise-006"],
+    PREFIX + "diversity-womens-advancement": [f"{TERM_ID}-promise-007"],
+    PREFIX + "migration-promotion": [f"{TERM_ID}-promise-007"],
+    PREFIX
+    + "municipal-collaboration-regional-revitalization": [
+        f"{TERM_ID}-promise-007"
+    ],
+}
+
 SRC_PAGE = "mie-pref-plan-page"
 SRC_VISION = "mie-pref-vision-document"
 SRC_PLAN = "mie-pref-genki-plan-document"
@@ -539,7 +587,11 @@ def test_projects_register_all_56_measures() -> None:
         assert "本サイト独自の評価ではない" in evaluation["note"]
         # Mie prints a lead department per measure in the plan book.
         assert p["responsible_department"]
-        assert p["related_promise_ids"] == []
+        # Promise links were added at stage 3 (Issue #1284);
+        # measures without a bulletin counterpart stay unlinked.
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            p["id"], []
+        )
     # The prefecture's overall ratings: A 26, B 27, C 3.
     assert Counter(p["official_evaluation"]["rating"][0] for p in items) == (
         Counter({"Ａ": 26, "Ｂ": 27, "Ｃ": 3})

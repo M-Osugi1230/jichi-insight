@@ -143,9 +143,9 @@ def test_shared_executive_ledgers_unchanged():
     assert len(json.loads(
         (base / "executive_terms.json").read_text(encoding="utf-8"))) == 82
     assert len(json.loads(
-        (base / "promises.json").read_text(encoding="utf-8"))) == 852
+        (base / "promises.json").read_text(encoding="utf-8"))) == 860
     assert len(json.loads(
-        (base / "manifesto_reviews.json").read_text(encoding="utf-8"))) == 67
+        (base / "manifesto_reviews.json").read_text(encoding="utf-8"))) == 68
 
 
 def test_assembly_record():
