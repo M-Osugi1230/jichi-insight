@@ -1,0 +1,104 @@
+[
+ {
+  "as_of": "2026-12-06",
+  "assembly_id": "jp-local-210005-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-210005-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "会派別議員名簿（令和8年5月1日現在）が県議会公式サイトで公開されている。定数46人（26選挙区）、現員45人（欠員1人）。議員の任期は2023年4月30日から2027年4月29日まで。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別名簿（令和8年5月1日現在）では県政自民クラブ34人（議長を含む）・県民クラブ5人・岐阜県議会公明党2人・日本共産党1人・無所属3人の計45人。賛否等状況の公表では無所属はA・B・Cの3名が個別に表示される。会期時点の構成は賛否等状況の所属議員名一覧による（第1回定例会時点は県政自民クラブ33人＝議長・小原尚を除く表記、県民クラブ5人、公明党2人、共産党1人、無所属3人の計44人＋議長1人。第4回定例会時点は松岡正人が議長となり県政自民クラブ33人の名簿に議長を含む）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会6（総務・企画経済・厚生環境・農林・土木・教育警察）、議会運営委員会、特別委員会5（決算特別、こども未来・女性若者活躍対策、農山村振興・環境保全対策、危機事案・暮らしの安心対策、岐阜県の魅力発信・向上対策）の構成が公式名簿で確認できる。決算特別委員会は令和8年第4回定例会中の2026年10月2日に設置され、委員長は伊藤秀光。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "各定例会の議決内容ページで、知事提出議案・請願・議員発案の件名と区分（全一＝全会一致で可決、賛多＝賛成多数で可決（請願は不採択）、継続＝継続審査）が公表されている。本登録では令和8年第1回定例会78件（知事提出69・請願3・議員発案6）と第4回定例会38件（知事提出28・請願4・議員発案6）の計116件を登録した。第4回定例会の令和7年度決算14件と未処分利益剰余金の処分3件は継続審査のため pending とした。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "「賛否等状況」は賛多（賛成多数）の案件についてのみ、会派別（7区分：県政自民クラブ・県民クラブ・岐阜県議会公明党・日本共産党・無所属A・無所属B・無所属C）の賛否を○（議決結果に賛成）・×（議決結果に反対）で公表する。人数は公表されていないため counts は null とした。請願の不採択については、結果への賛否を請願の採択への賛否に換算して position を登録した。議第86号の県民クラブは「※」とされ、議事運営の誤りにより意に反して反対と表明する形となったが立場は賛成であった旨が議会自身により注記されているため、公表された訂正に基づき position は for とした。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員ごとの賛否は公表されていない。県議会が公表するのは賛多案件についての会派別の賛否等状況のみであり、議員別の賛否は復元していない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度分の収支報告書が県議会公式サイトで公開されている。交付単位は議員個人（議員1人当たり月額33万円）で、公開単位は48件（通年44人は合冊PDF、年度途中で離任した4人は個別PDF）。全48件で、支出内訳10区分の合計=支出額、交付額-支出額=残余額（支出が交付額を上回る報告書では残余0円の印字どおり）の検算を行った。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書のPDFは報告書様式のみで、領収書等の証拠書類の写しはオンラインでは公開されていない。証拠書類の写しは議会情報閲覧室で閲覧できるため receipt_access は in_person_only とした。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "委員会視察は年度別の一覧ページと委員会別の詳細ページ（日程・視察先・出席委員）が公開されている。令和8年度の16件（常任委員会6の13件、特別委員会3の3件）を登録した。費用は公表されていない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（ssp.kaigiroku.net、tenant_id=352）で本会議の会議録が公開されている。第1回定例会の閉会日（2026年3月25日）と第4回定例会の2026年10月2日・10月8日の会議録と突合し、賛多案件は起立により一括採決され起立多数で議決されたこと、全一案件は「異議なし」で採決されたことを確認したため、賛否等状況は本会議の表決結果の会派別表示と判定し、method は賛多案件を standing、全一案件（会議録確認日分）を voice_vote とした。第1回定例会の2026年2月26日・3月18日に議決された全一案件14件は、当該日の会議録による追認が未了のため method は unanimous とし、Issue #706 の申し送り事項とした。継続審査となった決算等17件は本会議の表決が行われていないため method は unknown とした。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の様子は県議会ホームページで中継されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は議決内容ページに件名と結果（採択・不採択）が掲載され、本会議で採決されるため登録対象とした。陳情は県議会請願等取扱規程等に基づき委員会等に配付されるが採決は行われないため、制度どおり登録対象外とした。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "gifu-pref-assembly-roster-factions",
+   "gifu-pref-assembly-r8-s1-results",
+   "gifu-pref-assembly-r8-s4-results",
+   "gifu-pref-assembly-seimu-guide",
+   "gifu-pref-assembly-inspections-r8",
+   "gifu-pref-assembly-minutes-system",
+   "gifu-pref-assembly-petition-guide"
+  ]
+ }
+]
