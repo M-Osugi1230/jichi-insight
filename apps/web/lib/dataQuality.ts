@@ -159,7 +159,9 @@ import otsuCitySettlementRecords from "../../../data/reviewed/otsu-city/settleme
 import otsuCityFiscalEvidence from "../../../data/reviewed/otsu-city/evidence_packets.json";
 import otsuCitySettlementEvidence from "../../../data/reviewed/otsu-city/settlement_evidence_packets.json";
 import mieFiscalRecords from "../../../data/reviewed/mie-prefecture/fiscal_records.json";
+import mieSettlementRecords from "../../../data/reviewed/mie-prefecture/settlement_records.json";
 import mieFiscalEvidence from "../../../data/reviewed/mie-prefecture/evidence_packets.json";
+import mieSettlementEvidence from "../../../data/reviewed/mie-prefecture/settlement_evidence_packets.json";
 import tsuCityFiscalRecords from "../../../data/reviewed/tsu-city/fiscal_records.json";
 import tsuCitySettlementRecords from "../../../data/reviewed/tsu-city/settlement_records.json";
 import tsuCityFiscalEvidence from "../../../data/reviewed/tsu-city/evidence_packets.json";
@@ -434,7 +436,7 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "gifu-city": [...gifuCityFiscalRecords, ...gifuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "shiga-prefecture": [...shigaFiscalRecords, ...shigaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "otsu-city": [...otsuCityFiscalRecords, ...otsuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
-  "mie-prefecture": [...mieFiscalRecords] as typeof fukuokaPrefectureFinance.records,
+  "mie-prefecture": [...mieFiscalRecords, ...mieSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tsu-city": [...tsuCityFiscalRecords, ...tsuCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tokushima-prefecture": [...tokushimaFiscalRecords, ...tokushimaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "ibaraki-prefecture": [...ibarakiFiscalRecords, ...ibarakiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -515,7 +517,7 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "gifu-city": [...gifuCityFiscalEvidence, ...gifuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "shiga-prefecture": [...shigaFiscalEvidence, ...shigaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "otsu-city": [...otsuCityFiscalEvidence, ...otsuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
-  "mie-prefecture": [...mieFiscalEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "mie-prefecture": [...mieFiscalEvidence, ...mieSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tsu-city": [...tsuCityFiscalEvidence, ...tsuCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tokushima-prefecture": [...tokushimaFiscalEvidence, ...tokushimaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "ibaraki-prefecture": [...ibarakiFiscalEvidence, ...ibarakiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

@@ -4,7 +4,9 @@ Scope: Mie cluster stage 1 (Issue #1284) — entity identity,
 the identity review of the top-level plan (the long-term
 vision "Kyojin-na Umashikuni Vision Mie" and the mid-term
 strategic plan "Mie Genki Plan", adopted together in October
-2022), the FY2026 general-account initial budget, Governor
+2022), the FY2026 general-account initial budget,
+(stage-1 extension) the FY2022-FY2024 ordinary-account
+settlements, Governor
 Ichimi Katsuyuki's current term, and Tsu City's FY2026 city
 tax record and Mayor Maeba Yasuyuki's current term (the terms
 live in the shared executive registry; the Tsu City fiscal
@@ -15,10 +17,9 @@ this repository (the Phase 9 plan-target records and the
 prefecture-coverage entry exist separately and are untouched),
 so this package is a new registration standing on the
 prefecture's own published documents alone; nothing was
-replaced. FY2022-FY2024 settlements are registered as the
-stage-1 extension under a separate PR, and FY2025 settlements
-are not registered at this stage: their certification in the
-prefectural assembly is checked at stage 4.
+replaced. FY2025 settlements are not registered at this
+stage: their certification in the prefectural assembly is
+checked at stage 4.
 
 - Municipality: 三重県 (`jp-local-240001`, official code 240001,
   cross-checked at stage 0 against the corporate number
@@ -39,6 +40,25 @@ prefectural assembly is checked at stage 4.
   the wording is transcribed as printed, not as 「原案可決」.
   This is the first initial budget of Governor Ichimi's
   second term.
+- FY2022-FY2024 settlements (stage-1 extension): 51
+  ordinary-account records (17 metrics x 3 years), each
+  cross-checked between the Ministry of Internal Affairs and
+  Communications' prefectural settlement cards (Mie sheet)
+  and the prefecture's own fiscal situation collections as
+  published on the ministry's site; every metric agreed
+  across both systems for all three years, and the arithmetic
+  checks (revenue minus expenditure equals the formal balance,
+  the formal balance minus carryover resources equals the real
+  balance, and both breakdowns summing to total expenditure)
+  all pass. The purpose breakdown holds 21 categories in
+  FY2022, 20 in FY2023 and 19 in FY2024, because the
+  miscellaneous-payments and automobile-acquisition-tax-grant
+  lines are printed as "-" in the later years. Both systems
+  rest on the same national settlement statistics, so the
+  cross-check detects transcription and aggregation errors
+  but is not an independent verification of the statistics
+  themselves; this limitation is recorded in every settlement
+  evidence packet.
 - Top-level plan: a two-layer structure adopted together in
   October 2022. The long-term vision looks roughly ten years
   ahead under the basic philosophy of a "strong and diverse,

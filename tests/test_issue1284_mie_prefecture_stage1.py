@@ -56,7 +56,7 @@ def test_municipality_identity() -> None:
     assert municipality["name_ja"] == "三重県"
     assert municipality["municipality_type"] == "prefecture"
     assert municipality["data_status"] == "reviewed"
-    assert municipality["fiscal_years"] == [2026]
+    assert municipality["fiscal_years"] == [2022, 2023, 2024, 2026]
     assert municipality["last_verified_at"] == "2026-12-06"
 
 
@@ -171,7 +171,7 @@ def test_finance_source_catalog_shape() -> None:
         ROOT / "data" / "catalog" / "mie_prefecture_finance_sources.json"
     )
     assert catalog["scope"] == "cluster30-mie-deep-dive"
-    assert len(catalog["records"]) == 6
+    assert len(catalog["records"]) == 12
     assert all(
         r["municipality_key"] == "mie-prefecture" for r in catalog["records"]
     )
