@@ -310,3 +310,72 @@ election bulletin.
   the Wakayama mayor and Otsu mayor precedents; the
   position is recorded in each record's extraction note
   and in the review evidence packet.
+
+## Stage 4 (Issue #1318): prefectural assembly
+
+The assembly package registers the Shimane Prefectural
+Assembly (37 statutory seats, 35 current members with two
+vacancies; term 2023-04-30 to 2027-04-29; six voting
+groups of 15/10/5/2/2/1 members — five factions plus the
+one unaffiliated member; nine committees including the
+settlement special committee set up for the September
+session) and two regular sessions of 2026.
+
+The February 2026 regular session (the 498th session,
+2026-02-12 to 2026-03-12) is registered in full: 82 items
+— 76 numbered governor bills (including Bill No. 3, the
+FY2026 general account budget), two approvals, three
+member bills and one petition, all decided on 2026-03-12.
+The September 2026 regular session (the 500th session,
+2026-09-09 to 2026-10-09) adds 43 items — 32 numbered
+governor bills, one approval, six FY2025 settlement
+certifications, three member bills and one petition.
+Seven September items are pending: the six FY2025
+settlement certifications and Bill No. 121 (the FY2025
+electricity-enterprise settlement and profit disposition)
+were carried over for continued review by the settlement
+special committee on 2026-10-09 and are not certified.
+The November session (the 501st) was still in progress at
+registration time and is out of scope.
+
+Shimane publishes a per-member vote table for each
+session (marks ○ for, ● against and － for absence or
+other non-presence, against the printed for/against
+counts; the chair does not vote — Ikeda Hajime chaired
+the February session and Yamane Seiji the September
+session, so every vote record lists the other 34
+members). The tables record positions on the committee
+reports; for the two petitions, both of whose committee
+reports recommended rejection, the registered positions
+are converted to positions on the petitions themselves
+(the Shiga precedent), and both petitions are registered
+as rejected. All 118 decided items have a per-member vote
+record, and faction votes (708 records) are aggregated
+from the member votes. The assembly's minutes search
+system (an external dbsr database) could not be reached
+during verification, so the plenary voting method could
+not be cross-checked against the minutes and all 118
+vote records carry method "unknown"; the cross-check is
+tracked in Issue #706.
+
+FY2025 political activity expenses are registered for
+all 41 published units (six faction units — including
+Shinseiki, the one-person faction of the unaffiliated
+member — and 35 member units). The member grant is
+uniformly 3,240,000 yen for the year (270,000 yen per
+month) and the faction grant is 30,000 yen per member
+per month. Every report reconciles — the category
+breakdown sums to the printed total and the grant minus
+spending equals the printed remainder — except Ooya
+Toshihiro's member report, whose printed total
+(2,856,556 yen) is 50,000 yen less than the sum of its
+printed category amounts (2,906,556 yen, each category
+corroborated by its itemised notes); for that unit the
+spending is registered as the category sum and the
+returned amount as the printed remainder (383,444 yen),
+with the discrepancy stated in the evidence packet.
+Totals: granted 126,000,000 yen, spent 116,794,825 yen,
+returned 13,598,056 yen. Reports and receipts are
+published online. No committee inspection-trip reports
+are published by the assembly, so no inspection trips
+are registered.
