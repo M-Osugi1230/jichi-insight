@@ -41,20 +41,22 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 460
-    assert len({record["id"] for record in catalog["records"]}) == 460
+    assert len(catalog["records"]) == 470
+    assert len({record["id"] for record in catalog["records"]}) == 470
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 94
+    assert len(terms) == 96
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-350001",
         "jp-local-352039",
         "jp-local-410000",
         "jp-local-412015",
+        "jp-local-420000",
+        "jp-local-422010",
         "jp-local-310000",
         "jp-local-312010",
         "jp-local-320005",
@@ -728,6 +730,16 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # and the outstanding direct-print cross-check (#706).
         "jp-local-410000": "2027-01-10",
         "jp-local-412015": "2029-10-22",
+        # Nagasaki cluster stage 1 (Issue #1346): both term
+        # ends are printed directly — the governor's
+        # (2030-03-01) on the prefecture's official election
+        # page, which states the next governor's term runs to
+        # 1 March 2030, and the mayor's (2027-04-25) in the
+        # prefecture's official roster of municipal mayors,
+        # cross-checked against the prefecture's term-expiry
+        # list.
+        "jp-local-420000": "2030-03-01",
+        "jp-local-422010": "2027-04-25",
         # Nara cluster stage 1 (Issue #1303): the governor's term
         # end (2027-05-02) is stated directly in the federation of
         # prefectural election commissions' governor list
@@ -948,6 +960,13 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-322016": "2025-04-24",
         "jp-local-410000": "2023-01-11",
         "jp-local-412015": "2025-10-23",
+        # Nagasaki cluster stage 1 (Issue #1346): both term
+        # starts are printed directly — the governor's
+        # (2026-03-02) on the prefecture's official election
+        # page and the mayor's (2023-04-26) in the
+        # prefecture's official roster of municipal mayors.
+        "jp-local-420000": "2026-03-02",
+        "jp-local-422010": "2023-04-26",
         # Yamaguchi cluster stage 1 (Issue #1332): the
         # governor's start (2026-02-23) is printed directly as
         # the term's first day in the prefectural election

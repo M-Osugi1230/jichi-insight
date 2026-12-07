@@ -2721,5 +2721,62 @@
     ],
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-nagasaki-pref-2026",
+    "executive_term_id": "jp-local-420000-executive-2026-03-02",
+    "searched_at": "2026-12-08",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "nagasaki-pref-governor-election-2026-bulletin"
+    ],
+    "checked_source_ids": [
+      "nagasaki-pref-governor-profile",
+      "nagasaki-pref-governor-election-2026",
+      "nagasaki-pref-governor-election-2026-tally",
+      "nagasaki-pref-governor-election-2026-voters",
+      "nagasaki-pref-governor-term",
+      "nagasaki-pref-governor-election-2026-bulletin"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2026年2月8日執行の長崎県知事選挙の選挙公報は、県選挙管理委員会の公式ページ「令和8年2月8日執行 長崎県知事選挙における選挙公報」で全体版PDFが公表された。ただし公式ファイル（pref.nagasaki.jp/uploads/2026/01/1769311273.pdf）は2026年12月8日時点で404となっており（Wayback Machineにも同URLの保存はない）、登録先は選挙ドットコム（株式会社イチニ）のCDNに掲載された同一公報の複写とした。取得した複写（全1ページ、5,066,338バイト、SHA-256: 95075f97c4b02b2a0bacdf1be63035405fc25e0b2234ddbb2a2f8b82f6bc09ae）は、Wayback Machineの選挙期間中の保存（2026年2月9日捕捉）とバイト単位で一致し（CDX記録のSHA-1ダイジェストとも一致する）、紙面を目視して標題「令和8年2月8日執行 長崎県知事選挙選挙公報・長崎県選挙管理委員会」と、平田けん候補の欄（見出し「長崎県を前へ！決める、動く、変わる！」、「平田けんの重点政策 ななつ星」）を含む候補者3名全員の掲載を確認した。よって result_status を source_registered とし、term の manifesto_source_ids へ接続した。公約の抽出・登録は段階3で行う。候補者の詳細な政策資料が存在しないとは判定しない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "公式ファイルの配信が復旧した場合は、登録済みSHA-256と照合のうえ登録先を公式ファイルへ切り替える",
+      "公約の進捗評価が公式に公表されれば progress_state を見直す"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-nagasaki-city-2023",
+    "executive_term_id": "jp-local-422010-executive-2023-04-26",
+    "searched_at": "2026-12-08",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "no_stable_primary_source_found",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "nagasaki-city-mayor-profile",
+      "nagasaki-city-mayor-election-2023-results",
+      "nagasaki-pref-mayor-term-list"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2023年4月23日執行の長崎市長選挙について、市選挙管理委員会の公式ページ群（市長選挙結果ページ、過去の選挙結果一覧、選挙制度のページ）、市の例規、市公式サイト、一般Web検索および選挙情報サイトを探索したが、市長選挙の選挙公報は特定できなかった。長崎市は中核市（政令指定都市ではない）であり、市長選挙の選挙公報の発行には市条例による定めを要するところ、発行の根拠となる条例・発行実績のいずれも確認できず、市長選挙結果ページにも公報への言及はない。発行有無自体は未確定であり、公報が存在しないとは主張しない（nonexistence_claim は false）。発行有無の再確認は段階3で行う。よって result_status を no_stable_primary_source_found とし、term の manifesto_source_ids は空のままとする。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "段階3で市長選挙の選挙公報の発行有無を市選挙管理委員会の公式情報で再確認する",
+      "公報の所在が判明した場合は、登録済みSHA-256と照合のうえ出典を登録し term へ接続する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
   }
 ]

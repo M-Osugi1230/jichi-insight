@@ -290,8 +290,8 @@ def test_search_overturned_and_review_registered() -> None:
 
 def test_bulletin_source_registered_with_digest_match() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.106.0"
-    assert len(catalog["records"]) == 460
+    assert catalog["version"] == "0.107.0"
+    assert len(catalog["records"]) == 470
     by_id = {record["id"]: record for record in catalog["records"]}
     source = by_id[BULLETIN]
     assert source["url"] == BULLETIN_URL
