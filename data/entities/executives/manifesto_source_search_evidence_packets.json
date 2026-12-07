@@ -3956,6 +3956,96 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-manifesto-source-search-oita-pref-2023",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-oita-pref-2023",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県知事プロフィール、県選管の開票結果、都道府県選挙管理委員会連合会の知事一覧、県選管の候補者一覧・選挙公報ページ、選挙公報そのもの、県選管の任期満了一覧表を確認した。",
+        "source_ids": [
+          "oita-pref-governor-profile",
+          "oita-pref-governor-election-2023-tally",
+          "oita-pref-governor-term-federation-list",
+          "oita-pref-governor-election-2023-bulletin-page",
+          "oita-pref-governor-election-2023-bulletin",
+          "oita-pref-election-commission-term-expiry-list"
+        ],
+        "location_note": "各出典の公式ページ・文書。",
+        "decision": "accepted",
+        "review_note": "探索範囲は公式選挙アーカイブ、公式サイト検索、公式文書アーカイブ、候補者刊行物検索、一般ウェブ検索。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "2023年大分県知事選挙の選挙公報そのものを登録した。",
+        "source_ids": [
+          "oita-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "県選管の候補者一覧・選挙公報ページから到達できる選挙公報PDF。",
+        "decision": "accepted",
+        "review_note": "公報PDF（全2ページ、画像のみ）の2ページ目が佐藤樹一郎候補の欄で、見出しと3本柱を確認した。"
+      },
+      {
+        "field": "result_status",
+        "statement": "探索結果はsource_registeredである。",
+        "source_ids": [
+          "oita-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全2ページ）の佐藤樹一郎候補の欄。",
+        "decision": "accepted",
+        "review_note": "公報原典が県選管公式サイトに現存するためsource_registeredとした。"
+      }
+    ],
+    "open_questions": [
+      "候補者欄の公約転記は段階3で実施する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-oita-city-2023",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-oita-city-2023",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市長プロフィール（市公式サイト掲載の講演資料）、大分県市町村ハンドブック令和7年度版、県選管の任期満了一覧表、県選管の選挙の記録を確認した。",
+        "source_ids": [
+          "oita-city-mayor-profile",
+          "oita-pref-municipal-handbook-2025",
+          "oita-pref-election-commission-term-expiry-list",
+          "oita-pref-election-commission-2023-municipal-record"
+        ],
+        "location_note": "各出典の公式ページ・文書。",
+        "decision": "accepted",
+        "review_note": "探索範囲は公式選挙アーカイブ、公式サイト検索、公式文書アーカイブ、一般ウェブ検索。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "登録できる公約出典は見つからなかった。2023年大分市長選挙は無投票であり、選挙公報は発行されなかった。",
+        "source_ids": [
+          "oita-pref-election-commission-2023-municipal-record"
+        ],
+        "location_note": "県選管「選挙の記録」の市長選挙の候補者及び当選人に関する調。",
+        "decision": "accepted",
+        "review_note": "無投票は県選管の公式記録で確定した。無投票選挙では選挙公報は発行されない。"
+      },
+      {
+        "field": "result_status",
+        "statement": "探索結果はno_stable_primary_source_foundである。",
+        "source_ids": [
+          "oita-pref-election-commission-2023-municipal-record"
+        ],
+        "location_note": "県選管「選挙の記録」の大分市長選挙の記録。",
+        "decision": "accepted",
+        "review_note": "公報が存在しないこと自体は公式記録で裏付けられるが、候補者の政策文書一般の不存在までは主張しないためnonexistence_claimはfalseとした。"
+      }
+    ],
+    "open_questions": [
+      "候補者の政策文書が今後公表・発見された場合は再探索する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-manifesto-source-search-nagasaki-pref-2026",
     "subject_type": "manifesto_source_search",
     "subject_id": "manifesto-source-search-nagasaki-pref-2026",

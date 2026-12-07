@@ -110,7 +110,9 @@ def test_oita_sources_match_the_reviewed_package():
 
 def test_oita_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    # Three Phase 15 records plus the FY2026 local-tax record
+    # added at Oita stage 1 (Issue #1347).
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -177,7 +179,9 @@ def test_oita_fiscal_records_match_budget_and_settlement_sources():
 
 def test_oita_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    # Three Phase 15 packets plus the FY2026 local-tax packet
+    # added at Oita stage 1 (Issue #1347).
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -187,6 +191,7 @@ def test_oita_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-442011-fiscal-2026-total-expenditure",
+        "jp-local-442011-fiscal-2026-local-tax",
         "jp-local-442011-fiscal-2024-total-revenue",
         "jp-local-442011-fiscal-2024-total-expenditure",
     }

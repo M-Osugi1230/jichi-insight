@@ -5402,6 +5402,114 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-jp-local-440001-executive-2023-04-28",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-440001-executive-2023-04-28",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "大分県知事は佐藤樹一郎で、1期目である。",
+        "source_ids": [
+          "oita-pref-governor-profile",
+          "oita-pref-governor-term-federation-list"
+        ],
+        "location_note": "県公式の知事プロフィールと都道府県選挙管理委員会連合会「知事一覧」の大分県の行。",
+        "decision": "accepted",
+        "review_note": "県公式プロフィールは「令和5年(2023) 大分県知事（1期目）」と印字し、連合会一覧も就任回数1と氏名「佐藤樹一郎」を印字する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "2023年4月9日の大分県知事選挙で佐藤樹一郎が271,400票を得て当選した。候補者2人の得票合計474,023票は有効投票数と一致し、無効投票4,908票との合計478,931票は投票総数と一致する（県選管の開票結果で検算済み）。前職の大石賢吾は落選し、知事が交代した。",
+        "source_ids": [
+          "oita-pref-governor-election-2023-tally"
+        ],
+        "location_note": "県選挙管理委員会公式の開票結果（県計表）。",
+        "decision": "accepted",
+        "review_note": "県選管の確定集計による開票結果。得票合計474,023が有効投票数と一致し、無効4,908との合計478,931が投票総数、持帰り・その他9を加えた478,940が投票者総数と一致する（検算済み）。"
+      },
+      {
+        "field": "term_start",
+        "statement": "佐藤樹一郎の大分県知事としての任期は2023年4月28日に始まる。同日は就任日であり、県公式の広報特集（初登庁・就任式）と知事プロフィール（2023年4月28日更新）で確認した。",
+        "source_ids": [
+          "oita-pref-governor-profile",
+          "oita-pref-election-commission-term-expiry-list"
+        ],
+        "location_note": "県公式の知事プロフィールと県選管の任期満了一覧表（満了日2027年4月27日は4年の任期と整合する）。",
+        "decision": "accepted",
+        "review_note": "就任日2023年4月28日は県公式の広報特集（初登庁・就任式）で確認した。同日更新の知事プロフィールとも整合し、両一覧が直接印字する満了日2027年4月27日からも4年の任期として整合する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "佐藤樹一郎の任期満了日は2027年4月27日であり、都道府県選挙管理委員会連合会「知事一覧」と大分県選挙管理委員会の任期満了一覧表の双方が直接印字する。",
+        "source_ids": [
+          "oita-pref-governor-term-federation-list",
+          "oita-pref-election-commission-term-expiry-list"
+        ],
+        "location_note": "連合会「知事一覧」の大分県の行の任期満了日欄と、県選管「長・議員の任期満了一覧表」の大分県知事の行。",
+        "decision": "accepted",
+        "review_note": "連合会一覧と県選管の任期満了一覧表の双方が「令和9年4月27日」を直接印字する。段階0で残っていた満了日の直接印字の裏取りは完了した。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報の候補者欄の公約転記は段階3で実施する。公報原典は県選管公式サイトに現存し、出典として登録済みである。",
+      "開票結果の裏取りは県選管の確定集計による。総務省の選挙結果調による裏取りは未実施である。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-jp-local-442011-executive-2023-04-23",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-442011-executive-2023-04-23",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "大分市長は足立信也で、1期目（公選第6代）である。",
+        "source_ids": [
+          "oita-city-mayor-profile",
+          "oita-pref-municipal-handbook-2025"
+        ],
+        "location_note": "市公式サイト掲載の市長プロフィールと大分県市町村ハンドブック令和7年度版の名簿一覧表。",
+        "decision": "accepted",
+        "review_note": "市長プロフィール（市公式サイト掲載の講演資料）は「2023年（令和5年）大分市長就任」と印字し、ハンドブックは連続当選回数1を示す。"
+      },
+      {
+        "field": "election_date",
+        "statement": "2023年4月23日執行の大分市長選挙は無投票であり、足立信也が無投票で当選した。県選挙管理委員会の選挙の記録は、候補者が足立信也1人で得票の欄に「無投票」と印字し、投票結果・開票結果の調でも大分市を「（無投票）」とする。投票が行われていないため得票に相当する数値は存在しない。",
+        "source_ids": [
+          "oita-pref-election-commission-2023-municipal-record"
+        ],
+        "location_note": "県選管「選挙の記録（令和5年統一地方選挙等）」の「候補者及び当選人に関する調（市長選挙）」大分市の行と「投票結果に関する調」「開票結果に関する調」。",
+        "decision": "accepted",
+        "review_note": "県選管の公式記録「選挙の記録」が無投票を印字する。投票が行われていないため得票数は存在せず、合成していない。"
+      },
+      {
+        "field": "term_start",
+        "statement": "足立信也の大分市長としての任期は2023年4月23日に始まる。大分県市町村ハンドブック令和7年度版は就任年月日を「令和5年4月23日」と直接印字する。前任の佐藤樹一郎市長が知事選挙出馬のため2023年3月2日に辞職し市長が欠けていたため、任期は選挙の期日から起算される（公職選挙法第259条本文）。初登庁は翌24日であり、段階0の構成値（2023年4月24日開始）は初登庁日を指していた。",
+        "source_ids": [
+          "oita-pref-municipal-handbook-2025"
+        ],
+        "location_note": "ハンドブック巻末「市町村長・副市町村長・議長・副議長名簿一覧表」（令和7年7月1日現在）の大分市長の行の就任年月日欄。",
+        "decision": "accepted",
+        "review_note": "ハンドブックが就任年月日「令和5年4月23日」を直接印字する。前任者の辞職で市長が欠けていたため任期は選挙期日から起算される（公職選挙法第259条本文）。段階0の構成値（4月24日開始）は初登庁日であり、直接印字により改めた。"
+      },
+      {
+        "field": "term_end",
+        "statement": "足立信也の任期満了日は2027年4月22日であり、大分県市町村ハンドブック令和7年度版と大分県選挙管理委員会の任期満了一覧表の双方が直接印字する。段階0の構成値（2027年4月23日）は任期の起算日の確定に伴い改めた。",
+        "source_ids": [
+          "oita-pref-municipal-handbook-2025",
+          "oita-pref-election-commission-term-expiry-list"
+        ],
+        "location_note": "ハンドブック名簿一覧表の大分市長の行の任期満了日欄と、県選管「長・議員の任期満了一覧表」の大分市長の行。",
+        "decision": "accepted",
+        "review_note": "ハンドブックと県選管の任期満了一覧表の双方が「令和9年4月22日」を直接印字する。段階0の構成値（2027年4月23日）は起算日の確定に伴い改めた。"
+      }
+    ],
+    "open_questions": [
+      "市選挙管理委員会自身の当選告示（市公報）の直接確認は未実施であり、無投票の確定は県選管の選挙の記録と県市町村ハンドブックによる。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-nagasaki-pref-current-governor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-420000-executive-2026-03-02",

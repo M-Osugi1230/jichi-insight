@@ -61,5 +61,26 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 88128321000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-442011-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-442011",
+    "note": "令和8年度大分市予算（議第1号『令和8年度大分市一般会計予算』）の第1表歳入歳出予算による一般会計の第1款市税88,128,321千円。市民税35,039,578千円・固定資産税39,354,203千円・軽自動車税1,595,276千円・市たばこ税3,651,729千円・入湯税63,713千円・事業所税3,228,868千円・都市計画税5,171,476千円・旧法による税23,478千円の合計が印字総額88,128,321千円と一致することを検算した。議第1号の議決結果は市議会公式『令和8年第1回定例会 議決結果賛否一覧表』で結果欄の文言「可決」を確認済みであり、議決日は2026年3月26日（Phase 15で確認）。公表精度は千円単位であり、その精度のまま記録し円単位を合成していない。補正予算や決算とは別stateで扱う。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "oita-budget-2026"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

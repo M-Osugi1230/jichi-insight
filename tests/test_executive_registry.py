@@ -41,20 +41,22 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 470
-    assert len({record["id"] for record in catalog["records"]}) == 470
+    assert len(catalog["records"]) == 479
+    assert len({record["id"] for record in catalog["records"]}) == 479
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 96
+    assert len(terms) == 98
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-350001",
         "jp-local-352039",
         "jp-local-410000",
         "jp-local-412015",
+        "jp-local-440001",
+        "jp-local-442011",
         "jp-local-420000",
         "jp-local-422010",
         "jp-local-310000",
@@ -730,6 +732,24 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # and the outstanding direct-print cross-check (#706).
         "jp-local-410000": "2027-01-10",
         "jp-local-412015": "2029-10-22",
+        # Oita cluster stage 1 (Issue #1347): both term ends are
+        # printed directly. The governor's expiry (2027-04-27)
+        # appears in both the federation of prefectural election
+        # commissions' governor list (令和9年4月27日) and the
+        # Oita Prefectural Election Commission's term-expiry list.
+        # The mayor's expiry (2027-04-22) appears in both the
+        # prefecture's municipal handbook (FY2025 edition,
+        # mayors' roster as of 2025-07-01) and the same
+        # term-expiry list. Stage 0 had composed the mayor's term
+        # as 2023-04-24 to 2027-04-23 from the first day at the
+        # office; the handbook prints the inauguration date
+        # itself (2023-04-23, the election day — the mayoralty
+        # was vacant after the predecessor resigned on
+        # 2023-03-02, so the term runs from the election day
+        # under Article 259's main text), and the composed
+        # values were corrected to the printed ones.
+        "jp-local-440001": "2027-04-27",
+        "jp-local-442011": "2027-04-22",
         # Nagasaki cluster stage 1 (Issue #1346): both term
         # ends are printed directly — the governor's
         # (2030-03-01) on the prefecture's official election
@@ -960,6 +980,15 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-322016": "2025-04-24",
         "jp-local-410000": "2023-01-11",
         "jp-local-412015": "2025-10-23",
+        # Oita cluster stage 1 (Issue #1347): the governor's
+        # start (2023-04-28) is the inauguration day confirmed
+        # in the prefecture's official public-relations feature
+        # (first day at the office / inauguration ceremony);
+        # the mayor's start (2023-04-23) is printed directly
+        # as the inauguration date in the prefecture's
+        # municipal handbook (see the term-end note above).
+        "jp-local-440001": "2023-04-28",
+        "jp-local-442011": "2023-04-23",
         # Nagasaki cluster stage 1 (Issue #1346): both term
         # starts are printed directly — the governor's
         # (2026-03-02) on the prefecture's official election

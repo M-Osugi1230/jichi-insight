@@ -49,6 +49,8 @@ import wakayamaCityFinanceCatalog from "../../../data/catalog/wakayama_city_fina
 import shimaneFinanceCatalog from "../../../data/catalog/shimane_prefecture_finance_sources.json";
 import sagaFinanceCatalog from "../../../data/catalog/saga_prefecture_finance_sources.json";
 import sagaCityFinanceCatalog from "../../../data/catalog/saga_city_finance_sources.json";
+import oitaFinanceCatalog from "../../../data/catalog/oita_prefecture_finance_sources.json";
+import oitaCityFinanceCatalog from "../../../data/catalog/oita_city_finance_sources.json";
 import nagasakiFinanceCatalog from "../../../data/catalog/nagasaki_prefecture_finance_sources.json";
 import nagasakiCityFinanceCatalog from "../../../data/catalog/nagasaki_city_finance_sources.json";
 import matsueCityFinanceCatalog from "../../../data/catalog/matsue_city_finance_sources.json";
@@ -153,6 +155,8 @@ export type MunicipalityKey =
   | "shimane-prefecture"
   | "saga-prefecture"
   | "saga-city"
+  | "oita-prefecture"
+  | "oita-city"
   | "nagasaki-prefecture"
   | "nagasaki-city"
   | "matsue-city"
@@ -720,6 +724,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "oita-prefecture": {
+    name: "大分県", type: "都道府県",
+    summary: "大分県長期総合計画「安心・元気・未来創造ビジョン2024」（2024〜2033年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、佐藤樹一郎知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "oita-city": {
+    name: "大分市", type: "中核市",
+    summary: "未来へつなぐ おおいたビジョン2034、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、足立信也市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
   "nagasaki-prefecture": {
     name: "長崎県", type: "都道府県",
     summary: "長崎県総合計画みんなの未来図2030（2026〜2030年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、平田研知事の現任期を確認します。",
@@ -820,6 +836,8 @@ export const sourceCatalog = [
   ...(shimaneFinanceCatalog.records as SourceRecord[]),
   ...(sagaFinanceCatalog.records as SourceRecord[]),
   ...(sagaCityFinanceCatalog.records as SourceRecord[]),
+  ...(oitaFinanceCatalog.records as SourceRecord[]),
+  ...(oitaCityFinanceCatalog.records as SourceRecord[]),
   ...(nagasakiFinanceCatalog.records as SourceRecord[]),
   ...(nagasakiCityFinanceCatalog.records as SourceRecord[]),
   ...(matsueCityFinanceCatalog.records as SourceRecord[]),
