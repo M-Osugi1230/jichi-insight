@@ -1,0 +1,188 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-352039-assembly-2022",
+  "confidence": "high",
+  "id": "jp-local-352039-disclosure-assembly-2022",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "各定例会の「議案等の賛否一覧」で議員別賛否を公式公表。記号は○賛成・×反対・議議長・退退席・除除斥・欠欠席で、議長は採決に加わらない旨が表に明記されている。本段階では賛否表の性質（電子表決か起立採決か）を会議録と突合する予定だったが、会議録検索システム（dbsr）がHTTP 429を返し閲覧できなかったため（2026-12-07確認）、method は unknown とした。突合はIssue #706で追跡する。対象会期は令和8年第1回定例会の62件（議案54件・諮問7件・委員会提出議案1件）。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/uploaded/attachment/120093.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否から集計して登録した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "旧任期の議員名簿は議会の構成ページの2025年2月14日時点のアーカイブと賛否一覧の列見出しで確認（定数34人・現員31人・欠員3人）。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114516.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議会の構成ページ（2025年2月14日アーカイブ）で構成を公表。未来志行山口9人・やまぐち有隣会6人・県都創生山口4人・公明党4人・高志会3人・市民クラブ2人・日本共産党2人・地域政党やまぐちの風1人（現員31人）。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114503.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会等議員名簿ページで総務・教育民生・生活環境・農林建設・予算決算の5常任委員会と議会運営委員会の構成を公表。特別委員会は設置なし。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114506.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（dbsr）で本会議・委員会の会議録を公式公表。ただし2026-12-07の本段階作業時点ではHTTP 429のため閲覧できず、賛否表との突合は未了（Issue #706で追跡）。",
+    "source_url": "https://www.city.yamaguchi.yamaguchi.dbsr.jp/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の録画中継を公式公表。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "各定例会の付託一覧（議案等審査付託表）で提出議案・件名・付託委員会を、審議結果ページで議決結果を公式公表。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114559.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派交付（議員1人当たり年額36万円）で、会派ごとの収支報告一覧（交付額・科目別支出額・残額）を公式公表。令和7年度分は8会派全てで科目別内訳合計=支出額、交付額-支出額=残額の検算が一致した。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/115679.html"
+   },
+   {
+    "availability": "restricted",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等の詳細な資料はオンライン公表されておらず、市議会事務局窓口での閲覧のみ（収支報告ページに明記）。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/115679.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会の行政視察は「視察の報告」ページで年度別に報告書PDFを公表。令和7年度は5委員会分（期間・視察地・視察項目・参加委員）を登録した。報告書に費用総額の記載はないため cost_status は not_published とした。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114567.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "yamaguchi-city-assembly-top",
+   "yamaguchi-city-assembly-composition",
+   "yamaguchi-city-assembly-expenses-2025",
+   "yamaguchi-city-assembly-inspection-2025",
+   "yamaguchi-city-assembly-minutes-search"
+  ]
+ },
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-352039-assembly-2026",
+  "confidence": "high",
+  "id": "jp-local-352039-disclosure-assembly-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "各定例会の「議案等の賛否一覧」で議員別賛否を公式公表。記号は○賛成・×反対・議議長・退退席・除除斥・欠欠席で、議長は採決に加わらない旨が表に明記されている。本段階では賛否表の性質（電子表決か起立採決か）を会議録と突合する予定だったが、会議録検索システム（dbsr）がHTTP 429を返し閲覧できなかったため（2026-12-07確認）、method は unknown とした。突合はIssue #706で追跡する。対象会期は令和8年第4回定例会の55件（議案46件・諮問8件・委員会提出議案1件）。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/uploaded/attachment/127551.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否から集計して登録した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "会派等議員名簿（令和8年5月19日現在）で議員名簿を公式公表（定数32人・現員32人）。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114516.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派等議員名簿（令和8年5月19日現在）で構成を公表。未来志行山口11人・やまぐち有隣会6人・公明党4人・高志会3人・市民クラブ3人・誠和会2人・日本共産党2人・地域政党やまぐちの風1人。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114503.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会等議員名簿ページで総務・教育民生・生活環境・農林建設・予算決算の5常任委員会と議会運営委員会の構成を公表。特別委員会は設置なし。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114506.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（dbsr）で本会議・委員会の会議録を公式公表。ただし2026-12-07の本段階作業時点ではHTTP 429のため閲覧できず、賛否表との突合は未了（Issue #706で追跡）。",
+    "source_url": "https://www.city.yamaguchi.yamaguchi.dbsr.jp/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の録画中継を公式公表。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "各定例会の付託一覧（議案等審査付託表）で提出議案・件名・付託委員会を、審議結果ページで議決結果を公式公表。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114559.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派交付（議員1人当たり年額36万円）で、会派ごとの収支報告一覧（交付額・科目別支出額・残額）を公式公表。令和7年度分は8会派全てで科目別内訳合計=支出額、交付額-支出額=残額の検算が一致した。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/115679.html"
+   },
+   {
+    "availability": "restricted",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等の詳細な資料はオンライン公表されておらず、市議会事務局窓口での閲覧のみ（収支報告ページに明記）。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/115679.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会の行政視察は「視察の報告」ページで年度別に報告書PDFを公表。令和7年度は5委員会分（期間・視察地・視察項目・参加委員）を登録した。報告書に費用総額の記載はないため cost_status は not_published とした。",
+    "source_url": "https://www.city.yamaguchi.lg.jp/site/gikai/114567.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "yamaguchi-city-assembly-top",
+   "yamaguchi-city-assembly-composition",
+   "yamaguchi-city-assembly-expenses-2025",
+   "yamaguchi-city-assembly-inspection-2025",
+   "yamaguchi-city-assembly-minutes-search"
+  ]
+ }
+]
