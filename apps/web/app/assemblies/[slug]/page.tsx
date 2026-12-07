@@ -140,6 +140,10 @@ export default async function AssemblyDetailPage({params}:PageProps){
       {slug==="tsu-city" ? <p className={styles.attention}>津市議会の議員別賛否は、議会だよりで賛成多数となった議案について賛成しなかった議員の氏名のみ公表されています。その公表範囲で17件分を登録し、賛成した議員の個別の賛否は復元しません。表決方法は議案第39号のみ会議録と突合済みで、他は未確定（unknown）です。令和7年度決算12件は認定済みです。3月定例会の議案19件は未登録です。</p> : null}
       {slug==="shiga-prefecture" ? <p className={styles.attention}>滋賀県議会は議員別賛否を公式の賛否一覧で公表しています。議案138件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録と突合済みで起立採決131件、2026年11月27日議決の決算6件と剰余金処分1件は会議録未公表のため未確定（unknown）です。令和7年度決算6件と剰余金処分1件は認定・可決済みです。</p> : null}
       {slug==="otsu-city" ? <p className={styles.attention}>大津市議会は議員別賛否を公表しています。議案138件のうち50件分を登録しています。表決方法は2月・招集会議分が会議録と突合済みで電子採決32件・異議なし54件、9月通常会議分52件は会議録未掲載のため未確定（unknown）です。令和7年度決算13件は認定済みです。</p> : null}
+      {slug==="tottori-prefecture" ? <p className={styles.attention}>鳥取県議会は議員別賛否を公式の議決結果PDFで公表しています。議案108件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録との突合が未了のため未確定（unknown）です。令和7年度決算3件は継続審査中です。</p> : null}
+      {slug==="tottori-city" ? <p className={styles.attention}>鳥取市議会は議員別賛否を公式の審議結果表で公表しています。議案116件・表決99件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録との突合ができていないため未確定（unknown）です。令和7年度決算5件は認定済みです。</p> : null}
+      {slug==="shimane-prefecture" ? <p className={styles.attention}>島根県議会は議員別賛否を公式の議員別採決結果表で公表しています。議案125件・表決118件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録検索システムに接続できず突合が未了のため未確定（unknown）です。令和7年度決算7件は継続審査中です。</p> : null}
+      {slug==="matsue-city" ? <p className={styles.attention}>松江市議会は議員別賛否を公式の議員別表決結果で公表しています。議案140件・表決118件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録と突合済みで、全件電子表決です。令和7年度決算14件は認定済みです。</p> : null}
       {slug==="nara-prefecture" ? <p className={styles.attention}>奈良県議会は議員別賛否を公式の議員別表決結果で公表しています。議案121件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録と突合済みで起立採決12件・異議なし採決109件です。令和7年度決算2件は認定済みです。</p> : null}
       {slug==="nara-city" ? <p className={styles.attention}>奈良市議会は議員別賛否を公式の賛否一覧表で公表しています。議案133件・表決108件分を登録し、議員別賛否は記号が印字された28件分のみ、会派別賛否は議員別からの集計です。表決方法は会議録と突合済みでボタン表決22件・異議なし86件です。令和7年度一般会計決算は不認定で、他の決算9件は認定済みです。</p> : null}
       {slug==="wakayama-prefecture" ? <p className={styles.attention}>和歌山県議会は会派別の賛否のみ公表しています。議案110件分を登録し、議員別の賛否は公表されていないため復元しません。表決方法は会議録と突合済みで起立採決99件・異議なし8件・無記名投票1件です。令和7年度決算2件は継続審査中です。</p> : null}
@@ -152,7 +156,7 @@ export default async function AssemblyDetailPage({params}:PageProps){
       {slug==="toyama-city" ? <p className={styles.attention}>富山市議会は議員別賛否を公式の賛否表で公表しています。議長を除く37人分を議決32件分登録し、会派別賛否は議員別からの集計です。表決方法は会議録との突合が未了のため未確定（unknown）です。令和7年度決算認定20件と未処分利益剰余金処分4件は継続審査中です。</p> : null}
       {slug==="ishikawa-prefecture" ? <p className={styles.attention}>石川県議会は会派別の賛否のみ公表しています。議案79件分を登録し、議員別の賛否は公表されていないため復元しません。表決方法は会議録と突合済みで、起立採決11件・異議なしの簡易採決68件です。令和7年度決算17件と剰余金処分2件は継続審査中です。</p> : null}
       {slug==="kanazawa-city" ? <p className={styles.attention}>金沢市議会の議員別賛否は公表された12件分のみ公表されています。議長を除く37人分を登録し、会派別は議員別からの集計です。全会一致等の23件は議員別賛否が公表されていないため復元しません。表決方法は会議録との突合が未了のため未確定（unknown）です。決算関係3件は継続審査中です。</p> : null}
-      <p><Link href="/assemblies">83議会の一覧に戻る</Link></p>
+      <p><Link href="/assemblies">87議会の一覧に戻る</Link></p>
       <nav aria-label="ページ内のセクション">
         <a href="#basic">基本情報</a> ／ <a href="#proposals">会期と議案</a> ／ <a href="#votes">表決</a> ／ <a href="#expenses">政務活動費</a> ／ <a href="#trips">視察</a> ／ <a href="#disclosure">情報公開</a>
       </nav>

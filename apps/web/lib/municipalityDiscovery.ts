@@ -106,6 +106,7 @@ export function municipalityDiscoveryAvailability(officialCode: string) {
     "nagano-prefecture", "gifu-prefecture",
     "mie-prefecture", "shiga-prefecture",
     "nara-prefecture", "wakayama-prefecture",
+    "tottori-prefecture", "shimane-prefecture",
   ];
   for (const slug of tohokuSlugs) {
     const { municipality, records } = tohokuFinance[slug];
