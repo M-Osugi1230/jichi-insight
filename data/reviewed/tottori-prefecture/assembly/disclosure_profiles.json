@@ -1,0 +1,100 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-310000-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-310000-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（選挙区・会派・委員会）が公式サイトで公開されている（定数35人・現員35人、議長 福田俊史）。",
+    "source_url": "https://www.pref.tottori.lg.jp/75928.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派構成は議員名簿で確認できる（自由民主党19人・民主とっとり6人・公明党3人・無所属7人）。",
+    "source_url": "https://www.pref.tottori.lg.jp/75928.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会5・議会運営委員会・特別委員会（人口減少社会問題調査）の構成が議員名簿で公開されている。会期中は予算・決算の特別委員会も日程に現れる。",
+    "source_url": "https://www.pref.tottori.lg.jp/75928.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "会期ごとに議案等の議決結果ページで議案の件名・議決結果・議決日が公表されている。本登録は令和8年2月定例会（2026-02-24〜2026-03-25）と令和8年9月定例会（2026-09-14〜2026-10-13）の議案等108件。",
+    "source_url": "https://www.pref.tottori.lg.jp/326506.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別賛否は議員別賛否表から集計して登録した（議案等108件×4会派）。",
+    "source_url": "https://www.pref.tottori.lg.jp/secure/1412309/R8.2giketsukekka0325.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別賛否は議案ごとの議決結果PDF（陳情分を含む）で公表されており、全108件について議員別（議長を除く34人）に登録した。表決方法は各表に印字（起立・簡易）されているが、本会議会議録との突合が未了のため method は unknown とし、Issue #706 で追跡する。",
+    "source_url": "https://www.pref.tottori.lg.jp/secure/1431502/R8.9giketsukekka.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度政務活動費は議員分35人（月額25万円・年300万円、年度途中の就任者は月割り）に加え、会派・議員連盟分12団体分の関係書類が公開されており、計47単位を登録した。",
+    "source_url": "https://www.pref.tottori.lg.jp/324484.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書とあわせて出納簿・領収書等の関係書類が議員ごとに公開されている。",
+    "source_url": "https://www.pref.tottori.lg.jp/324484.htm"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "常任委員会等の視察報告書の公式な一括公表は確認できなかったため、視察記録は登録していない。",
+    "source_url": "https://www.pref.tottori.lg.jp/88112.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "本会議会議録は外部の会議録検索システムで、委員会会議録は年度別ページで公開されている。本登録時点では本会議会議録との突合が未了（method=unknown の根拠）。",
+    "source_url": "https://www.pref.tottori.lg.jp/88112.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の録画放送が公式サイトから案内されている。",
+    "source_url": "https://www.pref.tottori.lg.jp/326506.htm"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願・陳情は文書表（受理番号・件名・所管委員会）と議決結果（委員長報告とその賛否・議員別賛否）が公表されており、本会議で採否が決定されるものは全件登録した（2月定例会4件・9月定例会6件）。",
+    "source_url": "https://www.pref.tottori.lg.jp/secure/1412302/R8-2_bunsyohyou.pdf"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-pref-assembly-roster",
+   "tottori-pref-assembly-r8-feb-results",
+   "tottori-pref-assembly-seimu-2025-index"
+  ]
+ }
+]
