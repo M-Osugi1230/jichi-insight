@@ -1,0 +1,72 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-350001-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-350001-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "member",
+    "item": "member_votes"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "inspection_trip_reports"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results"
+   }
+  ],
+  "notes": "議員別賛否は公表されておらず、会派別賛否一覧のみが公表されている。政務活動費は議員個人単位で交付され（月額350,000円）、収支報告状況一覧・各議員の収支報告書・領収書がオンラインで公開されている。議員の井原寿加子は政務活動費の交付を辞退しており、一覧表に行は存在しない。",
+  "review_status": "reviewed",
+  "sources": [
+   "yamaguchi-pref-assembly-faction-roster",
+   "yamaguchi-pref-assembly-2026-03-results",
+   "yamaguchi-pref-assembly-seimu-index"
+  ]
+ }
+]

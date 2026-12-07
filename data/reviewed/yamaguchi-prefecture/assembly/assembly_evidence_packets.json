@@ -1,0 +1,91 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "yamaguchi-pref-assembly-seats-districts",
+     "yamaguchi-pref-assembly-faction-roster"
+    ],
+    "statement": "山口県議会は定数47人（15選挙区）、議員の任期は2023-04-30から2027-04-29まで。議長は柳居俊学、副議長は河野亨（会派別議員名簿による）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_reduction",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "yamaguchi-pref-assembly-2026-06-results",
+     "yamaguchi-pref-assembly-seat-revision-text"
+    ],
+    "statement": "定数削減は条例化済みである。選挙区問題検討協議会が2026-06-22に47人から45人への削減を議長へ答申し、令和8年6月定例会の議案第19号（議員定数条例の一部改正）と第20号（選挙区条例の一部改正）が2026-07-03にいずれも可決された。改正条例は「次の一般選挙から施行」と定めるため、現任期の定数は47人のまま登録する。あわせて下関市選挙区は9人から8人、岩国市・和木町選挙区は5人から4人に削減され、柳井市と周防大島町が合区される。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "yamaguchi-pref-assembly-faction-roster",
+     "yamaguchi-pref-assembly-2026-09-overview"
+    ],
+    "statement": "会派別議員名簿（2026-08-23現在）は45人・11会派・欠員2で、自由民主党27人、公明党5人、やまぐち県政会4人、日本共産党2人、社民党・市民連合1人、新政クラブ1人、草の根1人、県民の誇りを育む会1人、すずらんの会1人、未来創政の会1人、無所属の会1人。議会レコードの会派構成はこの現行構成で登録した。令和8年9月定例会の概要が明記するとおり、橋本尚理（自由民主党新生会の唯一の所属議員、岩国市・和木町選挙区）が2026-07-24に、木佐木大助（下関市選挙区、日本共産党）が2026-08-22に在職中に逝去した。3月定例会時点の構成は47人・12会派（日本共産党3人、自由民主党新生会1人を含む）であり、会派別賛否の member_count は各会期時点の構成で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "yamaguchi-pref-assembly-standing-committees",
+     "yamaguchi-pref-assembly-committee-roster"
+    ],
+    "statement": "常任委員会は総務企画・環境福祉・産業観光・農林水産・土木建築・文教警察の6委員会。このほかに議会運営委員会と、令和8年9月定例会で設置された決算特別委員会（委員長・国本卓也、副委員長・中本喜弘）がある。政策関係の特別委員会2件（脱炭素社会における産業競争力強化、若者・女性に選ばれる地域社会づくり）は常設の委員会構成には含めない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "sessions_and_votes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "yamaguchi-pref-assembly-2026-03-results",
+     "yamaguchi-pref-assembly-2026-09-results",
+     "yamaguchi-pref-assembly-minutes-search"
+    ],
+    "statement": "令和8年3月定例会（2026-03-02〜2026-03-19、議案65件・請願1件）と令和8年9月定例会（2026-09-07〜2026-09-30、議案15件・意見書案3件・請願2件）の計86件を登録した。賛否は公式の会派別賛否一覧そのものを登録し（議員別賛否は公表されていないため復元しない）、会派別賛否は946件。表決方法は会議録（外部の会議録検索システム）との突合が未了のため全件 unknown とし、Issue #706 の追跡対象とする。"
+   },
+   {
+    "decision": "accepted",
+    "field": "pending_settlements",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "yamaguchi-pref-assembly-2026-09-bills",
+     "yamaguchi-pref-assembly-2026-09-overview"
+    ],
+    "statement": "令和8年9月定例会の議案第9号から第14号までの決算関係議案6件（令和7年度電気事業会計・工業用水道事業会計の利益の処分、令和7年度歳入歳出諸決算、流域下水道・電気・工業用水道の各事業会計決算）については、9月定例会の概要が「決算特別委員会を設置の上、閉会中の継続審査」と明記するため、認定済みとはせず outcome を pending、decided_at を null として登録し、投票記録は付けない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "political_activity_expenses",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "yamaguchi-pref-assembly-seimu-index",
+     "yamaguchi-pref-assembly-seimu-2025-summary"
+    ],
+    "statement": "令和7年度政務活動費は議員個人へ月額350,000円（年4,200,000円）が交付され、公開単位は議員個人。公式の収支報告状況一覧表に46人の行があり、合計は交付額192,500,000円・支出額170,463,260円・返還額22,036,740円で、交付額−支出額＝返還額の検算が一致した。有近眞知子は年度途中の辞職により交付額3,500,000円（10か月分）。井原寿加子は交付を辞退しており一覧表に行は存在しない（捏造せず、辞退の事実のみを記録する）。2026-02-08の柳井市選挙区補欠選挙で当選した山縣孝司も一覧表に行はない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-assembly-2023",
+  "open_questions": [
+   "本会議会議録（外部の会議録検索システム）との突合による表決方法（method）の確定 — Issue #706 で追跡する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
