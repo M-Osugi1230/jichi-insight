@@ -71,10 +71,10 @@ def test_wakayama_city_mayor_stage3_promises():
     )
     readme = (REVIEWED / "README.md").read_text(encoding="utf-8")
 
-    assert len(promises) == 894
-    assert len(packets) == 894
-    assert len(reviews) == 72
-    assert len(review_packets) == 72
+    assert len(promises) == 930
+    assert len(packets) == 930
+    assert len(reviews) == 73
+    assert len(review_packets) == 73
 
     stage3 = [p for p in promises if p["executive_term_id"] == TERM_ID]
     assert [p["id"] for p in stage3] == PROMISE_IDS
