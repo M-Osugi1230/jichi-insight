@@ -1,0 +1,4907 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "登録単位は施策「こどもまんなか社会の実現に向けた学校・家庭・地域が連携したこどもの育成」とし、その配下の事業群4件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標5件の計6件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「こどもまんなか社会の実現に向けた学校・家庭・地域が連携したこどもの育成」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「こども政策局 こども未来課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは6件。設定根拠（基本戦略1-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-kodomo-mannaka",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-kodomo-mannaka",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "登録単位は施策「保育・教育施設等におけるこどもの安全の確保」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標3件と事業群の指標6件の計9件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「保育・教育施設等におけるこどもの安全の確保」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「こども政策局 こども未来課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは9件。設定根拠（基本戦略1-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-childcare-facility-safety",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-childcare-facility-safety",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "登録単位は施策「地域資源を活用し、こどもたちの新しい時代を切り拓く力を育む教育の推進」とし、その配下の事業群8件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標10件の計11件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「地域資源を活用し、こどもたちの新しい時代を切り拓く力を育む教育の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「教育庁 高校教育課、義務教育課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは11件。設定根拠（基本戦略1-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-new-era-education",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-new-era-education",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策4の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "登録単位は施策「すべてのこどもたちを支援する魅力ある学校教育の環境づくり」とし、その配下の事業群4件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標5件の計7件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策4の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「すべてのこどもたちを支援する魅力ある学校教育の環境づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策4の本文頁）および数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策4の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策4の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「教育庁 義務教育課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-1分冊）の施策4の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは7件。設定根拠（基本戦略1-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-attractive-school-education",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-attractive-school-education",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "登録単位は施策「結婚、妊娠・出産、子育ての希望を叶えるための一貫した支援」とし、その配下の事業群4件をプロジェクトの目的に全件記録し、施策の成果指標3件と事業群の指標7件の計10件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「結婚、妊娠・出産、子育ての希望を叶えるための一貫した支援」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「こども政策局 こども未来課、こども家庭課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは10件。設定根拠（基本戦略1-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-marriage-birth-childcare",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-marriage-birth-childcare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "登録単位は施策「こども時間の拡大に向けた職場環境の整備」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標3件と事業群の指標1件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「こども時間の拡大に向けた職場環境の整備」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「産業労働部 雇用労働政策課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略1-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-kodomo-time-workplace",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-kodomo-time-workplace",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "登録単位は施策「きめ細かな対応が必要なこどもや家庭への支援」とし、その配下の事業群7件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標9件の計11件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「きめ細かな対応が必要なこどもや家庭への支援」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱1の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「こども政策局 こども未来課、こども家庭課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略1-2分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-1-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは11件。設定根拠（基本戦略1-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p1-kodomo",
+     "nagasaki-pref-kpi-basis-1-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-children-family-support",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-children-family-support",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-1"
+    ],
+    "statement": "登録単位は施策「地域の医療・介護のサービス確保及び充実」とし、その配下の事業群4件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標4件の計5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「地域の医療・介護のサービス確保及び充実」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略2-1分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-1分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「福祉保健部 医療政策課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-1分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは5件。設定根拠（基本戦略2-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-medical-nursing-services",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-medical-nursing-services",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-1"
+    ],
+    "statement": "登録単位は施策「健康づくりと生きがいづくりの促進」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標5件の計6件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「健康づくりと生きがいづくりの促進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略2-1分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-1分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「福祉保健部 国保・健康増進課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-1分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは6件。設定根拠（基本戦略2-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-health-ikigai",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-health-ikigai",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "登録単位は施策「互いに支え合う地域共生社会の更なる推進」とし、その配下の事業群6件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標6件の計8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「互いに支え合う地域共生社会の更なる推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「福祉保健部 福祉保健課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは8件。設定根拠（基本戦略2-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-kyosei-society",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-kyosei-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "登録単位は施策「男女が性別にかかわりなく個性と能力を発揮できる社会づくり」とし、その配下の事業群2件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標2件の計3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「男女が性別にかかわりなく個性と能力を発揮できる社会づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「県民生活環境部 男女参画・女性活躍推進室」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは3件。設定根拠（基本戦略2-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-gender-equal-society",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-gender-equal-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "登録単位は施策「多文化共生社会の推進」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標1件の計2件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「多文化共生社会の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「文化観光国際部 国際課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-2分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは2件。設定根拠（基本戦略2-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-multicultural-society",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-multicultural-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "登録単位は施策「犯罪や交通事故のない安全・安心なまちづくり」とし、その配下の事業群4件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標4件の計6件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「犯罪や交通事故のない安全・安心なまちづくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「警察本部 生活安全企画課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは6件。設定根拠（基本戦略2-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-safe-community",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-safe-community",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "登録単位は施策「食品の安全・安心の確保と消費生活の安定・向上」とし、その配下の事業群3件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標3件の計5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「食品の安全・安心の確保と消費生活の安定・向上」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「県民生活環境部 食品安全・消費生活課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは5件。設定根拠（基本戦略2-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-food-safety-consumer",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-food-safety-consumer",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "登録単位は施策「カーボンニュートラルの実現を目指した持続可能な社会づくり」とし、その配下の事業群3件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標3件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「カーボンニュートラルの実現を目指した持続可能な社会づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「県民生活環境部 地域環境課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略2-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-carbon-neutral-society",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-carbon-neutral-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策4の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "登録単位は施策「環境への負荷が少ない循環型社会づくり」とし、その配下の事業群3件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標3件の計5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策4の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「環境への負荷が少ない循環型社会づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策4の本文頁）および数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策4の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策4の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「県民生活環境部 資源循環推進課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策4の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは5件。設定根拠（基本戦略2-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-circular-society",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-circular-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策5の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "登録単位は施策「水・大気環境の確保と生物多様性の保全」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標7件の計8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策5の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「水・大気環境の確保と生物多様性の保全」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策5の本文頁）および数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策5の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策5の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「県民生活環境部 地域環境課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策5の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは8件。設定根拠（基本戦略2-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-water-air-biodiversity",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-water-air-biodiversity",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策6の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "登録単位は施策「動物愛護管理の推進」とし、その配下の事業群2件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標2件の計3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策6の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「動物愛護管理の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱2の分割版（施策6の本文頁）および数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策6の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策6の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「県民生活環境部 生活衛生課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略2-3分冊）の施策6の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは3件。設定根拠（基本戦略2-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p2-kurashi",
+     "nagasaki-pref-kpi-basis-2-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-animal-welfare",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-animal-welfare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "登録単位は施策「カーボンニュートラル社会に向けた基幹産業の振興」とし、その配下の事業群4件をプロジェクトの目的に全件記録し、施策の成果指標3件と事業群の指標8件の計11件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「カーボンニュートラル社会に向けた基幹産業の振興」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「産業労働部 企業振興課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは11件。設定根拠（基本戦略3-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-core-industries",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-core-industries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "登録単位は施策「中小・小規模事業者の支援を通じた地域産業の持続的発展」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標1件の計3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「中小・小規模事業者の支援を通じた地域産業の持続的発展」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「産業労働部 新産業推進課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは3件。設定根拠（基本戦略3-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-sme-regional-industry",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-sme-regional-industry",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "登録単位は施策「若者をはじめ、幅広い世代に魅力的な企業誘致の推進」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標1件の計2件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「若者をはじめ、幅広い世代に魅力的な企業誘致の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「産業労働部 企業振興課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは2件。設定根拠（基本戦略3-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-business-attraction",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-business-attraction",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策4の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "登録単位は施策「スタートアップの創出と成長支援」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標1件の計2件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策4の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「スタートアップの創出と成長支援」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策4の本文頁）および数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策4の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策4の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「産業労働部 新産業推進課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策4の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは2件。設定根拠（基本戦略3-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-startup-support",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-startup-support",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策5の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "登録単位は施策「地域を支える企業の人材育成・確保」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標3件と事業群の指標5件の計8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策5の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「地域を支える企業の人材育成・確保」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策5の本文頁）および数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策5の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策5の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「産業労働部 未来人材課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策5の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは8件。設定根拠（基本戦略3-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-company-human-resources",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-company-human-resources",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策6の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "登録単位は施策「地域の産業を共に支える外国人材の受入れ・定着の推進」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標1件の計2件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策6の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「地域の産業を共に支える外国人材の受入れ・定着の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策6の本文頁）および数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策6の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策6の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「産業労働部 未来人材課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策6の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは2件。設定根拠（基本戦略3-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-foreign-talent",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-foreign-talent",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策7の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "登録単位は施策「県産品のブランド力向上と付加価値の高い販路の拡大」とし、その配下の事業群2件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標3件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策7の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「県産品のブランド力向上と付加価値の高い販路の拡大」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策7の本文頁）および数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策7の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策7の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「文化観光国際部 物産ブランド推進課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-1分冊）の施策7の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略3-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-prefectural-products",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-prefectural-products",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-2"
+    ],
+    "statement": "登録単位は施策「誰もが働きやすい職場環境づくり」とし、その配下の事業群2件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標3件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「誰もが働きやすい職場環境づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略3-2分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-2分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「産業労働部 雇用労働政策課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-2分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略3-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-workable-workplace",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-workable-workplace",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-2"
+    ],
+    "statement": "登録単位は施策「職業生活における女性活躍の推進」とし、その配下の事業群2件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標2件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「職業生活における女性活躍の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略3-2分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-2分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「県民生活環境部 男女参画・女性活躍推進室」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-2分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略3-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-women-workplace",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-women-workplace",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "登録単位は施策「力強く稼ぎ持続的に成長する水産業づくり」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標8件の計9件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「力強く稼ぎ持続的に成長する水産業づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「水産部 漁政課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは9件。設定根拠（基本戦略3-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-fisheries-growth",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-fisheries-growth",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "登録単位は施策「力強く稼ぎ持続的に成長する農林業づくり」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標5件の計7件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「力強く稼ぎ持続的に成長する農林業づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「農林部 農政課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは7件。設定根拠（基本戦略3-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-agriculture-forestry-growth",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-agriculture-forestry-growth",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "登録単位は施策「次代を担う意欲あふれる担い手の確保・育成」とし、その配下の事業群4件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標4件の計6件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「次代を担う意欲あふれる担い手の確保・育成」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱3の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「農林部 農業経営課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略3-3分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-3-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは6件。設定根拠（基本戦略3-3分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p3-shigoto",
+     "nagasaki-pref-kpi-basis-3-3",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-next-producers",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-next-producers",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "登録単位は施策「観光客の心をつかみ、選ばれる持続可能な観光の推進」とし、その配下の事業群3件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標3件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「観光客の心をつかみ、選ばれる持続可能な観光の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「文化観光国際部 観光振興課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略4-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-sustainable-tourism",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-sustainable-tourism",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "登録単位は施策「長崎の食の賑わい創出」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標1件の計2件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「長崎の食の賑わい創出」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「農林部 農産加工流通課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは2件。設定根拠（基本戦略4-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-food-nigiwai",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-food-nigiwai",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "登録単位は施策「特色ある文化資源・スポーツによる地域の賑わいづくり」とし、その配下の事業群3件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標6件の計8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「特色ある文化資源・スポーツによる地域の賑わいづくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「文化観光国際部 文化振興・世界遺産課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは8件。設定根拠（基本戦略4-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-culture-sports-nigiwai",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-culture-sports-nigiwai",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策4の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "登録単位は施策「地域の魅力を活かした農山漁村の賑わいづくり」とし、その配下の事業群2件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標2件の計3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策4の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「地域の魅力を活かした農山漁村の賑わいづくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策4の本文頁）および数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策4の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策4の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「農林部 農山村振興課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策4の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは3件。設定根拠（基本戦略4-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-rural-nigiwai",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-rural-nigiwai",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策5の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "登録単位は施策「ながさき暮らしの魅力で呼び込むUIターンの促進」とし、その配下の事業群2件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標2件の計3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策5の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「ながさき暮らしの魅力で呼び込むUIターンの促進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策5の本文頁）および数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策5の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策5の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「地域振興部 地域づくり推進課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策5の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは3件。設定根拠（基本戦略4-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-ui-turn",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-ui-turn",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策6の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "登録単位は施策「デジタルノマド等の関係人口と地域との交流促進」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標2件の計3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策6の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「デジタルノマド等の関係人口と地域との交流促進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策6の本文頁）および数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策6の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策6の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「地域振興部 地域づくり推進課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-1分冊）の施策6の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは3件。設定根拠（基本戦略4-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-digital-nomad",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-digital-nomad",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "登録単位は施策「道路・港湾・空港等の交通ネットワークの充実」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標7件の計8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「道路・港湾・空港等の交通ネットワークの充実」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「土木部 道路建設課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは8件。設定根拠（基本戦略4-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-transport-network",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-transport-network",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "登録単位は施策「九州新幹線西九州ルートの全線フル規格の推進」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標1件の計2件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「九州新幹線西九州ルートの全線フル規格の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「地域振興部 新幹線対策課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは2件。設定根拠（基本戦略4-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-shinkansen-full-standard",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-shinkansen-full-standard",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "登録単位は施策「国際交流と平和意識醸成の推進」とし、その配下の事業群2件をプロジェクトの目的に全件記録し、施策の成果指標2件と事業群の指標2件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「国際交流と平和意識醸成の推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱4の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「文化観光国際部 国際課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略4-2分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-4-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略4-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p4-nigiwai",
+     "nagasaki-pref-kpi-basis-4-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-international-peace",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-international-peace",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-1"
+    ],
+    "statement": "登録単位は施策「県民の暮らしと命を守る強靱な県土づくり」とし、その配下の事業群3件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標7件の計8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「県民の暮らしと命を守る強靱な県土づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略5-1分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-1分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「土木部 建設企画課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-1分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは8件。設定根拠（基本戦略5-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-resilient-land",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-resilient-land",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-1"
+    ],
+    "statement": "登録単位は施策「災害などさまざまな危機から県民の命を守る体制づくり」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標7件の計8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「災害などさまざまな危機から県民の命を守る体制づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略5-1分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-1"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-1分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-1"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「危機管理部 防災企画課、基地対策・国民保護課、消防保安室」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-1"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-1分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは8件。設定根拠（基本戦略5-1分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-1",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-crisis-protection",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-crisis-protection",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策1の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "登録単位は施策「活力にあふれた都市・地域づくり」とし、その配下の事業群5件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標5件の計6件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策1の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「活力にあふれた都市・地域づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策1の本文頁）および数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策1の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策1の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「土木部 都市政策課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策1の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは6件。設定根拠（基本戦略5-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-vibrant-cities",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-vibrant-cities",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策2の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "登録単位は施策「離島・半島などの地域社会の維持・活性化」とし、その配下の事業群3件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標3件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策2の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「離島・半島などの地域社会の維持・活性化」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策2の本文頁）および数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策2の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策2の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「地域振興部 地域づくり推進課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策2の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略5-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-islands-peninsulas",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-islands-peninsulas",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策3の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "登録単位は施策「地域を支える公共交通の維持・確保」とし、その配下の事業群1件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標2件の計3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策3の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「地域を支える公共交通の維持・確保」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策3の本文頁）および数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策3の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策3の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「地域振興部 交通政策課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策3の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは3件。設定根拠（基本戦略5-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-public-transport",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-public-transport",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策4の本文頁）",
+    "review_note": "登録単位は計画書自体の構造（柱・基本戦略・施策・事業群）から確定した。段階1の plan_review の方針（柱・基本戦略・45施策を段階2で登録）とも一致する。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "登録単位は施策「デジタル技術を活用した地域活性化と行政運営の効率化」とし、その配下の事業群3件をプロジェクトの目的に全件記録し、施策の成果指標1件と事業群の指標3件の計4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策4の本文頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「デジタル技術を活用した地域活性化と行政運営の効率化」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の構成（冊子11頁の戦略・施策一覧）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi"
+    ],
+    "statement": "母集団（5つの柱・12基本戦略・45施策）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書の戦略・施策一覧（冊子11頁）および柱5の分割版（施策4の本文頁）および数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策4の各指標シート",
+    "review_note": "めざす姿は設定根拠の施策シートの印字、事業群は計画書・設定根拠の印字どおりであり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "目的には設定根拠に印字された施策のめざす姿と、計画書の体系どおりの事業群の全件を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策4の各指標シート",
+    "review_note": "施策の成果指標シートに印字された担当部局を登録した。事業群・指標ごとに担当課が異なる場合があるが、施策単位の代表として成果指標シートの部局を用い、指標ごとの担当は各KPIの設定根拠資料で確認できる。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "担当部局は設定根拠の施策シートの印字どおり「企画部 デジタル戦略課」とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書および設定根拠の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2"
+    ],
+    "statement": "施策・事業群単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "長崎県総合計画みんなの未来図2030 計画書「計画推進のために」（冊子211〜215頁）",
+    "review_note": "本計画は2026年度が初年度で、進行管理資料は未公表である。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "nagasaki-pref-plan-promotion"
+    ],
+    "statement": "県は施策単位の総合評価を公表しておらず、進行管理資料（実績値・評価）も現時点で公表されていないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "数値目標（KPI）設定根拠（基本戦略5-2分冊）の施策4の各指標シートおよび計画書 参考資料「数値目標一覧」（冊子217〜236頁）",
+    "review_note": "指標の集合・基準値・目標値は設定根拠と計画書参考資料の両方で一致した（指標名の表記ゆれ2件は計画書の表記に統一し、各KPIの定義に記録した）。",
+    "source_ids": [
+     "nagasaki-pref-kpi-basis-5-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "KPIは4件。設定根拠（基本戦略5-2分冊）の印字を正本とし、計画書の参考資料「数値目標一覧」と全件突合した。目標値は全件公表されているためtargetに登録し、実績値は未公表のためactualsは空とした。県は指標ごとの進捗評価区分を公表していないためassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（長崎県総合計画みんなの未来図2030）および計画書・設定根拠の各公表ページ",
+    "review_note": "テキスト抽出に加え、値の突合は計画書（柱別分割版と参考資料）と設定根拠の2系統で行った。",
+    "source_ids": [
+     "nagasaki-pref-plan-page",
+     "nagasaki-pref-plan-p5-machi",
+     "nagasaki-pref-kpi-basis-5-2",
+     "nagasaki-pref-plan-appendix"
+    ],
+    "statement": "一次資料は計画書（県公式PDF、柱別分割版および参考資料）と数値目標（KPI）設定根拠（県公式PDF、基本戦略別12分冊）であり、構造は計画書の印字、値は設定根拠と計画書参考資料の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-project-2026-digital-region",
+  "open_questions": [
+   "進行管理資料（実績値・県の評価区分）の公表は2026年度の実施後に行われる見込みであり、公表後に実績値と評価を登録する。",
+   "テーマ別の取組の指標（設定根拠テーマ別分冊の29件）は横断的な再編成章の指標であり、本段階の登録対象（柱・基本戦略・施策の体系）には含めていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-project-2026-digital-region",
+  "subject_type": "project"
+ }
+]
