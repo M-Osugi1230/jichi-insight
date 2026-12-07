@@ -1,0 +1,100 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-320005-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-320005-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "令和7年4月1日現在の議員名簿（議席番号順）が公式サイトで公開されている（現員35人・定数37人・欠員2人、任期2023-04-30〜2027-04-29）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別名簿（令和7年6月9日現在）が公開されている。自由民主党島根県議会議員連盟15、自由民主党ネクスト島根10、民主県民クラブ5、公明党島根県議団2、日本共産党島根県議団2、会派に属しない議員1。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "委員会名簿（令和8年6月9日現在）が公開されている（議会運営委員会、常任委員会4、広報委員会、特別委員会2）。決算特別委員会は会期ごとに設置される。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに議案一覧表（提出者・提出日・議決日・議決結果を印字）が公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否そのものの公表はないが、議員別採決結果表と会派別名簿から会派別に集計できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別採決結果（「議案等の審査付託先委員会における審査結果に対する賛否状況」）が定例会ごとにPDFで公開されている（凡例：○賛成、●反対、棄権、－欠席等による不在、除斥。議長は採決に加わらない）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度の収支報告書が会派6件・議員35人の計41単位について公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書に加え、領収書等添付資料も単位ごとにPDFで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "委員会の視察・調査旅行の報告書は公式サイトで公開されていないため、視察記録は登録しない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "本会議・委員会の会議録は外部の会議録検索システム（www.pref.shimane.dbsr.jp）で公開されている。検証時点では同システムに接続できず、議員別採決結果表との突合は未了（Issue #706で追跡）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の映像は議会中継サイト（shimane-pref.stream.jfit.co.jp）で公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願の議決結果一覧（令和5年度〜令和8年度）が公開されている。陳情は委員会の審査結果一覧が公開されるが、本会議の議決対象ではない。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "shimane-pref-assembly-roster",
+   "shimane-pref-assembly-member-votes-feb",
+   "shimane-pref-assembly-seimu-2025-index"
+  ]
+ }
+]
