@@ -126,3 +126,80 @@ status is checked at stage 4.
   the election (per the city newsletter), but no stable
   primary-source copy survives on the current official site,
   so the mayor's search is no_stable_primary_source_found.
+
+## Stage 2 (Issue #1317): the strategy's chapters and KPIs
+
+Stage 2 registers the policy structure of the "Kagayaku
+Tottori Sozo Comprehensive Strategy" (FY2024-FY2027) as
+projects: the strategy's four chapters, each with the
+important performance indicators (KPIs) printed in the
+table at the end of the chapter - 44 KPIs in total (per
+chapter: 15, 17, 9, 3). The registration unit is the
+chapter, because the strategy prints its KPI tables per
+chapter, not per item: at item level the chapter tables
+and the field-by-field list at the end of the booklet
+(the 13-field reference list, booklet p. 88) assign some
+indicators differently, so registering by item would mix
+inference into the attribution. The four chapters are:
+I. "Living true to Tottori amid rich nature" (theme:
+Tottori + ism), II. "Living in a Tottori town bound by
+people's ties" (theme: Tottori + sumu), III. "Enjoying
+Tottori time in happiness" (theme: Tottori + rhythm),
+and IV. "Administrative and fiscal reform using digital
+technology" (no item subdivision). Each chapter's items
+(9 in total across chapters I-III), subsections (37) and
+policy directions (107) are recorded in full in the
+chapter project's purpose; the concrete measures printed
+under each direction (419 in total) are the
+implementation layer and are recorded by count only. In
+chapter III's disaster-prevention subsection the printed
+direction number "2" appears twice (flood control and
+housing seismic retrofitting); the six directions are
+recorded in printed order and the duplication is noted
+in the project's purpose. The upper document, the
+"Tottori Prefecture Future Vision" (adopted 2008,
+revised 2020), is recorded as a note in the plan review
+and is not a registration unit, and the Phase 9
+programme's 91 target statements are a separate layer
+and are unchanged.
+
+Each KPI's baseline is the printed "at adoption" value
+(with its printed period), and its target is the printed
+target for the plan's final year (FY2027); every value
+was cross-checked between the chapter-end tables and
+the field-by-field list (booklet p. 88), and all 44
+agreed. (At the prefectural assembly's standing
+committee on 19 January 2024 the prefecture explained
+that the strategy has "36 KPIs in total"; the strategy
+booklet itself prints 44, and the booklet is treated as
+authoritative.) The printed exceptions are registered
+exactly as printed: six indicators print no baseline
+value (a dash - the prefectural museum's annual users,
+the Fureai Tottori app event participants, the new
+community drive-share areas, the medical institutions
+under infectious-disease agreements, the crime-victim
+report cooperating medical institutions, and the online
+provision rate of major administrative procedures), so
+their baselines are marked not_published and no value is
+filled in; the waiting-children target is the printed
+word "zero" and the academic-achievement indicator's
+target is the printed phrase "above the national average
+in every subject and grade", both registered as printed
+strings; that indicator's baseline is a composite of
+five subject values printed with the national averages,
+registered as printed; and three targets are printed as
+cumulative totals over the plan period (R6-R9), which
+the definitions record.
+
+The prefecture publishes no per-indicator progress
+evaluation for the current strategy (the strategy text
+states that the Tottori Sosei Team Council verifies
+progress annually, but no indicator-level progress or
+grading is published on the official site), so every KPI
+is registered with assessment not_assessable and no
+actual values, and no prefectural rating exists at
+chapter level; the absence is recorded in each project's
+official evaluation note rather than filled in.
+Chapter-level budgets and single responsible departments
+are not published for the chapters and are left
+unregistered rather than estimated.
