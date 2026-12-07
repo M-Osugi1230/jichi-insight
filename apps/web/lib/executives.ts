@@ -151,6 +151,8 @@ const municipalityIdToKey = {
   "jp-local-292010": "nara-city",
   "jp-local-310000": "tottori-prefecture",
   "jp-local-312010": "tottori-city",
+  "jp-local-350001": "yamaguchi-prefecture",
+  "jp-local-352039": "yamaguchi-city",
   "jp-local-300004": "wakayama-prefecture",
   "jp-local-302015": "wakayama-city",
   "jp-local-320005": "shimane-prefecture",

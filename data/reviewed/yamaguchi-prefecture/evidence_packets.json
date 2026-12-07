@@ -1,0 +1,74 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "議案第1号の第1条および第1表（歳入歳出予算）の歳入総額欄と歳入15款の一覧。県公式「山口県の財政」（令和8年5月）の第1〜4表でも同値を確認した。",
+    "review_note": "議案書は千円単位で印字され、歳入15款の合計が印字総額と一致することを検算した。議決（2026年3月19日「可決」）は県議会の議案審議結果表で確認し、会派別賛否一覧でも同議案を「可決」とすることを確認した。",
+    "source_ids": [
+     "yamaguchi-pref-budget-2026-bill",
+     "yamaguchi-pref-budget-2026-finance-booklet",
+     "yamaguchi-pref-assembly-2026-bill-results",
+     "yamaguchi-pref-assembly-2026-faction-votes"
+    ],
+    "statement": "2026年度当初予算の一般会計歳入総額は786,294,830千円。"
+   }
+  ],
+  "id": "evidence-yamaguchi-prefecture-2026-initial-budget-total-revenue",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "議案第1号の第1表（歳入の部・県税の項と内訳11項）。県公式「山口県の財政」（令和8年5月）でも同値を確認した。",
+    "review_note": "県税11項の内訳合計が印字された県税額と一致することを検算した。",
+    "source_ids": [
+     "yamaguchi-pref-budget-2026-bill",
+     "yamaguchi-pref-budget-2026-finance-booklet",
+     "yamaguchi-pref-assembly-2026-bill-results",
+     "yamaguchi-pref-assembly-2026-faction-votes"
+    ],
+    "statement": "2026年度当初予算の一般会計県税は198,827,267千円。"
+   }
+  ],
+  "id": "evidence-yamaguchi-prefecture-2026-initial-budget-local-tax",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "議案第1号の第1条および第1表（歳入歳出予算）。県公式「山口県の財政」（令和8年5月）でも同値を確認した。",
+    "review_note": "第1条は歳入歳出予算の総額をそれぞれ同額と定める。議決（2026年3月19日「可決」）は県議会の議案審議結果表で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-budget-2026-bill",
+     "yamaguchi-pref-budget-2026-finance-booklet",
+     "yamaguchi-pref-assembly-2026-bill-results",
+     "yamaguchi-pref-assembly-2026-faction-votes"
+    ],
+    "statement": "2026年度当初予算の一般会計歳出総額は786,294,830千円。"
+   }
+  ],
+  "id": "evidence-yamaguchi-prefecture-2026-initial-budget-total-expenditure",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record"
+ }
+]
