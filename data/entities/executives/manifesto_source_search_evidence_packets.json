@@ -3763,5 +3763,98 @@
       "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-yamaguchi-pref-2026",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-yamaguchi-pref-2026",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県公式の知事プロフィール、県選管の知事選挙結果ページ、確定開票結果、任期満了日等一覧表、および選挙公報（表面・裏面）を確認した。",
+        "source_ids": [
+          "yamaguchi-pref-governor-profile",
+          "yamaguchi-pref-governor-election-2026",
+          "yamaguchi-pref-governor-election-2026-tally",
+          "yamaguchi-pref-governor-term-list",
+          "yamaguchi-pref-governor-election-2026-bulletin-front",
+          "yamaguchi-pref-governor-election-2026-bulletin-back"
+        ],
+        "location_note": "各出典（2026-12-07に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報は県選管の選挙特設サイトで公表され、特設サイト閉鎖後もPDFが同ドメインで配信されている。2026年12月7日に取得した表面・裏面のファイルは、Wayback Machineの選挙当日（2026年2月8日）の保存とバイト単位で一致し、2026年知事選挙の選挙公報であることを表面の内容（候補者3名の欄、村岡候補の欄を含む）で特定した。",
+        "source_ids": [
+          "yamaguchi-pref-governor-election-2026-bulletin-front",
+          "yamaguchi-pref-governor-election-2026-bulletin-back"
+        ],
+        "location_note": "選挙公報PDF（県選管の選挙特設サイトから取得）。",
+        "decision": "accepted",
+        "review_note": "公式の配信ファイルが現存し、選挙当日の保存とも一致するため、所在の確度は high とする。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報を登録し term へ接続したため、result_status を source_registered とした。公約の抽出・登録は段階3で行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "yamaguchi-pref-governor-election-2026-bulletin-front"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。",
+      "公報PDFの配信が終了した場合は、選挙当日のWayback Machine保存への切り替えが必要になる。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-yamaguchi-city-2025",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-yamaguchi-city-2025",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市公式の市長プロフィール、市選管の開票結果と確定投票状況、県選管の市町長任期一覧を確認した。あわせて市選管の現行ページ群と選挙期間中のWayback Machine保存、市公式サイト、一般Web検索、選挙情報サイトを探索した。",
+        "source_ids": [
+          "yamaguchi-city-mayor-profile",
+          "yamaguchi-city-mayor-election-2025-tally",
+          "yamaguchi-city-mayor-election-2025-voters",
+          "yamaguchi-pref-mayor-term-list"
+        ],
+        "location_note": "各出典と探索経路（2026-12-07に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "市長選挙の選挙公報は特定できなかった。市は市議会議員選挙の選挙公報を発行しているため、市長選挙での発行有無自体は未確定であり、公報が存在しないとは主張しない。",
+        "source_ids": [
+          "yamaguchi-city-mayor-election-2025-tally"
+        ],
+        "location_note": "市選管の選挙関連ページ群および探索経路全体。",
+        "decision": "accepted",
+        "review_note": "発行有無が未確定のため、所在なしとは判定しない。"
+      },
+      {
+        "field": "result_status",
+        "statement": "安定した一次資料が特定できなかったため、result_status を no_stable_primary_source_found とした。発行有無の再確認は段階3で行う。",
+        "source_ids": [
+          "yamaguchi-city-mayor-election-2025-tally"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "山口市長選挙での選挙公報の発行有無は未確定であり、段階3で市選挙管理委員会の公式情報により再確認する。",
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
   }
 ]

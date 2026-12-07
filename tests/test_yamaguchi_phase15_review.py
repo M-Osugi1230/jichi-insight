@@ -125,7 +125,7 @@ def test_yamaguchi_sources_match_the_reviewed_package():
 
 def test_yamaguchi_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -185,7 +185,7 @@ def test_yamaguchi_fiscal_records_match_budget_and_settlement_sources():
 
 def test_yamaguchi_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -197,6 +197,8 @@ def test_yamaguchi_evidence_packets_confirm_fiscal_claims():
         "jp-local-352039-fiscal-2026-total-expenditure",
         "jp-local-352039-fiscal-2024-total-revenue",
         "jp-local-352039-fiscal-2024-total-expenditure",
+        # Issue #1332 stage 1: the FY2026 city tax record.
+        "jp-local-352039-fiscal-2026-local-tax",
     }
 
     text = json.dumps(packets, ensure_ascii=False)
@@ -327,6 +329,8 @@ def test_yamaguchi_finance_sources_are_reviewed():
         "yamaguchi-city-fiscal-situation-collection-fy2022",
         "yamaguchi-city-fiscal-situation-collection-fy2023",
         "yamaguchi-city-fiscal-situation-collection-fy2024",
+        # Issue #1332 stage 1: the FY2026 initial budget documents.
+        "yamaguchi-budget-2026-book",
     }
     for record in finance["records"]:
         assert record["municipality_key"] == "yamaguchi-city"

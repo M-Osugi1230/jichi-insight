@@ -54,6 +54,8 @@ import naraPrefectureFinanceCatalog from "../../../data/catalog/nara_prefecture_
 import naraCityFinanceCatalog from "../../../data/catalog/nara_city_finance_sources.json";
 import tottoriFinanceCatalog from "../../../data/catalog/tottori_prefecture_finance_sources.json";
 import tottoriCityFinanceCatalog from "../../../data/catalog/tottori_city_finance_sources.json";
+import yamaguchiFinanceCatalog from "../../../data/catalog/yamaguchi_prefecture_finance_sources.json";
+import yamaguchiCityFinanceCatalog from "../../../data/catalog/yamaguchi_city_finance_sources.json";
 import assemblyCatalog from "../../../data/catalog/fukuoka_assembly_sources.json";
 import cityFinanceCatalog from "../../../data/catalog/fukuoka_city_finance_sources.json";
 import financeCatalog from "../../../data/catalog/fukuoka_finance_sources.json";
@@ -147,7 +149,9 @@ export type MunicipalityKey =
   | "shimane-prefecture"
   | "matsue-city"
   | "tottori-prefecture"
-  | "tottori-city";
+  | "tottori-city"
+  | "yamaguchi-prefecture"
+  | "yamaguchi-city";
 export type SourceRecord = {
   id: string;
   municipality_key: MunicipalityKey;
@@ -714,6 +718,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "yamaguchi-prefecture": {
+    name: "山口県", type: "都道府県",
+    summary: "やまぐち未来維新プラン（2022〜2026年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、村岡嗣政知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "yamaguchi-city": {
+    name: "山口市", type: "中核市",
+    summary: "第二次山口市総合計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、伊藤和貴市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
 };
 
 export const sourceCatalog = [
@@ -773,6 +789,8 @@ export const sourceCatalog = [
   ...(matsueCityFinanceCatalog.records as SourceRecord[]),
   ...(tottoriFinanceCatalog.records as SourceRecord[]),
   ...(tottoriCityFinanceCatalog.records as SourceRecord[]),
+  ...(yamaguchiFinanceCatalog.records as SourceRecord[]),
+  ...(yamaguchiCityFinanceCatalog.records as SourceRecord[]),
   ...(officialCatalog.records as SourceRecord[]),
   ...(financeCatalog.records as SourceRecord[]),
   ...(cityFinanceCatalog.records as SourceRecord[]),
