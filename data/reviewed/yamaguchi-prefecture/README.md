@@ -302,3 +302,87 @@ election bulletin.
   Comprehensive Plan's projects are not registered on this
   site (only the plan review is), so the promises stay
   unlinked (the Nagano and Matsue mayor precedents).
+
+## Stage 4 (Issue #1332): the prefectural assembly
+
+- The assembly record is `jp-local-350001-assembly-2023`:
+  47 seats in 15 districts, term 2023-04-30 to 2027-04-29.
+  The chair is Yanagui Toshinori and the vice-chair Kono
+  Toru, per the official faction roster. The roster as of
+  2026-08-23 lists 45 members in 11 factions with 2
+  vacancies, and that current composition is what the
+  assembly record carries; the March 2026 composition
+  (47 members, 12 factions) is used for the March faction
+  votes' member counts.
+- Two members died in office during 2026, as the official
+  September session overview itself records: Hashimoto
+  Shori (the sole member of Jiyu-Minshuto Shinseikai,
+  Iwakuni/Waki district) on 2026-07-24 and Kisaki Daisuke
+  (Shimonoseki district, Japanese Communist Party) on
+  2026-08-22. Jiyu-Minshuto Shinseikai therefore has no
+  faction row in September.
+- The seat reduction is enacted, not merely proposed.
+  The electoral-district council reported a 47-to-45 cut
+  to the chair on 2026-06-22, and bills 19 and 20 of the
+  June 2026 session (the seat-count ordinance and the
+  district ordinance amendments) passed on 2026-07-03.
+  The amended ordinances take effect "from the next
+  general election", so the current term keeps 47 seats;
+  Shimonoseki drops 9 to 8, Iwakuni/Waki 5 to 4, and
+  Yanai merges with Suo-Oshima.
+- Sessions registered: the March 2026 regular session
+  (2026-03-02 to 2026-03-19; 65 bills and 1 petition) and
+  the September 2026 regular session (2026-09-07 to
+  2026-09-30; 15 bills, 3 opinion bills and 2 petitions),
+  86 proposals in total. Bill 1 of March (the FY2026
+  general-account budget) links to the three FY2026
+  fiscal records registered at stage 1. The March
+  personnel bill (bill 46) was consented to on 2026-03-13,
+  ahead of the other bills; bill 65 is a member-submitted
+  amendment of the assembly's own meeting rules,
+  registered as kind "other" (the Fukuoka, Mie, Nagano
+  and Wakayama precedents).
+- The six FY2025 settlement items of the September
+  session (bills 9 to 14: the two enterprise-account
+  profit dispositions and the four settlements) are
+  registered as outcome "pending" with no vote records.
+  The official session overview states they were referred
+  to a settlement special committee for continued review
+  during the recess, so they are not recorded as certified
+  (the Shimane precedent).
+- Votes: 80 records, faction level only. Yamaguchi
+  publishes an official faction-by-faction table for every
+  decided item (946 faction rows); member-level votes are
+  not published, so member_votes is empty,
+  member_vote_availability is "not_published", totals are
+  null and each faction row carries the faction's position
+  with for/against counts null (the Aichi and Fukui
+  precedents). Petition positions read "for" as support
+  for adoption.
+- The voting method is "unknown" on every vote. The
+  faction tables do not print a method, and the plenary
+  minutes live only in the external minutes search system
+  (ssp.kaigiroku.net), so the cross-check required by
+  docs/VERIFICATION_CRITERIA.md could not be completed in
+  this stage; it is carried to Issue #706 (the Tottori and
+  Shimane precedents).
+- Petitions carry submitted_at null: the official
+  petition documents table prints the petitioner and the
+  committee of referral but no acceptance date. The same
+  applies to the three opinion bills.
+- Political activity expenses (FY2025): granted to
+  individual members at 350,000 yen per month. The
+  official summary table lists 46 members; totals are
+  granted 192,500,000 yen, spent 170,463,260 yen and
+  returned 22,036,740 yen, and granted minus spent equals
+  returned for every row. Arichika Machiko received
+  3,500,000 yen (ten months; she resigned mid-year).
+  Ihara Sugako declined the grant, so no row exists for
+  her and none was created; Yamagata Koji, elected in the
+  2026-02-08 Yanai by-election, likewise has no FY2025
+  row. Category breakdowns are not printed in the summary
+  table and appear only inside each member's scanned
+  report PDF (image-only), so no breakdown is registered
+  (the Hokkaido precedent); each member's report and
+  receipts are published online, hence receipt_access
+  "online".
