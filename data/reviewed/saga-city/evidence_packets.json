@@ -63,5 +63,26 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-412015-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "市公式『令和8年度当初予算の概要』（令和8年3月24日）の市税比較表および款別表。",
+        "review_note": "公表値は百万円単位であり、内訳8項目の合計が市税総額34,821百万円と一致することを検算した。Phase 15の歳出総額レコード（同一資料・同一手法）と整合する扱いとした。千円単位の明細書（予算に関する説明書）との最終突合は未実施であり、継続課題として記録する。議決（2026年3月24日、原案可決）は Phase 15 登録済みの総額レコードで確認済み。",
+        "source_ids": [
+          "saga-budget-2026"
+        ],
+        "statement": "2026年度当初予算の市税は34,821,000千円（34,821百万円）。"
+      }
+    ],
+    "id": "evidence-saga-city-2026-local-tax",
+    "open_questions": [
+      "市の公表精度は百万円単位であり、千円単位の明細書（予算に関する説明書）との最終突合は未実施（Phase 15からの継続課題）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-412015-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]

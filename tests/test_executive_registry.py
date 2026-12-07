@@ -41,18 +41,20 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 452
-    assert len({record["id"] for record in catalog["records"]}) == 452
+    assert len(catalog["records"]) == 459
+    assert len({record["id"] for record in catalog["records"]}) == 459
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 92
+    assert len(terms) == 94
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-350001",
         "jp-local-352039",
+        "jp-local-410000",
+        "jp-local-412015",
         "jp-local-310000",
         "jp-local-312010",
         "jp-local-320005",
@@ -691,14 +693,6 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # (R12.4.14) in the municipal list.
         "jp-local-310000": "2027-04-12",
         "jp-local-312010": "2030-04-14",
-        # Yamaguchi cluster stage 1 (Issue #1332): both term
-        # ends are printed directly in the prefectural election
-        # commission's term-expiry lists — the governor's
-        # (R12.2.22) in the prefectural list of term start and
-        # expiry dates and the mayor's (R11.11.12) in the list
-        # of municipal mayors' term-expiry dates.
-        "jp-local-350001": "2030-02-22",
-        "jp-local-352039": "2029-11-12",
         # Shimane cluster stage 1 (Issue #1318): the governor's
         # term end (2027-04-29) is stated directly in the
         # federation of prefectural election commissions'
@@ -710,6 +704,30 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # construction is recorded in the evidence packet.
         "jp-local-320005": "2027-04-29",
         "jp-local-322016": "2029-04-23",
+        # Yamaguchi cluster stage 1 (Issue #1332): both term
+        # ends are printed directly in the prefectural election
+        # commission's term-expiry lists — the governor's
+        # (R12.2.22) in the prefectural list of term start and
+        # expiry dates and the mayor's (R11.11.12) in the list
+        # of municipal mayors' term-expiry dates.
+        "jp-local-350001": "2030-02-22",
+        "jp-local-352039": "2029-11-12",
+        # Saga cluster stage 1 (Issue #1333): the governor's term
+        # end (2027-01-10) is stated directly in the federation of
+        # prefectural election commissions' governor list
+        # (令和9年1月10日). The mayor's term end (2029-10-22) is
+        # a construction in the Hokkaido sense: no official
+        # document prints the expiry directly, but the mayor's own
+        # statement at the city's official press conference fixes
+        # the first term's start (2021-10-23) and hence its expiry
+        # (2025-10-22), the 2025 election was a term-expiry
+        # election (uncontested, per the city election
+        # commission's official meeting materials), and Article
+        # 259's proviso plus the four-year term fix 2025-10-23 to
+        # 2029-10-22. The evidence packet records the full chain
+        # and the outstanding direct-print cross-check (#706).
+        "jp-local-410000": "2027-01-10",
+        "jp-local-412015": "2029-10-22",
         # Nara cluster stage 1 (Issue #1303): the governor's term
         # end (2027-05-02) is stated directly in the federation of
         # prefectural election commissions' governor list
@@ -928,16 +946,8 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # evidence packets.
         "jp-local-320005": "2023-04-30",
         "jp-local-322016": "2025-04-24",
-        "jp-local-290009": "2023-05-03",
-        "jp-local-292010": "2025-07-31",
-        # Tottori cluster stage 1 (Issue #1317): the governor's
-        # start (2023-04-13) is printed directly as the term's
-        # first day in the prefectural election commission's
-        # term-expiry list; the mayor's start (2026-04-15) is
-        # stated directly in the mayor's official inauguration
-        # greeting ("from 15 April 2026").
-        "jp-local-310000": "2023-04-13",
-        "jp-local-312010": "2026-04-15",
+        "jp-local-410000": "2023-01-11",
+        "jp-local-412015": "2025-10-23",
         # Yamaguchi cluster stage 1 (Issue #1332): the
         # governor's start (2026-02-23) is printed directly as
         # the term's first day in the prefectural election
@@ -948,6 +958,16 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # construction in the evidence packet.
         "jp-local-350001": "2026-02-23",
         "jp-local-352039": "2025-11-13",
+        "jp-local-290009": "2023-05-03",
+        "jp-local-292010": "2025-07-31",
+        # Tottori cluster stage 1 (Issue #1317): the governor's
+        # start (2023-04-13) is printed directly as the term's
+        # first day in the prefectural election commission's
+        # term-expiry list; the mayor's start (2026-04-15) is
+        # stated directly in the mayor's official inauguration
+        # greeting ("from 15 April 2026").
+        "jp-local-310000": "2023-04-13",
+        "jp-local-312010": "2026-04-15",
         # Kofu City's start (2023-02-02) is the day after the
         # previous term's expiry (2023-02-01) under the
         # Article 259 proviso; the expiry is stated on the

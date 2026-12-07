@@ -5173,6 +5173,113 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-jp-local-410000-executive-2023-01-11",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-410000-executive-2023-01-11",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "佐賀県知事は山口祥義で、現在3期目。",
+        "source_ids": [
+          "saga-pref-governor-profile",
+          "saga-pref-governor-term-federation-list"
+        ],
+        "location_note": "県公式「知事プロフィール」の経歴欄および都道府県選挙管理委員会連合会「知事一覧」の佐賀県行。",
+        "decision": "accepted",
+        "review_note": "県公式は「平成27年1月、佐賀県知事に就任。現在3期目」と印字し、連合会一覧も就任回数3を示す。氏名の公式表記（山口 祥義）は連合会一覧で確認した。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期の知事選挙は2022年12月18日に執行され、山口祥義が195,907票で当選した。",
+        "source_ids": [
+          "saga-pref-governor-election-2022-tally",
+          "saga-pref-governor-term-federation-list"
+        ],
+        "location_note": "総務省「佐賀県知事選挙 選挙結果調」の表紙および候補者別得票数の欄。",
+        "decision": "accepted",
+        "review_note": "結果調は佐賀県選挙管理委員会の報告に基づく確定集計。候補者得票の合計195,907＋22,257＝218,164が有効投票数と一致し、無効投票3,186・投票総数221,350・投票者数221,351（持ち帰り・その他1）・投票率33.28%も相互に整合する（検算済み）。連合会の知事一覧も同日・同得票を印字する。"
+      },
+      {
+        "field": "term_start",
+        "statement": "現任期の開始日は2023年1月11日（前任期満了日の翌日からの構成）。",
+        "source_ids": [
+          "saga-pref-governor-term-federation-list",
+          "saga-pref-governor-profile"
+        ],
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」の佐賀県行（任期満了日）および県公式「知事プロフィール」の経歴欄。",
+        "decision": "accepted",
+        "review_note": "開始日を直接印字する公式文書は確認できなかったため構成として記録する。前任期（2期目）は2019年1月11日開始・2023年1月10日満了の4年任期であり、2022年12月18日の選挙は任期満了に伴う選挙である。公職選挙法第259条ただし書により任期は前任者の任期満了日の翌日2023年1月11日に起算される。連合会一覧が現任期の満了日を2027年1月10日と印字することはこの起算と整合する。直接印字の裏取りは #706 の申し送りとする。"
+      },
+      {
+        "field": "term_end",
+        "statement": "現任期の満了日は2027年1月10日。",
+        "source_ids": [
+          "saga-pref-governor-term-federation-list"
+        ],
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」の佐賀県行。",
+        "decision": "accepted",
+        "review_note": "連合会一覧は佐賀県知事の任期満了日を令和9年1月10日（2027年1月10日）と直接印字する。任期満了に伴う次期知事選挙は2026年12月20日投開票で進行中だが、当選者の新任期は選挙後の更新サイクルで別途登録する（本登録は現任期のみ）。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2023年1月11日）を直接印字する公式文書（当選証書の付与日や県公報の告示等）は未確認であり、構成値として記録した。#706で追跡する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-jp-local-412015-executive-2025-10-23",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-412015-executive-2025-10-23",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "佐賀市長は坂井英隆で、現在2期目。",
+        "source_ids": [
+          "saga-city-mayor-press-conference-2025-10",
+          "saga-city-election-commission-2025-winner"
+        ],
+        "location_note": "市公式「令和7年10月定例記者会見」（市長の部屋）の発言記録および市選挙管理委員会の会議資料。",
+        "decision": "accepted",
+        "review_note": "市長本人が2025年10月24日の定例記者会見で「本日は2期目の最初の記者会見となります」と発言し、2期目に入ったことが市公式に裏付けられる。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期の市長選挙は2025年10月19日執行予定であったが、立候補者が現職1人のため無投票となり、坂井英隆が再選された。",
+        "source_ids": [
+          "saga-city-election-commission-2025-no-vote",
+          "saga-city-election-commission-2025-winner"
+        ],
+        "location_note": "市選挙管理委員会の会議資料（令和7年10月12日開催分）の報告事項および同資料（令和7年10月20日開催分）の議事。",
+        "decision": "accepted",
+        "review_note": "2025年10月12日の選管会議資料は「令和7年10月19日執行の佐賀市長選挙は、立候補者が1人であったため無投票となった」と明記し、10月20日の選管は公職選挙法第101条の3に基づく当選人の告示を議事とした。当選証書は2025年10月21日に付与された。無投票のため得票数は存在せず、合成しない。election_dateには執行予定日2025年10月19日を用いる。"
+      },
+      {
+        "field": "term_start",
+        "statement": "現任期の開始日は2025年10月23日（前任期満了日の翌日からの構成）。",
+        "source_ids": [
+          "saga-city-mayor-press-conference-2025-10"
+        ],
+        "location_note": "市公式「令和7年10月定例記者会見」の市長発言。",
+        "decision": "accepted",
+        "review_note": "市長本人が「私は令和3年10月23日に着任してから昨日で4年が経ち」と発言しており、1期目の開始日は2021年10月23日、満了日は2025年10月22日である。2025年の選挙は任期満了に伴う選挙であり、公職選挙法第259条ただし書により2期目の任期は2025年10月23日に起算される（構成）。記者会見が2025年10月24日に「2期目の最初の記者会見」として開かれたこともこの起算と整合する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "現任期の満了日は2029年10月22日（4年任期の構成）。",
+        "source_ids": [
+          "saga-city-mayor-press-conference-2025-10"
+        ],
+        "location_note": "市公式「令和7年10月定例記者会見」の市長発言（1期目の着任日）からの構成。",
+        "decision": "accepted",
+        "review_note": "満了日を直接印字する公式文書は確認できなかったため、開始日2025年10月23日に4年の任期を加えた構成値2029年10月22日として記録する。議員名簿に印字される市議会議員の任期（2025年10月23日〜2029年10月22日）とも一致する。直接印字の裏取りは #706 の申し送りとする。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日・満了日を直接印字する公式文書（県公報・市公報の告示等）は未確認であり、構成値として記録した。#706で追跡する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-yamaguchi-pref-current-governor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-350001-executive-2026-02-23",

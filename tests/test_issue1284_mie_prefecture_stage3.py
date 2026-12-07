@@ -467,8 +467,8 @@ def test_bulletin_source_registered_from_the_official_pdf() -> None:
     # The bulletin source was registered at stage 1; stage 3
     # adds no catalog record (the shared ledger stays at 394).
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.104.0"
-    assert len(catalog["records"]) == 452
+    assert catalog["version"] == "0.105.0"
+    assert len(catalog["records"]) == 459
     by_id = {record["id"]: record for record in catalog["records"]}
     source = by_id[BULLETIN_ID]
     assert source["url"] == BULLETIN_URL

@@ -1,0 +1,71 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "県議会の議案一覧資料「令和8年度当初予算（案）について」の当初予算（案）の歳入表および県の財政状況公表資料（令和8年6月30日公表）の予算規模表。",
+    "review_note": "議案一覧資料は千円単位で印字され、歳入15款の合計が印字総額と一致することを検算した。成立後の財政状況公表資料も同額を印字する。議決（2026年3月16日、本会議で「原案可決」、賛成35・反対1）は県議会の採決結果で確認した。",
+    "source_ids": [
+     "saga-pref-budget-2026-bill-outline",
+     "saga-pref-assembly-2026-vote-results",
+     "saga-pref-fiscal-situation-2026"
+    ],
+    "statement": "2026年度当初予算の一般会計歳入総額は547,066,000千円。"
+   }
+  ],
+  "id": "evidence-saga-prefecture-2026-initial-budget-total-revenue",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "同議案一覧資料の歳入第1款県税の欄。",
+    "review_note": "議案一覧資料は千円単位で印字され、歳入15款の合計が総額と一致するため、県税の値も千円単位の確定値と判断した。成立後の財政状況公表資料でも当初県税額が示される。議決は甲第1号議案として2026年3月16日。",
+    "source_ids": [
+     "saga-pref-budget-2026-bill-outline",
+     "saga-pref-assembly-2026-vote-results",
+     "saga-pref-fiscal-situation-2026"
+    ],
+    "statement": "2026年度当初予算の県税は100,106,000千円。"
+   }
+  ],
+  "id": "evidence-saga-prefecture-2026-initial-budget-local-tax",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "同議案一覧資料の歳出表の合計欄。",
+    "review_note": "歳入総額と同額であることを議案一覧資料で確認した。議決は県議会の採決結果で確認した。",
+    "source_ids": [
+     "saga-pref-budget-2026-bill-outline",
+     "saga-pref-assembly-2026-vote-results",
+     "saga-pref-fiscal-situation-2026"
+    ],
+    "statement": "2026年度当初予算の一般会計歳出総額は547,066,000千円で、歳入総額と同額。"
+   }
+  ],
+  "id": "evidence-saga-prefecture-2026-initial-budget-total-expenditure",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record"
+ }
+]

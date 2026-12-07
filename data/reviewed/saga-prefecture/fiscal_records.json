@@ -1,0 +1,71 @@
+[
+ {
+  "account_type": "general",
+  "amount_yen": 547066000000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-410000-fiscal-2026-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "一般会計歳入総額",
+  "municipality_id": "jp-local-410000",
+  "note": "令和8年度当初予算の一般会計歳入総額。県議会の議案一覧資料「令和8年度当初予算（案）について」に一般会計総額547,066,000千円が千円単位で印字され、歳入15款（県税100,106,000千円・地方消費税清算金47,596,000千円・地方譲与税19,439,000千円・地方特例交付金5,309,000千円・地方交付税173,244,000千円・交通安全対策特別交付金190,738千円・分担金及び負担金1,756,924千円・使用料及び手数料5,963,539千円・国庫支出金62,977,603千円・財産収入856,543千円・寄附金1,646,924千円・繰入金27,408,245千円・繰越金100千円・諸収入55,167,384千円・県債45,404,000千円）の合計が同額と一致する（検算済み）。成立後の県の財政状況公表資料（令和8年6月30日公表、佐賀県公報第14842号）も同額を印字する。議案は甲第1号議案「令和8年度佐賀県一般会計予算」で、2026年3月16日の本会議で「原案可決」された（県議会「令和8年2月定例県議会採決結果」）。議員別表（定数37人、議長を除く36人）では賛成35・反対1。本予算は山口祥義知事が編成した当初予算である。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "saga-pref-budget-2026-bill-outline",
+   "saga-pref-assembly-2026-vote-results",
+   "saga-pref-fiscal-situation-2026"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 100106000000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-410000-fiscal-2026-local-tax",
+  "metric": "local_tax",
+  "metric_label": "一般会計県税",
+  "municipality_id": "jp-local-410000",
+  "note": "同議案一覧資料の第1款県税100,106,000千円。歳入15款の合計が一般会計総額と一致する（検算済み）。成立後の財政状況公表資料（令和8年6月30日公表）でも当初予算の県税額100,106,000千円が示され、裏付けられる。議決は甲第1号議案として2026年3月16日に「原案可決」（賛成35・反対1）。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "saga-pref-budget-2026-bill-outline",
+   "saga-pref-assembly-2026-vote-results",
+   "saga-pref-fiscal-situation-2026"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "general",
+  "amount_yen": 547066000000,
+  "confidence": "high",
+  "fiscal_year": 2026,
+  "id": "jp-local-410000-fiscal-2026-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "一般会計歳出総額",
+  "municipality_id": "jp-local-410000",
+  "note": "同議案一覧資料の歳出総額で、歳入総額と同額の547,066,000千円。議決は甲第1号議案として2026年3月16日（「原案可決」、賛成35・反対1）。",
+  "period_end": "2027-03-31",
+  "period_start": "2026-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "saga-pref-budget-2026-bill-outline",
+   "saga-pref-assembly-2026-vote-results",
+   "saga-pref-fiscal-situation-2026"
+  ],
+  "stage": "initial_budget",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]
