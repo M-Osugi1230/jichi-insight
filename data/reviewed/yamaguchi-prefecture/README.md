@@ -139,3 +139,62 @@ prefectural assembly is checked at stage 4.
   search is recorded as no_stable_primary_source_found
   with no nonexistence claim, and the issuance question is
   re-checked at stage 3.
+
+## Stage 2 (Issue #1332): the plan's twenty Ishin projects and outcome indicators
+
+Stage 2 registers the current plan itself: the twenty Ishin
+projects of Chapter 5 of the Yamaguchi Mirai Ishin Plan
+(FY2022-FY2026) as projects, with all 72 priority measures
+recorded in full in each project's purpose, and the appendix
+outcome-indicator list registered as KPIs in full. The plan
+book is published as split PDFs; the registration rests on
+the Chapter 5 overview (book pp.75-80), the three Chapter 5
+pillar volumes and the appendix (book pp.351-365, indicator
+list at pp.352-359), all cross-checked against the rendered
+pages. The appendix prints 115 numbered indicators
+(35 Sangyo Ishin, 18 Daikoryu Ishin, 62 Seikatsu Ishin -
+the same split the prefecture's progress management
+publishes) plus 18 re-listings of indicators under a second
+project, 133 listings in total; printed No.37 covers two
+lines (Yamaguchi-Ube Airport domestic and international
+services), so the KPI registration is 134 records. Baselines
+and targets are the plan book's printed current and FY2026
+values; the prefecture publishes no project-level budgets,
+so each project's single budget record documents that gap
+instead of inventing a figure, and no department is printed
+per project (the indicator list prints a data source per
+indicator, recorded in each KPI's definition).
+
+Unlike Shimane, Yamaguchi publishes a per-indicator
+progress grade: the FY2025 progress management (policy
+evaluation, September 2025) gives, for all 115 indicators,
+the latest actual value and the prefecture's own star grade
+(5 to 1; one indicator, the housing earthquake-resistance
+rate, is unpublished). The registration therefore carries
+the actuals and converts the prefecture's grades into the
+site's assessment scale (5 = achieved, 4 = mostly_achieved,
+3 = in_progress, 2 = partially_achieved, 1 = not_achieved,
+unpublished = not_assessable), documented in every KPI
+definition; the assessments are the prefecture's, converted,
+not the site's own judgement. Two print discrepancies are
+recorded rather than silently resolved: the progress
+document prints indicator No.91's baseline as 267 people
+against the plan book's 266 (the plan book governs), and it
+renames No.3 to "水中ロボット関連プロジェクト化件数（累計）"
+against the plan book's "水中次世代モビリティ関連プロジェクト化件数（累計）"
+(the plan book's name is registered).
+
+The successor plan (Yamaguchi Mirai Yakushin Plan,
+FY2026-FY2030) is not registered: its draft was presented
+on 25 November 2026 (stage 1's plan review printed the year
+as 2025; corrected at this stage against the prefecture's
+meeting reports and the governor's 23 October 2026 press
+conference, which already cites the draft framework's
+twelve "growth and security projects"), public comments
+follow in December 2026, a final draft is planned for
+February 2027 and adoption by March 2027. FY2026 therefore
+sits in both plans' periods; when the successor is adopted
+it will be registered as a separate plan identity, and the
+current plan's records will not be rewritten. Governor's
+promises are not linked yet (related_promise_ids are
+empty): the gazette promises are registered at stage 3.

@@ -1,0 +1,2246 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト①「新たな価値を創造する産業DXプロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された8件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「新たな価値を創造する産業DXプロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは8件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj01-industry-dx",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。",
+   "成果指標No.3は進行管理資料で「水中ロボット関連プロジェクト化件数（累計）」と表記が変わっている。計画の改定として扱うかは次回の計画更新時に確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj01-industry-dx",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト②「未来へ挑戦するグリーン成長プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された4件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「未来へ挑戦するグリーン成長プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは4件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj02-green-growth",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj02-green-growth",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト③「時代を勝ち抜く産業力強化プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された5件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「時代を勝ち抜く産業力強化プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは5件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj03-industrial-strength",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj03-industrial-strength",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト④「中堅・中小企業の「底力」発揮プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された11件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「中堅・中小企業の「底力」発揮プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは11件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj04-sme-power",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj04-sme-power",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑤「強い農林水産業育成プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された14件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「強い農林水産業育成プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは14件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-sangyo",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj05-agri-forestry-fisheries",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj05-agri-forestry-fisheries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑥「交流拡大による活力創出プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された5件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「交流拡大による活力創出プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-daikoryu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは5件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj06-exchange-vitality",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。",
+   "成果指標No.37は計画書で1番号に国内定期便と国際便の2行が掲げられるため行ごとに2件登録した。県の進行管理も2行で進捗を管理している。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj06-exchange-vitality",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑦「新たな観光県やまぐち創造プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された7件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「新たな観光県やまぐち創造プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-daikoryu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは7件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj07-tourism-creation",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj07-tourism-creation",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑧「国内外での市場拡大プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された4件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「国内外での市場拡大プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-daikoryu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは4件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj08-market-expansion",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj08-market-expansion",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑨「新たな人の流れ創出・拡大プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された4件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「新たな人の流れ創出・拡大プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-daikoryu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは4件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-daikoryu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj09-new-people-flow",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj09-new-people-flow",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑩「結婚、妊娠・出産、子育て応援プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された6件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「結婚、妊娠・出産、子育て応援プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは6件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj10-marriage-childcare",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj10-marriage-childcare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑪「「やまぐち働き方改革」推進プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された5件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「「やまぐち働き方改革」推進プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは5件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj11-work-style-reform",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj11-work-style-reform",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑫「次代につなげる持続可能な社会づくり推進プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された3件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「次代につなげる持続可能な社会づくり推進プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは3件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj12-sustainable-society",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj12-sustainable-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑬「豊かで利便性に優れた暮らしづくり推進プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された9件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「豊かで利便性に優れた暮らしづくり推進プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは9件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj13-rich-living",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj13-rich-living",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑭「新たな時代の人づくり推進プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された9件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「新たな時代の人づくり推進プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは9件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj14-people-development",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj14-people-development",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑮「誰もがいきいきと輝く地域社会実現プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された12件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「誰もがいきいきと輝く地域社会実現プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは12件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj15-inclusive-society",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj15-inclusive-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑯「安心を支える医療と介護の充実・強化プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された5件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「安心を支える医療と介護の充実・強化プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは5件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj16-medical-care",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。",
+   "成果指標No.91の現状値は計画書266人・進行管理資料267人と1人の差異がある。本登録は計画書の印字を正とした。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj16-medical-care",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑰「生涯を通じた健康づくり推進プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された5件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「生涯を通じた健康づくり推進プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは5件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj17-health-promotion",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。",
+   "成果指標No.106（住宅の耐震化率）は進行管理で実績値が未公表のためassessmentはnot_assessable。公表後に実績値を追加する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj17-health-promotion",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑱「災害に強い県づくり推進プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された9件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「災害に強い県づくり推進プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは9件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj18-disaster-resilient",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj18-disaster-resilient",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑲「暮らしの安心・安全確保プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された5件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「暮らしの安心・安全確保プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは5件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj19-safety-security",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj19-safety-security",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の構成（冊子76〜79頁）および本プロジェクトの章冒頭",
+    "review_note": "「成果指標一覧」はプロジェクトごとに対応づけられ、計画の構造の中心は維新プロジェクトであり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "登録単位は維新プロジェクト⑳「人口減少を克服する地域づくり推進プロジェクト」とし、その配下の重点施策をプロジェクトの目的に全件記録し、資料編「成果指標一覧」に本プロジェクトの成果指標として印字された4件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "やまぐち未来維新プラン 計画書第5章のプロジェクト見出し",
+    "review_note": "計画書の印字どおり。プロジェクトの番号順は計画書の目次・第5章冒頭の一覧で確認した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "維新プロジェクトの正式名称は計画書の見出しどおり「人口減少を克服する地域づくり推進プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "やまぐち未来維新プラン 計画書第5章冒頭の「20の維新プロジェクト・72の重点施策」（冊子76頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro"
+    ],
+    "statement": "維新プロジェクトは20件で、その全件を登録対象とした。重点施策は計画全体で72件であり、各プロジェクトの配下分を目的に全件記録した。後継計画「やまぐち未来躍進プラン」は素案段階のため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "やまぐち未来維新プラン 計画書第5章の本プロジェクトの章冒頭のリード文と重点施策の一覧（冊子76〜79頁）",
+    "review_note": "リード文は計画書第5章本文の印字を引用した（脚注の用語解説は除いた）。重点施策名は第5章冒頭の一覧の印字どおり。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu"
+    ],
+    "statement": "プロジェクトのリード文は計画書第5章本文の章冒頭の印字を引用し、重点施策の一覧は第5章冒頭の構成一覧で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "やまぐち未来維新プラン 計画書第5章および資料編「成果指標一覧」の記載",
+    "review_note": "計画書はプロジェクト単位の担当部局を印字していない（指標ごとにデータ出所等が印字されるのみで、各KPIの定義に記録した）。推測で補っていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix"
+    ],
+    "statement": "計画書にプロジェクト単位の担当部局の印字がないため、responsible_departmentはnullとした。指標ごとのデータ出所等は各KPIの定義に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "やまぐち未来維新プラン 計画書および県予算の公表形式",
+    "review_note": "県の予算は事業単位で編成・公表され、計画のプロジェクト単位の金額は存在しない。",
+    "source_ids": [
+     "yamaguchi-pref-plan"
+    ],
+    "statement": "やまぐち未来維新プランは維新プロジェクト単位の予算額・決算額を公表していないため、金額はnullとし、その旨をbudget_recordsのnoteに記録した。金額は推測で補わない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和7年度進行管理（政策評価）と参考資料「成果指標の進捗状況」",
+    "review_note": "県の評価は指標単位であり、プロジェクト単位の総合評価は公表されていない。",
+    "source_ids": [
+     "yamaguchi-pref-plan-progress-page",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "県は維新プロジェクト単位の総合評価を公表していないため、official_evaluationのratingはnullとした。県の進行管理は指標ごとに進捗状況（★5〜★1）を公表しており、KPIのassessmentはその換算値である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "やまぐち未来維新プラン 資料編「成果指標一覧」（冊子352〜359頁）と令和7年度進行管理「成果指標の進捗状況」",
+    "review_note": "件数は計画書第5章冒頭の「115の成果指標」および進行管理資料の維新別内訳（産業維新35・大交流維新18・生活維新62）と突合した。再掲は正規掲載先を各KPIの定義に明記した。",
+    "source_ids": [
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本プロジェクトのKPIは4件で、資料編「成果指標一覧」の本プロジェクトへの掲載（番号付き指標と再掲）の全件である。現状値・目標値は計画書の印字どおり、実績値と進捗状況は令和7年度進行管理の公表値によった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書（第5章・資料編）、令和7年度進行管理資料",
+    "review_note": "数値・構造は計画書の実物でのみ確定し、テキスト抽出は冊子のレンダリング画像で目視確認を併用した。",
+    "source_ids": [
+     "yamaguchi-pref-plan",
+     "yamaguchi-pref-plan-book-ch5-intro",
+     "yamaguchi-pref-plan-book-ch5-seikatsu",
+     "yamaguchi-pref-plan-appendix",
+     "yamaguchi-pref-plan-progress-r7"
+    ],
+    "statement": "本登録は県の公式ページと計画書の分割PDF（第5章・資料編）、令和7年度進行管理資料のみに基づく。後継計画の素案など計画書以外の資料で現行計画の値を上書きしていない。"
+   }
+  ],
+  "id": "evidence-jp-local-350001-project-2022-proj20-regional-revitalization",
+  "open_questions": [
+   "後継計画「やまぐち未来躍進プラン」（2026年度〜2030年度）が策定されたら（2027年3月までの予定）、別個の計画として登録し、2026年度の重複を明示する。",
+   "維新プロジェクト単位の予算額は県が公表していないため、金額の接続は県の事業単位の予算公表との対応づけが別途必要。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-350001-project-2022-proj20-regional-revitalization",
+  "subject_type": "project"
+ }
+]
