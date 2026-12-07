@@ -140,3 +140,81 @@ prefectural assembly is checked at stage 4.
   located as the Wayback Machine's capture of the official
   URL taken during the election period (15 April 2025), so
   the mayor's search is also source_registered.
+
+## Stage 2 (Issue #1318): the plan's basic goals, policies, measures and KPIs
+
+Stage 2 registers the Second Shimane Sousei Plan's policy
+structure as projects: the plan's eight basic goals, each
+with the "main KPIs by measure" of the plan's official KPI
+list (FY2026 revised edition, March 2026) - 311 KPI
+listings in total (per goal: 47, 10, 52, 45, 38, 60, 25,
+34). The eight goals sit under the plan's three pillars
+(Part 1, a comprehensive strategy to overcome population
+decline: goals I-IV; Part 2, enriching the services that
+support daily life: goals V-VI; Part 3, building a safe
+and secure land: goals VII-VIII). All 22 policies and all
+70 measures are recorded in full in each goal project's
+purpose; they are not separate registration units,
+because the registration unit follows the plan's own
+structure, whose centre is the basic goal, and the KPI
+list attaches its indicators to the measures under each
+goal. The measures' directions and the individual
+programmes under them (554 programmes prefecture-wide)
+are the annual-management layer, and the plan's requests
+to the national government are not prefectural measures;
+neither is a registration target at this stage.
+
+One correction to stage 1: the stage-1 plan review listed
+the basic goals in the order III "increasing the people
+who create Shimane", IV "creating a rich society",
+V "supporting healthy living", VI "protecting and growing
+the regions". The plan book's table of contents and
+chapter headings - and the KPI list and the FY2026
+measure evaluations alike - print III "protecting and
+growing the regions", IV "increasing the people who
+create Shimane", V "supporting healthy living" and
+VI "creating a rich society". Stage 2 registers the goals
+in the plan book's order and corrects the plan review
+statement accordingly, with the correction recorded in
+its review note.
+
+Each KPI's baseline is the FY2024 actual value printed in
+the list (the plan period starts in FY2025, so the list
+prints no FY2024 target; cells printed as a dash have no
+published actual and their baselines are marked
+not_published - 27 listings), and its target is the
+printed FY2029 target, the plan's final year; the
+year-by-year targets for FY2025-FY2029 are recorded in
+each KPI's definition exactly as printed, including the
+three listings whose targets are printed only for some
+years. One measure's page (women's participation) prints
+an FY2023 actual column alongside FY2024; those FY2023
+values are recorded in the definitions, and the baseline
+stays the FY2024 actual for consistency. The FY2026
+revised edition revised the targets of six indicators
+(eleven listings, all marked "revised upward in February
+FY2026" in the list's notes column); the revised values
+are registered, and the pre-revision FY2029 targets and
+the printed reasons are recorded in the definitions. The
+comprehensive strategy's long-term numerical targets - a
+total fertility rate of 2.07 by 2035 and balanced social
+migration by 2030 - are not part of the "main KPIs by
+measure" list and are therefore not registered as KPIs;
+they are recorded in the pillar-1 projects' purposes and
+in the plan review.
+
+The prefecture evaluates every measure each year in its
+published measure evaluations (narrative achievements and
+issues, with each KPI's status shown as target-versus-
+actual charts), but it publishes no per-indicator
+progress grade and no goal-level overall rating. Every
+KPI is therefore registered with assessment
+not_assessable and no actual values beyond the FY2024
+baseline, and the absence of a rating is recorded in each
+project's official evaluation note rather than filled in.
+Goal-level budgets and single responsible departments
+are not published for the goals and are left unregistered
+rather than estimated. The KPI total of 311 listings
+agrees with the prefecture's own count in the FY2026
+measure evaluations ("311 main KPIs across the 70
+measures").
