@@ -1,0 +1,422 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "冊子47頁の章末KPI表および冊子88頁の分野別一覧",
+    "review_note": "KPI表が章単位で印字される以上、項目単位では本文表と分野別一覧で帰属が食い違う指標が生じるため、章を登録単位とした。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "登録単位は第Ⅰ章「豊かな自然でのびのび鳥取らしく生きる」とした。戦略のKPI表は章末に章単位で印字され、KPIが帰属する最上位の政策単位は章であるため、項目・区分は登録単位とせず、目的（purpose）に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "冊子PDF第2分冊の第Ⅰ章の見出し",
+    "review_note": "章の見出しとテーマ表記は冊子の印字どおり。",
+    "source_ids": [
+     "tottori-pref-strategy-part1",
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "章の正式な見出しは「豊かな自然でのびのび鳥取らしく生きる」であり、テーマ表記は「鳥取＋ism」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "戦略冊子全体（第1分冊・第2分冊）",
+    "review_note": "選定による抽出は行っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-page",
+     "tottori-pref-strategy-part1",
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "選定による抽出は行わず、母集団である4つの章の全てを計画の掲載順に登録した。金額順・規模順では選んでいない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "冊子PDF第2分冊の第Ⅰ章の取組施策",
+    "review_note": "項目・区分・取組の方向性は冊子の印字どおりに転記した。具体的施策は実施レイヤーとして件数のみを記録した。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "本章の項目は3件、区分は11件、取組の方向性は29件を目的（purpose）に全件記録した。具体的施策は129件が印字されているが、実施レイヤーであるため件数のみを記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "戦略冊子全体",
+    "review_note": "担当部局を推測で補っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "戦略冊子には章・項目単位の担当部局が印字されておらず、未登録のままである。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "戦略冊子全体",
+    "review_note": "章単位の金額を推測で補っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "戦略は章単位の予算額・決算額を公表していないため、金額なしの予算レコードでその旨を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "県公式の総合戦略ページおよび地方創生関連ページ（2026年12月7日確認）",
+    "review_note": "前計画の進捗公表をもって現行戦略の評価公表とは扱っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-page"
+    ],
+    "statement": "現行戦略について、県が指標ごとの進捗評価区分を公表している資料は確認できなかった。戦略本文は鳥取創生チーム会議で毎年検証する旨を記載するが、指標別の進捗・評価の公表はないため、章単位の公式評価は未登録とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "冊子47頁の章末KPI表と冊子88頁の分野別一覧の突合",
+    "review_note": "章末表と分野別一覧の両方で値が一致することを確認した。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "本章のKPIは15件を登録した。策定時値・目標値は章末KPI表の印字どおりとし、巻末の分野別一覧とも突合した。全件について県の進捗評価区分の公表がないため、評価区分はnot_assessableとし、実績値は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "冊子PDF第2分冊の章末KPI表と分野別一覧の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。県議会常任委員会（2024年1月19日）で県側が「全部で36個のKPI」と説明しているが、戦略実物の印字は44件であり、実物を正とした。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "抽出は各章末のKPI表から行い、指標名・策定時値・目標値を冊子の印字で確認し、巻末の分野別一覧（13分野）と全件突合した。戦略全体のKPIは44件（章別に15・17・9・3件）で両表とも一致した。"
+   }
+  ],
+  "id": "evidence-jp-local-310000-project-2024-chapter01-nature-ism",
+  "open_questions": [
+   "県が現行戦略の進捗・評価（指標ごとの実績値・評価区分）を公表した時点で、KPIの実績値と評価区分を更新する。現時点では指標別の進捗公表は確認できていない。",
+   "章単位の予算額は県の公表資料に章と対応づけて掲載されておらず、未登録のままである。担当部局は戦略冊子に章・項目単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-310000-project-2024-chapter01-nature-ism",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "冊子70頁の章末KPI表および冊子88頁の分野別一覧",
+    "review_note": "KPI表が章単位で印字される以上、項目単位では本文表と分野別一覧で帰属が食い違う指標が生じるため、章を登録単位とした。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "登録単位は第Ⅱ章「人々の絆が結ばれた鳥取のまちに住む」とした。戦略のKPI表は章末に章単位で印字され、KPIが帰属する最上位の政策単位は章であるため、項目・区分は登録単位とせず、目的（purpose）に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "冊子PDF第2分冊の第Ⅱ章の見出し",
+    "review_note": "章の見出しとテーマ表記は冊子の印字どおり。",
+    "source_ids": [
+     "tottori-pref-strategy-part1",
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "章の正式な見出しは「人々の絆が結ばれた鳥取のまちに住む」であり、テーマ表記は「鳥取＋住む」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "戦略冊子全体（第1分冊・第2分冊）",
+    "review_note": "選定による抽出は行っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-page",
+     "tottori-pref-strategy-part1",
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "選定による抽出は行わず、母集団である4つの章の全てを計画の掲載順に登録した。金額順・規模順では選んでいない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "冊子PDF第2分冊の第Ⅱ章の取組施策",
+    "review_note": "項目・区分・取組の方向性は冊子の印字どおりに転記した。具体的施策は実施レイヤーとして件数のみを記録した。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "本章の項目は3件、区分は18件、取組の方向性は48件を目的（purpose）に全件記録した。具体的施策は183件が印字されているが、実施レイヤーであるため件数のみを記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "戦略冊子全体",
+    "review_note": "担当部局を推測で補っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "戦略冊子には章・項目単位の担当部局が印字されておらず、未登録のままである。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "戦略冊子全体",
+    "review_note": "章単位の金額を推測で補っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "戦略は章単位の予算額・決算額を公表していないため、金額なしの予算レコードでその旨を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "県公式の総合戦略ページおよび地方創生関連ページ（2026年12月7日確認）",
+    "review_note": "前計画の進捗公表をもって現行戦略の評価公表とは扱っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-page"
+    ],
+    "statement": "現行戦略について、県が指標ごとの進捗評価区分を公表している資料は確認できなかった。戦略本文は鳥取創生チーム会議で毎年検証する旨を記載するが、指標別の進捗・評価の公表はないため、章単位の公式評価は未登録とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "冊子70頁の章末KPI表と冊子88頁の分野別一覧の突合",
+    "review_note": "章末表と分野別一覧の両方で値が一致することを確認した。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "本章のKPIは17件を登録した。策定時値・目標値は章末KPI表の印字どおりとし、巻末の分野別一覧とも突合した。全件について県の進捗評価区分の公表がないため、評価区分はnot_assessableとし、実績値は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "冊子PDF第2分冊の章末KPI表と分野別一覧の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。県議会常任委員会（2024年1月19日）で県側が「全部で36個のKPI」と説明しているが、戦略実物の印字は44件であり、実物を正とした。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "抽出は各章末のKPI表から行い、指標名・策定時値・目標値を冊子の印字で確認し、巻末の分野別一覧（13分野）と全件突合した。戦略全体のKPIは44件（章別に15・17・9・3件）で両表とも一致した。"
+   }
+  ],
+  "id": "evidence-jp-local-310000-project-2024-chapter02-community",
+  "open_questions": [
+   "県が現行戦略の進捗・評価（指標ごとの実績値・評価区分）を公表した時点で、KPIの実績値と評価区分を更新する。現時点では指標別の進捗公表は確認できていない。",
+   "章単位の予算額は県の公表資料に章と対応づけて掲載されておらず、未登録のままである。担当部局は戦略冊子に章・項目単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-310000-project-2024-chapter02-community",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "冊子83頁の章末KPI表および冊子88頁の分野別一覧",
+    "review_note": "KPI表が章単位で印字される以上、項目単位では本文表と分野別一覧で帰属が食い違う指標が生じるため、章を登録単位とした。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "登録単位は第Ⅲ章「幸せを感じながら鳥取の時を楽しむ」とした。戦略のKPI表は章末に章単位で印字され、KPIが帰属する最上位の政策単位は章であるため、項目・区分は登録単位とせず、目的（purpose）に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "冊子PDF第2分冊の第Ⅲ章の見出し",
+    "review_note": "章の見出しとテーマ表記は冊子の印字どおり。",
+    "source_ids": [
+     "tottori-pref-strategy-part1",
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "章の正式な見出しは「幸せを感じながら鳥取の時を楽しむ」であり、テーマ表記は「鳥取＋rhythm」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "戦略冊子全体（第1分冊・第2分冊）",
+    "review_note": "選定による抽出は行っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-page",
+     "tottori-pref-strategy-part1",
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "選定による抽出は行わず、母集団である4つの章の全てを計画の掲載順に登録した。金額順・規模順では選んでいない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "冊子PDF第2分冊の第Ⅲ章の取組施策",
+    "review_note": "項目・区分・取組の方向性は冊子の印字どおりに転記した。具体的施策は実施レイヤーとして件数のみを記録した。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "本章の項目は3件、区分は6件、取組の方向性は23件を目的（purpose）に全件記録した。具体的施策は83件が印字されているが、実施レイヤーであるため件数のみを記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "戦略冊子全体",
+    "review_note": "担当部局を推測で補っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "戦略冊子には章・項目単位の担当部局が印字されておらず、未登録のままである。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "戦略冊子全体",
+    "review_note": "章単位の金額を推測で補っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "戦略は章単位の予算額・決算額を公表していないため、金額なしの予算レコードでその旨を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "県公式の総合戦略ページおよび地方創生関連ページ（2026年12月7日確認）",
+    "review_note": "前計画の進捗公表をもって現行戦略の評価公表とは扱っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-page"
+    ],
+    "statement": "現行戦略について、県が指標ごとの進捗評価区分を公表している資料は確認できなかった。戦略本文は鳥取創生チーム会議で毎年検証する旨を記載するが、指標別の進捗・評価の公表はないため、章単位の公式評価は未登録とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "冊子83頁の章末KPI表と冊子88頁の分野別一覧の突合",
+    "review_note": "章末表と分野別一覧の両方で値が一致することを確認した。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "本章のKPIは9件を登録した。策定時値・目標値は章末KPI表の印字どおりとし、巻末の分野別一覧とも突合した。全件について県の進捗評価区分の公表がないため、評価区分はnot_assessableとし、実績値は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "冊子PDF第2分冊の章末KPI表と分野別一覧の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。県議会常任委員会（2024年1月19日）で県側が「全部で36個のKPI」と説明しているが、戦略実物の印字は44件であり、実物を正とした。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "抽出は各章末のKPI表から行い、指標名・策定時値・目標値を冊子の印字で確認し、巻末の分野別一覧（13分野）と全件突合した。戦略全体のKPIは44件（章別に15・17・9・3件）で両表とも一致した。"
+   }
+  ],
+  "id": "evidence-jp-local-310000-project-2024-chapter03-rhythm",
+  "open_questions": [
+   "県が現行戦略の進捗・評価（指標ごとの実績値・評価区分）を公表した時点で、KPIの実績値と評価区分を更新する。現時点では指標別の進捗公表は確認できていない。",
+   "章単位の予算額は県の公表資料に章と対応づけて掲載されておらず、未登録のままである。担当部局は戦略冊子に章・項目単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-310000-project-2024-chapter03-rhythm",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "冊子87頁の章末KPI表および冊子88頁の分野別一覧",
+    "review_note": "KPI表が章単位で印字される以上、項目単位では本文表と分野別一覧で帰属が食い違う指標が生じるため、章を登録単位とした。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "登録単位は第Ⅳ章「デジタル技術を活用した行財政改革」とした。戦略のKPI表は章末に章単位で印字され、KPIが帰属する最上位の政策単位は章であるため、項目・区分は登録単位とせず、目的（purpose）に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "冊子PDF第2分冊の第Ⅳ章の見出し",
+    "review_note": "章の見出しとテーマ表記は冊子の印字どおり。",
+    "source_ids": [
+     "tottori-pref-strategy-part1",
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "章の正式な見出しは「デジタル技術を活用した行財政改革」であり、テーマ表記は置かれていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "戦略冊子全体（第1分冊・第2分冊）",
+    "review_note": "選定による抽出は行っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-page",
+     "tottori-pref-strategy-part1",
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "選定による抽出は行わず、母集団である4つの章の全てを計画の掲載順に登録した。金額順・規模順では選んでいない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "冊子PDF第2分冊の第Ⅳ章の取組施策",
+    "review_note": "項目・区分・取組の方向性は冊子の印字どおりに転記した。具体的施策は実施レイヤーとして件数のみを記録した。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "本章の項目は0件、区分は2件、取組の方向性は7件を目的（purpose）に全件記録した。具体的施策は24件が印字されているが、実施レイヤーであるため件数のみを記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "戦略冊子全体",
+    "review_note": "担当部局を推測で補っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "戦略冊子には章・項目単位の担当部局が印字されておらず、未登録のままである。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "戦略冊子全体",
+    "review_note": "章単位の金額を推測で補っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "戦略は章単位の予算額・決算額を公表していないため、金額なしの予算レコードでその旨を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "県公式の総合戦略ページおよび地方創生関連ページ（2026年12月7日確認）",
+    "review_note": "前計画の進捗公表をもって現行戦略の評価公表とは扱っていない。",
+    "source_ids": [
+     "tottori-pref-strategy-page"
+    ],
+    "statement": "現行戦略について、県が指標ごとの進捗評価区分を公表している資料は確認できなかった。戦略本文は鳥取創生チーム会議で毎年検証する旨を記載するが、指標別の進捗・評価の公表はないため、章単位の公式評価は未登録とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "冊子87頁の章末KPI表と冊子88頁の分野別一覧の突合",
+    "review_note": "章末表と分野別一覧の両方で値が一致することを確認した。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "本章のKPIは3件を登録した。策定時値・目標値は章末KPI表の印字どおりとし、巻末の分野別一覧とも突合した。全件について県の進捗評価区分の公表がないため、評価区分はnot_assessableとし、実績値は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "冊子PDF第2分冊の章末KPI表と分野別一覧の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。県議会常任委員会（2024年1月19日）で県側が「全部で36個のKPI」と説明しているが、戦略実物の印字は44件であり、実物を正とした。",
+    "source_ids": [
+     "tottori-pref-strategy-part2"
+    ],
+    "statement": "抽出は各章末のKPI表から行い、指標名・策定時値・目標値を冊子の印字で確認し、巻末の分野別一覧（13分野）と全件突合した。戦略全体のKPIは44件（章別に15・17・9・3件）で両表とも一致した。"
+   }
+  ],
+  "id": "evidence-jp-local-310000-project-2024-chapter04-digital-reform",
+  "open_questions": [
+   "県が現行戦略の進捗・評価（指標ごとの実績値・評価区分）を公表した時点で、KPIの実績値と評価区分を更新する。現時点では指標別の進捗公表は確認できていない。",
+   "章単位の予算額は県の公表資料に章と対応づけて掲載されておらず、未登録のままである。担当部局は戦略冊子に章・項目単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-310000-project-2024-chapter04-digital-reform",
+  "subject_type": "project"
+ }
+]
