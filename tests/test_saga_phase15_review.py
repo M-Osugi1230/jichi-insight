@@ -116,14 +116,20 @@ def test_saga_sources_match_the_reviewed_package():
 
 def test_saga_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    # Four records: the Phase 15 three plus the FY2026 local-tax
+    # record added at stage 1 (Issue #1333).
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
         assert record["value_status"] == "available"
         assert record["value"] is None
 
-    budget = next(record for record in records if record["fiscal_year"] == 2026)
+    budget = next(
+        record
+        for record in records
+        if record["id"] == "jp-local-412015-fiscal-2026-total-expenditure"
+    )
     assert budget["id"] == "jp-local-412015-fiscal-2026-total-expenditure"
     assert budget["amount_yen"] == 119_800_000_000
     assert budget["metric"] == "total_expenditure"
@@ -181,7 +187,9 @@ def test_saga_fiscal_records_match_budget_and_settlement_sources():
 
 def test_saga_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    # Four packets: the Phase 15 three plus the FY2026 local-tax
+    # packet added at stage 1 (Issue #1333).
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -191,6 +199,7 @@ def test_saga_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-412015-fiscal-2026-total-expenditure",
+        "jp-local-412015-fiscal-2026-local-tax",
         "jp-local-412015-fiscal-2024-total-revenue",
         "jp-local-412015-fiscal-2024-total-expenditure",
     }

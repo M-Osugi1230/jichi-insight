@@ -61,5 +61,26 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 34821000000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-412015-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-412015",
+    "note": "市公式『令和8年度当初予算の概要』（令和8年3月24日）の市税比較表および款別表に市税34,821百万円が百万円単位で印字され、内訳8項目（個人市民税13,861百万円・法人市民税2,795百万円・固定資産税13,884百万円・国有資産等交付金120百万円・軽自動車税843百万円・市たばこ税1,772百万円・入湯税15百万円・都市計画税1,531百万円）の合計が34,821百万円と一致する（検算済み）。Phase 15で登録済みの歳出総額119,800,000千円も同一資料・同一手法（百万円単位の公表値を千円単位へ換算）で登録されており、本レコードも同じ扱いとする。議案は第1号議案『令和8年度佐賀市一般会計予算』で、2026年3月24日に原案可決された（Phase 15登録済み）。なお、市公式「令和8年度上半期の予算の執行状況」の市税予算額348億2,159万円は9月30日時点の補正後予算額の可能性があるため当初予算の正本にしない。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "saga-budget-2026"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]

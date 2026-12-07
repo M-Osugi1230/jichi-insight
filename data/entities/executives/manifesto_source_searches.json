@@ -2607,5 +2607,56 @@
     ],
     "review_status": "reviewed",
     "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-saga-pref-2022",
+    "executive_term_id": "jp-local-410000-executive-2023-01-11",
+    "searched_at": "2026-12-07",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "no_stable_primary_source_found",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "saga-pref-governor-profile",
+      "saga-pref-governor-election-2022-tally",
+      "saga-pref-governor-term-federation-list",
+      "saga-pref-election-candidate-info-page"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "県選管の候補者関係情報ページは2026年執行の知事選挙のものに置き換わっており、2022年執行の知事選挙の選挙公報PDFは県公式サイトに現存しない。県選管が公報PDFを公式サイトで公開する運用であることは2026年選挙のページで確認できる。Wayback Machineのavailability照会では2022年公報の保存は確認できず、CDX照会は一時的に応答しなかった。国立国会図書館WARPにも到達できなかったため、現時点では安定した一次資料として登録できる公報原典は確認できない。候補者の政策資料が存在しないとは判定しない。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "Issue #706で、2022年知事選の選挙公報原典（県選管の旧ページのWayback Machine保存や国立国会図書館WARPの収集状況）の再探索を継続する。原典が確認できれば段階3で公約を登録する。"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-saga-city-2025",
+    "executive_term_id": "jp-local-412015-executive-2025-10-23",
+    "searched_at": "2026-12-07",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "no_stable_primary_source_found",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "saga-city-mayor-press-conference-2025-10",
+      "saga-city-election-commission-2025-no-vote",
+      "saga-city-election-commission-2025-winner"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2025年佐賀市長選挙は立候補者が現職1人のため無投票となったことが市選挙管理委員会の公式会議資料（令和7年10月12日開催分）に明記され、10月20日の選管で当選人の告示が行われた。無投票の選挙では選挙公報は発行されないため、現任期に対応する選挙公報は存在しない（公報なし＝無投票）。したがって本探索は公報原典なしとして記録する。候補者の政策資料（市長の公式発信等）が存在しないとは判定しない。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "現任期に対応する選挙公報は無投票のため発行されていない。次回市長選挙（投票が行われる場合）の公報は選挙後の更新サイクルで探索する。"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
   }
 ]

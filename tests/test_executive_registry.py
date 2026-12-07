@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 440
-    assert len({record["id"] for record in catalog["records"]}) == 440
+    assert len(catalog["records"]) == 447
+    assert len({record["id"] for record in catalog["records"]}) == 447
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 90
+    assert len(terms) == 92
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-410000",
+        "jp-local-412015",
         "jp-local-310000",
         "jp-local-312010",
         "jp-local-320005",
@@ -700,6 +702,22 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # construction is recorded in the evidence packet.
         "jp-local-320005": "2027-04-29",
         "jp-local-322016": "2029-04-23",
+        # Saga cluster stage 1 (Issue #1333): the governor's term
+        # end (2027-01-10) is stated directly in the federation of
+        # prefectural election commissions' governor list
+        # (令和9年1月10日). The mayor's term end (2029-10-22) is
+        # a construction in the Hokkaido sense: no official
+        # document prints the expiry directly, but the mayor's own
+        # statement at the city's official press conference fixes
+        # the first term's start (2021-10-23) and hence its expiry
+        # (2025-10-22), the 2025 election was a term-expiry
+        # election (uncontested, per the city election
+        # commission's official meeting materials), and Article
+        # 259's proviso plus the four-year term fix 2025-10-23 to
+        # 2029-10-22. The evidence packet records the full chain
+        # and the outstanding direct-print cross-check (#706).
+        "jp-local-410000": "2027-01-10",
+        "jp-local-412015": "2029-10-22",
         # Nara cluster stage 1 (Issue #1303): the governor's term
         # end (2027-05-02) is stated directly in the federation of
         # prefectural election commissions' governor list
@@ -918,6 +936,8 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # evidence packets.
         "jp-local-320005": "2023-04-30",
         "jp-local-322016": "2025-04-24",
+        "jp-local-410000": "2023-01-11",
+        "jp-local-412015": "2025-10-23",
         "jp-local-290009": "2023-05-03",
         "jp-local-292010": "2025-07-31",
         # Tottori cluster stage 1 (Issue #1317): the governor's

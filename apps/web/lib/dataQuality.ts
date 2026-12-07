@@ -178,6 +178,14 @@ import shimaneFiscalRecords from "../../../data/reviewed/shimane-prefecture/fisc
 import shimaneFiscalEvidence from "../../../data/reviewed/shimane-prefecture/evidence_packets.json";
 import shimaneSettlementRecords from "../../../data/reviewed/shimane-prefecture/settlement_records.json";
 import shimaneSettlementEvidence from "../../../data/reviewed/shimane-prefecture/settlement_evidence_packets.json";
+import sagaFiscalRecords from "../../../data/reviewed/saga-prefecture/fiscal_records.json";
+import sagaFiscalEvidence from "../../../data/reviewed/saga-prefecture/evidence_packets.json";
+import sagaSettlementRecords from "../../../data/reviewed/saga-prefecture/settlement_records.json";
+import sagaSettlementEvidence from "../../../data/reviewed/saga-prefecture/settlement_evidence_packets.json";
+import sagaCityFiscalRecords from "../../../data/reviewed/saga-city/fiscal_records.json";
+import sagaCityFiscalEvidence from "../../../data/reviewed/saga-city/evidence_packets.json";
+import sagaCitySettlementRecords from "../../../data/reviewed/saga-city/settlement_records.json";
+import sagaCitySettlementEvidence from "../../../data/reviewed/saga-city/settlement_evidence_packets.json";
 import matsueCityFiscalRecords from "../../../data/reviewed/matsue-city/fiscal_records.json";
 import matsueCitySettlementRecords from "../../../data/reviewed/matsue-city/settlement_records.json";
 import matsueCityFiscalEvidence from "../../../data/reviewed/matsue-city/evidence_packets.json";
@@ -391,6 +399,8 @@ const municipalityNames: Record<MunicipalityKey, string> = {
   "wakayama-prefecture": "和歌山県",
   "wakayama-city": "和歌山市",
   "shimane-prefecture": "島根県",
+  "saga-prefecture": "佐賀県",
+  "saga-city": "佐賀市",
   "matsue-city": "松江市",
   "tottori-prefecture": "鳥取県",
   "tottori-city": "鳥取市",
@@ -481,6 +491,8 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "wakayama-prefecture": [...wakayamaFiscalRecords, ...wakayamaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "wakayama-city": [...wakayamaCityFiscalRecords, ...wakayamaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "shimane-prefecture": [...shimaneFiscalRecords, ...shimaneSettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "saga-prefecture": [...sagaFiscalRecords, ...sagaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "saga-city": [...sagaCityFiscalRecords, ...sagaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "matsue-city": [...matsueCityFiscalRecords, ...matsueCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tottori-prefecture": [...tottoriFiscalRecords, ...tottoriSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tottori-city": [...tottoriCityFiscalRecords, ...tottoriCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -570,6 +582,8 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "wakayama-prefecture": [...wakayamaFiscalEvidence, ...wakayamaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "wakayama-city": [...wakayamaCityFiscalEvidence, ...wakayamaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "shimane-prefecture": [...shimaneFiscalEvidence, ...shimaneSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "saga-prefecture": [...sagaFiscalEvidence, ...sagaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "saga-city": [...sagaCityFiscalEvidence, ...sagaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "matsue-city": [...matsueCityFiscalEvidence, ...matsueCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tottori-prefecture": [...tottoriFiscalEvidence, ...tottoriSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tottori-city": [...tottoriCityFiscalEvidence, ...tottoriCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

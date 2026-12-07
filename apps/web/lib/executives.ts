@@ -154,6 +154,8 @@ const municipalityIdToKey = {
   "jp-local-300004": "wakayama-prefecture",
   "jp-local-302015": "wakayama-city",
   "jp-local-320005": "shimane-prefecture",
+  "jp-local-410000": "saga-prefecture",
+  "jp-local-412015": "saga-city",
   "jp-local-322016": "matsue-city",
   "jp-local-240001": "mie-prefecture",
   "jp-local-242012": "tsu-city",

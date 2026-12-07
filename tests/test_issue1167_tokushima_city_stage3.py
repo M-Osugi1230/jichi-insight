@@ -321,8 +321,8 @@ def test_every_promise_has_one_packet_with_provenance() -> None:
 
 def test_bulletin_source_record_points_at_the_official_record() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.103.0"
-    assert len(catalog["records"]) == 440
+    assert catalog["version"] == "0.104.0"
+    assert len(catalog["records"]) == 447
     bulletin = next(r for r in catalog["records"] if r["id"] == BULLETIN_ID)
     assert bulletin["municipality_key"] == "tokushima-city"
     assert bulletin["organization"].startswith("徳島市選挙管理委員会")

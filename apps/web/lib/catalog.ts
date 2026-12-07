@@ -47,6 +47,8 @@ import otsuCityFinanceCatalog from "../../../data/catalog/otsu_city_finance_sour
 import wakayamaFinanceCatalog from "../../../data/catalog/wakayama_prefecture_finance_sources.json";
 import wakayamaCityFinanceCatalog from "../../../data/catalog/wakayama_city_finance_sources.json";
 import shimaneFinanceCatalog from "../../../data/catalog/shimane_prefecture_finance_sources.json";
+import sagaFinanceCatalog from "../../../data/catalog/saga_prefecture_finance_sources.json";
+import sagaCityFinanceCatalog from "../../../data/catalog/saga_city_finance_sources.json";
 import matsueCityFinanceCatalog from "../../../data/catalog/matsue_city_finance_sources.json";
 import miePrefectureFinanceCatalog from "../../../data/catalog/mie_prefecture_finance_sources.json";
 import tsuCityFinanceCatalog from "../../../data/catalog/tsu_city_finance_sources.json";
@@ -145,6 +147,8 @@ export type MunicipalityKey =
   | "wakayama-prefecture"
   | "wakayama-city"
   | "shimane-prefecture"
+  | "saga-prefecture"
+  | "saga-city"
   | "matsue-city"
   | "tottori-prefecture"
   | "tottori-city";
@@ -696,6 +700,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
   },
+  "saga-prefecture": {
+    name: "佐賀県", type: "都道府県",
+    summary: "佐賀県施策方針2023（2023〜2026年度）、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、山口祥義知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "saga-city": {
+    name: "佐賀市", type: "中核市",
+    summary: "第3次佐賀市総合計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、坂井英隆市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
   "matsue-city": {
     name: "松江市", type: "中核市",
     summary: "松江市総合計画『MATSUE DREAMS 2030』、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、上定昭仁市長の現任期を確認します。",
@@ -770,6 +786,8 @@ export const sourceCatalog = [
   ...(wakayamaFinanceCatalog.records as SourceRecord[]),
   ...(wakayamaCityFinanceCatalog.records as SourceRecord[]),
   ...(shimaneFinanceCatalog.records as SourceRecord[]),
+  ...(sagaFinanceCatalog.records as SourceRecord[]),
+  ...(sagaCityFinanceCatalog.records as SourceRecord[]),
   ...(matsueCityFinanceCatalog.records as SourceRecord[]),
   ...(tottoriFinanceCatalog.records as SourceRecord[]),
   ...(tottoriCityFinanceCatalog.records as SourceRecord[]),

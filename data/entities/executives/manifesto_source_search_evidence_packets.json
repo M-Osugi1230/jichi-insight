@@ -3763,5 +3763,102 @@
       "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-saga-pref-2022",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-saga-pref-2022",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "公式選挙結果ページ、公式サイト検索、公式文書アーカイブ、一般ウェブ検索で確認した。",
+        "source_ids": [
+          "saga-pref-governor-profile",
+          "saga-pref-governor-election-2022-tally",
+          "saga-pref-governor-term-federation-list",
+          "saga-pref-election-candidate-info-page"
+        ],
+        "location_note": "県・市公式サイト、総務省の選挙結果調、都道府県選挙管理委員会連合会の知事一覧および選管会議資料を精査した。",
+        "decision": "accepted",
+        "review_note": "探索範囲は公式選挙結果ページ、公式サイト検索、公式文書アーカイブ、一般ウェブ検索。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "2022年知事選の選挙公報の安定した一次資料は確認できなかった。",
+        "source_ids": [
+          "saga-pref-governor-profile",
+          "saga-pref-governor-election-2022-tally",
+          "saga-pref-governor-term-federation-list",
+          "saga-pref-election-candidate-info-page"
+        ],
+        "location_note": "上記の確認済み出典。",
+        "decision": "accepted",
+        "review_note": "県選管の候補者関係情報ページは2026年選挙のものに置き換わり、2022年公報PDFは現存しない。Wayback Machineのavailability照会でも保存は確認できなかった。"
+      },
+      {
+        "field": "result_status",
+        "statement": "公報探索の結果はno_stable_primary_source_foundとした。",
+        "source_ids": [
+          "saga-pref-governor-profile",
+          "saga-pref-governor-election-2022-tally",
+          "saga-pref-governor-term-federation-list",
+          "saga-pref-election-candidate-info-page"
+        ],
+        "location_note": "上記の確認済み出典。",
+        "decision": "accepted",
+        "review_note": "県選管が公報PDFを公式サイトで公開する運用であることは2026年選挙のページで確認できるため、原典の再探索を継続する。"
+      }
+    ],
+    "open_questions": [
+      "2022年知事選の選挙公報原典のWayback Machine・WARPでの保存状況は、CDX照会が一時的に応答しなかったため完全には確認できていない。#706で再探索する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-saga-city-2025",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-saga-city-2025",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "公式選挙結果ページ、公式サイト検索、公式文書アーカイブ、一般ウェブ検索で確認した。",
+        "source_ids": [
+          "saga-city-mayor-press-conference-2025-10",
+          "saga-city-election-commission-2025-no-vote",
+          "saga-city-election-commission-2025-winner"
+        ],
+        "location_note": "県・市公式サイト、総務省の選挙結果調、都道府県選挙管理委員会連合会の知事一覧および選管会議資料を精査した。",
+        "decision": "accepted",
+        "review_note": "探索範囲は公式選挙結果ページ、公式サイト検索、公式文書アーカイブ、一般ウェブ検索。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "2025年市長選は無投票のため、現任期に対応する選挙公報は発行されていない。",
+        "source_ids": [
+          "saga-city-mayor-press-conference-2025-10",
+          "saga-city-election-commission-2025-no-vote",
+          "saga-city-election-commission-2025-winner"
+        ],
+        "location_note": "上記の確認済み出典。",
+        "decision": "accepted",
+        "review_note": "市選挙管理委員会の公式会議資料が無投票を明記しており、無投票の選挙では選挙公報は発行されない。"
+      },
+      {
+        "field": "result_status",
+        "statement": "公報探索の結果はno_stable_primary_source_found（公報なし＝無投票）とした。",
+        "source_ids": [
+          "saga-city-mayor-press-conference-2025-10",
+          "saga-city-election-commission-2025-no-vote",
+          "saga-city-election-commission-2025-winner"
+        ],
+        "location_note": "上記の確認済み出典。",
+        "decision": "accepted",
+        "review_note": "無投票の確定は市選管の公式記録に基づく。候補者の政策資料の不存在は判定していない。"
+      }
+    ],
+    "open_questions": [
+      "次回市長選挙で投票が行われた場合、その選挙公報を選挙後の更新サイクルで探索する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
