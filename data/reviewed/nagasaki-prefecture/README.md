@@ -137,3 +137,48 @@ prefectural assembly is checked at stage 4.
   search is recorded as no_stable_primary_source_found
   with no nonexistence claim, and the issuance question is
   re-checked at stage 3.
+
+Stage 2 (Issue #1346) registers the plan itself, in the document's own
+structure:
+
+- `../catalog/nagasaki_prefecture_project_sources.json` — the plan
+  landing page, the plan book split volumes (introduction, the five
+  pillar volumes, themes, regions, promotion and the appendix) and the
+  KPI basis documents (the twelve basic-strategy volumes and the
+  theme volume), each with its SHA-256.
+- `projects.json` / `project_kpis.json` /
+  `project_evidence_packets.json` — the 45 measures of the
+  Comprehensive Plan "Minna no Mirai-zu 2030" as 45 projects, in the
+  plan's own order (five pillars, twelve basic strategies). Each
+  project's purpose records the measure's stated aim （めざす姿） and
+  all of its project groups (144 in total).
+- 245 KPIs: every indicator sheet of the official KPI basis documents
+  for the twelve basic strategies — 67 measure-level outcome
+  indicators and 178 project-group indicators. The indicator set,
+  baselines and final targets were cross-checked in full against the
+  plan book's appendix indicator list （数値目標一覧， book pages
+  217-236) and matched; the two wording variants in measure names
+  (half-width "･" in two basis volumes) were unified to the plan
+  book's form. Baselines are the printed values (periods run from
+  FY2022 to FY2025, some printed as multi-year averages); 17
+  indicators print no baseline value (16 print a dash for a new
+  indicator and one defers to a sectoral plan to be formulated)
+  and are registered as unpublished baselines. All final targets are
+  published (target year FY2030 for all but three indicators, whose
+  printed target years are FY2029 and FY2028) and are registered.
+- FY2026 is the plan's first year, so no actuals and no prefectural
+  progress grades exist yet: every KPI carries an empty `actuals`
+  list and `not_assessable`, and each project's official evaluation
+  is unrecorded rather than invented. Actuals and the prefecture's
+  own grades will be registered when the progress-management
+  documents are published.
+- The theme chapter's indicators (29 sheets in the theme volume of
+  the KPI basis) belong to a cross-cutting reorganisation of the same
+  plan and are not registered at this stage; their existence and
+  count are recorded here and in the plan review.
+- Correction to the stage-1 text above: the plan book is 261 pages
+  in total (the strategy-and-measures chapters end at page 148,
+  followed by the theme chapter at pages 149-169, the regional
+  chapter at 170-210, the promotion chapter at 211-215 and the
+  appendix at 216-261), not 148 pages as the stage-1 identity
+  paragraph states.
