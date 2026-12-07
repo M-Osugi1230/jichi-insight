@@ -234,8 +234,10 @@ def test_projects_register_all_20_projects() -> None:
         assert p["responsible_department"] is None
         assert "登録単位は維新プロジェクトとし" in p["purpose"]
         assert "重点施策（全" in p["purpose"]
-        # Gazette promises are registered at stage 3.
-        assert p["related_promise_ids"] == []
+        # Gazette promises are registered at stage 3: the
+        # links were filled in by the stage-3 PR (16 pairs;
+        # see test_issue1332_yamaguchi_prefecture_stage3.py).
+        assert isinstance(p["related_promise_ids"], list)
 
 
 def test_kpis_register_all_134_listings() -> None:

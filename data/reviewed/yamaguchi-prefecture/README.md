@@ -198,3 +198,107 @@ it will be registered as a separate plan identity, and the
 current plan's records will not be rewritten. Governor's
 promises are not linked yet (related_promise_ids are
 empty): the gazette promises are registered at stage 3.
+
+## Stage 3 (Issue #1332): the governor's and the mayor's promises
+
+Stage 3 registers Governor Muraoka Tsugumasa's promises
+from the 2026 gubernatorial election bulletin and Yamaguchi
+City Mayor Ito Kazuki's promises from the 2025 mayoral
+election bulletin.
+
+### The governor's promises
+
+- Source and provenance: the bulletin is the printed-image
+  PDF published on the prefectural election commission's
+  special election site (the candidates' submitted
+  manuscripts printed as submitted). The special site closed
+  on 8 March 2026, but the bulletin PDFs (front and back)
+  are still served from the same domain; the front file
+  re-downloaded at stage 3 (1 page, 2,336,411 bytes,
+  SHA-256:
+  0e87a6f2c96af4a465170a2cdd78b281a6c83e74f746fc88bbef939b08c8bc5c)
+  is byte-identical to the stage-1 record and to the
+  Wayback Machine capture of election day (8 February
+  2026). The PDF carries no text layer, so the texts were
+  transcribed visually from the printed image and
+  re-checked against enlarged crops.
+- Registration unit: Governor Muraoka's panel (front page,
+  lower right) carries the headline "動かす力。守る力。
+  未来をつくる。", the tagline, the "growth" section (the
+  four boxes of the "four growth pillars" and the three
+  bullet items of the "中小企業を、守り、伸ばす" box under
+  the vertical banner "チカラを生み出す土台の強化"), the
+  "security" section (the four numbered "4つの安心"
+  boxes), an achievements list of five items for his three
+  terms, a photograph and a career summary. Following the
+  panel's own structure (the Shimane governor precedent),
+  the four pillar boxes, the three SME bullet items and
+  the four security boxes are one record each -- 11
+  records. The headline, tagline, section titles, the
+  vertical banner, the achievements list (past results),
+  the photograph and the career summary are not records;
+  the other two candidates' panels are separate panels on
+  the same page, and the back page carries only voting
+  information.
+- No item states a numeric goal, a deadline or a funding
+  method, so every record is a directional commitment, and
+  no official progress evaluation of the individual
+  bulletin items has been published (the prefecture's
+  progress management grades the plan's indicators, not
+  the bulletin items), so every record is not_assessable.
+- Project links: stage 2 registered the Yamaguchi Mirai
+  Ishin Plan's twenty Ishin projects, so all 11 promises
+  were linked bidirectionally (16 pairs), as inferred
+  links from the item and project wording; no official
+  mapping has been published.
+
+### The mayor's promises
+
+- Source and provenance: at stage 1 the 2025 mayoral
+  election bulletin could not be located (the city's
+  current pages, the election-period Wayback captures of
+  the city election commission's pages, the city site, web
+  search and election information sites were all checked),
+  and the search was recorded as
+  no_stable_primary_source_found, with the issuance itself
+  left undecided (the city does issue bulletins for city
+  assembly elections). At stage 3 the bulletin file was
+  located by listing the election-bulletin files on the
+  Senkyo Dot Com (Ichini Inc.) CDN through the Wayback
+  Machine CDX index by file name. The downloaded file
+  (1 page, 1,780,564 bytes, SHA-256:
+  ceb20e680aeabdbf5ba26a333fb2ec41a4eaed1e0a9c5a1af35e75e405b8e5dd)
+  has a SHA-1 digest identical to the Wayback CDX record
+  of the same file's election-period capture (24 October
+  2025, HTTP 200), and its masthead (令和7年10月26日執行
+  山口市長選挙 選挙公報, publisher: Yamaguchi City
+  election commission) confirms it is the commission's
+  bulletin itself: the mayoral bulletin was issued. The
+  registered URL is the CDN copy (the Fukuoka and Okayama
+  mayor precedents). The PDF carries a text layer, but the
+  registered texts were transcribed visually from the
+  printed image and cross-checked against the text layer
+  and enlarged crops.
+- Registration unit: Mayor Ito's panel (page 1, upper
+  left) carries the headline "市民を大切に。地域を大切に。",
+  a lead-in, the four numbered items of "新たなまちづくり
+  への挑戦" (title and body as one record each), the
+  slogan, the six circle-marked items of "新たな取組
+  （主なもの）", a small-print list of first-term
+  achievements, a photograph and the candidate name.
+  Following the panel's own structure (the Matsue mayor
+  and Shimane governor precedents), the four numbered
+  items and the six circle-marked items are one record
+  each -- 10 records. The headline, lead-in, slogan, the
+  achievements list (past results), the photograph and
+  the name are not records; the other candidate's panel
+  is a separate panel on the same page.
+- No item states a numeric goal, a deadline or a funding
+  method (the "10,000 people" in the fourth circle-marked
+  item is part of a project name, not a stated goal), so
+  every record is a directional commitment and
+  not_assessable.
+- Project links: none. The Second Yamaguchi City
+  Comprehensive Plan's projects are not registered on this
+  site (only the plan review is), so the promises stay
+  unlinked (the Nagano and Matsue mayor precedents).

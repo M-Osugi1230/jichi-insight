@@ -76,10 +76,10 @@ def test_matsue_mayor_stage3_promises():
     )
     readme = (REVIEWED / "README.md").read_text(encoding="utf-8")
 
-    assert len(promises) == 930
-    assert len(packets) == 930
-    assert len(reviews) == 73
-    assert len(review_packets) == 73
+    assert len(promises) == 951
+    assert len(packets) == 951
+    assert len(reviews) == 75
+    assert len(review_packets) == 75
 
     stage3 = [p for p in promises if p["executive_term_id"] == TERM_ID]
     assert [p["id"] for p in stage3] == PROMISE_IDS

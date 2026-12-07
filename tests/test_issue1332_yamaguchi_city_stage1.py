@@ -37,7 +37,12 @@ Determinations and their primary-source basis:
   mayoral bulletin was issued at all is unconfirmed; the
   manifesto source search is no_stable_primary_source_found
   with no nonexistence claim, and the issuance question is
-  re-checked at stage 3.
+  re-checked at stage 3. (Stage 3 update: the bulletin was
+  located on the Senkyo Dot Com CDN and verified against
+  its election-period Wayback capture, so the search is now
+  source_registered, the term carries the bulletin source,
+  and the mayor's ten promises are registered; see
+  test_issue1332_yamaguchi_city_stage3.py.)
 """
 
 import json
@@ -102,7 +107,11 @@ def test_yamaguchi_mayor_term_and_manifesto_search():
     assert term["term_end"] == "2029-11-12"
     assert term["election_date"] == "2025-10-26"
     assert term["status"] == "current"
-    assert term["manifesto_source_ids"] == []
+    # Updated at stage 3: the bulletin was located and the
+    # term now carries it (see the stage-3 test file).
+    assert term["manifesto_source_ids"] == [
+        "yamaguchi-city-mayor-election-2025-bulletin"
+    ]
 
     packet = next(
         packet
@@ -135,6 +144,11 @@ def test_yamaguchi_mayor_term_and_manifesto_search():
         if search["id"] == "manifesto-source-search-yamaguchi-city-2025"
     )
     assert search["executive_term_id"] == term["id"]
-    assert search["result_status"] == "no_stable_primary_source_found"
-    assert search["manifesto_source_ids_found"] == []
+    # Updated at stage 3: the bulletin was located on the
+    # Senkyo Dot Com CDN and verified against its
+    # election-period Wayback capture.
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "yamaguchi-city-mayor-election-2025-bulletin"
+    ]
     assert search["nonexistence_claim"] is False

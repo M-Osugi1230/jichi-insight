@@ -3370,5 +3370,111 @@
       "公約3件（導入文、「原子力発電所安全確保を要求し対策を推進」、「拉致被害者帰国実現を政府に求めるとともに、国民保護訓練などで万一に備えた体制を強化」）は未接続のままである。県が公約と計画の公式な対応付けを公表すれば、それに基づいて見直す。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-yamaguchi-pref-2026-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-350001-2026",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "村岡つぐまさ候補欄は、県選管の選挙特設サイトで公表された選挙公報（表面1ページ）の右下にあり、見出し「動かす力。守る力。未来をつくる。」、副題、「成長の4本柱」の4つの箱、「中小企業を、守り、伸ばす」の箱とその・印3項目、「4つの安心」の番号付きの4つの箱、「3期12年間の主な実績」の●印5項目、写真、氏名、略歴で構成されている。他の候補者2名（有近まちこ・大久保雅子）の候補者欄は同じ表面の別欄に掲載されており、本レビューの対象ではない。裏面は投票時間・期日前投票の案内面であり候補者の記載はない。",
+        "source_ids": [
+          "yamaguchi-pref-governor-election-2026-bulletin-front",
+          "yamaguchi-pref-governor-election-2026-bulletin-back"
+        ],
+        "location_note": "選挙公報（表面）の村岡つぐまさ候補欄全体と裏面。",
+        "decision": "accepted",
+        "review_note": "2026年12月7日に同PDFを再取得し、構成を確認した（ハッシュは段階1の記録と一致）。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "「成長の4本柱」の箱4件、「中小企業を、守り、伸ばす」の箱の・印3項目、「4つの安心」の箱4件を各1レコードとして計11レコードを作成した。見出し、副題、両節の表題、縦書きの見出し「チカラを生み出す土台の強化」、「3期12年間の主な実績」の●印5項目（過去の実績の列挙）、写真、略歴は公約として分割しなかった。いずれの項目も数値目標・期限・財源の明示はない。",
+        "source_ids": [
+          "yamaguchi-pref-governor-election-2026-bulletin-front"
+        ],
+        "location_note": "候補者欄の政策部分とその他の構成要素。",
+        "decision": "accepted",
+        "review_note": "登録単位は、公報自身の項目構造（箱と・印）に従った境界判断であり、節の表題の扱いとあわせて open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は山口県選挙管理委員会が選挙特設サイトで公表した選挙公報PDF（候補者から提出された原稿をそのまま印刷したもの）であり、出典優先順位の最上位にあたる。特設サイト本体は2026年3月8日に閉鎖されたが、公報PDF（表面・裏面）は現在も同ドメインで配信されており、段階1で2026年12月7日に取得した。段階3の着手時に再取得した表面ファイル（1ページ、2,336,411バイト、SHA-256: 0e87a6f2c96af4a465170a2cdd78b281a6c83e74f746fc88bbef939b08c8bc5c）のハッシュが、段階1で登録した出典レコードの取得記録およびWayback Machineの選挙当日（2026年2月8日）の保存とバイト単位で一致することを確認した。PDFは画像のみでテキスト層を持たないため、登録文は印刷イメージを目視で転記し、拡大画像で再照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "yamaguchi-pref-governor-election-2026-bulletin-front"
+        ],
+        "location_note": "選挙公報PDFの表頭と県選管の選挙特設サイト上の掲載位置、段階1の出典レコードの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2でやまぐち未来維新プランの20の維新プロジェクトが登録されているため、公約11件全件を双方向に計16組接続した。内訳は、成長産業の集積を①産業DXと③産業力強化へ、GXを②グリーン成長へ、農林水産業を⑤強い農林水産業育成と⑧市場拡大へ、観光を⑦観光県やまぐち創造へ、中小企業の3項目を④中堅・中小企業の「底力」発揮へ、育ち・育てる「安心」を⑩結婚・子育て応援へ、働ける「安心」を⑨新たな人の流れ創出・拡大と⑪働き方改革へ、豊かに暮らせる「安心」を⑬豊かで利便性に優れた暮らしづくりと⑳地域づくりへ、長く健やかに生きる「安心」を⑯医療と介護と⑰健康づくりへ接続した。",
+        "source_ids": [
+          "yamaguchi-pref-plan"
+        ],
+        "location_note": "公約レコードの related_project_ids と、data/reviewed/yamaguchi-prefecture/projects.json の各プロジェクトの related_promise_ids（双方向）。",
+        "decision": "accepted",
+        "review_note": "接続は公約の項目と計画のプロジェクト・重点施策・成果指標の文言・内容に基づく推定であり、公式な対応付けの公表は未確認である。"
+      }
+    ],
+    "open_questions": [
+      "登録単位（箱と・印の項目単位とし、両節の表題を見出しとしてレコード化しなかった判断）は公報自身の構成に従った境界判断であり、資料上の境界の解釈が変われば見直す。",
+      "公報PDFの配信が終了した場合は、選挙当日のWayback Machine保存（登録済みSHA-256と一致）への切り替えが必要になる。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-yamaguchi-city-2025-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-352039-2025",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "伊藤かずき候補欄は、山口市長選挙の選挙公報（全1ページ）の左上にあり、見出し「市民を大切に。地域を大切に。」、導入文、「新たなまちづくりへの挑戦」の番号付き項目4件、標語「ずっと元気な県都山口。安心。つながり。明るい未来。」、「新たな取組（主なもの）」の○印6項目、「1期目の主な実績」の細字の列挙、写真と氏名で構成されている。他の候補者1名（ささきただお）の候補者欄は同じ紙面の右上の別欄に掲載されており、本レビューの対象ではない。",
+        "source_ids": [
+          "yamaguchi-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報の伊藤かずき候補欄全体。",
+        "decision": "accepted",
+        "review_note": "2026年12月7日に同PDFを取得し、構成を確認した（ダイジェストは選挙期間中のWayback Machine捕捉と一致）。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "「新たなまちづくりへの挑戦」の番号付き項目4件（見出しと本文）と「新たな取組（主なもの）」の○印6項目を各1レコードとして計10レコードを作成した。見出し、導入文、標語、「1期目の主な実績」の細字の列挙（過去の実績）、写真、氏名は公約として分割しなかった。いずれの項目も数値目標・期限・財源の明示はない（「南部10,000人」はプロジェクト名称に含まれる数値）。",
+        "source_ids": [
+          "yamaguchi-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "候補者欄の政策部分とその他の構成要素。",
+        "decision": "accepted",
+        "review_note": "登録単位は、公報自身の項目構造（番号付き項目と○印）に従った境界判断であり、open_questions に残す。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は山口市選挙管理委員会が発行した選挙公報（候補者から提出された原稿をそのまま印刷したもの）であり、出典優先順位の最上位にあたる。市公式サイト上の安定した所在は段階1でも段階3でも確認できなかったため、選挙ドットコム（イチニ株式会社）のCDNが公開する同一公報の複写を出典URLとした（福岡市長・岡山市長の先例）。段階3で2026年12月7日に取得したファイル（全1ページ、1,780,564バイト、SHA-256: ceb20e680aeabdbf5ba26a333fb2ec41a4eaed1e0a9c5a1af35e75e405b8e5dd）の SHA-1 ダイジェストが、Wayback Machine の CDX 記録にある同ファイルの選挙期間中の捕捉（2025年10月24日、HTTP 200）のダイジェストと完全一致し、選挙期間中に公開された原典そのものと同一ファイルであることを確認した。紙面の標題（令和7年10月26日執行 山口市長選挙 選挙公報・発行者 山口市選挙管理委員会）と「この選挙公報は、候補者から提出された原稿をそのまま印刷したものです」の注記でも市選管発行の公報であることを確認した。PDFにはテキスト層があるが、登録文は印刷イメージを目視で転記し、テキスト層と拡大画像で再照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "yamaguchi-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報PDFの標題と発行者表記、Wayback Machine の CDX 記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "第二次山口市総合計画のプロジェクト（施策・事業単位）は本サイトに未登録であり、計画レビューのみが登録されているため、公約10件はいずれも事業接続を行っていない。対応する事業が登録されれば接続を検討する。",
+        "source_ids": [
+          "yamaguchi-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "公約レコードの related_project_ids（全件空）と data/reviewed/yamaguchi-city/plan_review.json。",
+        "decision": "accepted",
+        "review_note": "接続は計画プロジェクトの登録後に検討する（長野市長・松江市長の先例）。"
+      }
+    ],
+    "open_questions": [
+      "登録単位（番号付き項目と○印の項目単位）は公報自身の構成に従った境界判断であり、資料上の境界の解釈が変われば見直す。",
+      "第二次山口市総合計画の施策・事業単位の計画プロジェクトは未登録のため、公約の事業接続は行っていない。対応する事業が登録されれば接続を検討する。",
+      "出典URLは選挙ドットコムCDNの複写である。市公式サイトに公報が再掲載されれば現行URLを再確認する。"
+    ],
+    "review_status": "reviewed"
   }
 ]

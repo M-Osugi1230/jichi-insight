@@ -351,8 +351,8 @@ def test_review_and_term_connection() -> None:
 
 def test_bulletin_source_record_unchanged_but_notes_completed() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.105.0"
-    assert len(catalog["records"]) == 459
+    assert catalog["version"] == "0.106.0"
+    assert len(catalog["records"]) == 460
     by_id = {record["id"]: record for record in catalog["records"]}
     bulletin = by_id[BULLETIN_ID]
     assert bulletin["url"] == BULLETIN_URL
@@ -364,12 +364,12 @@ def test_bulletin_source_record_unchanged_but_notes_completed() -> None:
 
 def test_shared_ledger_totals() -> None:
     promises = load_json("data/entities/executives/promises.json")
-    assert len(promises) == 930
+    assert len(promises) == 951
     packets = load_json("data/entities/executives/promise_evidence_packets.json")
-    assert len(packets) == 930
+    assert len(packets) == 951
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 73
+    assert len(reviews) == 75
     review_packets = load_json(
         "data/entities/executives/manifesto_review_evidence_packets.json"
     )
-    assert len(review_packets) == 73
+    assert len(review_packets) == 75
