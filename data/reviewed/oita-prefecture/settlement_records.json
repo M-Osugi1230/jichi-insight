@@ -1,0 +1,2037 @@
+[
+ {
+  "account_type": "ordinary",
+  "amount_yen": 736303105000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 699396596000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 155940250000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 36906509000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 27979626000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 8926883000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。形式収支から翌年度に繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 333039115000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 2.7,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 92.1,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 9.1,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 163.8,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.37136,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の住民基本台帳人口（2023年1月1日現在）の値を、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1123525,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 81174592000,
+  "breakdown": [
+   {
+    "amount_yen": 10873689000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 22369351000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 47931552000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。3基金の内訳合計と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1066752993000,
+  "breakdown": [
+   {
+    "amount_yen": 694762416000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 371990577000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から臨時財政対策債を除く現在高を差し引いた額（千円単位の値を円換算した）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。臨時財政対策債を除く現在高との内訳で検算した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 1086716000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 31392807000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 95501153000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 47427978000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2114526000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 55004841000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 97575910000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 102938174000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 26019568000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 115774472000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 14599426000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 78177018000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 48923000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 451847000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 376880000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 28182327000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 233689000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 76000,
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 283782000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2206483000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）「目的別歳出の状況」の千円単位の値を円換算し、大分県『令和4年度財政状況資料集』と照合した。内訳の合計は歳出総額と一致する（検算済み）。消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金は該当なし（両資料とも「－」）のため区分に含めない。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 241893466000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 148867393000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 105630448000,
+    "key": "staff_salaries",
+    "label": "職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 14984280000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 78041793000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 301629318000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 47221040000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 3879748000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 164903193000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 6854794000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 9710705000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 50000000,
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 69009838000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 155873812000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 141274386000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 98358359000,
+    "key": "subsidized_construction",
+    "label": "補助事業",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 32664383000,
+    "key": "independent_construction",
+    "label": "単独事業",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 14599426000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-440001-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和4年度都道府県決算カード』（大分県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2022",
+   "oita-prefecture-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 710291970000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 676738407000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 154042990000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 33553563000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 25397199000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 8156364000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。形式収支から翌年度に繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 334661515000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 2.4,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 92.6,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 9.8,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 164.6,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.37095,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の住民基本台帳人口（2024年1月1日現在）の値を、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1112827,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 84038129000,
+  "breakdown": [
+   {
+    "amount_yen": 14810773000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 23185142000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 46042214000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。3基金の内訳合計と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1059728527000,
+  "breakdown": [
+   {
+    "amount_yen": 710433877000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 349294650000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から臨時財政対策債を除く現在高を差し引いた額（千円単位の値を円換算した）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。臨時財政対策債を除く現在高との内訳で検算した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 1091980000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 44966096000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 96775208000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 22291315000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2135238000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 55168240000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 84919729000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 104073746000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 25903841000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 113835106000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 14223299000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 79146187000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 41461000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 559364000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 603444000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 28001562000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 237967000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 24589000,
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 498470000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2241565000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）「目的別歳出の状況」の千円単位の値を円換算し、大分県『令和5年度財政状況資料集』と照合した。内訳の合計は歳出総額と一致する（検算済み）。消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金は該当なし（両資料とも「－」）のため区分に含めない。議会費は決算カード側の行抽出で欠落したため財政状況資料集の値を採用し、合計検算で整合を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 235969458000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 142748015000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 107187809000,
+    "key": "staff_salaries",
+    "label": "職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 14173375000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 79048068000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 279367620000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 26141676000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 4761148000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 153803479000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 6949060000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 19746101000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 67966156000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 161401329000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 147178030000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 96732137000,
+    "key": "subsidized_construction",
+    "label": "補助事業",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 41093688000,
+    "key": "independent_construction",
+    "label": "単独事業",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 14223299000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-440001-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和5年度都道府県決算カード』（大分県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。投資及び出資金・前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。義務的経費計は決算カード側のラベル抽出で欠落したため、人件費・扶助費・公債費の合計として復元し、財政状況資料集の印字値と一致することを確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2023",
+   "oita-prefecture-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 695462878000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 659810364000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 162660009000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 35652514000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 26512862000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 9139652000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。形式収支から翌年度に繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 341106417000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 2.7,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 92.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 10.5,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 161.9,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.39115,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の住民基本台帳人口（2025年1月1日現在）の値を、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1102102,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 83893701000,
+  "breakdown": [
+   {
+    "amount_yen": 13525140000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 23319354000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 47049207000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。3基金の内訳合計と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1051734633000,
+  "breakdown": [
+   {
+    "amount_yen": 726289335000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 325445298000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から臨時財政対策債を除く現在高を差し引いた額（千円単位の値を円換算した）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』総括表（県公式サイト掲載）でも一致を確認。臨時財政対策債を除く現在高との内訳で検算した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 1241949000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 34313134000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 99226437000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 18813009000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2173199000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 55532328000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 66855779000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 98782961000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 27485284000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 122417848000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 17851057000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 79845396000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 57874000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 874662000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1029692000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 30247143000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 234726000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 492052000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2335834000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）「目的別歳出の状況」の千円単位の値を円換算し、大分県『令和6年度財政状況資料集』と照合した。内訳の合計は歳出総額と一致する（検算済み）。消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金・自動車取得税交付金は該当なし（両資料とも「－」）のため区分に含めない。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 246642068000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 153031272000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 110594264000,
+    "key": "staff_salaries",
+    "label": "職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 13862716000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 79748080000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 261557217000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 23419709000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 5528170000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 149954081000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 6669565000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 16929675000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 60000000,
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 58996017000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 151611079000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 133760022000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 91408912000,
+    "key": "subsidized_construction",
+    "label": "補助事業",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 34919571000,
+    "key": "independent_construction",
+    "label": "単独事業",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 17851057000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-440001-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-440001",
+  "note": "総務省『令和6年度都道府県決算カード』（大分県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "oita-prefecture-mic-settlement-card-fy2024",
+   "oita-prefecture-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]
