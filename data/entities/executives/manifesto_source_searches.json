@@ -2683,7 +2683,7 @@
       "yamaguchi-pref-governor-election-2026-bulletin-back"
     ],
     "nonexistence_claim": false,
-    "review_note": "2026年2月8日執行の山口県知事選挙の選挙公報は、県選挙管理委員会の選挙特設サイト「みんなが主役！山口県知事選挙」で公表された。特設サイト本体は2026年3月8日に閉鎖されたが、公報PDF（表面・裏面）は現在も同ドメインで配信されており、2026年12月7日に取得したファイルがWayback Machineの選挙当日（2026年2月8日）の保存とバイト単位で一致することを確認した（表面2,336,411バイト、SHA-256: 0e87a6f2c96af4a465170a2cdd78b281a6c83e74f746fc88bbef939b08c8bc5c／裏面8,402,130バイト、SHA-256: 14e26d486780a59d48a599a699d8914c9a1b933f8de2f2054efc7bf6e408b290）。表面を画像で目視し、村岡つぐまさ候補の欄（見出し「動かす力。守る力。未来をつくる。」、成長の4本柱・4つの安心・3期12年間の主な実績）を含む候補者3名全員の掲載を確認した。よって result_status を source_registered とし、term の manifesto_source_ids へ接続した。公約の抽出・登録は段階3で行う。候補者の詳細な政策資料が存在しないとは判定しない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "review_note": "2026年2月8日執行の山口県知事選挙の選挙公報は、県選挙管理委員会の選挙特設サイト「みんなが主役！山口県知事選挙」で公表された。特設サイト本体は2026年3月8日に閉鎖されたが、公報PDF（表面・裏面）は現在も同ドメインで配信されており、2026年12月7日に取得したファイルがWayback Machineの選挙当日（2026年2月8日）の保存とバイト単位で一致することを確認した（表面2,336,411バイト、SHA-256: 0e87a6f2c96af4a465170a2cdd78b281a6c83e74f746fc88bbef939b08c8bc5c／裏面8,402,130バイト、SHA-256: 14e26d486780a59d48a599a699d8914c9a1b933f8de2f2054efc7bf6e408b290）。表面を画像で目視し、村岡つぐまさ候補の欄（見出し「動かす力。守る力。未来をつくる。」、成長の4本柱・4つの安心・3期12年間の主な実績）を含む候補者3名全員の掲載を確認した。よって result_status を source_registered とし、term の manifesto_source_ids へ接続した。公約の抽出・登録は段階3（Issue #1332）で2026年12月7日に完了し、村岡候補欄の項目11件を公約レコードとして登録した。候補者の詳細な政策資料が存在しないとは判定しない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
     "next_actions": [
       "公報PDFの配信が終了した場合は、登録済みSHA-256と照合できるWayback Machine保存を登録先に切り替える",
       "公約の進捗評価が公式に公表されれば progress_state を見直す"
@@ -2701,19 +2701,23 @@
       "official_document_archive",
       "general_web_search"
     ],
-    "result_status": "no_stable_primary_source_found",
-    "manifesto_source_ids_found": [],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "yamaguchi-city-mayor-election-2025-bulletin"
+    ],
     "checked_source_ids": [
       "yamaguchi-city-mayor-profile",
       "yamaguchi-city-mayor-election-2025-tally",
       "yamaguchi-city-mayor-election-2025-voters",
-      "yamaguchi-pref-mayor-term-list"
+      "yamaguchi-pref-mayor-term-list",
+      "yamaguchi-city-mayor-election-2025-bulletin"
     ],
     "nonexistence_claim": false,
-    "review_note": "2025年10月26日執行の山口市長選挙について、市選挙管理委員会の現行ページ群、選挙期間中の市選挙管理委員会ページのWayback Machine保存（2025年10月15日時点、市長選挙のお知らせ等に選挙公報への導線なし）、市公式サイト、一般Web検索および選挙情報サイトを探索したが、市長選挙の選挙公報は特定できなかった。市は市議会議員選挙の選挙公報を発行している（令和8年4月26日執行分が現存）ため、市長選挙での発行有無自体は未確定であり、公報が存在しないとは主張しない（nonexistence_claim は false）。発行有無の再確認は段階3で行う。よって result_status を no_stable_primary_source_found とし、term の manifesto_source_ids は空のままとする。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "review_note": "段階1（2026年12月7日）では、2025年10月26日執行の山口市長選挙について、市選挙管理委員会の現行ページ群、選挙期間中の市選挙管理委員会ページのWayback Machine保存（2025年10月15日時点、市長選挙のお知らせ等に選挙公報への導線なし）、市公式サイト、一般Web検索および選挙情報サイトを探索したが、市長選挙の選挙公報は特定できず、no_stable_primary_source_found とした。市は市議会議員選挙の選挙公報を発行している（令和8年4月26日執行分が現存）ため、市長選挙での発行有無自体は未確定であり、公報が存在しないとは主張しなかった（nonexistence_claim は false）。段階3（2026年12月7日）の再探索では、選挙ドットコム（イチニ株式会社）のCDNに公開された選挙公報ファイルの一覧を Wayback Machine の CDX 索引でファイル名により列挙し、2025年10月26日執行・山口市長選挙の選挙公報ファイル（https://prod-cdn.go2senkyo.com/public/senkyo_koho/24484/20251026%E5%B1%B1%E5%8F%A3%E5%B8%82%E9%95%B7%E9%81%B8%E6%8C%99.pdf）を特定した。取得したファイル（全1ページ、1,780,564バイト、SHA-256: ceb20e680aeabdbf5ba26a333fb2ec41a4eaed1e0a9c5a1af35e75e405b8e5dd）の SHA-1 ダイジェストが、Wayback Machine の CDX 記録にある同ファイルの選挙期間中の捕捉（2025年10月24日、HTTP 200）のダイジェスト（3RJOZA3LIXGR2G2A5NGQIEFYU56RLL3Z）と完全一致し、紙面の標題（令和7年10月26日執行 山口市長選挙 選挙公報・発行者 山口市選挙管理委員会）と「この選挙公報は、候補者から提出された原稿をそのまま印刷したものです」の注記で、市選挙管理委員会発行の公報そのものであることを確認した。すなわち市長選挙の選挙公報は発行されていた。伊藤かずき候補欄（1ページ左上）の「新たなまちづくりへの挑戦」の番号付き項目4件と「新たな取組（主なもの）」の○印6項目を公約レコード10件として登録し、本出典を現任期（2025年11月13日〜2029年11月12日）の term の manifesto_source_ids へ接続した。よって result_status を source_registered とする。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
     "next_actions": [
-      "段階3で市長選挙の選挙公報の発行有無を市選挙管理委員会の公式情報で再確認する",
-      "公報の所在が判明した場合は、登録済みSHA-256と照合のうえ出典を登録し term へ接続する"
+      "山口市の計画プロジェクト（第二次山口市総合計画の施策・事業）が登録されれば公約との接続を検討する",
+      "公約の進捗評価が公式に公表されれば progress_state を見直す",
+      "出典URLは選挙ドットコムCDNの複写である。市公式サイトに公報が再掲載されれば現行URLを再確認する"
     ],
     "review_status": "reviewed",
     "confidence": "high"
