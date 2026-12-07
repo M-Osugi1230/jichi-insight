@@ -1,0 +1,71 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "第1号議案の第1条および歳入15款の一覧。県公式「令和8年度当初予算（案）の概要」でも同値を確認した。",
+    "review_note": "議案書は千円単位で印字され、歳入15款の合計が印字総額と一致することを検算した。議決（2026年3月30日「原案可決」）は県議会の議案及び採決結果で確認した。",
+    "source_ids": [
+     "nagasaki-pref-budget-2026-bill",
+     "nagasaki-pref-budget-2026",
+     "nagasaki-pref-assembly-2026-bill-results"
+    ],
+    "statement": "2026年度当初予算の一般会計歳入総額は708,963,230千円。"
+   }
+  ],
+  "id": "evidence-nagasaki-prefecture-2026-initial-budget-total-revenue",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "第1号議案の歳入第1款（県税）とその11項の内訳。",
+    "review_note": "県税11項の合計が印字額と一致することを検算した。議決（2026年3月30日「原案可決」）は県議会の議案及び採決結果で確認した。",
+    "source_ids": [
+     "nagasaki-pref-budget-2026-bill",
+     "nagasaki-pref-budget-2026",
+     "nagasaki-pref-assembly-2026-bill-results"
+    ],
+    "statement": "2026年度当初予算の一般会計県税は134,975,400千円。"
+   }
+  ],
+  "id": "evidence-nagasaki-prefecture-2026-initial-budget-local-tax",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "第1号議案の第1条。県公式「令和8年度当初予算（案）の概要」でも同値を確認した。",
+    "review_note": "議決（2026年3月30日「原案可決」）は県議会の議案及び採決結果で確認した。",
+    "source_ids": [
+     "nagasaki-pref-budget-2026-bill",
+     "nagasaki-pref-budget-2026",
+     "nagasaki-pref-assembly-2026-bill-results"
+    ],
+    "statement": "2026年度当初予算の一般会計歳出総額は708,963,230千円。"
+   }
+  ],
+  "id": "evidence-nagasaki-prefecture-2026-initial-budget-total-expenditure",
+  "open_questions": [
+   "補正予算による変更は当初予算の記録とは別に扱う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record"
+ }
+]

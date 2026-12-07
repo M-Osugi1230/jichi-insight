@@ -392,8 +392,8 @@ def test_bulletin_source_registered_from_the_official_page() -> None:
     # stage 3 adds no catalog record. (The Fukui City stage 3
     # added one record, bringing the shared ledger to 354.)
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.107.0"
-    assert len(catalog["records"]) == 469
+    assert catalog["version"] == "0.108.0"
+    assert len(catalog["records"]) == 479
     by_id = {record["id"]: record for record in catalog["records"]}
     source = by_id[BULLETIN_ID]
     assert source["url"] == BULLETIN_URL

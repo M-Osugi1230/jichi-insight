@@ -4044,5 +4044,96 @@
       "候補者の政策文書が今後公表・発見された場合は再探索する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-nagasaki-pref-2026",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-nagasaki-pref-2026",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県公式の知事プロフィール、県選管の知事選挙結果ページ、開票結果、投票結果、知事選挙の案内ページ（任期の印字）、および選挙公報を確認した。",
+        "source_ids": [
+          "nagasaki-pref-governor-profile",
+          "nagasaki-pref-governor-election-2026",
+          "nagasaki-pref-governor-election-2026-tally",
+          "nagasaki-pref-governor-election-2026-voters",
+          "nagasaki-pref-governor-term",
+          "nagasaki-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報は県選管の公式ページで全体版PDFが公表されたが、公式ファイルは現在404である。選挙ドットコムCDNの複写（全1ページ、5,066,338バイト、SHA-256: 95075f97c4b02b2a0bacdf1be63035405fc25e0b2234ddbb2a2f8b82f6bc09ae）は Wayback Machine の選挙期間中の保存（2026年2月9日捕捉）とバイト単位で一致し、紙面の標題と候補者3名の欄（平田けん候補の欄を含む）を目視で確認して、2026年知事選挙の選挙公報であることを特定した。",
+        "source_ids": [
+          "nagasaki-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "選挙公報PDF（選挙ドットコムCDNの複写。県選管公式ページが原典への導線）。",
+        "decision": "accepted",
+        "review_note": "複写が選挙期間中の保存とバイト単位で一致するため、所在の確度は high とする。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報を登録し term へ接続したため、result_status を source_registered とした。公約の抽出・登録は段階3（Issue #1346）で行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "nagasaki-pref-governor-election-2026-bulletin"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。",
+      "県選管公式ファイルの配信が復旧した場合は、登録先を公式ファイルへ切り替える必要がある。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-nagasaki-city-2023",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-nagasaki-city-2023",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市公式の市長プロフィール、市選管の市長選挙結果ページ、県公式の市町長名簿を確認し、あわせて市選管の公式ページ群（過去の選挙結果一覧、選挙制度のページ）、市の例規、一般Web検索および選挙情報サイトを探索した。",
+        "source_ids": [
+          "nagasaki-city-mayor-profile",
+          "nagasaki-city-mayor-election-2023-results",
+          "nagasaki-pref-mayor-term-list"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "市長選挙の選挙公報は特定できなかった。長崎市は中核市であり市長選挙の公報発行には市条例による定めを要するが、発行の根拠となる条例・発行実績のいずれも確認できず、市長選挙結果ページにも公報への言及はない。",
+        "source_ids": [
+          "nagasaki-city-mayor-election-2023-results"
+        ],
+        "location_note": "市選管の公式ページ群および市の例規（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "発行有無自体が未確定であるため、所在なしとは判定しない。"
+      },
+      {
+        "field": "result_status",
+        "statement": "安定した一次資料が特定できなかったため、result_status を no_stable_primary_source_found とした。選挙公報が存在しないとは主張しない（nonexistence_claim は false）。発行有無は段階3（Issue #1346）で再確認する。",
+        "source_ids": [
+          "nagasaki-city-mayor-election-2023-results"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "市長選挙の選挙公報の発行有無（条例の有無を含む）は段階3で市選挙管理委員会の公式情報により再確認する。",
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
   }
 ]

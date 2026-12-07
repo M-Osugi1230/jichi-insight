@@ -160,6 +160,8 @@ const municipalityIdToKey = {
   "jp-local-412015": "saga-city",
   "jp-local-440001": "oita-prefecture",
   "jp-local-442011": "oita-city",
+  "jp-local-420000": "nagasaki-prefecture",
+  "jp-local-422010": "nagasaki-city",
   "jp-local-322016": "matsue-city",
   "jp-local-240001": "mie-prefecture",
   "jp-local-242012": "tsu-city",

@@ -5508,5 +5508,113 @@
       "市選挙管理委員会自身の当選告示（市公報）の直接確認は未実施であり、無投票の確定は県選管の選挙の記録と県市町村ハンドブックによる。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-nagasaki-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-420000-executive-2026-03-02",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "長崎県の現職知事が平田研（1期目）であることを県公式の知事プロフィールで確認した。プロフィールの履歴事項は「令和8年3月 長崎県知事」と印字し、前任の大石賢吾知事が2026年2月8日の知事選挙で落選して交代した。",
+        "source_ids": [
+          "nagasaki-pref-governor-profile"
+        ],
+        "location_note": "県公式「知事プロフィール」の履歴事項。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と1期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2026年2月8日に執行された長崎県知事選挙であり、平田けん（平田研）が287,134票で当選した。県選挙管理委員会の開票結果（知発－7号）で、大石賢吾280,346票・つつい涼介26,390票をあわせて照合し、候補者別得票の合計593,870票が有効投票数と一致することを検算した（無効投票10,646票、投票総数604,516票、その他14票、投票者数604,530人、当日有権者数1,055,583人、投票率57.27%）。候補者名は開票資料の投票用紙名の表記である。",
+        "source_ids": [
+          "nagasaki-pref-governor-election-2026-tally",
+          "nagasaki-pref-governor-election-2026-voters",
+          "nagasaki-pref-governor-election-2026"
+        ],
+        "location_note": "県選管「開票結果（知発－7号）」、「投票結果」、結果ページ。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値で得票の合計と有効投票数が一致することを検算した。段階0の報道確定値（287,134票）は県選管の確定集計と一致した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年3月2日である。県公式ページ「長崎県知事選挙について」が「次期知事の任期は、令和8年3月2日から令和12年3月1日までの4年間です」と直接印字する。",
+        "source_ids": [
+          "nagasaki-pref-governor-term"
+        ],
+        "location_note": "県公式「長崎県知事選挙について」の任期の記載。",
+        "decision": "accepted",
+        "review_note": "開始日は県公式ページの直接印字で確定した。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年3月1日である。県公式ページ「長崎県知事選挙について」が任期を「令和8年3月2日から令和12年3月1日まで」と直接印字する。開始日2026年3月2日から4年の起算とも一致する。",
+        "source_ids": [
+          "nagasaki-pref-governor-term"
+        ],
+        "location_note": "県公式「長崎県知事選挙について」の任期の記載。",
+        "decision": "accepted",
+        "review_note": "満了日は県公式ページの直接印字で確定した。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報の県選管公式ファイル（県選管ページからリンク）は現在404であり、登録先は選挙ドットコムCDNの複写である。公式ファイルの配信が復旧した場合は、登録済みSHA-256と照合のうえ登録先の切り替えを検討する。",
+      "知事の詳細な政策資料（選挙公報以外の公式マニフェスト文書）の所在は段階3で確認する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-nagasaki-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-422010-executive-2023-04-26",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "長崎市の現職市長が鈴木史朗（1期目）であることを市公式「市長の部屋」のプロフィールと県公式「市町長名簿」で確認した。プロフィールは「令和5年4月：第36代 長崎市長 就任」と印字し、市町長名簿は当選回数1と印字する。",
+        "source_ids": [
+          "nagasaki-city-mayor-profile",
+          "nagasaki-pref-mayor-term-list"
+        ],
+        "location_note": "市公式「ようこそ、市長の部屋へ」のプロフィール、および県公式「市町長名簿」の長崎市行。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と1期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2023年4月23日に執行された長崎市長選挙であり、鈴木しろう（鈴木史朗）が65,520票で当選した。市選挙管理委員会の公式結果ページで、赤木幸仁54,995票・はら拓也24,428票・吉富博久8,878票をあわせて照合し、候補者別得票の合計153,821票が有効投票数と一致することを検算した（無効投票数4,473票、投票者数158,298人、当日有権者数335,540人、投票率47.18%）。なお、有効投票数と無効投票数の合計158,294票は投票者数158,298人と4票差があるが、結果ページに残差の内訳の印字はないため、印字値のまま記録する。候補者名は結果ページの表記である。",
+        "source_ids": [
+          "nagasaki-city-mayor-election-2023-results"
+        ],
+        "location_note": "市選管「令和5年4月23日執行 長崎市長選挙」の選挙結果。",
+        "decision": "accepted",
+        "review_note": "市選管の公式結果ページの印字値で得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2023年4月26日である。県公式「市町長名簿」（2026年9月24日更新）が長崎市の行に「任期始まり 令和5年4月26日」と直接印字する。段階0では前任期満了の連鎖からの構成としていたが、本段階で公式名簿の直接印字により確定した。",
+        "source_ids": [
+          "nagasaki-pref-mayor-term-list"
+        ],
+        "location_note": "県公式「市町長名簿」の長崎市行。",
+        "decision": "accepted",
+        "review_note": "開始日は県公式名簿の直接印字で確定した（連鎖構成ではない）。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2027年4月25日である。県公式「市町長名簿」が長崎市の行に「任期終わり 令和9年4月25日」と直接印字し、県公式「任期満了一覧」も長崎市長の満了を「4.25」と印字する。開始日2023年4月26日から4年の起算とも一致する。",
+        "source_ids": [
+          "nagasaki-pref-mayor-term-list",
+          "nagasaki-pref-term-expiry-list"
+        ],
+        "location_note": "県公式「市町長名簿」の長崎市行、および「任期満了一覧」。",
+        "decision": "accepted",
+        "review_note": "満了日は2系統の県公式一覧の直接印字で確定した。"
+      }
+    ],
+    "open_questions": [
+      "次回市長選挙は任期満了に伴い2027年4月25日までに執行される見込みであり、日程は未定である（現職は2026年12月に2期目への立候補を表明したと報じられている）。",
+      "市長選挙の選挙公報の発行有無は未確定であり、段階3で再確認する。"
+    ],
+    "review_status": "reviewed"
   }
 ]
