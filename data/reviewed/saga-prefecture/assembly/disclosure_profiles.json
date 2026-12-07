@@ -1,0 +1,102 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-410000-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-410000-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員一覧（令和7年4月1日現在）が公式サイトで公開されている（現員37人・定数37人、任期2023-04-30〜2027-04-29）。氏名・選挙区・会派・当選回数が印字されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議員一覧に各議員の所属会派が印字されている。自由民主党17人、自由民主党ネクストさが11人、県民ネットワーク6人、公明党2人、日本共産党1人。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "委員会一覧（令和8年4月23日現在）が公開されている（議会運営委員会、常任委員会4、特別委員会3。決算特別委員会は会期ごとに設置される）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに議案件名一覧表・意見書案件名一覧表（上程日・議決日・議決種類を印字）が公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否そのものの公表はないが、議員別採決結果表と議員一覧の会派情報から会派別に集計できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議案採決結果一覧表（議員ごとの採決結果）が定例会ごとにPDFで公開されている（凡例：○賛成、×反対、△退席、欠欠席、議議長。議長は採決に加わらない）。本会議の表決は起立採決で、同表はその結果の議員別記録である。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派に交付され（月額30万円×所属議員数）、令和7年度の収支報告書が会派5単位について公式サイトで公開されている。議員個人単位の報告書はない。",
+    "source_url": null
+   },
+   {
+    "availability": "restricted",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等の写しは議長に提出され、情報公開条例の開示請求を経ることなく何人も閲覧できるが、オンラインでは公開されていない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "各委員会の視察は年度ごとに一覧化され、視察ごとに概要（日程・視察先・調査内容）が公式サイトで公開されている。本登録では視察の個別登録は対象外とした。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "会議録は会議録検索システム（www.pref.saga.dbsr.jp）で公開されるほか、システム登録までの間は会議録速報版が定例会ごとにPDFで公開される。検証時点で検索システムは HTTP 429 を返した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議のインターネット中継（生中継・録画中継）が公式サイトで提供されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は請願件名一覧表が定例会ごとに公開される。登録対象の令和8年2月・11月定例会では請願の付託・議決はなかった（両定例会の公式ページに請願件名一覧表がない）。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "saga-pref-assembly-roster",
+   "saga-pref-assembly-feb-proposal-list",
+   "saga-pref-assembly-member-votes-feb",
+   "saga-pref-assembly-seimu-index",
+   "saga-pref-assembly-seimu-guide"
+  ]
+ }
+]

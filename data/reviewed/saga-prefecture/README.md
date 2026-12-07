@@ -83,3 +83,55 @@ structure:
   progress (vote on 2026-12-20); a successor is expected under the
   next administration and the plan identity will be re-checked when
   it appears.
+
+Stage 4 (Issue #1333) registers the Saga Prefectural Assembly
+(`assembly/`, sources in
+`../catalog/saga_prefecture_assembly_sources.json`):
+
+- The assembly of the 2023-04-30 to 2027-04-29 term: 37 seats, all
+  filled. Factions per the official roster of 2025-04-01: Liberal
+  Democratic Party 17, LDP Next Saga 11, Kenmin Network 6, Komeito 2,
+  Japanese Communist Party 1. Chair Miyahara Shin'ichi (LDP, in
+  office since 2025-04-24); the roster lists nine committees
+  including the settlement special committee.
+- Two regular sessions of 2026 (February: 2026-02-13 to 2026-03-16;
+  November: 2026-11-05 to 2026-11-26) with 106 proposals in total
+  (78 + 28). One opinion paper was rejected (No. 13 of the November
+  session, 9 for / 27 against); all others were approved.
+- The FY2025 settlements (Bills Otsu No. 59 and No. 60) were
+  submitted on 2026-09-08, referred to the settlement special
+  committee on 2026-09-10 and kept under review during the recess;
+  the committee certified them unanimously on 2026-10-09 and the
+  plenary certified both on 2026-11-26 (printed word: 認定), so they
+  are registered as certified, not pending. Otsu No. 59 passed 35-1,
+  Otsu No. 60 passed 36-0.
+- Member-level votes are published per session as a result table
+  (○ for, × against, △ leaving the chamber, 欠 absent, 議 chair).
+  All 106 printed tallies were recomputed from the marks and matched
+  exactly. Votes are taken by standing vote: the chair asks members
+  in favour to stand and declares the result by the number standing,
+  as recorded in the official flash minutes of the September 2026
+  plenary, so `method` is `standing` for every vote. (The minutes
+  search system at www.pref.saga.dbsr.jp returned HTTP 429 at
+  verification time, so the collation used the official flash
+  minutes instead.) The chair does not vote and is excluded from the
+  member votes; faction tallies are aggregated from the member votes
+  (530 records), with the chair counted in his faction's membership.
+- One name discrepancy: the vote tables print the Takeo member's
+  name as 猪村理恵子, while the official roster and the assembly's
+  own question listings give 猪村利恵子; the roster form is
+  registered, and the discrepancy is recorded in the assembly
+  evidence packet.
+- Political activity expenses are granted per faction (JPY 300,000
+  per month per member) and published per faction. The five FY2025
+  faction reports are registered as published (grants total
+  JPY 133,200,000; spending JPY 110,534,650; returned
+  JPY 22,665,350 — every faction's category breakdown and balance
+  arithmetic verified). Receipts are filed with the chair and may be
+  inspected in person by anyone without a disclosure request, but
+  are not published online (`in_person_only`).
+- No petitions were referred or decided in the two registered
+  sessions (neither session page carries a petition list).
+  Committee inspection trips are published per trip on the official
+  site but are outside this stage's registration scope
+  (`inspection_trips.json` is empty).
