@@ -3219,5 +3219,102 @@
       "公報の項目ごとの進捗評価が公表された場合は、progress_state を再確認する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-shimane-pref-2023-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-320005-2023",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "丸山たつや候補欄は、県選管の候補者情報ページからリンクされ県公式サイトに現存する選挙公報PDF（全2ページ）の1ページ目上段にあり、見出し「島根創生を進め、県民生活と県内経済を守る」、導入文、「若さ」「行動力」「発信力」のバッジ、4つの囲み、略歴で構成されている。森谷まさあき候補欄は同じPDFの1ページ目中段、むこせ慎一候補欄は下段に掲載されており、本レビューの対象ではない。2ページ目は投票日・期日前投票・新型コロナ感染症対策等の選挙管理委員会の案内であり、候補者の記載はない。",
+        "source_ids": [
+          "shimane-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDFの丸山たつや候補欄全体。",
+        "decision": "accepted",
+        "review_note": "2026年12月7日に同PDFを再取得し、構成を確認した（ハッシュは段階1の記録と一致）。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "4つの囲み（「活力を高める産業づくり」3項目、「安全・安心と活力の基盤となる県土づくり」5項目、「子育てから老後まで安心できる生活環境づくり」8項目、「県民生活と県内経済を守る」2項目）の中の●項目1件を各1レコードとして計18レコードを作成した。見出し、導入文、バッジ、略歴は公約として分割しなかった。",
+        "source_ids": [
+          "shimane-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "候補者欄の政策部分とその他の構成要素。",
+        "decision": "accepted",
+        "review_note": "登録単位は、公報自身の項目構造に従った境界判断であり、●項目単位の分割は滋賀県知事の段階3の先例に倣った。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は島根県選挙管理委員会の候補者情報ページからリンクされ県公式サイトに現存する選挙公報PDF（候補者から提出された原稿をそのまま印刷して作成したもの）であり、出典優先順位の最上位にあたる。同ファイルを2026年12月7日に再取得し、段階1で登録した出典レコードの取得記録とバイト単位で一致することを確認した（1,587,890バイト、SHA-256: a99d2a8b1a91312a1e4588f2377036692ce52a9c5fb87799a08605f7f1c1b66c）。PDFは画像のみでテキスト層を持たないため、登録文は印刷イメージを目視で転記し、拡大画像で再照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "shimane-pref-governor-election-2023-bulletin"
+        ],
+        "location_note": "選挙公報PDFの表頭と段階1の出典レコードの取得記録に基づく。",
+        "decision": "accepted",
+        "review_note": "来歴の格付けを理由に公約文を差し替えない。"
+      },
+      {
+        "field": "related_project_ids",
+        "statement": "段階2で第2期島根創生計画の8つの基本目標がプロジェクトとして登録されているため、公約18件全件と基本目標8件を双方向に計20組接続した。対応付けは、囲み1「活力を高める産業づくり」の3項目→基本目標I「活力ある産業をつくる」、囲み2の社会インフラ項目→基本目標III「地域を守り、のばす」・基本目標VII「暮らしの基盤を支える」、河川・土砂災害項目→基本目標VIII「安全安心な暮らしを守る」、都市・中山間地域・拠点の3項目→基本目標III、囲み3の結婚・子育て項目→基本目標II「結婚・出産・子育ての希望をかなえる」、両立項目→基本目標II・基本目標IV「島根を創る人をふやす」、教育項目→基本目標VI「心豊かな社会をつくる」、ふるさと教育項目→基本目標IV、医療・介護・障がい者の3項目→基本目標V「健やかな暮らしを支える」、女性活躍項目→基本目標IV、囲み4のコロナ対応項目→基本目標V、経済回復項目→基本目標Iである。8つの基本目標はいずれも1件以上の公約と接続された。",
+        "source_ids": [
+          "shimane-pref-plan-page",
+          "shimane-pref-plan-book",
+          "shimane-pref-plan-kpi-list-r8",
+          "shimane-pref-plan-evaluation-r8"
+        ],
+        "location_note": "公約レコードの related_project_ids と、data/reviewed/shimane-prefecture/projects.json の各プロジェクトの related_promise_ids（双方向）。",
+        "decision": "accepted",
+        "review_note": "接続は公約の項目と計画の基本目標・施策の文言・内容に基づく推定であり、公式な対応付けの公表は未確認である。"
+      }
+    ],
+    "open_questions": [
+      "公約と計画の基本目標の対応付けは推定であり、公式の対応表が公表されれば置き換える。",
+      "公報の項目ごとの進捗評価が公表された場合は、progress_state を再確認する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-matsue-city-2025-manifesto-review",
+    "subject_type": "manifesto_review",
+    "subject_id": "manifesto-review-jp-local-322016-2025",
+    "claims": [
+      {
+        "field": "source_location",
+        "statement": "上定あきひと候補欄は公報（全1ページ）の1ページ目左上に配置され、見出し「「夢を実現できるまち 誇れるまち 松江」を創造します！」の下に見出し付きの5つの項目が置かれ、右下にプロフィールが添えられる。他の候補者2名の欄は同じPDFの別欄（右上に村穂えりこ、右下に中澄まさひこ）であり、本レビューの対象ではない。1ページ目左下は選挙管理委員会の投票啓発欄であり、候補者の記載はない。",
+        "source_ids": [
+          "matsue-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報PDF（全1ページ）の1ページ目左上。",
+        "decision": "accepted",
+        "review_note": "候補者欄の位置と構成はPDFの描画画像で確認した。"
+      },
+      {
+        "field": "segmentation_status",
+        "statement": "見出し付きの項目1件を、見出しと本文を一体として各1レコードとし、公約レコード5件を作成した。大見出し、プロフィールは登録単位に含めていない。",
+        "source_ids": [
+          "matsue-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報（全1ページ）・1ページ目左上の上定あきひと候補欄全体。",
+        "decision": "accepted",
+        "review_note": "登録単位は公報自身の項目構造に従った境界判断であり、見出しと本文の一体化は三重県知事・和歌山市長の段階3の先例に倣った。"
+      },
+      {
+        "field": "source_provenance",
+        "statement": "原典は松江市選挙管理委員会が市公式サイトに掲載していた選挙公報PDF（候補者から提出された原稿をそのまま印刷して作成したもの）であり、出典優先順位の最上位にあたる。原典は市公式サイトから削除され原典URLは404のため、公式URLのWayback Machine保存（2025年4月15日、選挙期間中）で登録した（宇都宮市長選挙公報の先例と同形式）。同ファイルを2026年12月7日に再取得し、段階1で登録した出典レコードの取得記録とバイト単位で一致することを確認した（1,049,127バイト、SHA-256: ca239d1a45dec6499eaf86073ec64903f22ff8c6e394d7aef3367d5d00ed1589）。PDFは画像のみでテキスト層を持たないため、登録文は印刷イメージを目視で転記し、拡大画像で再照合した。この来歴のため、公約レコードの confidence は high とした。",
+        "source_ids": [
+          "matsue-city-mayor-election-2025-bulletin"
+        ],
+        "location_note": "選挙公報PDF（公式URLのWayback Machine保存、全1ページ、SHA-256: ca239d1a45dec6499eaf86073ec64903f22ff8c6e394d7aef3367d5d00ed1589）。",
+        "decision": "accepted",
+        "review_note": "原典URLの保存複写であり内容を実物で確認したため confidence は high とした。"
+      }
+    ],
+    "open_questions": [
+      "松江市総合計画「MATSUE DREAMS 2030」の基本施策が計画プロジェクトとして登録された場合、その時点で事業接続を検討する。",
+      "公報の項目ごとの進捗評価が公表された場合は、progress_state を再確認する。"
+    ],
+    "review_status": "reviewed"
   }
 ]

@@ -364,12 +364,12 @@ def test_bulletin_source_record_unchanged_but_notes_completed() -> None:
 
 def test_shared_ledger_totals() -> None:
     promises = load_json("data/entities/executives/promises.json")
-    assert len(promises) == 871
+    assert len(promises) == 894
     packets = load_json("data/entities/executives/promise_evidence_packets.json")
-    assert len(packets) == 871
+    assert len(packets) == 894
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 70
+    assert len(reviews) == 72
     review_packets = load_json(
         "data/entities/executives/manifesto_review_evidence_packets.json"
     )
-    assert len(review_packets) == 70
+    assert len(review_packets) == 72
