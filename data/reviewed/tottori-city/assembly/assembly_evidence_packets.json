@@ -1,0 +1,79 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-city-assembly-roster"
+    ],
+    "statement": "現議員の任期は2022年12月17日から2026年12月16日まで（議員名簿（議席順）の「議員の任期：令和4年12月17日～令和8年12月16日の4年間」）。登録した令和8年2月・9月両定例会はこの任期の議員が審議した。2026年11月22日に市議会議員選挙が執行済みだが、新任期の構成で過去の議案は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-city-assembly-roster",
+     "tottori-city-assembly-results-2026-09"
+    ],
+    "statement": "議員定数は条例定数32人（議員名簿）。令和8年9月定例会の賛否表は32列（議長含む）で定数と一致する。2026年12月2日現在の現員は31人（欠番1）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-city-assembly-roster",
+     "tottori-city-assembly-results-2026-02",
+     "tottori-city-assembly-results-2026-09"
+    ],
+    "statement": "会派構成は会期により異なる。令和8年2月定例会の賛否表は30人（新生11・公明党5・未来ネット4・共産党3・開政2・無所属5）で、柳大地議員が2026年1月31日に辞職した後の構成。9月定例会の賛否表は32人（無所属7人）で、大谷達也・加藤貴志の2人が加わっている。議会レコードの会派別人数は9月定例会時点の構成（計32人）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "chair",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-city-assembly-chair",
+     "tottori-city-assembly-results-2026-02"
+    ],
+    "statement": "議長は星見健蔵（第66代、2024年12月20日就任）、副議長は長坂則翁（第65代）。両定例会の賛否表で星見健蔵の列は「議長」と表示され採決に加わっていないため、議員別賛否からは除外した。長坂則翁は両定例会で議員として賛否表に列があるが、2026年12月2日更新の現名簿には不在で、「議員の異動」ページは市議会議員の訃報を掲載している。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-city-assembly-roster"
+    ],
+    "statement": "常任委員会は総務企画・文教経済・福祉保健・建設水道の4委員会で、議員名簿に各議員の所属が明記されている。このほか議会運営委員会、予算審査特別委員会（2月定例会の当初予算の審査）、決算審査特別委員会（9月定例会の決算認定の審査）が審議結果表等に現れる。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_method",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-city-assembly-minutes",
+     "tottori-city-assembly-results-index"
+    ],
+    "statement": "賛否表は全議案に議員別賛否を印字するが、個々の表決が起立採決・記名投票・異議なし確認のいずれで行われたかは会議録との突合で判定すべきところ、本会議会議録はdbsrの検索システムでのみ公開されており、本作業ではテキストを取得できなかった。そのため全表決の method は unknown とし、議員別賛否は印字どおり登録した。会議録との突合は Issue #706 の追跡対象とする。"
+   }
+  ],
+  "id": "evidence-jp-local-312010-assembly-2022",
+  "open_questions": [
+   "賛否表の表決方法（method）は会議録（dbsr）との突合ができていないため全件 unknown。#706 で追跡する。",
+   "団体コード jp-local-312010 は既存キーをそのまま使用した（正値は312011とされるが、是正は #706 の専用対応で行う）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-312010-assembly-2022",
+  "subject_type": "assembly"
+ }
+]
