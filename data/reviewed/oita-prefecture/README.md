@@ -55,3 +55,46 @@ election was uncontested: the Election Commission's official record
 of the 2023 unified local elections prints "uncontested" for Oita
 City in the vote and count tables and in the candidate table, so no
 vote total exists and none is recorded.
+
+## Stage 2 (plan registration)
+
+Stage 2 registers the Vision 2024 plan itself, following the Saga
+stage-2 package of PR #1344:
+
+- `projects.json` / `project_kpis.json` /
+  `project_evidence_packets.json` — the 19 policies of the basic plan
+  (Anshin 7, Genki 7, Mirai Sozo 5) as policy-unit projects. Each
+  project's purpose records the printed 10-year vision for the policy
+  and all of its measures (57 in total) with their main departments
+  and printed main initiatives. The 133 KPIs are the plan book's
+  printed target indicators, each carrying the baseline, final target,
+  and the FY2025 target / actual / achievement rate / prefectural
+  evaluation transcribed from the prefecture's implementation report
+  "Oita Prefecture Long-Term Comprehensive Plan Implementation Status"
+  (FY2025 results, published September 2026), whose per-measure
+  evaluation sheets restate the plan book's indicator tables. The
+  extracted evaluation distribution (achieved 84, mostly achieved 36,
+  partially achieved 5, not achieved 8) matches the report's own
+  aggregate, and the pillar subtotals match as well (Anshin 27/13/2/7,
+  Genki 33/7/2/0, Mirai Sozo 24/16/1/1). The plan book's indicator
+  tables use embedded fonts and cannot be text-extracted, so indicator
+  identity and values were fixed from the report's evaluation sheets
+  and spot-checked visually against the plan book. Seven indicators are
+  printed under two measures each (greenhouse-gas emissions, early-tree
+  reforestation area, male childcare-leave uptake, employed persons
+  with disabilities, SME manufacturing shipments, companies starting
+  overseas trade through prefectural measures, foreign workers); they
+  are registered under both measures exactly as printed, which is how
+  the prefecture's own count of 133 is composed. Policy evaluations
+  (A for 16 policies, B for 3) are the prefecture's own, recorded with
+  attribution; the KPI assessments are conversions of the prefecture's
+  evaluation bands into this site's scale, documented in each KPI's
+  definition. Policy-level budget amounts are not published by the
+  prefecture and are left null.
+- `data/catalog/oita_prefecture_project_sources.json` — the three
+  plan sources (plan page, plan book, FY2025 implementation report),
+  with byte sizes and SHA-256 hashes for the two PDFs.
+- `data/catalog/oita_prefecture_priority_project_selection.json` —
+  the population record (19 policies, 57 measures, 133 indicators)
+  and the full-population selection of all 19 policies in printed
+  order.
