@@ -203,3 +203,65 @@ official evaluation note rather than filled in.
 Chapter-level budgets and single responsible departments
 are not published for the chapters and are left
 unregistered rather than estimated.
+
+## Stage 3 (Issue #1317): the governor's promises
+
+Stage 3 registers Governor Hirai Shinji's promises from
+the 2023 gubernatorial election bulletin. The Tottori City
+mayor's bulletin has no surviving stable primary source
+(stage 1), so the mayor is out of scope for stage 3.
+
+- Source and provenance: the bulletin is the printed-image
+  PDF the prefectural election commission still publishes
+  on its official election record page (the candidates'
+  submitted manuscripts printed as submitted). The file
+  was re-downloaded at stage 3 and is byte-identical to
+  the stage-1 record (1 page, 1,031,680 bytes, SHA-256:
+  b6e0407983619f5d27f12353e1034946bc089b88f3b58bfd477ae0005c374c40).
+  The PDF carries no text layer, so the registered texts
+  were transcribed visually from the printed image and
+  re-checked against enlarged crops.
+- Registration unit: Hirai's panel (page 1, upper half)
+  carries a lead-in passage, a boxed set of three columns
+  of star-marked items ("Furusato no genki", 12 items;
+  "Kenko / Anshin", 12 items; "Hito / Kurashi", 11 items),
+  an achievements list of eight items under "Hirai
+  Shinji's record" (bullet-marked, past results), slogans
+  and a photograph. The first sentence of the lead-in is
+  one record and each star-marked item is one record: 36
+  records in total. The lead-in's second sentence is a
+  slogan-like call, the achievements list states past
+  results, and the headlines, vertical slogans and
+  photograph are not records. The other candidate's panel
+  (Fukuzumi Hideyuki, page 1 lower half) is a separate
+  panel and out of scope. The subscript "2" of "CO2" is
+  transcribed as a plain "2" (the Shiga governor
+  precedent), and "Wifi" is transcribed as printed.
+- Six items state numeric goals in their text (industry:
+  agricultural production of 100 billion yen and
+  manufactured-goods shipments of 1 trillion yen over ten
+  years; 3,000 migrants a year; 200,000 annual users of
+  the prefectural art museum; 500 home-visit nursing
+  cases; 150 ha of clear-cut reforestation and a 50
+  percent renewable-energy share; 500 couples a year), so
+  those goal phrases are recorded in the target field;
+  every record is a directional commitment as a whole, and
+  no item states a deadline or a funding method. No
+  official per-item progress evaluation of the bulletin
+  items has been published (the prefecture publishes no
+  per-indicator progress grading for the strategy either),
+  so every record is not_assessable.
+- Links: stage 2 had already registered the strategy's
+  four chapters as projects, so 33 of the 36 promises were
+  linked to all four chapters bidirectionally (38 pairs),
+  as inferred links from the item and chapter wording
+  (chapter I: 10 promises, chapter II: 20, chapter III:
+  6, chapter IV: 2). Five of the numeric goals match
+  strategy KPIs exactly (annual migrants 3,000; art
+  museum users 200,000; home-visit nurses 500;
+  clear-cut reforestation 150 ha and renewable share 50
+  percent; couples formed through Entori etc. 500). The
+  lead-in sentence, the nuclear-safety item and the
+  abduction / civil-protection item have no direct
+  counterpart in the strategy's chapters and stay
+  unlinked, with the positions recorded.

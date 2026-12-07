@@ -37,6 +37,29 @@ EXPECTED = [
      "digital", 3),
 ]
 
+GOV_TERM = "jp-local-310000-executive-2023-04-13"
+# Governor promises were registered at stage 3 (Issue #1317)
+# and linked to the chapters bidirectionally.
+EXPECTED_PROMISE_LINKS = {
+    "chapter01-nature-ism": [
+        f"{GOV_TERM}-promise-{n:03d}"
+        for n in (5, 6, 9, 10, 11, 12, 19, 20, 21, 33)
+    ],
+    "chapter02-community": [
+        f"{GOV_TERM}-promise-{n:03d}"
+        for n in (
+            2, 4, 8, 13, 14, 15, 16, 17, 18, 24,
+            26, 27, 28, 29, 30, 31, 32, 33, 34, 36,
+        )
+    ],
+    "chapter03-rhythm": [
+        f"{GOV_TERM}-promise-{n:03d}" for n in (2, 3, 4, 5, 8, 22)
+    ],
+    "chapter04-digital-reform": [
+        f"{GOV_TERM}-promise-{n:03d}" for n in (7, 35)
+    ],
+}
+
 
 def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -157,8 +180,13 @@ def test_projects_register_all_4_chapters() -> None:
         # Departments are not printed per chapter.
         assert p["responsible_department"] is None
         assert "KPIは章単位で登録した" in p["purpose"]
-        # Governor promises are registered at stage 3.
-        assert p["related_promise_ids"] == []
+        # Governor promises were registered at stage 3 (Issue
+        # #1317) and linked bidirectionally (see
+        # EXPECTED_PROMISE_LINKS); the stage-3 test pins the
+        # promise side.
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            EXPECTED[i][0], []
+        )
 
 
 def test_purposes_record_all_items_subsections_directions() -> None:
