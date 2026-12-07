@@ -18,6 +18,14 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "yamaguchi-prefecture":
+    "会派別の賛否のみを公表し、表決80件分を登録しています。議員別の賛否は公表されていません。" +
+    " 表決方法は会議録が外部の検索システムにのみ収録され突合できないため未確定（unknown）です。" +
+    " 令和7年度決算6件は継続審査中です。",
+  "saga-prefecture":
+    "議員別の賛否は106件分を登録し、会派別の賛否は議員別からの集計です。" +
+    " 表決方法は会議録速報版と突合済みで、全件起立採決です。" +
+    " 令和7年度決算2件は2026年11月26日に認定済みです。",
   "tottori-prefecture":
     "議員別の賛否は全議案分を登録し、会派別の賛否は議員別からの集計です。" +
     " 表決方法は会議録との突合が未了のため未確定（unknown）です。" +

@@ -140,6 +140,10 @@ export default async function AssemblyDetailPage({params}:PageProps){
       {slug==="tsu-city" ? <p className={styles.attention}>津市議会の議員別賛否は、議会だよりで賛成多数となった議案について賛成しなかった議員の氏名のみ公表されています。その公表範囲で17件分を登録し、賛成した議員の個別の賛否は復元しません。表決方法は議案第39号のみ会議録と突合済みで、他は未確定（unknown）です。令和7年度決算12件は認定済みです。3月定例会の議案19件は未登録です。</p> : null}
       {slug==="shiga-prefecture" ? <p className={styles.attention}>滋賀県議会は議員別賛否を公式の賛否一覧で公表しています。議案138件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録と突合済みで起立採決131件、2026年11月27日議決の決算6件と剰余金処分1件は会議録未公表のため未確定（unknown）です。令和7年度決算6件と剰余金処分1件は認定・可決済みです。</p> : null}
       {slug==="otsu-city" ? <p className={styles.attention}>大津市議会は議員別賛否を公表しています。議案138件のうち50件分を登録しています。表決方法は2月・招集会議分が会議録と突合済みで電子採決32件・異議なし54件、9月通常会議分52件は会議録未掲載のため未確定（unknown）です。令和7年度決算13件は認定済みです。</p> : null}
+      {slug==="yamaguchi-prefecture" ? <p className={styles.attention}>山口県議会は会派別の賛否のみ公表しています。議案86件・表決80件分を登録し、議員別の賛否は公表されていないため復元しません。表決方法は会議録が外部の検索システムにのみ収録され突合できないため未確定（unknown）です。令和7年度決算6件は継続審査中です。定数を47人から45人へ削減する条例は可決済みですが、次の一般選挙からの施行のため現任期は47人です。</p> : null}
+      {slug==="yamaguchi-city" ? <p className={styles.attention}>山口市議会は改選を挟むため、旧任期（定数34人）と新任期（定数32人）の2任期分を登録しています。議員別賛否を117件分登録し、会派別賛否は議員別からの集計です。表決方法は会議録検索システムに接続できず突合が未了のため未確定（unknown）です。令和7年度決算14件は認定済みです。</p> : null}
+      {slug==="saga-prefecture" ? <p className={styles.attention}>佐賀県議会は議員別賛否を公式の議案採決結果一覧表で公表しています。議案106件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録速報版と突合済みで、全件起立採決です。令和7年度決算2件は2026年11月26日に認定済みです。</p> : null}
+      {slug==="saga-city" ? <p className={styles.attention}>佐賀市議会の議員別賛否は、賛否が分かれた14件分のみ市議会だよりで公表されています。会派別賛否はその議員別からの集計です。他の73件は異議なしで議決され、議員別・会派別の賛否は公表されていません。表決方法は会議録と突合済みで起立採決14件・発声採決73件です。令和7年度決算9件は認定済みです。政務活動費は市の公開ページが一時停止中のため、金額は登録していません。</p> : null}
       {slug==="tottori-prefecture" ? <p className={styles.attention}>鳥取県議会は議員別賛否を公式の議決結果PDFで公表しています。議案108件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録との突合が未了のため未確定（unknown）です。令和7年度決算3件は継続審査中です。</p> : null}
       {slug==="tottori-city" ? <p className={styles.attention}>鳥取市議会は議員別賛否を公式の審議結果表で公表しています。議案116件・表決99件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録との突合ができていないため未確定（unknown）です。令和7年度決算5件は認定済みです。</p> : null}
       {slug==="shimane-prefecture" ? <p className={styles.attention}>島根県議会は議員別賛否を公式の議員別採決結果表で公表しています。議案125件・表決118件分を登録し、会派別賛否は議員別からの集計です。表決方法は会議録検索システムに接続できず突合が未了のため未確定（unknown）です。令和7年度決算7件は継続審査中です。</p> : null}
@@ -156,7 +160,7 @@ export default async function AssemblyDetailPage({params}:PageProps){
       {slug==="toyama-city" ? <p className={styles.attention}>富山市議会は議員別賛否を公式の賛否表で公表しています。議長を除く37人分を議決32件分登録し、会派別賛否は議員別からの集計です。表決方法は会議録との突合が未了のため未確定（unknown）です。令和7年度決算認定20件と未処分利益剰余金処分4件は継続審査中です。</p> : null}
       {slug==="ishikawa-prefecture" ? <p className={styles.attention}>石川県議会は会派別の賛否のみ公表しています。議案79件分を登録し、議員別の賛否は公表されていないため復元しません。表決方法は会議録と突合済みで、起立採決11件・異議なしの簡易採決68件です。令和7年度決算17件と剰余金処分2件は継続審査中です。</p> : null}
       {slug==="kanazawa-city" ? <p className={styles.attention}>金沢市議会の議員別賛否は公表された12件分のみ公表されています。議長を除く37人分を登録し、会派別は議員別からの集計です。全会一致等の23件は議員別賛否が公表されていないため復元しません。表決方法は会議録との突合が未了のため未確定（unknown）です。決算関係3件は継続審査中です。</p> : null}
-      <p><Link href="/assemblies">87議会の一覧に戻る</Link></p>
+      <p><Link href="/assemblies">91議会の一覧に戻る</Link></p>
       <nav aria-label="ページ内のセクション">
         <a href="#basic">基本情報</a> ／ <a href="#proposals">会期と議案</a> ／ <a href="#votes">表決</a> ／ <a href="#expenses">政務活動費</a> ／ <a href="#trips">視察</a> ／ <a href="#disclosure">情報公開</a>
       </nav>
@@ -174,6 +178,22 @@ export default async function AssemblyDetailPage({params}:PageProps){
       <details><summary>登録委員会の名称</summary><ul>{assembly.committees.map(c=><li key={c}>{c}</li>)}</ul></details>
       <Sources ids={assembly.sources} available={data.sources}/>
       <EvidenceLink packets={evidenceFor(data,assembly.id)} sources={data.sources}/>
+      {(data.priorTerms ?? []).map(prior => {
+        const priorMembers = prior.assembly.factions.reduce((total,f)=>total+f.member_count,0);
+        return <div key={prior.assembly.id}>
+          <h3>改選前の任期の構成</h3>
+          <dl className={styles.facts}>
+            <div><dt>任期</dt><dd>{prior.assembly.term_start} 〜 {prior.assembly.term_end}</dd></div>
+            <div><dt>定数／名簿上の現員</dt><dd>{prior.assembly.seat_count}人／{priorMembers}人{priorMembers<prior.assembly.seat_count?`（欠員 ${prior.assembly.seat_count-priorMembers}人）`:""}</dd></div>
+            <div><dt>登録委員会数</dt><dd>{prior.assembly.committees.length}委員会</dd></div>
+          </dl>
+          <h4>会派構成（名簿登録順）</h4>
+          <ul className={styles.factions}>{prior.assembly.factions.map(f=><li key={f.name}>{f.name}：{f.member_count}人</li>)}</ul>
+          <details><summary>登録委員会の名称</summary><ul>{prior.assembly.committees.map(c=><li key={c}>{c}</li>)}</ul></details>
+          <Sources ids={prior.assembly.sources} available={data.sources}/>
+          <EvidenceLink packets={evidenceFor(data,prior.assembly.id)} sources={data.sources}/>
+        </div>;
+      })}
     </section>
 
     <section id="proposals" className={styles.section}>
@@ -329,6 +349,23 @@ export default async function AssemblyDetailPage({params}:PageProps){
         </tr>)}</tbody>
       </table></div>
       <Sources ids={data.disclosure.sources} available={data.sources}/>
+      {(data.priorTerms ?? []).map(prior => <div key={prior.assembly.id}>
+        <h3>改選前の任期（{prior.assembly.term_start} 〜 {prior.assembly.term_end}）の情報公開</h3>
+        <p className={styles.note}>確認日：{prior.disclosure.as_of}</p>
+        <div className={styles.tableWrap}><table className={styles.table}>
+          <thead><tr><th>公開項目</th><th>availability（登録値）</th><th>granularity（登録値）</th><th>公開範囲・注意書き／出典</th></tr></thead>
+          <tbody>{prior.disclosure.items.map(item=><tr key={item.item}>
+            <th scope="row">{names[item.item]??item.item}</th>
+            <td>{availability[item.availability]??item.availability}（{item.availability}）</td>
+            <td>{granularity[item.granularity]??item.granularity}（{item.granularity}）</td>
+            <td>{item.note||"注記未収録"}
+              {item.source_url?<p className={styles.source}><a href={item.source_url} target="_blank" rel="noopener noreferrer">公式公開ページ</a></p>:
+                <p className={styles.note}>項目固有の出典URLは未収録（下記資料索引を参照）</p>}
+            </td>
+          </tr>)}</tbody>
+        </table></div>
+        <Sources ids={prior.disclosure.sources} available={data.sources}/>
+      </div>)}
       <p className={styles.note}>未公表は未実施・反対・非活動を意味しません。資料の不足から議員・会派の評価を導きません。</p>
     </section>
   </div></main><SiteFooter/></>;

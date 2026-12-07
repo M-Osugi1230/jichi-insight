@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "35", area: "山口県・山口市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "やまぐち未来維新プランと第二次山口市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["山口県", "山口市", "計画・財政・議会"],
+    href: "/municipalities/yamaguchi-prefecture", action: "山口クラスターを見る",
+  },
+  {
+    code: "41", area: "佐賀県・佐賀市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "佐賀県施策方針2023と第3次佐賀市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["佐賀県", "佐賀市", "計画・財政・議会"],
+    href: "/municipalities/saga-prefecture", action: "佐賀クラスターを見る",
+  },
+  {
     code: "31", area: "鳥取県・鳥取市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "輝く鳥取創造総合戦略と第12次鳥取市総合計画。",
