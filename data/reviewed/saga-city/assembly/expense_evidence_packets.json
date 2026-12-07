@@ -1,0 +1,34 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "expense_system",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "saga-city-assembly-expenses"
+    ],
+    "statement": "政務活動費は会派（準会派を含む）に対し、所属議員1人当たり月額5万円を交付する制度（佐賀市議会政務活動費の交付に関する条例）。定数36人分に換算すると月額180万円・年額2,160万円となる（制度額の検算）。ここに記す金額は制度上の額であり、実際の交付額・支出額ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expense_publication",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "saga-city-assembly-expenses",
+     "saga-city-assembly-expenses-notice-fy2025"
+    ],
+    "statement": "収支報告は平成22年度分から自主公開され、議会図書室での閲覧とWeb掲載（概要・会派別収支一覧・支出明細書・領収書・出張調査報告書、過去5年分）が行われてきた。令和7年度分の自主公開は2026年7月13日に開始された（公式お知らせで確認）。しかし本作業時点（2026年12月7日）では政務活動費ページが「ただいま、公開を一時的に停止しております」と表示され、令和7年度分の金額データをオンラインで取得できないため、本登録では金額レコードを作成しない。"
+   }
+  ],
+  "id": "evidence-jp-local-412015-assembly-2025-expenses",
+  "open_questions": [
+   "公開再開後、令和7年度分の会派別交付額・支出額・残額を一次資料で検算して登録する（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-412015-assembly-2025",
+  "subject_type": "assembly"
+ }
+]

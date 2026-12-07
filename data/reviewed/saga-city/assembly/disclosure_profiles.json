@@ -1,0 +1,91 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-412015-assembly-2025",
+  "confidence": "high",
+  "id": "jp-local-412015-disclosure-assembly",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別賛否は「賛否が分かれた議案」についてのみ、さが市議会だよりの「賛否が分かれた議案等の採決結果」表（○賛成・●反対・退 退席・欠 欠席）で公表される。全会一致等の議案は議員別表が公表されない。本段階の対象2会期では、令和8年2月定例会9件（修正案・第1号・第2号・第4号・第21号・第22号・第27号・第31号・意見書第1号）と9月定例会5件（第64号・第65号・第67号・第73号・第79号）に議員別賛否がある。会議録と突合し、分かれた議案はいずれも起立採決であったため method=standing とした。議長は採決に加わらない旨が表に明記されている。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/voices/GikaiDoc/attach/koho/KhB725_03.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否が公表された14件について、議員別賛否から集計して登録した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（議席順・会派付き）を公式公表。議員定数36人・現員36人。議長は松永幹哉（自民さが、2025年10月29日就任）。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/g07_giinlistP.asp"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議員名簿に各議員の所属会派を明記。自民さが10人・自民市政会9人・ネットワーク佐賀5人・自民清流4人・公明党4人・市民共同1人・日本共産党1人・STEP-UP FOR SAGA1人・参政党1人（後4者は名簿上「諸派」として各1人）。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/g07_giinlistP.asp"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会は総務・福祉生活・教育環境・産業建設の4委員会、ほかに議会運営委員会がある（本会議録の委員長報告で確認）。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/g07_giinlistP.asp"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録は議会公式サイトの会議録閲覧システムで公表。本段階では令和8年2月定例会の2026年3月3日・3月24日分と9月定例会の9月29日分の本会議録と賛否表を突合し、分かれた議案は起立採決、その他は異議なしによる議決であることを確認した。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/voices/g08v_viewh.asp"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "会議結果一覧で各会期の議案番号・件名・議決日・議決結果を公表。令和8年2月定例会46件・9月定例会41件を登録した。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/g07_giketsu.asp"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "制度は会派（準会派を含む）へ議員1人当たり月額5万円を交付（佐賀市議会政務活動費の交付に関する条例）。収支報告は平成22年度分から自主公開（議会図書室での閲覧とWeb掲載）され、令和7年度分は2026年7月13日に公開が開始されたが、本作業時点（2026年12月7日）では政務活動費ページが公開を一時停止しており、金額データを取得できないため金額レコードは作成しない。公開再開後の登録を Issue #706 で追跡する。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/g07_shiryo2.asp"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書・支出明細書・出張調査報告書も政務活動費ページで併せて公開されるが、同ページの公開一時停止により現在は取得できない。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/g07_shiryo2.asp"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会行政視察は議会だよりの「委員会活動リポート」で日程・視察先・調査事項のみ紹介され、参加者・費用を含む独立報告書の公表は確認できない。政務活動費の出張調査報告書は公開一時停止中の政務活動費ページに含まれる。",
+    "source_url": "https://sagashi-gikai.gijiroku.com/g07_Koho.asp"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "saga-city-assembly-top",
+   "saga-city-assembly-roster",
+   "saga-city-assembly-results-2026-02",
+   "saga-city-assembly-results-2026-09",
+   "saga-city-assembly-koho-94",
+   "saga-city-assembly-koho-96",
+   "saga-city-assembly-minutes",
+   "saga-city-assembly-expenses"
+  ]
+ }
+]
