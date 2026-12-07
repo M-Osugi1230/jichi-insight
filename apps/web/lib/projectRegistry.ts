@@ -312,6 +312,11 @@ import shimanePrefSelection from "../../../data/catalog/shimane_prefecture_prior
 import shimanePrefProjects from "../../../data/reviewed/shimane-prefecture/projects.json";
 import shimanePrefKpis from "../../../data/reviewed/shimane-prefecture/project_kpis.json";
 import shimanePrefEvidence from "../../../data/reviewed/shimane-prefecture/project_evidence_packets.json";
+import yamaguchiPrefProjectSources from "../../../data/catalog/yamaguchi_prefecture_project_sources.json";
+import yamaguchiPrefSelection from "../../../data/catalog/yamaguchi_prefecture_priority_project_selection.json";
+import yamaguchiPrefProjects from "../../../data/reviewed/yamaguchi-prefecture/projects.json";
+import yamaguchiPrefKpis from "../../../data/reviewed/yamaguchi-prefecture/project_kpis.json";
+import yamaguchiPrefEvidence from "../../../data/reviewed/yamaguchi-prefecture/project_evidence_packets.json";
 import naraPrefProjectSources from "../../../data/catalog/nara_prefecture_project_sources.json";
 import naraPrefSelection from "../../../data/catalog/nara_prefecture_priority_project_selection.json";
 import naraPrefProjects from "../../../data/reviewed/nara-prefecture/projects.json";
@@ -352,7 +357,7 @@ import { fukuokaPrefectureProjectData } from "./fukuokaPrefectureProjects";
 import { kitakyushuProjectData, type ProjectRecord, type KpiRecord } from "./kitakyushuProjects";
 import type { EvidencePacket } from "./finance";
 
-export type ProjectArea = "fukuoka-prefecture" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city" | "niigata-city" | "okayama-city" | "niigata-prefecture" | "kumamoto-prefecture" | "okayama-prefecture" | "kumamoto-city" | "fukushima-city" | "yamagata-prefecture" | "akita-city" | "yamagata-city" | "akita-prefecture" | "fukushima-prefecture" | "aomori-city" | "aomori-prefecture" | "iwate-prefecture" | "morioka-city" | "kagawa-prefecture" | "ehime-prefecture" | "takamatsu-city" | "matsuyama-city" | "tokushima-prefecture" | "kochi-city" | "kochi-prefecture" | "tokushima-city" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokyo-prefecture" | "gunma-prefecture" | "ishikawa-prefecture" | "toyama-prefecture" | "fukui-prefecture" | "yamanashi-prefecture" | "nagano-prefecture" | "gifu-prefecture" | "mie-prefecture" | "shiga-prefecture" | "wakayama-prefecture" | "nara-prefecture" | "shimane-prefecture" | "tottori-prefecture" | "saga-prefecture";
+export type ProjectArea = "fukuoka-prefecture" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city" | "niigata-city" | "okayama-city" | "niigata-prefecture" | "kumamoto-prefecture" | "okayama-prefecture" | "kumamoto-city" | "fukushima-city" | "yamagata-prefecture" | "akita-city" | "yamagata-city" | "akita-prefecture" | "fukushima-prefecture" | "aomori-city" | "aomori-prefecture" | "iwate-prefecture" | "morioka-city" | "kagawa-prefecture" | "ehime-prefecture" | "takamatsu-city" | "matsuyama-city" | "tokushima-prefecture" | "kochi-city" | "kochi-prefecture" | "tokushima-city" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokyo-prefecture" | "gunma-prefecture" | "ishikawa-prefecture" | "toyama-prefecture" | "fukui-prefecture" | "yamanashi-prefecture" | "nagano-prefecture" | "gifu-prefecture" | "mie-prefecture" | "shiga-prefecture" | "wakayama-prefecture" | "nara-prefecture" | "shimane-prefecture" | "tottori-prefecture" | "saga-prefecture" | "yamaguchi-prefecture";
 type Selection = { updated_at?: string; population?: { description?: string; label?: string }; selection_rule?: { description?: string } | string; rule?: { description?: string } | string; };
 type SetOfProjects = { name: string; projects: ProjectRecord[]; kpis: KpiRecord[]; evidencePackets: EvidencePacket[]; selection: Selection };
 /** Nagano publishes progress grades per KPI, not per policy: keep the
@@ -416,6 +421,24 @@ function normalizeWakayamaProjects(records: unknown[]): ProjectRecord[] {
  * keep the evaluation note and render the absent goal-level
  * rating as unrecorded instead of inventing one. */
 function normalizeShimaneProjects(records: unknown[]): ProjectRecord[] {
+  type RawProject = Omit<ProjectRecord, "official_evaluation"> & {
+    official_evaluation: {
+      rating: string | null; direction: string | null; note: string | null;
+    } | null;
+  };
+  return (records as RawProject[]).map((record) => ({
+    ...record,
+    official_evaluation: record.official_evaluation
+      ? { ...record.official_evaluation, rating: record.official_evaluation.rating ?? "" }
+      : null,
+  }));
+}
+/** Yamaguchi publishes no project-level overall rating (its
+ * progress management grades each indicator instead, and the
+ * registered KPI assessments are conversions of those grades):
+ * keep the evaluation note and render the absent project-level
+ * rating as unrecorded instead of inventing one. */
+function normalizeYamaguchiProjects(records: unknown[]): ProjectRecord[] {
   type RawProject = Omit<ProjectRecord, "official_evaluation"> & {
     official_evaluation: {
       rating: string | null; direction: string | null; note: string | null;
@@ -543,6 +566,7 @@ export const projectRegistry: Record<ProjectArea, SetOfProjects> = {
   "wakayama-prefecture": { name: "和歌山県", projects: normalizeWakayamaProjects(wakayamaPrefProjects), kpis: wakayamaPrefKpis as KpiRecord[], evidencePackets: wakayamaPrefEvidence as EvidencePacket[], selection: wakayamaPrefSelection },
   "nara-prefecture": { name: "奈良県", projects: normalizeNaraProjects(naraPrefProjects), kpis: naraPrefKpis as KpiRecord[], evidencePackets: naraPrefEvidence as EvidencePacket[], selection: naraPrefSelection },
   "shimane-prefecture": { name: "島根県", projects: normalizeShimaneProjects(shimanePrefProjects), kpis: shimanePrefKpis as KpiRecord[], evidencePackets: shimanePrefEvidence as EvidencePacket[], selection: shimanePrefSelection },
+  "yamaguchi-prefecture": { name: "山口県", projects: normalizeYamaguchiProjects(yamaguchiPrefProjects), kpis: yamaguchiPrefKpis as KpiRecord[], evidencePackets: yamaguchiPrefEvidence as EvidencePacket[], selection: yamaguchiPrefSelection },
   "tottori-prefecture": { name: "鳥取県", projects: normalizeTottoriProjects(tottoriPrefProjects), kpis: tottoriPrefKpis as KpiRecord[], evidencePackets: tottoriPrefEvidence as EvidencePacket[], selection: tottoriPrefSelection },
   "saga-prefecture": { name: "佐賀県", projects: normalizeSagaProjects(sagaPrefProjects), kpis: sagaPrefKpis as KpiRecord[], evidencePackets: sagaPrefEvidence as EvidencePacket[], selection: sagaPrefSelection },
   "nagano-prefecture": { name: "長野県", projects: normalizeNaganoProjects(naganoPrefProjects), kpis: naganoPrefKpis as KpiRecord[], evidencePackets: naganoPrefEvidence as EvidencePacket[], selection: naganoPrefSelection },
@@ -618,6 +642,7 @@ export const projectSourceCatalog: SourceRecord[] = [...sourceCatalog,
   ...(wakayamaPrefProjectSources.records as SourceRecord[]),
   ...(naraPrefProjectSources.records as SourceRecord[]),
   ...(shimanePrefProjectSources.records as SourceRecord[]),
+  ...(yamaguchiPrefProjectSources.records as SourceRecord[]),
   ...(tottoriPrefProjectSources.records as SourceRecord[]),
   ...(sagaPrefProjectSources.records as SourceRecord[]),
   ...(naganoPrefProjectSources.records as SourceRecord[]),
