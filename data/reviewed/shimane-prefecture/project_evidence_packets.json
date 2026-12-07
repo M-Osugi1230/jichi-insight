@@ -1,0 +1,858 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "第2期島根創生計画 計画書の計画の構成（冊子3頁）および基本目標Ⅰの章冒頭（冊子18頁）",
+    "review_note": "「施策の主なKPI一覧」は施策ごとに対応づけられるが、計画の構造の中心は基本目標であり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "登録単位は基本目標Ⅰ「活力ある産業をつくる」とし、その配下の政策3件・施策10件をプロジェクトの目的に全件記録し、「施策の主なKPI一覧」に本基本目標の施策のKPIとして印字された47件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅰの章見出し（冊子18頁）",
+    "review_note": "計画書の印字どおり。基本目標の番号順は計画書の目次・章見出しで確認した（段階1の plan_review の記載順は段階2で計画書どおりに訂正した）。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標の正式名称は計画書の見出しどおり「活力ある産業をつくる」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "第2期島根創生計画 計画書の3つの柱・8つの基本目標の構成（冊子3〜4頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標は8つで、その全件を登録対象とした。本基本目標の政策は3件・施策は10件で、プロジェクトの目的に全件記録した。各施策の取組の方向と事務事業（県全体で554事業）は年次管理のレイヤーであり登録単位としない。計画が掲げる「国に求める対策」は県が実施する対策ではないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅰの章冒頭（冊子18頁）のリード文と「取り組む政策・施策」",
+    "review_note": "リード文は計画書の印字を引用した。政策・施策名は「施策の主なKPI一覧」の目次とも突合した。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "基本目標のリード文は計画書の章冒頭の印字を引用し、政策・施策の一覧は計画書と「施策の主なKPI一覧」の双方で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "第2期島根創生計画 計画書および「施策の主なKPI一覧」の基本目標・施策の記載",
+    "review_note": "推測で補っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "計画書および「施策の主なKPI一覧」は基本目標・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "第2期島根創生計画 計画書の構成",
+    "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "計画は基本目標単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和8年度施策評価（県公式公表）の施策評価の枠組み（冊子1頁）と各施策の評価",
+    "review_note": "評価区分の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "県は毎年度「施策評価」を公表し、施策ごとに成果と課題を文章で評価するが、基本目標単位の総合評価や指標ごとの進捗評価区分は公表していない（KPIの状況は目標と実績の対比グラフで示される）。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」の基本目標Ⅰの施策ページ（冊子3〜12頁）",
+    "review_note": "指標名・単位・計上分類・年度別目標値・令和6年度実績値は一覧の印字どおり。目標値が見直された指標は改定後の値で登録し、見直し前の値を定義に記録した。",
+    "source_ids": [
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "本基本目標のKPIは47件で、全件を登録した。基準値は一覧の令和6年度実績値（「－」と印字された指標は未登録）とし、目標は計画最終年度である令和11年度の目標値とした。年度別目標値（令和7〜11年度）は各KPIの定義に印字どおり記録した。令和8年度改訂版で目標値が見直された指標は本基本目標では1件で、いずれも改定後の値で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」と計画書・令和8年度施策評価の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8",
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "抽出は「施策の主なKPI一覧〔令和8年度改訂版〕」の各施策ページから行い、指標名・単位・計上分類・年度別目標値・令和6年度実績値を印字で確認した。政策・施策の構造は計画書の体系と全件突合した。KPIの総数311件は、県の「令和8年度施策評価」の記載（70施策・延べ311指標）とも一致する。"
+   }
+  ],
+  "id": "evidence-jp-local-320005-project-2025-goal01-vital-industry",
+  "open_questions": [
+   "県が令和9年度以降の施策評価や「施策の主なKPI一覧」の改訂版を公表した時点で、KPIの実績値（令和7年度以降）を更新する。現時点では令和7年度実績値は施策評価のグラフでのみ示され、一覧表の形では公表されていない。",
+   "基本目標単位の予算額は県の公表資料に基本目標と対応づけて掲載されておらず、未登録のままである。担当部局は計画書・KPI一覧に基本目標・施策単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-320005-project-2025-goal01-vital-industry",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "第2期島根創生計画 計画書の計画の構成（冊子3頁）および基本目標Ⅱの章冒頭（冊子30頁）",
+    "review_note": "「施策の主なKPI一覧」は施策ごとに対応づけられるが、計画の構造の中心は基本目標であり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "登録単位は基本目標Ⅱ「結婚・出産・子育ての希望をかなえる」とし、その配下の政策1件・施策2件をプロジェクトの目的に全件記録し、「施策の主なKPI一覧」に本基本目標の施策のKPIとして印字された10件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅱの章見出し（冊子30頁）",
+    "review_note": "計画書の印字どおり。基本目標の番号順は計画書の目次・章見出しで確認した（段階1の plan_review の記載順は段階2で計画書どおりに訂正した）。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標の正式名称は計画書の見出しどおり「結婚・出産・子育ての希望をかなえる」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "第2期島根創生計画 計画書の3つの柱・8つの基本目標の構成（冊子3〜4頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標は8つで、その全件を登録対象とした。本基本目標の政策は1件・施策は2件で、プロジェクトの目的に全件記録した。各施策の取組の方向と事務事業（県全体で554事業）は年次管理のレイヤーであり登録単位としない。計画が掲げる「国に求める対策」は県が実施する対策ではないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅱの章冒頭（冊子30頁）のリード文と「取り組む政策・施策」",
+    "review_note": "リード文は計画書の印字を引用した。政策・施策名は「施策の主なKPI一覧」の目次とも突合した。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "基本目標のリード文は計画書の章冒頭の印字を引用し、政策・施策の一覧は計画書と「施策の主なKPI一覧」の双方で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "第2期島根創生計画 計画書および「施策の主なKPI一覧」の基本目標・施策の記載",
+    "review_note": "推測で補っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "計画書および「施策の主なKPI一覧」は基本目標・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "第2期島根創生計画 計画書の構成",
+    "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "計画は基本目標単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和8年度施策評価（県公式公表）の施策評価の枠組み（冊子1頁）と各施策の評価",
+    "review_note": "評価区分の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "県は毎年度「施策評価」を公表し、施策ごとに成果と課題を文章で評価するが、基本目標単位の総合評価や指標ごとの進捗評価区分は公表していない（KPIの状況は目標と実績の対比グラフで示される）。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」の基本目標Ⅱの施策ページ（冊子13〜14頁）",
+    "review_note": "指標名・単位・計上分類・年度別目標値・令和6年度実績値は一覧の印字どおり。目標値が見直された指標は改定後の値で登録し、見直し前の値を定義に記録した。",
+    "source_ids": [
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "本基本目標のKPIは10件で、全件を登録した。基準値は一覧の令和6年度実績値（「－」と印字された指標は未登録）とし、目標は計画最終年度である令和11年度の目標値とした。年度別目標値（令和7〜11年度）は各KPIの定義に印字どおり記録した。令和8年度改訂版で目標値が見直された指標は本基本目標では1件で、いずれも改定後の値で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」と計画書・令和8年度施策評価の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8",
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "抽出は「施策の主なKPI一覧〔令和8年度改訂版〕」の各施策ページから行い、指標名・単位・計上分類・年度別目標値・令和6年度実績値を印字で確認した。政策・施策の構造は計画書の体系と全件突合した。KPIの総数311件は、県の「令和8年度施策評価」の記載（70施策・延べ311指標）とも一致する。"
+   }
+  ],
+  "id": "evidence-jp-local-320005-project-2025-goal02-marriage-childcare",
+  "open_questions": [
+   "県が令和9年度以降の施策評価や「施策の主なKPI一覧」の改訂版を公表した時点で、KPIの実績値（令和7年度以降）を更新する。現時点では令和7年度実績値は施策評価のグラフでのみ示され、一覧表の形では公表されていない。",
+   "基本目標単位の予算額は県の公表資料に基本目標と対応づけて掲載されておらず、未登録のままである。担当部局は計画書・KPI一覧に基本目標・施策単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-320005-project-2025-goal02-marriage-childcare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "第2期島根創生計画 計画書の計画の構成（冊子3頁）および基本目標Ⅲの章冒頭（冊子34頁）",
+    "review_note": "「施策の主なKPI一覧」は施策ごとに対応づけられるが、計画の構造の中心は基本目標であり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "登録単位は基本目標Ⅲ「地域を守り、のばす」とし、その配下の政策5件・施策13件をプロジェクトの目的に全件記録し、「施策の主なKPI一覧」に本基本目標の施策のKPIとして印字された52件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅲの章見出し（冊子34頁）",
+    "review_note": "計画書の印字どおり。基本目標の番号順は計画書の目次・章見出しで確認した（段階1の plan_review の記載順は段階2で計画書どおりに訂正した）。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標の正式名称は計画書の見出しどおり「地域を守り、のばす」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "第2期島根創生計画 計画書の3つの柱・8つの基本目標の構成（冊子3〜4頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標は8つで、その全件を登録対象とした。本基本目標の政策は5件・施策は13件で、プロジェクトの目的に全件記録した。各施策の取組の方向と事務事業（県全体で554事業）は年次管理のレイヤーであり登録単位としない。計画が掲げる「国に求める対策」は県が実施する対策ではないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅲの章冒頭（冊子34頁）のリード文と「取り組む政策・施策」",
+    "review_note": "リード文は計画書の印字を引用した。政策・施策名は「施策の主なKPI一覧」の目次とも突合した。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "基本目標のリード文は計画書の章冒頭の印字を引用し、政策・施策の一覧は計画書と「施策の主なKPI一覧」の双方で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "第2期島根創生計画 計画書および「施策の主なKPI一覧」の基本目標・施策の記載",
+    "review_note": "推測で補っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "計画書および「施策の主なKPI一覧」は基本目標・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "第2期島根創生計画 計画書の構成",
+    "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "計画は基本目標単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和8年度施策評価（県公式公表）の施策評価の枠組み（冊子1頁）と各施策の評価",
+    "review_note": "評価区分の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "県は毎年度「施策評価」を公表し、施策ごとに成果と課題を文章で評価するが、基本目標単位の総合評価や指標ごとの進捗評価区分は公表していない（KPIの状況は目標と実績の対比グラフで示される）。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」の基本目標Ⅲの施策ページ（冊子15〜27頁）",
+    "review_note": "指標名・単位・計上分類・年度別目標値・令和6年度実績値は一覧の印字どおり。目標値が見直された指標は改定後の値で登録し、見直し前の値を定義に記録した。",
+    "source_ids": [
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "本基本目標のKPIは52件で、全件を登録した。基準値は一覧の令和6年度実績値（「－」と印字された指標は未登録）とし、目標は計画最終年度である令和11年度の目標値とした。年度別目標値（令和7〜11年度）は各KPIの定義に印字どおり記録した。令和8年度改訂版で目標値が見直された指標は本基本目標では1件で、いずれも改定後の値で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」と計画書・令和8年度施策評価の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8",
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "抽出は「施策の主なKPI一覧〔令和8年度改訂版〕」の各施策ページから行い、指標名・単位・計上分類・年度別目標値・令和6年度実績値を印字で確認した。政策・施策の構造は計画書の体系と全件突合した。KPIの総数311件は、県の「令和8年度施策評価」の記載（70施策・延べ311指標）とも一致する。"
+   }
+  ],
+  "id": "evidence-jp-local-320005-project-2025-goal03-region-preserve-grow",
+  "open_questions": [
+   "県が令和9年度以降の施策評価や「施策の主なKPI一覧」の改訂版を公表した時点で、KPIの実績値（令和7年度以降）を更新する。現時点では令和7年度実績値は施策評価のグラフでのみ示され、一覧表の形では公表されていない。",
+   "基本目標単位の予算額は県の公表資料に基本目標と対応づけて掲載されておらず、未登録のままである。担当部局は計画書・KPI一覧に基本目標・施策単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-320005-project-2025-goal03-region-preserve-grow",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "第2期島根創生計画 計画書の計画の構成（冊子3頁）および基本目標Ⅳの章冒頭（冊子50頁）",
+    "review_note": "「施策の主なKPI一覧」は施策ごとに対応づけられるが、計画の構造の中心は基本目標であり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "登録単位は基本目標Ⅳ「島根を創る人をふやす」とし、その配下の政策3件・施策10件をプロジェクトの目的に全件記録し、「施策の主なKPI一覧」に本基本目標の施策のKPIとして印字された45件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅳの章見出し（冊子50頁）",
+    "review_note": "計画書の印字どおり。基本目標の番号順は計画書の目次・章見出しで確認した（段階1の plan_review の記載順は段階2で計画書どおりに訂正した）。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標の正式名称は計画書の見出しどおり「島根を創る人をふやす」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "第2期島根創生計画 計画書の3つの柱・8つの基本目標の構成（冊子3〜4頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標は8つで、その全件を登録対象とした。本基本目標の政策は3件・施策は10件で、プロジェクトの目的に全件記録した。各施策の取組の方向と事務事業（県全体で554事業）は年次管理のレイヤーであり登録単位としない。計画が掲げる「国に求める対策」は県が実施する対策ではないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅳの章冒頭（冊子50頁）のリード文と「取り組む政策・施策」",
+    "review_note": "リード文は計画書の印字を引用した。政策・施策名は「施策の主なKPI一覧」の目次とも突合した。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "基本目標のリード文は計画書の章冒頭の印字を引用し、政策・施策の一覧は計画書と「施策の主なKPI一覧」の双方で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "第2期島根創生計画 計画書および「施策の主なKPI一覧」の基本目標・施策の記載",
+    "review_note": "推測で補っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "計画書および「施策の主なKPI一覧」は基本目標・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "第2期島根創生計画 計画書の構成",
+    "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "計画は基本目標単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和8年度施策評価（県公式公表）の施策評価の枠組み（冊子1頁）と各施策の評価",
+    "review_note": "評価区分の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "県は毎年度「施策評価」を公表し、施策ごとに成果と課題を文章で評価するが、基本目標単位の総合評価や指標ごとの進捗評価区分は公表していない（KPIの状況は目標と実績の対比グラフで示される）。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」の基本目標Ⅳの施策ページ（冊子28〜37頁）",
+    "review_note": "指標名・単位・計上分類・年度別目標値・令和6年度実績値は一覧の印字どおり。目標値が見直された指標は改定後の値で登録し、見直し前の値を定義に記録した。",
+    "source_ids": [
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "本基本目標のKPIは45件で、全件を登録した。基準値は一覧の令和6年度実績値（「－」と印字された指標は未登録）とし、目標は計画最終年度である令和11年度の目標値とした。年度別目標値（令和7〜11年度）は各KPIの定義に印字どおり記録した。令和8年度改訂版で目標値が見直された指標は本基本目標では4件で、いずれも改定後の値で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」と計画書・令和8年度施策評価の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8",
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "抽出は「施策の主なKPI一覧〔令和8年度改訂版〕」の各施策ページから行い、指標名・単位・計上分類・年度別目標値・令和6年度実績値を印字で確認した。政策・施策の構造は計画書の体系と全件突合した。KPIの総数311件は、県の「令和8年度施策評価」の記載（70施策・延べ311指標）とも一致する。"
+   }
+  ],
+  "id": "evidence-jp-local-320005-project-2025-goal04-people-creation",
+  "open_questions": [
+   "県が令和9年度以降の施策評価や「施策の主なKPI一覧」の改訂版を公表した時点で、KPIの実績値（令和7年度以降）を更新する。現時点では令和7年度実績値は施策評価のグラフでのみ示され、一覧表の形では公表されていない。",
+   "基本目標単位の予算額は県の公表資料に基本目標と対応づけて掲載されておらず、未登録のままである。担当部局は計画書・KPI一覧に基本目標・施策単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-320005-project-2025-goal04-people-creation",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "第2期島根創生計画 計画書の計画の構成（冊子3頁）および基本目標Ⅴの章冒頭（冊子62頁）",
+    "review_note": "「施策の主なKPI一覧」は施策ごとに対応づけられるが、計画の構造の中心は基本目標であり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "登録単位は基本目標Ⅴ「健やかな暮らしを支える」とし、その配下の政策2件・施策8件をプロジェクトの目的に全件記録し、「施策の主なKPI一覧」に本基本目標の施策のKPIとして印字された38件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅴの章見出し（冊子62頁）",
+    "review_note": "計画書の印字どおり。基本目標の番号順は計画書の目次・章見出しで確認した（段階1の plan_review の記載順は段階2で計画書どおりに訂正した）。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標の正式名称は計画書の見出しどおり「健やかな暮らしを支える」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "第2期島根創生計画 計画書の3つの柱・8つの基本目標の構成（冊子3〜4頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標は8つで、その全件を登録対象とした。本基本目標の政策は2件・施策は8件で、プロジェクトの目的に全件記録した。各施策の取組の方向と事務事業（県全体で554事業）は年次管理のレイヤーであり登録単位としない。計画が掲げる「国に求める対策」は県が実施する対策ではないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅴの章冒頭（冊子62頁）のリード文と「取り組む政策・施策」",
+    "review_note": "リード文は計画書の印字を引用した。政策・施策名は「施策の主なKPI一覧」の目次とも突合した。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "基本目標のリード文は計画書の章冒頭の印字を引用し、政策・施策の一覧は計画書と「施策の主なKPI一覧」の双方で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "第2期島根創生計画 計画書および「施策の主なKPI一覧」の基本目標・施策の記載",
+    "review_note": "推測で補っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "計画書および「施策の主なKPI一覧」は基本目標・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "第2期島根創生計画 計画書の構成",
+    "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "計画は基本目標単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和8年度施策評価（県公式公表）の施策評価の枠組み（冊子1頁）と各施策の評価",
+    "review_note": "評価区分の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "県は毎年度「施策評価」を公表し、施策ごとに成果と課題を文章で評価するが、基本目標単位の総合評価や指標ごとの進捗評価区分は公表していない（KPIの状況は目標と実績の対比グラフで示される）。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」の基本目標Ⅴの施策ページ（冊子38〜45頁）",
+    "review_note": "指標名・単位・計上分類・年度別目標値・令和6年度実績値は一覧の印字どおり。目標値が見直された指標は改定後の値で登録し、見直し前の値を定義に記録した。",
+    "source_ids": [
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "本基本目標のKPIは38件で、全件を登録した。基準値は一覧の令和6年度実績値（「－」と印字された指標は未登録）とし、目標は計画最終年度である令和11年度の目標値とした。年度別目標値（令和7〜11年度）は各KPIの定義に印字どおり記録した。令和8年度改訂版で目標値が見直された指標は本基本目標では1件で、いずれも改定後の値で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」と計画書・令和8年度施策評価の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8",
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "抽出は「施策の主なKPI一覧〔令和8年度改訂版〕」の各施策ページから行い、指標名・単位・計上分類・年度別目標値・令和6年度実績値を印字で確認した。政策・施策の構造は計画書の体系と全件突合した。KPIの総数311件は、県の「令和8年度施策評価」の記載（70施策・延べ311指標）とも一致する。"
+   }
+  ],
+  "id": "evidence-jp-local-320005-project-2025-goal05-healthy-life",
+  "open_questions": [
+   "県が令和9年度以降の施策評価や「施策の主なKPI一覧」の改訂版を公表した時点で、KPIの実績値（令和7年度以降）を更新する。現時点では令和7年度実績値は施策評価のグラフでのみ示され、一覧表の形では公表されていない。",
+   "基本目標単位の予算額は県の公表資料に基本目標と対応づけて掲載されておらず、未登録のままである。担当部局は計画書・KPI一覧に基本目標・施策単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-320005-project-2025-goal05-healthy-life",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "第2期島根創生計画 計画書の計画の構成（冊子3頁）および基本目標Ⅵの章冒頭（冊子72頁）",
+    "review_note": "「施策の主なKPI一覧」は施策ごとに対応づけられるが、計画の構造の中心は基本目標であり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "登録単位は基本目標Ⅵ「心豊かな社会をつくる」とし、その配下の政策4件・施策13件をプロジェクトの目的に全件記録し、「施策の主なKPI一覧」に本基本目標の施策のKPIとして印字された60件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅵの章見出し（冊子72頁）",
+    "review_note": "計画書の印字どおり。基本目標の番号順は計画書の目次・章見出しで確認した（段階1の plan_review の記載順は段階2で計画書どおりに訂正した）。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標の正式名称は計画書の見出しどおり「心豊かな社会をつくる」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "第2期島根創生計画 計画書の3つの柱・8つの基本目標の構成（冊子3〜4頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標は8つで、その全件を登録対象とした。本基本目標の政策は4件・施策は13件で、プロジェクトの目的に全件記録した。各施策の取組の方向と事務事業（県全体で554事業）は年次管理のレイヤーであり登録単位としない。計画が掲げる「国に求める対策」は県が実施する対策ではないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅵの章冒頭（冊子72頁）のリード文と「取り組む政策・施策」",
+    "review_note": "リード文は計画書の印字を引用した。政策・施策名は「施策の主なKPI一覧」の目次とも突合した。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "基本目標のリード文は計画書の章冒頭の印字を引用し、政策・施策の一覧は計画書と「施策の主なKPI一覧」の双方で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "第2期島根創生計画 計画書および「施策の主なKPI一覧」の基本目標・施策の記載",
+    "review_note": "推測で補っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "計画書および「施策の主なKPI一覧」は基本目標・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "第2期島根創生計画 計画書の構成",
+    "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "計画は基本目標単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和8年度施策評価（県公式公表）の施策評価の枠組み（冊子1頁）と各施策の評価",
+    "review_note": "評価区分の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "県は毎年度「施策評価」を公表し、施策ごとに成果と課題を文章で評価するが、基本目標単位の総合評価や指標ごとの進捗評価区分は公表していない（KPIの状況は目標と実績の対比グラフで示される）。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」の基本目標Ⅵの施策ページ（冊子46〜58頁）",
+    "review_note": "指標名・単位・計上分類・年度別目標値・令和6年度実績値は一覧の印字どおり。目標値が見直された指標は改定後の値で登録し、見直し前の値を定義に記録した。",
+    "source_ids": [
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "本基本目標のKPIは60件で、全件を登録した。基準値は一覧の令和6年度実績値（「－」と印字された指標は未登録）とし、目標は計画最終年度である令和11年度の目標値とした。年度別目標値（令和7〜11年度）は各KPIの定義に印字どおり記録した。令和8年度改訂版で目標値が見直された指標は本基本目標では2件で、いずれも改定後の値で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」と計画書・令和8年度施策評価の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8",
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "抽出は「施策の主なKPI一覧〔令和8年度改訂版〕」の各施策ページから行い、指標名・単位・計上分類・年度別目標値・令和6年度実績値を印字で確認した。政策・施策の構造は計画書の体系と全件突合した。KPIの総数311件は、県の「令和8年度施策評価」の記載（70施策・延べ311指標）とも一致する。"
+   }
+  ],
+  "id": "evidence-jp-local-320005-project-2025-goal06-rich-society",
+  "open_questions": [
+   "県が令和9年度以降の施策評価や「施策の主なKPI一覧」の改訂版を公表した時点で、KPIの実績値（令和7年度以降）を更新する。現時点では令和7年度実績値は施策評価のグラフでのみ示され、一覧表の形では公表されていない。",
+   "基本目標単位の予算額は県の公表資料に基本目標と対応づけて掲載されておらず、未登録のままである。担当部局は計画書・KPI一覧に基本目標・施策単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-320005-project-2025-goal06-rich-society",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "第2期島根創生計画 計画書の計画の構成（冊子3頁）および基本目標Ⅶの章冒頭（冊子88頁）",
+    "review_note": "「施策の主なKPI一覧」は施策ごとに対応づけられるが、計画の構造の中心は基本目標であり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "登録単位は基本目標Ⅶ「暮らしの基盤を支える」とし、その配下の政策2件・施策6件をプロジェクトの目的に全件記録し、「施策の主なKPI一覧」に本基本目標の施策のKPIとして印字された25件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅶの章見出し（冊子88頁）",
+    "review_note": "計画書の印字どおり。基本目標の番号順は計画書の目次・章見出しで確認した（段階1の plan_review の記載順は段階2で計画書どおりに訂正した）。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標の正式名称は計画書の見出しどおり「暮らしの基盤を支える」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "第2期島根創生計画 計画書の3つの柱・8つの基本目標の構成（冊子3〜4頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標は8つで、その全件を登録対象とした。本基本目標の政策は2件・施策は6件で、プロジェクトの目的に全件記録した。各施策の取組の方向と事務事業（県全体で554事業）は年次管理のレイヤーであり登録単位としない。計画が掲げる「国に求める対策」は県が実施する対策ではないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅶの章冒頭（冊子88頁）のリード文と「取り組む政策・施策」",
+    "review_note": "リード文は計画書の印字を引用した。政策・施策名は「施策の主なKPI一覧」の目次とも突合した。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "基本目標のリード文は計画書の章冒頭の印字を引用し、政策・施策の一覧は計画書と「施策の主なKPI一覧」の双方で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "第2期島根創生計画 計画書および「施策の主なKPI一覧」の基本目標・施策の記載",
+    "review_note": "推測で補っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "計画書および「施策の主なKPI一覧」は基本目標・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "第2期島根創生計画 計画書の構成",
+    "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "計画は基本目標単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和8年度施策評価（県公式公表）の施策評価の枠組み（冊子1頁）と各施策の評価",
+    "review_note": "評価区分の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "県は毎年度「施策評価」を公表し、施策ごとに成果と課題を文章で評価するが、基本目標単位の総合評価や指標ごとの進捗評価区分は公表していない（KPIの状況は目標と実績の対比グラフで示される）。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」の基本目標Ⅶの施策ページ（冊子59〜64頁）",
+    "review_note": "指標名・単位・計上分類・年度別目標値・令和6年度実績値は一覧の印字どおり。目標値が見直された指標は改定後の値で登録し、見直し前の値を定義に記録した。",
+    "source_ids": [
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "本基本目標のKPIは25件で、全件を登録した。基準値は一覧の令和6年度実績値（「－」と印字された指標は未登録）とし、目標は計画最終年度である令和11年度の目標値とした。年度別目標値（令和7〜11年度）は各KPIの定義に印字どおり記録した。令和8年度改訂版で目標値が見直された指標は本基本目標では1件で、いずれも改定後の値で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」と計画書・令和8年度施策評価の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8",
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "抽出は「施策の主なKPI一覧〔令和8年度改訂版〕」の各施策ページから行い、指標名・単位・計上分類・年度別目標値・令和6年度実績値を印字で確認した。政策・施策の構造は計画書の体系と全件突合した。KPIの総数311件は、県の「令和8年度施策評価」の記載（70施策・延べ311指標）とも一致する。"
+   }
+  ],
+  "id": "evidence-jp-local-320005-project-2025-goal07-life-infrastructure",
+  "open_questions": [
+   "県が令和9年度以降の施策評価や「施策の主なKPI一覧」の改訂版を公表した時点で、KPIの実績値（令和7年度以降）を更新する。現時点では令和7年度実績値は施策評価のグラフでのみ示され、一覧表の形では公表されていない。",
+   "基本目標単位の予算額は県の公表資料に基本目標と対応づけて掲載されておらず、未登録のままである。担当部局は計画書・KPI一覧に基本目標・施策単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-320005-project-2025-goal07-life-infrastructure",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "第2期島根創生計画 計画書の計画の構成（冊子3頁）および基本目標Ⅷの章冒頭（冊子96頁）",
+    "review_note": "「施策の主なKPI一覧」は施策ごとに対応づけられるが、計画の構造の中心は基本目標であり、段階1の plan_review の方針（計画自体の構造から登録単位を確定する）とも一致する。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "登録単位は基本目標Ⅷ「安全安心な暮らしを守る」とし、その配下の政策2件・施策8件をプロジェクトの目的に全件記録し、「施策の主なKPI一覧」に本基本目標の施策のKPIとして印字された34件をKPIとして全件登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅷの章見出し（冊子96頁）",
+    "review_note": "計画書の印字どおり。基本目標の番号順は計画書の目次・章見出しで確認した（段階1の plan_review の記載順は段階2で計画書どおりに訂正した）。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標の正式名称は計画書の見出しどおり「安全安心な暮らしを守る」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "第2期島根創生計画 計画書の3つの柱・8つの基本目標の構成（冊子3〜4頁）",
+    "review_note": "母集団の全件登録であり、選定による抽出は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "基本目標は8つで、その全件を登録対象とした。本基本目標の政策は2件・施策は8件で、プロジェクトの目的に全件記録した。各施策の取組の方向と事務事業（県全体で554事業）は年次管理のレイヤーであり登録単位としない。計画が掲げる「国に求める対策」は県が実施する対策ではないため登録対象外とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "第2期島根創生計画 計画書の基本目標Ⅷの章冒頭（冊子96頁）のリード文と「取り組む政策・施策」",
+    "review_note": "リード文は計画書の印字を引用した。政策・施策名は「施策の主なKPI一覧」の目次とも突合した。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "基本目標のリード文は計画書の章冒頭の印字を引用し、政策・施策の一覧は計画書と「施策の主なKPI一覧」の双方で確認してプロジェクトの目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "第2期島根創生計画 計画書および「施策の主なKPI一覧」の基本目標・施策の記載",
+    "review_note": "推測で補っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "計画書および「施策の主なKPI一覧」は基本目標・施策単位の担当部局を印字していないため、担当部局は未登録（null）とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "第2期島根創生計画 計画書の構成",
+    "review_note": "金額のない予算レコードとして登録し、欠落を明示した。",
+    "source_ids": [
+     "shimane-pref-plan-book"
+    ],
+    "statement": "計画は基本目標単位の予算額・決算額を公表していないため、金額は未登録（null）とし、その旨を予算レコードの注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "令和8年度施策評価（県公式公表）の施策評価の枠組み（冊子1頁）と各施策の評価",
+    "review_note": "評価区分の不在を公式評価として記録し、本サイト独自の評価は行っていない。",
+    "source_ids": [
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "県は毎年度「施策評価」を公表し、施策ごとに成果と課題を文章で評価するが、基本目標単位の総合評価や指標ごとの進捗評価区分は公表していない（KPIの状況は目標と実績の対比グラフで示される）。このため公式評価のレーティングは未登録（null）とし、KPIの評価区分は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」の基本目標Ⅷの施策ページ（冊子65〜72頁）",
+    "review_note": "指標名・単位・計上分類・年度別目標値・令和6年度実績値は一覧の印字どおり。目標値が見直された指標は改定後の値で登録し、見直し前の値を定義に記録した。",
+    "source_ids": [
+     "shimane-pref-plan-kpi-list-r8"
+    ],
+    "statement": "本基本目標のKPIは34件で、全件を登録した。基準値は一覧の令和6年度実績値（「－」と印字された指標は未登録）とし、目標は計画最終年度である令和11年度の目標値とした。年度別目標値（令和7〜11年度）は各KPIの定義に印字どおり記録した。令和8年度改訂版で目標値が見直された指標は本基本目標では0件で、いずれも改定後の値で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "「施策の主なKPI一覧〔令和8年度改訂版〕」と計画書・令和8年度施策評価の突合（2026年12月7日実施）",
+    "review_note": "一次資料同士の突合であり、二次情報は使っていない。",
+    "source_ids": [
+     "shimane-pref-plan-book",
+     "shimane-pref-plan-kpi-list-r8",
+     "shimane-pref-plan-evaluation-r8"
+    ],
+    "statement": "抽出は「施策の主なKPI一覧〔令和8年度改訂版〕」の各施策ページから行い、指標名・単位・計上分類・年度別目標値・令和6年度実績値を印字で確認した。政策・施策の構造は計画書の体系と全件突合した。KPIの総数311件は、県の「令和8年度施策評価」の記載（70施策・延べ311指標）とも一致する。"
+   }
+  ],
+  "id": "evidence-jp-local-320005-project-2025-goal08-safety-security",
+  "open_questions": [
+   "県が令和9年度以降の施策評価や「施策の主なKPI一覧」の改訂版を公表した時点で、KPIの実績値（令和7年度以降）を更新する。現時点では令和7年度実績値は施策評価のグラフでのみ示され、一覧表の形では公表されていない。",
+   "基本目標単位の予算額は県の公表資料に基本目標と対応づけて掲載されておらず、未登録のままである。担当部局は計画書・KPI一覧に基本目標・施策単位で印字されておらず、未登録のままである。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-320005-project-2025-goal08-safety-security",
+  "subject_type": "project"
+ }
+]
