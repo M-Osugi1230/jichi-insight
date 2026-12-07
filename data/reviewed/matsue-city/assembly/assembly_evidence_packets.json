@@ -1,0 +1,93 @@
+[
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "term",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "matsue-city-assembly-aramashi-2026"
+        ],
+        "statement": "現議員の任期は2025年4月24日から2029年4月23日まで。市の公式刊行物「まつえ市議会のあらまし（令和8年版）」に「現在の議員の任期は令和7年4月24日から令和11年4月23日まで」と明記されている。"
+      },
+      {
+        "decision": "accepted",
+        "field": "seat_count",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "matsue-city-assembly-overview",
+          "matsue-city-assembly-aramashi-2026",
+          "matsue-city-assembly-roster-factions",
+          "matsue-city-assembly-member-votes-2026-03-26"
+        ],
+        "statement": "議員定数31人（市議会の概要・まつえ市議会のあらまし（令和8年版））。会派別名簿（令和8年3月27日現在）の現員31人、議員別表決結果の31列（議長の「議」を含む）とも一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "factions",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "matsue-city-assembly-roster-factions",
+          "matsue-city-assembly-member-votes-2026-03-26",
+          "matsue-city-assembly-member-votes-2026-10-01",
+          "matsue-city-assembly-expenses-2025"
+        ],
+        "statement": "会派構成は会派別名簿（令和8年3月27日現在）により、誠政松江12人・志翔の会6人・民主ネットワーク4人・公明クラブ4人・日本共産党松江市議団3人・地方財政勉強会2人。ただし地方財政勉強会は令和8年3月27日に会派届が提出されたため、第1回定例会（3月26日閉会）の議員別表決結果では舟木一真・錦織伸行の2人の列見出しが「無会派」と表示されており、第3回定例会の表では「地方財政勉強会」と表示されている。会派別賛否は各表の表示どおりに集計した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "committees",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "matsue-city-assembly-committees",
+          "matsue-city-assembly-overview"
+        ],
+        "statement": "委員会は各種委員会名簿（令和7年5月15日現在）により、総務・教育民生・経済・建設環境の4常任委員会、予算委員会（議長を除く議員全員）、議会運営委員会、特別委員会4（島根原子力発電対策・公共交通対策・土地利用制度調査・市街地整備対策）、議会広報等委員会。市議会の概要は常任委員会を予算委員会を含む5つとし、9月定例会に決算特別委員会が設置される旨を記す。"
+      },
+      {
+        "decision": "accepted",
+        "field": "chair",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "matsue-city-assembly-chair",
+          "matsue-city-assembly-member-votes-2026-03-26"
+        ],
+        "statement": "議長は野々内誠（誠政松江）、副議長は細木明美（誠政松江）。市の「議長と副議長」ページ（2025年5月19日更新）による。議員別表決結果でも野々内誠の列が一貫して「議」（議長）と表示され、会議録の議長発言とも一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "member_vote_method",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "matsue-city-assembly-member-votes-2026-03-26",
+          "matsue-city-assembly-minutes-2026-03-26",
+          "matsue-city-assembly-member-votes-2026-10-01",
+          "matsue-city-assembly-minutes-2026-10-01"
+        ],
+        "statement": "議員別表決結果は各表の注記どおり「電子表決の集計結果に基づき作成」されたもので、本会議の実際の電子表決の集計である。第1回定例会最終日（2026年3月26日）の会議録では、議長が「表決は電子表決で行います」と宣言し、賛否の分かれた13件は個別に、残りの市長提出議案55件（議第2号外54件）と承認第1〜2号は一括して1回の電子表決で採決された（〔電子表決開始〕は個別13回・一括1回・同意7回・諮問1回・議員提出2回・委員会提出2回の計26回で一致）。第3回定例会最終日（2026年10月1日）も同様に、議第96号外17件の一括表決、決算第1・2・4・5・10・14号の個別表決、決算第3号外7件の一括表決など計11回の電子表決が会議録と一致する。よって全118件の表決を method=recorded とし、一括表決の案件にも表の印字どおりの議員別賛否を登録した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "settlements",
+        "location_note": null,
+        "review_note": null,
+        "source_ids": [
+          "matsue-city-assembly-proposals-2026-09",
+          "matsue-city-assembly-member-votes-2026-10-01"
+        ],
+        "statement": "令和7年度（FY2025）決算14件（決算第1〜14号）は全て2026年10月1日に認定された。継続審査中・未認定の決算はないため、pending の決算登録はない。"
+      }
+    ],
+    "id": "evidence-jp-local-322016-assembly-2025",
+    "open_questions": [],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-322016-assembly-2025",
+    "subject_type": "assembly"
+  }
+]

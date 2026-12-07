@@ -1,0 +1,102 @@
+[
+  {
+    "as_of": "2026-12-07",
+    "assembly_id": "jp-local-322016-assembly-2025",
+    "confidence": "high",
+    "id": "jp-local-322016-disclosure-assembly",
+    "items": [
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_votes",
+        "note": "各定例会の議員別表決結果（表決表）で全表決案件の議員別賛否を公式公表。表は「電子表決の集計結果に基づき作成」と注記され、記号は○賛成・●反対・議議長・除除斥・空欄欠席等。本段階の対象2会期では、令和8年第1回定例会83件（2月25日1件・3月26日82件）と第3回定例会35件の全てに議員別賛否がある。会議録と突合し、全件が本会議の電子表決（一部は複数案件の一括表決）であることを確認したため method=recorded とした。議長は地方自治法第116条により表決に加わらない。",
+        "source_url": "https://www.city.matsue.lg.jp/material/files/group/108/r8_0326_giinbetuhyouketukekka.pdf"
+      },
+      {
+        "availability": "not_published",
+        "granularity": "faction",
+        "item": "faction_votes",
+        "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否から集計して登録した。第1回定例会分は表の表示どおり舟木一真・錦織伸行を「無会派」として集計し（地方財政勉強会の会派届は令和8年3月27日提出）、第3回定例会分は「地方財政勉強会」として集計した。",
+        "source_url": null
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "member_roster",
+        "note": "会派別名簿（令和8年3月27日現在）で議員名簿を公式公表（議員定数31人・現員31人）。議員紹介は市議会ページでも公表。",
+        "source_url": "https://www.city.matsue.lg.jp/material/files/group/107/kaihabetsumeibo20260327.pdf"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "faction_composition",
+        "note": "会派別名簿（令和8年3月27日現在）で構成を公表。誠政松江12人・志翔の会6人・民主ネットワーク4人・公明クラブ4人・日本共産党松江市議団3人・地方財政勉強会2人。",
+        "source_url": "https://www.city.matsue.lg.jp/material/files/group/107/kaihabetsumeibo20260327.pdf"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "committee_composition",
+        "note": "各種委員会名簿（令和7年5月15日現在）で常任委員会・予算委員会・議会運営委員会・特別委員会・議会広報等委員会の構成を公表。",
+        "source_url": "https://www.city.matsue.lg.jp/material/files/group/107/iinkaibetsumeibo20250515.pdf"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "meeting_minutes",
+        "note": "会議録検索システム（Discuss Net Premium）で本会議・委員会の会議録を公式公表。本段階では令和8年第1回定例会の2026年2月25日・3月24日・3月26日分と第3回定例会の10月1日分の本会議録と表決表を突合した。",
+        "source_url": "https://ssp.kaigiroku.net/tenant/matsue/pg/index.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "session_broadcast",
+        "note": "本会議の映像配信（議会中継）を公式公表。一般質問はケーブルテレビでも中継される。",
+        "source_url": "https://www.city.matsue.lg.jp/gyoseijoho/matsueshigikai/9944.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "proposals_and_results",
+        "note": "各定例会の議案等一覧表で提出議案・件名・議決結果・議決日を公式公表。ただし陳情は議案等一覧表・議員別表決結果のいずれにも掲載されず、会議録でのみ経過が確認できる。",
+        "source_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/gikaijimukyoku_gijichosaka/matsueshigikai/6/2843.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "faction",
+        "item": "political_activity_expense_reports",
+        "note": "令和7年度は会派交付分5会派と議員個人交付分31人の併用制で、収支報告書を公式公表。議員個人交付分は月額25,000円（令和7年度は任期開始後の11か月分275,000円）、会派交付分は月額15,000円×所属議員数（11か月分）。地方財政勉強会は令和8年3月27日に会派届が提出されたため、条例第5条第2項により令和7年度の会派交付は受けていない。全36単位で内訳合計=支出額を検算し、支出額が交付額を上回る8単位は残額0円と印字されているため印字どおり登録した。",
+        "source_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/gikaijimukyoku_somuka/matsueshigikai/2/1/26143.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "member",
+        "item": "political_activity_expense_receipts",
+        "note": "領収書等の支出根拠書類は収支報告書と同一のPDF内に収録して公開されている。",
+        "source_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/gikaijimukyoku_somuka/matsueshigikai/2/1/26143.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "inspection_trip_reports",
+        "note": "委員会視察報告は「視察の報告」ページで年度別に独立公表。令和7年度は総務・教育民生・経済・建設環境・議会運営・公共交通対策特別の6委員会分（日程・視察地・報告書PDF）を登録した。報告書に費用総額の記載はないため cost_status は not_published とした。",
+        "source_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/gikaijimukyoku_gijichosaka/matsueshigikai/4/2889.html"
+      },
+      {
+        "availability": "published",
+        "granularity": "assembly",
+        "item": "petition_results",
+        "note": "陳情第7号は令和8年第1回定例会で建設環境委員会に付託（2026年3月24日）された後、陳情者の取下げ願により2026年3月26日に取下げが承認された（異議なし）。議案等一覧表・議員別表決結果には掲載されないため、会議録に基づき登録し、表決レコードは設けていない。",
+        "source_url": "https://ssp.kaigiroku.net/tenant/matsue/pg/index.html"
+      }
+    ],
+    "review_status": "reviewed",
+    "sources": [
+      "matsue-city-assembly-top",
+      "matsue-city-assembly-overview",
+      "matsue-city-assembly-expenses-2025",
+      "matsue-city-assembly-inspection-2025",
+      "matsue-city-assembly-minutes-search"
+    ]
+  }
+]
