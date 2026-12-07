@@ -1,0 +1,101 @@
+[
+ {
+  "as_of": "2026-12-07",
+  "assembly_id": "jp-local-312010-assembly-2022",
+  "confidence": "high",
+  "id": "jp-local-312010-disclosure-assembly",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "各定例会の審議結果表（議決結果）で全議案に議員別賛否（〇賛成・×反対）を公表。議長は「議長」と表示され採決に加わらない。令和8年2月定例会は67件（市長提出64・議員提出2・請願1）、9月定例会は32件（市長提出27・議員提出4・委員会提出1）に議員別賛否がある。賛否表の表決方法（起立採決か異議なし確認か等）は会議録との突合が本作業では行えなかったため、全件 method=unknown として登録し、Issue #706 の追跡対象とする。",
+    "source_url": "https://www.city.tottori.lg.jp/uploaded/attachment/53463.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否から集計して登録した（無所属は賛否表の表示どおり1グループとして集計）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（議席順）を公式公表。議員定数32人・現員31人（2026年12月2日現在、議席26番は欠番）。",
+    "source_url": "https://www.city.tottori.lg.jp/site/shigikai/6355.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議員名簿に各議員の所属会派を明記。会派構成は会期により異なり、令和8年2月定例会の賛否表は30人（新生11・公明党5・未来ネット4・共産党3・開政2・無所属5）、9月定例会の賛否表は32人（無所属7）で構成される。",
+    "source_url": "https://www.city.tottori.lg.jp/site/shigikai/6355.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "議員名簿に各議員の所属委員会（総務企画・文教経済・福祉保健・建設水道の4常任委員会）を明記して公表。",
+    "source_url": "https://www.city.tottori.lg.jp/site/shigikai/6355.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "本会議会議録は会議録検索システム（dbsr）で公開。委員会会議録は委員会別の開催状況ページにPDFで公表。本作業では会議録テキストを取得できず、賛否表との表決方法の突合は未実施（#706で追跡）。",
+    "source_url": "https://www.city.tottori.tottori.dbsr.jp/index.php/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議のインターネット中継（ライブ・録画）を公式配信サイトで実施。",
+    "source_url": "https://tottori-city.stream.jfit.co.jp/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "附議案案件一覧（当初・追加）と審議結果表を定例会ごとに公表。可決された意見書・決議の本文も別ページで公表。",
+    "source_url": "https://www.city.tottori.lg.jp/site/shigikai/6332.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "令和7年度分は総括表と単位別（会派5・無所属議員6）の収支報告書を公表。交付額は議員1人当たり年36万円で、会派分は所属議員数分、無所属は議員分。柳大地議員は2026年1月31日付辞職のため10か月分（300,000円）。全単位で内訳合計＝支出合計・交付額−支出合計＝戻入額を検算済み。戻入額のほか利息は雑入として別途納付される（残額＝戻入額＋利息）。",
+    "source_url": "https://www.city.tottori.lg.jp/site/shigikai/43994.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書PDFを単位ごとに公表（政務活動費ページからリンク）。",
+    "source_url": "https://www.city.tottori.lg.jp/site/shigikai/43994.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "inspection_trip_reports",
+    "note": "視察報告書は政務活動費の活動報告書PDF内に政務活動報告書（様式第3号）・視察報告書（様式5）として含まれて公表されている（例：会派新生の令和7年11月18〜20日佐賀市・長崎市・久留米市視察）。視察のみを対象とする独立した公表は確認できなかったため、個別の視察レコードは登録していない。",
+    "source_url": "https://www.city.tottori.lg.jp/uploaded/attachment/49376.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "petition_results",
+    "note": "請願・陳情審査結果一覧を定例会ごとに公表。請願は本会議で採決され議員別賛否も審議結果表に掲載される。陳情は委員会審査の結果（採択・不採択）のみが公表され、本会議の議員別賛否はない。",
+    "source_url": "https://www.city.tottori.lg.jp/site/shigikai/6333.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "tottori-city-assembly-results-index",
+   "tottori-city-assembly-roster",
+   "tottori-city-assembly-expenses-2025",
+   "tottori-city-assembly-petitions-index"
+  ]
+ }
+]
