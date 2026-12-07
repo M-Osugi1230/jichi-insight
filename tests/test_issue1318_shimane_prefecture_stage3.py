@@ -107,10 +107,10 @@ def test_shimane_governor_stage3_promises():
     projects = load_json(REVIEWED / "projects.json")
     readme = (REVIEWED / "README.md").read_text(encoding="utf-8")
 
-    assert len(promises) == 958
-    assert len(packets) == 958
-    assert len(reviews) == 76
-    assert len(review_packets) == 76
+    assert len(promises) == 977
+    assert len(packets) == 977
+    assert len(reviews) == 77
+    assert len(review_packets) == 77
 
     stage3 = [p for p in promises if p["executive_term_id"] == TERM_ID]
     assert [p["id"] for p in stage3] == PROMISE_IDS

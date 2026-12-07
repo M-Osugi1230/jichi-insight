@@ -98,3 +98,48 @@ stage-2 package of PR #1344:
   the population record (19 policies, 57 measures, 133 indicators)
   and the full-population selection of all 19 policies in printed
   order.
+
+## Stage 3 (governor promises)
+
+Stage 3 registers Governor Sato Kiichiro's promises from the 2023
+gubernatorial election bulletin, following the Yamaguchi governor
+stage-3 package of PR #1340:
+
+- The bulletin PDF (2 pages, image only) still served on the
+  Election Commission's official site was retrieved again at stage
+  3; its SHA-256
+  (2a5cd852ff2df24a0ee4ca7d228295ac583fd98c3be43a88b6d99aeae7a4d31b,
+  2,078,305 bytes) matches the stage-1 source record byte for byte.
+  Page 1 carries the other candidate's (Adachi Kiyoshi) panel;
+  page 2 carries Sato's panel: the headline "Anshin Genki Mirai
+  Sozo", a message, the three pillars — 1 "Anshin Genki" (4 bullet
+  items), 2 "Mirai Sozo" (9 bullet items, 5 in the left column and
+  4 in the right), 3 "A society that accepts diversity and stands
+  by people who need support" (6 bullet items) — a career profile,
+  a banner citing his two terms as Oita City mayor, and supporter
+  association / SNS information. The texts were transcribed
+  visually from the printed image and re-checked against enlarged
+  crops, as the PDF has no text layer.
+- The registration unit follows the bulletin's own structure (the
+  Yamaguchi and Shimane governor precedents): each bullet item is
+  one record — 19 promise records in total, in panel order. The
+  headline, the message, the pillar banners and names, the career
+  profile, the achievements banner and the SNS information are
+  stances, labels or apparatus, not itemised promises. No item
+  states a numeric goal, a deadline or a funding method, so every
+  record is a directional commitment.
+- No official progress evaluation of the individual bulletin
+  items has been published (the prefecture's implementation
+  report grades the plan's policies and indicators, not the
+  bulletin items), so every record is not_assessable (the
+  Yamaguchi governor precedent).
+- All 19 promises are linked bidirectionally to the Vision 2024
+  policies registered at stage 2 (22 pairs), as inferred links
+  from the item and policy wording; no official mapping is
+  published.
+- Oita City Mayor Adachi Shinya was elected uncontested in 2023,
+  so no election bulletin was issued and there is no stage-3
+  registration for the city; the stage-1 search record stands.
+- The review and promotion judgement rests on the owner's
+  2026-11-15 delegation to Muse and is not recorded as the
+  owner's own review.
