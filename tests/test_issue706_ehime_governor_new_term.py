@@ -110,7 +110,7 @@ def test_forward_references_resolve_to_the_new_term() -> None:
     reviewed = [
         p for p in promises if p["review_status"] in ("reviewed", "verified")
     ]
-    assert len(reviewed) == 951
+    assert len(reviewed) == 958
     own = [p for p in promises if p["executive_term_id"] == TERM_ID]
     assert [p["id"] for p in own] == [f"{TERM_ID}-promise-{i:03d}" for i in range(1, 9)]
     for promise in own:

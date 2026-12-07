@@ -83,6 +83,24 @@ PILLAR_SOURCE = {
 
 PROJECT_IDS = [f"jp-local-420000-project-2026-{slug}" for _, slug, _, _ in EXPECTED]
 
+# Stage 3 (Issue #1346) promise links, by project id.
+_GOV_TERM = "jp-local-420000-executive-2026-03-02"
+EXPECTED_PROMISE_LINKS = {
+    "jp-local-420000-project-2026-shinkansen-full-standard": [
+        f"{_GOV_TERM}-promise-002"
+    ],
+    "jp-local-420000-project-2026-marriage-birth-childcare": [
+        f"{_GOV_TERM}-promise-003"
+    ],
+    "jp-local-420000-project-2026-kodomo-mannaka": [f"{_GOV_TERM}-promise-003"],
+    "jp-local-420000-project-2026-kodomo-time-workplace": [
+        f"{_GOV_TERM}-promise-004"
+    ],
+    "jp-local-420000-project-2026-workable-workplace": [f"{_GOV_TERM}-promise-004"],
+    "jp-local-420000-project-2026-core-industries": [f"{_GOV_TERM}-promise-005"],
+    "jp-local-420000-project-2026-business-attraction": [f"{_GOV_TERM}-promise-005"],
+}
+
 
 def _load(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -177,7 +195,11 @@ def test_projects_register_all_45_measures() -> None:
         assert project["plain_title"] == plain
         assert project["review_status"] == "reviewed"
         assert project["confidence"] == "high"
-        assert project["related_promise_ids"] == []
+        # Stage 3 (Issue #1346) linked four governor promises
+        # bidirectionally to seven measures; the rest stay empty.
+        assert project["related_promise_ids"] == EXPECTED_PROMISE_LINKS.get(
+            project["id"], []
+        )
         assert len(project["kpis"]) == kpi_count
         pillar, strategy, _measure = number.split("-")
         assert project["sources"] == [

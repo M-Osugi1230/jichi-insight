@@ -182,3 +182,104 @@ structure:
   chapter at 170-210, the promotion chapter at 211-215 and the
   appendix at 216-261), not 148 pages as the stage-1 identity
   paragraph states.
+
+## Stage 3 (Issue #1346): the governor's promises; the mayoral bulletin re-checked
+
+Stage 3 registers Governor Hirata Ken's promises from the
+2026 gubernatorial election bulletin, and re-checks whether
+a Nagasaki City mayoral election bulletin was issued in
+2023.
+
+### The governor's promises
+
+- Source and provenance: the bulletin is the prefectural
+  election commission's official bulletin (the candidates'
+  submitted manuscripts printed as submitted, 1 page). The
+  official file linked from the commission's page
+  (pref.nagasaki.jp/uploads/2026/01/1769311273.pdf) returns
+  404 as of 8 December 2026 and has no Wayback Machine
+  capture, so the registered copy is the identical bulletin
+  as carried on the Senkyo Dot Com (Ichini Inc.) CDN. The
+  copy re-downloaded at stage 3 (1 page, 5,066,338 bytes,
+  SHA-256:
+  95075f97c4b02b2a0bacdf1be63035405fc25e0b2234ddbb2a2f8b82f6bc09ae)
+  is byte-identical to the stage-1 record and to the
+  Wayback Machine capture of 9 February 2026 (during the
+  election period). The PDF carries no text layer, so the
+  texts were transcribed visually from the printed image
+  and re-checked against enlarged crops.
+- Registration unit: Hirata Ken's panel (top of the page)
+  carries the black-banner headline "長崎県を前へ！決める、
+  動く、変わる！", the tagline "長崎県民の皆様とともに
+  長崎県を前に進める挑戦者", the seven star-numbered items
+  of "平田けんの重点政策 ななつ星", a middle column of
+  headings ("長崎県政への新たな信頼を創る", the black band
+  "自らを律するリーダーによる改革実行" and "西九州新幹線
+  など行き詰まった案件の打開"), SNS information and QR
+  codes, a photograph, the candidate name, a career
+  summary, endorsements, the campaign office address and
+  the bottom slogan "長崎県・頑張るけん・平田けん". The
+  registration unit follows the bulletin's own structure
+  (the Yamaguchi governor precedent): each of the seven
+  star-numbered items is one record — 7 records in total.
+  The headline, tagline, bottom slogan, the middle column
+  of headings (section titles and stances without an item
+  structure; the Yamaguchi precedent does not register
+  section titles), the photograph, the career summary,
+  endorsements and the office address are not promises.
+  The middle heading on the Shinkansen points at the same
+  matter as star item 2. The other two candidates' panels
+  (Oishi Kengo, Tsutsui Ryosuke) are separate panels on
+  the same page. No item states a numeric goal, a deadline
+  or a funding method, so every record is a directional
+  commitment; the fund named in item 3 is the instrument of
+  the policy, not a funding statement for the item.
+- Progress: the term started on 2 March 2026 and no
+  official progress evaluation of the individual bulletin
+  items has been published (the prefecture's progress
+  management grades the plan's indicators, not the
+  bulletin items), so every record is not_assessable.
+- Project links: stage 2 registered the 45 measures of
+  "Minna no Mirai-zu 2030", so four promises were linked
+  bidirectionally (7 pairs), as inferred links from the
+  item and measure wording: item 2 to the Shinkansen
+  full-standard measure; item 3 to the marriage/childcare
+  support measure and the kodomo-mannaka measure; item 4
+  to the kodomo-time workplace measure and the workable
+  workplace measure; item 5 to the core-industries measure
+  and the business-attraction measure. Items 1, 6 and 7
+  were not linked: the plan's 45 measures carry no wording
+  directly corresponding to emergency price measures, to a
+  northern-region (県北) measure, or to a review of
+  prefectural projects.
+- The review and promotion judgement rests on the owner's
+  2026-11-15 delegation to Muse and is not recorded as
+  the owner's own review.
+
+### The Nagasaki City mayoral bulletin: re-checked, still not located
+
+Stage 1 had recorded the 2023 mayoral bulletin search as
+no_stable_primary_source_found with no nonexistence claim
+(Nagasaki City is a core city, so a mayoral bulletin would
+require a city ordinance under Article 172-2 of the Public
+Offices Election Act, and neither an ordinance nor an
+issuance record could be confirmed). Stage 3 re-ran the
+search on 8 December 2026 over the remaining routes: a
+site search of the city site returns no page for 選挙公報；
+the city's ordinance database (g-reiki) and ordinance-name
+searches surface no bulletin-issuance ordinance; the
+Wayback Machine CDX index of the Senkyo Dot Com CDN
+bulletin directory (4,785 captures) carries, for Nagasaki
+in 2023, only prefecture-run elections (the prefectural
+assembly election and a House of Representatives
+by-election) and no Nagasaki City mayoral or city assembly
+bulletin; the Wayback Machine CDX index of the city site
+(32,268 captures from 2023-2024) contains no bulletin
+resource; and neither NDL Search nor election-information
+sites yielded a bibliographic record or a copy. The search
+record therefore stays no_stable_primary_source_found
+with nonexistence_claim false, the term registers no
+manifesto source and no promise records are created.
+Checking a paper copy held by the election commission or a
+library remains an offline route outside this search's
+scope.

@@ -62,10 +62,10 @@ def test_wakayama_governor_stage3_promises():
     projects = load_json(REVIEWED / "projects.json")
     readme = (REVIEWED / "README.md").read_text(encoding="utf-8")
 
-    assert len(promises) == 951
-    assert len(packets) == 951
-    assert len(reviews) == 75
-    assert len(review_packets) == 75
+    assert len(promises) == 958
+    assert len(packets) == 958
+    assert len(reviews) == 76
+    assert len(review_packets) == 76
 
     stage3 = [p for p in promises if p["executive_term_id"] == TERM_ID]
     assert [p["id"] for p in stage3] == PROMISE_IDS
