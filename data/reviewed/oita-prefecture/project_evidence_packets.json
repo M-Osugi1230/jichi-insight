@@ -1,0 +1,2035 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「安心」の政策1「災害に強い県土づくりと危機管理の強化」とし、配下の施策4件とその主な取組をプロジェクトの目的に全件記録し、目標指標12件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「災害に強い県土づくりと危機管理の強化」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）強靱な県土づくりの推進＝A、（2）大規模災害等に備えた防災対策の高度化＝A、（3）「人的被害ゼロ」に向けた地域防災力の強化＝A、（4）感染症流行への備え＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは12件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-anshin01-disaster-resilience",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-anshin01-disaster-resilience",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「安心」の政策2「持続可能な環境づくりの推進」とし、配下の施策4件とその主な取組をプロジェクトの目的に全件記録し、目標指標9件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「持続可能な環境づくりの推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）地球温暖化の緩和と気候変動への適応＝A、（2）環境への負荷を抑えた循環型社会の構築＝A、（3）豊かな自然の保全と活用＝A、（4）環境を守り活かす担い手づくりの推進＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは9件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-anshin02-environment",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-anshin02-environment",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「安心」の政策3「すべてのこどもが健やかに生まれ育つ温かい社会づくり～子育て満足度日本一の実現～」とし、配下の施策5件とその主な取組をプロジェクトの目的に全件記録し、目標指標8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「すべてのこどもが健やかに生まれ育つ温かい社会づくり～子育て満足度日本一の実現～」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）子育てしやすい社会づくりの推進＝B、（2）結婚・妊娠の希望が叶い、すべてのこどもが健やかに生まれ育つ環境の整備＝A、（3）こどもまんなかまちづくりの推進＝A、（4）児童虐待の未然防止・早期対応と社会的養育の推進＝A、（5）様々な困難を抱えるこどもたちへの支援＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは8件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-anshin03-childcare",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-anshin03-childcare",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「安心」の政策4「健康長寿社会の構築と安心できる医療・介護の提供～健康寿命日本一の実現～」とし、配下の施策3件とその主な取組をプロジェクトの目的に全件記録し、目標指標5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「健康長寿社会の構築と安心できる医療・介護の提供～健康寿命日本一の実現～」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「B」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）みんなで進める生涯を通じた健康づくり＝B、（2）安心で質の高い医療の確保＝A、（3）高齢者が安心して暮らせる地域包括ケアの充実＝C。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは5件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-anshin04-health-longevity",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-anshin04-health-longevity",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「安心」の政策5「障がい者が心豊かに暮らし働ける社会づくり～障がい者活躍日本一の実現～」とし、配下の施策2件とその主な取組をプロジェクトの目的に全件記録し、目標指標4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「障がい者が心豊かに暮らし働ける社会づくり～障がい者活躍日本一の実現～」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）障がい者の希望や特性に沿った就労・自立支援＝A、（2）障がい者が安心して暮らせる地域生活の支援＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは4件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-anshin05-disability",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-anshin05-disability",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「安心」の政策6「多様性を認め、互いに支え合う社会の構築」とし、配下の施策3件とその主な取組をプロジェクトの目的に全件記録し、目標指標5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「多様性を認め、互いに支え合う社会の構築」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）すべての人の人権が尊重される社会づくり＝A、（2）誰もが共につながり支え合う地域共生社会の実現＝A、（3）NPOとの協働の推進と支援＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは5件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-anshin06-diversity",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-anshin06-diversity",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「安心」の政策7「誰もが安全・安心に暮らせる社会づくりの推進」とし、配下の施策3件とその主な取組をプロジェクトの目的に全件記録し、目標指標6件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「誰もが安全・安心に暮らせる社会づくりの推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「B」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）良好な治安と安全で快適な交通の確保＝D、（2）消費者の安心や生活衛生の向上と動物愛護の推進＝A、（3）食の安全・安心の確保と未来へつなぐ食育の推進＝B。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは6件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-anshin07-safety",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-anshin07-safety",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「元気」の政策1「自ら考え・動き・みんなで実現する元気な農林水産業」とし、配下の施策3件とその主な取組をプロジェクトの目的に全件記録し、目標指標9件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「自ら考え・動き・みんなで実現する元気な農林水産業」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）園芸・畜産の生産拡大を中心とした農業の成長産業化＝A、（2）循環型林業の確立による林業・木材産業の持続的な発展＝A、（3）環境変化に対応し豊かな海を次世代につなげる水産業への転換＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは9件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-genki01-agri-forestry-fisheries",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-genki01-agri-forestry-fisheries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「元気」の政策2「力強く元気な経済を創出する産業の振興」とし、配下の施策3件とその主な取組をプロジェクトの目的に全件記録し、目標指標5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「力強く元気な経済を創出する産業の振興」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）中小企業の経営基盤の強化とイノベーションの促進＝A、（2）ものづくり産業の「稼ぐ力」の向上＝A、（3）地域を支える商業の活性化とサービス産業の革新＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは5件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-genki02-industry",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-genki02-industry",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「元気」の政策3「地域の特色を活かしたツーリズムの推進と観光産業の振興～世界に選ばれるおんせん県おおいた～」とし、配下の施策2件とその主な取組をプロジェクトの目的に全件記録し、目標指標3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「地域の特色を活かしたツーリズムの推進と観光産業の振興～世界に選ばれるおんせん県おおいた～」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）地域に元気をもたらす国内誘客・海外誘客（インバウンド）の推進＝A、（2）住んでよし、訪れてよしの持続可能な観光地域づくり＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは3件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-genki03-tourism",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-genki03-tourism",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「元気」の政策4「海外の成長を取り込み共に発展する大分県の実現」とし、配下の施策2件とその主な取組をプロジェクトの目的に全件記録し、目標指標6件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「海外の成長を取り込み共に発展する大分県の実現」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）企業の海外展開と県産品の輸出の促進＝A、（2）外国人に選ばれ、共生できる大分県づくり＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは6件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-genki04-global",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-genki04-global",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「元気」の政策5「誰もが自分らしく、いきいきと活躍できる社会づくり」とし、配下の施策2件とその主な取組をプロジェクトの目的に全件記録し、目標指標10件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「誰もが自分らしく、いきいきと活躍できる社会づくり」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）多様な人材が活躍できる環境づくりと産業を支える人づくり＝A、（2）女性が輝き活躍できる社会づくりの推進＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは10件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-genki05-active-people",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-genki05-active-people",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「元気」の政策6「芸術文化による創造県おおいたの発展」とし、配下の施策2件とその主な取組をプロジェクトの目的に全件記録し、目標指標5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「芸術文化による創造県おおいたの発展」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）芸術文化を享受できる機会の充実＝A、（2）芸術文化の創造性を活かした地域づくり＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは5件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-genki06-culture",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-genki06-culture",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「元気」の政策7「「する」「みる」「ささえる」スポーツの推進」とし、配下の施策2件とその主な取組をプロジェクトの目的に全件記録し、目標指標4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「する」「みる」「ささえる」スポーツの推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）ライフステージに応じた県民スポーツの推進＝A、（2）スポーツによる地域の元気づくりの加速＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは4件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-genki07-sports",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-genki07-sports",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「未来創造」の政策1「未来へつながる交通ネットワークの充実と企業立地・産業集積の促進」とし、配下の施策4件とその主な取組をプロジェクトの目的に全件記録し、目標指標10件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「未来へつながる交通ネットワークの充実と企業立地・産業集積の促進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）人や物の流れを活性化する広域交通ネットワークの充実＝A、（2）九州の東の玄関口としての空港・港湾機能の強化＝A、（3）地域を支える交通ネットワークの充実＝A、（4）戦略的・効果的な企業立地と産業集積の推進＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは10件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-mirai01-transport",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-mirai01-transport",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「未来創造」の政策2「地域の未来を担う人材の確保と魅力ある地域社会の形成」とし、配下の施策2件とその主な取組をプロジェクトの目的に全件記録し、目標指標5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「地域の未来を担う人材の確保と魅力ある地域社会の形成」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「B」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）「地域が輝く」移住・定住の促進＝B、（2）持続可能なコミュニティづくりによる地域の未来への継承＝B。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは5件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-mirai02-community-talent",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-mirai02-community-talent",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「未来創造」の政策3「大分県版カーボンニュートラルの推進」とし、配下の施策2件とその主な取組をプロジェクトの目的に全件記録し、目標指標5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「大分県版カーボンニュートラルの推進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）温室効果ガスの排出抑制と吸収源対策の強化＝A、（2）経済と環境の好循環を生み出すGXの推進＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは5件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-mirai03-carbon-neutral",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-mirai03-carbon-neutral",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「未来創造」の政策4「デジタル社会の実現と先端技術への挑戦」とし、配下の施策3件とその主な取組をプロジェクトの目的に全件記録し、目標指標5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「デジタル社会の実現と先端技術への挑戦」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）生産性・付加価値を高め県経済を発展させるDXの推進＝A、（2）県民の暮らしをより便利で豊かにするDXの推進＝A、（3）先端技術を活用した新産業の育成と地域課題の解決＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは5件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-mirai04-digital",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-mirai04-digital",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン2024計画書の基本計画編（政策体系）と県公式の計画ページの政策一覧",
+    "review_note": "登録単位は計画書自体の構造（3つの柱と19政策）から確定した。段階1の plan_review の方針（19政策を政策単位で登録）とも一致する。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book"
+    ],
+    "statement": "登録単位は柱「未来創造」の政策5「変化の激しい社会を生き抜く力と意欲を育む「教育県大分」の創造」とし、配下の施策6件とその主な取組をプロジェクトの目的に全件記録し、目標指標17件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン2024計画書の目次・基本計画編の政策見出し、および県公式の計画ページ",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「変化の激しい社会を生き抜く力と意欲を育む「教育県大分」の創造」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン2024計画書の構成（基本構想編・基本計画編）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "母集団（3つの柱の19政策、全19件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン2024計画書「分野別政策の10年後の目指す姿」（15〜20頁）と各施策の「主な取組」（基本計画編）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策ごとの「10年後の目指す姿」は政策単位の目指す姿に集約されるため、施策単位では主な取組を記録した。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "目的には計画書の印字（政策の10年後の目指す姿、配下の施策とその主な取組の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン2024計画書の各施策の「主な担当部局」欄と実施状況報告の政策評価／施策評価一覧表",
+    "review_note": "部局は施策単位で印字されるため、政策単位の単一の所管部局は推測で補わずnullとし、施策ごとの主な担当部局を目的に記録した。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "政策単位の主な担当部局は計画書に印字されず（担当部局は施策単位で印字される）、responsible_departmentはnullとした。施策ごとの主な担当部局は目的に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン2024計画書および県の予算公表（事業単位）",
+    "review_note": "政策単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "oita-pref-plan-book"
+    ],
+    "statement": "ビジョン2024は政策単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "「大分県長期総合計画の実施状況について」（令和8年9月公表）別冊2の全体評価（3頁）と政策評価／施策評価一覧表（7〜9頁）",
+    "review_note": "県自身の政策評価を帰属を明記して転記したもので、本サイト独自の評価ではない。",
+    "source_ids": [
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "県の実施状況報告における本政策の政策評価は「A」であり、全体評価は「計画は概ね順調に進捗している」である。配下の施策評価は（1）学びを保障し、可能性を引き出す学校教育の推進＝A、（2）社会の変化に対応する教育の展開＝A、（3）安全・安心で質の高い教育環境の確保＝A、（4）信頼と対話に基づく学校運営の実現＝A、（5）大学等との連携による人材の育成・定着と地域の活性化＝A、（6）共に学び支え合う社会の実現に向けた教育の推進＝A。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "ビジョン2024計画書の各施策の目標指標表と、実施状況報告別冊2の施策評価調書（各施策の【2．目標指標】）",
+    "review_note": "計画書の目標指標表は埋め込みフォントのためテキスト抽出できない。指標の同一性と値は、実施状況報告の施策評価調書（基準値・最終目標を計画書から転記したもの）で確定し、計画書の表は目視で照合した（成婚数・産後ケア等）。調書の指標数と評価分布は、同報告の集計（133件、達成84・概ね達成36・達成不十分5・著しく不十分8）と一致する。",
+    "source_ids": [
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本政策のKPIは17件。いずれも計画の目標指標であり、基準値・最終目標と令和7年度の目標値・実績値・達成度・県の評価を実施状況報告の施策評価調書から登録した。評価は県の評価区分の換算値であり、本サイト独自の評価ではない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式の計画ページ、計画書全体版、実施状況報告別冊2",
+    "review_note": "一次資料のみで構成し、不明値は登録していない。",
+    "source_ids": [
+     "oita-pref-plan-page",
+     "oita-pref-plan-book",
+     "oita-pref-plan-report-r7"
+    ],
+    "statement": "本登録は県公式の一次資料（計画ページ・計画書全体版・実施状況報告）のみに基づく。"
+   }
+  ],
+  "id": "evidence-jp-local-440001-project-2024-mirai05-education",
+  "open_questions": [
+   "令和6年度実績の実施状況報告（令和7年9月公表）に基づく令和6年度の実績値は本段階では登録していない。更新サイクルで追加しうる。",
+   "計画は中間年（令和10年度）に見直しを行うとされており、見直し後の指標の改定は更新サイクルで追う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-440001-project-2024-mirai05-education",
+  "subject_type": "project"
+ }
+]
