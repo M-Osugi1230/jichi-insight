@@ -113,7 +113,7 @@ def test_review_closes_as_not_segmented_with_zero_records() -> None:
 
 def test_no_promises_were_created_and_total_is_unchanged() -> None:
     promises = load_json("data/entities/executives/promises.json")
-    assert len(promises) == 907
+    assert len(promises) == 930
     assert not [p for p in promises if p["executive_term_id"] == TERM_ID]
     assert not [p for p in promises if p["municipality_id"] == MUNICIPALITY_ID]
 
@@ -154,8 +154,8 @@ def test_review_registry_totals() -> None:
     packets = load_json(
         "data/entities/executives/manifesto_review_evidence_packets.json"
     )
-    assert len(reviews) == 71
-    assert len(packets) == 71
+    assert len(reviews) == 73
+    assert len(packets) == 73
     assert {p["subject_id"] for p in packets} == {r["id"] for r in reviews}
 
 

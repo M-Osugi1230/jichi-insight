@@ -41,6 +41,22 @@ EXPECTED = [
      "infrastructure", 25),
     ("goal08-safety-security", "安全安心な暮らしを守る", "safety", 34),
 ]
+TERM = f"{MID}-executive-2023-04-30"
+# Governor's promise ids linked to each goal at stage 3.
+EXPECTED_PROMISE_LINKS = [
+    [f"{TERM}-promise-001", f"{TERM}-promise-002",
+     f"{TERM}-promise-003", f"{TERM}-promise-018"],
+    [f"{TERM}-promise-009", f"{TERM}-promise-010"],
+    [f"{TERM}-promise-004", f"{TERM}-promise-006",
+     f"{TERM}-promise-007", f"{TERM}-promise-008"],
+    [f"{TERM}-promise-010", f"{TERM}-promise-012",
+     f"{TERM}-promise-016"],
+    [f"{TERM}-promise-013", f"{TERM}-promise-014",
+     f"{TERM}-promise-015", f"{TERM}-promise-017"],
+    [f"{TERM}-promise-011"],
+    [f"{TERM}-promise-004"],
+    [f"{TERM}-promise-005"],
+]
 PARENTS = [
     "第2期島根創生計画（2025年度〜2029年度）第1編「人口減少に打ち勝つための総合戦略」",
     "第2期島根創生計画（2025年度〜2029年度）第1編「人口減少に打ち勝つための総合戦略」",
@@ -180,8 +196,10 @@ def test_projects_register_all_8_goals() -> None:
         # Departments are not printed per goal or measure.
         assert p["responsible_department"] is None
         assert "登録単位は基本目標とし" in p["purpose"]
-        # Promises are registered at stage 3.
-        assert p["related_promise_ids"] == []
+        # Promises were registered at stage 3 (Issue #1318):
+        # the governor's 18 bulletin items link to the goals
+        # bidirectionally in 20 pairs.
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS[i]
 
 
 def test_kpis_register_all_311_listings() -> None:

@@ -218,3 +218,95 @@ rather than estimated. The KPI total of 311 listings
 agrees with the prefecture's own count in the FY2026
 measure evaluations ("311 main KPIs across the 70
 measures").
+
+## Stage 3 (Issue #1318): the governor's and the mayor's promises
+
+Stage 3 registers Governor Maruyama Tatsuya's promises from
+the 2023 gubernatorial election bulletin and Matsue City
+Mayor Uesada Akihito's promises from the 2025 mayoral
+election bulletin.
+
+### The governor's promises
+
+- Source and provenance: the bulletin is the printed-image
+  PDF linked from the prefectural election commission's
+  candidate-information page and still live on the
+  prefecture's official site (the candidates' submitted
+  manuscripts printed as submitted). The file was
+  re-downloaded at stage 3 and is byte-identical to the
+  stage-1 record (1,587,890 bytes, SHA-256:
+  a99d2a8b1a91312a1e4588f2377036692ce52a9c5fb87799a08605f7f1c1b66c).
+  The PDF carries no text layer, so the registered texts
+  were transcribed visually from the printed image and
+  re-checked against enlarged crops.
+- Registration unit: Maruyama's panel (page 1, upper
+  section) states its commitments as bullet items inside
+  four boxes - "industry that creates vitality" (3 items),
+  "a prefectural land base for safety, security and
+  vitality" (5 items), "a living environment safe from
+  childcare through old age" (8 items) and "protecting
+  residents' lives and the prefectural economy" (2 items).
+  Each bullet item is one record: 18 records in total (the
+  Shiga governor precedent). The panel's headline,
+  introductory text, three badges and career profile are
+  not records. The other two candidates' panels (Moritani
+  Masaaki, Mukose Shin'ichi) sit in the middle and lower
+  sections of page 1 and are out of scope; page 2 carries
+  only the election commission's guidance. No item states
+  a numeric target, a deadline or a funding method, so
+  every record is a directional commitment, and no
+  official progress evaluation of the individual bulletin
+  items has been published (the plan's measure evaluations
+  address the plan's measures, not the bulletin items), so
+  every record is not_assessable.
+- Plan links: all 18 promises are linked bidirectionally
+  to the Second Shimane Sousei Plan's eight basic goals
+  (20 pairs), as inferred links from the item and goal /
+  measure wording; no official promise-to-plan mapping has
+  been published. Every one of the eight goals receives at
+  least one link; the infrastructure item links to two
+  goals (goal III for expressways and air / port routes,
+  goal VII for the road network and local transport), and
+  the work-childcare balance item links to goals II and
+  IV. The positions are recorded in the review evidence
+  packet.
+
+### The mayor's promises
+
+- Source and provenance: the bulletin is the printed-image
+  PDF the city election commission published on the city
+  site (the candidates' submitted manuscripts printed as
+  submitted). The original has been removed from the city
+  site and the original URL returns 404, so the record
+  rests on the Wayback Machine save of the official URL
+  (15 April 2025, during the election period), the
+  Utsunomiya mayor precedent form. The file was
+  re-downloaded at stage 3 and is byte-identical to the
+  stage-1 record (1,049,127 bytes, SHA-256:
+  ca239d1a45dec6499eaf86073ec64903f22ff8c6e394d7aef3367d5d00ed1589).
+  The PDF carries no text layer, so the registered texts
+  were transcribed visually from the printed image and
+  re-checked against enlarged crops.
+- Registration unit: Uesada's panel (page 1, upper left)
+  states five headed items. Each item is registered as one
+  record with its heading and body together (the Mie
+  governor and Wakayama mayor precedents): 5 records in
+  total. The panel's headline and profile are not records.
+  The other two candidates' panels (Muraho Eriko, Nakasumi
+  Masahiko) sit in the upper-right and lower-right sections
+  of the same page and are out of scope; the lower-left
+  section is the election commission's voting-awareness
+  panel. No item states a numeric target, a deadline or a
+  funding method, so every record is a directional
+  commitment, and every record is not_assessable (the
+  city's plan progress publications address the plan's
+  basic measures, not the bulletin items).
+- Plan links: none. The panel's headline is worded
+  identically to the future image of the city's
+  comprehensive plan "MATSUE DREAMS 2030", but that plan's
+  basic goals and basic measures are registered only at
+  plan-review level (Phase 15) and not as plan projects,
+  so the mayor's promises carry no project links, following
+  the Wakayama mayor and Otsu mayor precedents; the
+  position is recorded in each record's extraction note
+  and in the review evidence packet.
