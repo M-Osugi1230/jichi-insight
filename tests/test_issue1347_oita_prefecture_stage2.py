@@ -212,7 +212,9 @@ def test_projects_register_all_19_policies() -> None:
         assert "概ね順調に進捗している" in evaluation["note"]
         # Departments are printed per measure, not per policy.
         assert p["responsible_department"] is None
-        assert p["related_promise_ids"] == []
+        # Promise links are registered at stage 3 (Issue #1347);
+        # their exact contents are pinned by the stage-3 test.
+        assert isinstance(p["related_promise_ids"], list)
         assert "10年後の目指す姿" in p["purpose"]
         assert "主な取組" in p["purpose"]
         assert "主な担当部局" in p["purpose"]
