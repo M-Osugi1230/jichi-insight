@@ -265,3 +265,84 @@ mayor's bulletin has no surviving stable primary source
   abduction / civil-protection item have no direct
   counterpart in the strategy's chapters and stay
   unlinked, with the positions recorded.
+
+## Stage 4 (Issue #1317): prefectural assembly
+
+The assembly package registers the Tottori Prefectural
+Assembly (35 statutory seats, 35 current members with no
+vacancy; term 2023-04-30 to 2027-04-29; chair Fukuda
+Toshifumi, in office since the June 2025 regular session;
+four roster groups of 19/6/3/7 members — Liberal Democratic
+Party 19 including the chair, Minshu Tottori 6, Komeito 3
+and independents 7; six committees — the steering committee,
+four standing committees and the special committee on the
+declining-population society; budget and settlement special
+committees also appear in the session schedules) and two
+regular sessions of 2026, following the stage-4 precedents
+of the earlier clusters.
+
+The February 2026 regular session (2026-02-24 to
+2026-03-25, the initial-budget session) is registered in
+full: 88 items — 81 governor bills (the 21 FY2026 initial
+budgets including Bill No. 1, the general account budget,
+linked to the stage-1 fiscal records; the 11 FY2025
+supplementary budgets; 19 ordinance bills; 22 other bills;
+and the eight personnel consents of Bills No. 73-80), the
+attached opinion on Bill No. 1 (registered as a separate
+resolution with the bill as its parent), two member bills
+(the committee-ordinance amendment, carried, and the
+US-Iran peace opinion bill, rejected 12 to 22), one formal
+petition (rejected) and three petitions-informal (one
+rejected, one adopted in purport, and Chinjo 7-11, kept
+under study — "kenkyu ryuho" — and registered as pending).
+The 14 urgent items (Bills No. 22-32, 45, 57 and 58) were
+decided on 2026-03-09 and the rest on 2026-03-25. The
+September 2026 regular session (2026-09-14 to 2026-10-13)
+adds 20 items — ten governor bills (three supplementary
+budgets, two ordinance bills, one other bill, the three
+FY2025 settlement certifications and one personnel
+consent), four member opinion bills (all carried) and six
+petitions-informal (five rejected; Chinjo 7-11 again kept
+under study). The three FY2025 settlement certifications
+(Bills No. 7-9) were referred for continued examination
+during the recess and are registered as pending, not as
+certified; their conclusions are tracked in Issue #706.
+
+Tottori publishes a per-member vote table for every item
+(including petitions-informal), with the chair shown as a
+separate "chair" mark and blank cells for members who did
+not vote. All 108 items are therefore registered with
+per-member votes for the 34 voting members, and the printed
+for/against/voter totals were reconciled against the
+per-member marks for every row. Faction votes (432 records)
+are aggregated from the per-member votes; the faction
+member counts include the chair, who does not vote. Each
+table prints its voting method (standing, or simplified
+for the three settlement items), but the plenary minutes
+are held in an external minutes-search system and could
+not be cross-checked at this stage, so every vote is
+registered with method "unknown" and the printed method is
+recorded in the evidence packets; the minutes cross-check
+is tracked in Issue #706. For petitions and
+petitions-informal the plenary votes on the committee
+chair's report, so a member's "for" mark is a vote for the
+report as printed.
+
+FY2025 political activity expenses are registered for 47
+units — all 35 members (250,000 yen per month, 3,000,000
+yen per year; the two members who took office mid-year
+received 2,500,000 yen for ten months) and 12 faction /
+members'-league units — and every unit was arithmetically
+verified (breakdown sum equals expenditure; grant minus
+expenditure equals the returned or carried-over balance,
+with the returned amount floored at zero where expenditure
+exceeded the grant, as printed). The two assembly factions
+publish common-expense settlement documents rather than
+the standard report form. Two leagues (the Tottori Port
+league and the Tottori-India friendship league) publish
+only per-activity settlement documents and no annual
+income statement, so their grant and returned amounts are
+null with the reason recorded in the evidence packets.
+No official consolidated publication of assembly
+inspection-trip reports was found, so no inspection trips
+are registered.

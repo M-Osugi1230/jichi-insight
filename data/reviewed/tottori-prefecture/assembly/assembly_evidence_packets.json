@@ -1,0 +1,68 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-pref-assembly-roster",
+     "tottori-pref-assembly-chair"
+    ],
+    "statement": "鳥取県議会は定数35人、議員の任期は2023-04-30から2027-04-29まで。議員名簿で現員35人（欠員なし）を確認した。議長は福田俊史（令和7年6月定例会で就任、第89代）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-pref-assembly-roster"
+    ],
+    "statement": "会派構成は自由民主党19人（議長を含む）、民主とっとり6人、公明党3人、無所属7人の計35人で、定数と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "sessions_and_votes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-pref-assembly-r8-feb-results",
+     "tottori-pref-assembly-r8-sep-results",
+     "tottori-pref-assembly-minutes-index"
+    ],
+    "statement": "令和8年2月定例会（2026-02-24〜2026-03-25、議案等88件）と令和8年9月定例会（2026-09-14〜2026-10-13、議案等20件）の計108件を登録した。全件について議員別賛否（議長を除く34人）が公式の議決結果表で公表されており、印字された賛成・反対・表決者数と議員別集計が一致することを全行で照合した。表決方法は各表に「起立」または「簡易」と印字されているが、本会議会議録（外部検索システム）との突合が未了のため method は全件 unknown とし、Issue #706 の追跡対象とする。"
+   },
+   {
+    "decision": "accepted",
+    "field": "pending_settlements",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-pref-assembly-r8-sep-results"
+    ],
+    "statement": "令和7年度決算の認定3件（議案第7〜9号）は令和8年9月定例会で継続審査となったため pending で登録した。認定・不認定の結論は公表後に更新する（Issue #706 で追跡）。陳情7年-11号（旧姓の通称使用の法制化を求める陳情）は両定例会とも研究留保のため pending で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expenses",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "tottori-pref-assembly-seimu-2025-index"
+    ],
+    "statement": "令和7年度政務活動費は議員分35単位と会派・議員連盟分12単位の計47単位を登録した。全単位で内訳合計と支出額、交付額（収入額）と支出額・残額の関係を検算した。鳥取港港湾整備利活用・圏域発展促進鳥取県議会議員連盟と鳥取県・インド友好議員連盟は年度収支決算書ではなく個別精算関係書類のみが公開されているため、収入額・残額は null とした。"
+   }
+  ],
+  "id": "evidence-jp-local-310000-assembly-2023",
+  "open_questions": [
+   "本会議会議録（外部検索システム）との突合による表決方法（method）の確定 — Issue #706 で追跡",
+   "令和7年度決算認定議案（議案第7〜9号）の継続審査の結論 — 公表後に更新（Issue #706 で追跡）",
+   "令和8年11月定例会の議案等は開催中のため未登録（後続登録）"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-310000-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
