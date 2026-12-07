@@ -1,0 +1,2065 @@
+[
+ {
+  "account_type": "ordinary",
+  "amount_yen": 802100998000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 786301848000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 164659808000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和4年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 15799150000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 14496325000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1302825000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 0.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 389963591000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 98537806000,
+  "breakdown": [
+   {
+    "amount_yen": 16558507000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 28264944000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 53714355000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1248578743000,
+  "breakdown": [
+   {
+    "amount_yen": 845442222000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 403136521000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 94.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 10.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 178.7,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.33263,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）の住民基本台帳人口（2023年1月1日現在）の値を、長崎県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1306060,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 1216977000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 48514082000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 112554480000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 63391313000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2088731000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 57058314000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 78865287000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 101412459000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 37397462000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 147376573000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 5626033000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 93879820000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 177883000,
+    "key": "miscellaneous_expenses",
+    "label": "諸支出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 44525000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 477482000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 461162000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 33205903000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 217478000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 10093000,
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 311008000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2014783000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 299068134000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 181285385000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 131344029000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 24014191000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 93768558000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 330580475000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 26876199000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 5311768000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 231034486000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 9461185000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 23804166000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 4871000,
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 34087800000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 156653239000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 151027206000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 109946054000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 34563926000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 5626033000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-420000-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和4年度都道府県決算カード』（長崎県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。投資及び出資金は全年度で計上があるため区分に含める。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2022",
+   "nagasaki-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 747602171000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 731783777000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 162149462000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和5年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 15818394000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 14742522000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1075872000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 0.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 390235323000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 100462383000,
+  "breakdown": [
+   {
+    "amount_yen": 13211507000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 32650463000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 54600413000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1233325678000,
+  "breakdown": [
+   {
+    "amount_yen": 859071458000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 374254220000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 95.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 10.6,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 175.8,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.33179,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）の住民基本台帳人口（2024年1月1日現在）の値を、長崎県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1289994,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 1229407000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 41540540000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 112160522000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 33717801000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1995744000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 61449146000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 58495083000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 103773331000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 37756604000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 143017586000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 3043424000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 96392063000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 212106000,
+    "key": "miscellaneous_expenses",
+    "label": "諸支出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 45435000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 568873000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 710441000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 32992913000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 216345000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 14976000,
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 358038000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2093399000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 294558576000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 173001925000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 132365028000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 25314255000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 96242396000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 277569675000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 20918104000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 5518943000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 191273585000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 9546968000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 16172463000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 1033046000,
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 33106566000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 159655526000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 156612102000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 113495038000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 36875066000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 3043424000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-420000-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和5年度都道府県決算カード』（長崎県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。投資及び出資金は全年度で計上があるため区分に含める。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2023",
+   "nagasaki-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 742790874000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 725525376000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 165996728000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和6年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 17265498000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 16128397000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1137101000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 0.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 396767336000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の千円単位の値を円換算し、長崎県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 98954941000,
+  "breakdown": [
+   {
+    "amount_yen": 9767303000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 34782274000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 54405364000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 1216335471000,
+  "breakdown": [
+   {
+    "amount_yen": 870982999000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 345352472000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 96.7,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 11.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 172.5,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の値を、長崎県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.34583,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）の住民基本台帳人口（2025年1月1日現在）の値を、長崎県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1274371,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 1266949000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 39750626000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 113544862000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 27029096000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1909080000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 57713302000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 48204042000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 105028159000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 39076014000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 154952693000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1640689000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 97150219000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 221012000,
+    "key": "miscellaneous_expenses",
+    "label": "諸支出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 74797000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 845823000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1271668000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 33022351000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 207782000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 424916000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2191296000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "breakdown": [
+   {
+    "amount_yen": 309502820000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 187406056000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 136366887000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 25098438000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 96998326000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 259730770000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 18606265000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 5349645000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 179572212000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 8947449000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 14846953000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 5044000,
+    "key": "equity_investments",
+    "label": "投資及び出資金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 32403202000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 156291786000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 154651097000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 111943950000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 36792330000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 1640689000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-420000-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-420000",
+  "note": "総務省『令和6年度都道府県決算カード』（長崎県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費は該当なし（カード上「－」）のため区分に含めない。投資及び出資金は全年度で計上があるため区分に含める。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-mic-settlement-card-fy2024",
+   "nagasaki-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]

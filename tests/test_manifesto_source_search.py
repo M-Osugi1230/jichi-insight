@@ -33,12 +33,14 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 91
+    assert len(searches) == 93
     assert {search["executive_term_id"] for search in searches} == {
         "jp-local-350001-executive-2026-02-23",
         "jp-local-352039-executive-2025-11-13",
         "jp-local-410000-executive-2023-01-11",
         "jp-local-412015-executive-2025-10-23",
+        "jp-local-420000-executive-2026-03-02",
+        "jp-local-422010-executive-2023-04-26",
         "jp-local-200000-executive-2026-09-01",
         "jp-local-202011-executive-2025-11-11",
         "jp-local-170003-executive-2026-03-27",
@@ -242,12 +244,19 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # City (the 2025 mayoral election was uncontested, as the city
     # election commission's official meeting materials record, so
     # no election bulletin was issued for the current term at
-    # all); in all seventeen
-    # cases no verifiable
+    # all) and Nagasaki City
+    # (the 2023 bulletin could not be located in the city election
+    # commission's pages, the city's ordinances, the city site,
+    # general web search or election-information sites; the city
+    # is a core city, so a mayoral bulletin would require a city
+    # ordinance, and neither such an ordinance nor an issuance
+    # record could be confirmed, so the issuance itself is
+    # unconfirmed; the full search is re-run at stage 3); in all
+    # eighteen cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 17
+    assert len(missing) == 18
     assert {search["executive_term_id"] for search in missing} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -266,6 +275,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-312010-executive-2026-04-15",
         "jp-local-410000-executive-2023-01-11",
         "jp-local-412015-executive-2025-10-23",
+        "jp-local-422010-executive-2023-04-26",
     }
     assert all(search["manifesto_source_ids_found"] == [] for search in missing)
 

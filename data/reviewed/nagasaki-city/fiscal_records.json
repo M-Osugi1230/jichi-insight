@@ -61,5 +61,27 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 60345727000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-422010-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-422010",
+    "note": "長崎市財政課『令和8年度当初予算（案）』の「令和8年度一般会計当初予算の概要」に、市税60,345,727千円（前年度60,160,813千円、増減率+0.3%、構成比26.5%）が印字される。同資料の歳入総額227,560,000千円は登録済みの一般会計当初予算総額レコードと一致する。同一議案（第13号議案『令和8年度長崎市一般会計予算』）であり、議決は登録済みレコードで確認済みの2026年3月12日『原案可決』と同一である。市税の項目別内訳は本段階では登録しない。公表精度は千円単位のため千円精度のまま記録する。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "nagasaki-budget-2026",
+      "nagasaki-budget-2026-book"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
   }
 ]
