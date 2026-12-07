@@ -1,0 +1,1964 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は未来の姿「守ろう！」先どる危機管理 安全・安心のまちとし、その配下の施策分野・施策をプロジェクトの目的に全件記録し、実施状況報告書に各施策の目指す方向性として印字された指標25件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「守ろう！」先どる危機管理 安全・安心のまち」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "KPIは25件。実施状況報告書（令和7年度版）の印字と突合し、令和6年度版報告書とも指標の集合が一致することを確認した。県は数値目標と指標ごとの進捗評価区分を公表していないため、全件targetは未公表・assessmentはnot_assessableとし、公表されている年度別実績値をactualsに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-vision01-protect",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-vision01-protect",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は未来の姿「支えよう！」支え合い、寄り添う やさしい地域とし、その配下の施策分野・施策をプロジェクトの目的に全件記録し、実施状況報告書に各施策の目指す方向性として印字された指標9件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「支えよう！」支え合い、寄り添う やさしい地域」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "KPIは9件。実施状況報告書（令和7年度版）の印字と突合し、令和6年度版報告書とも指標の集合が一致することを確認した。県は数値目標と指標ごとの進捗評価区分を公表していないため、全件targetは未公表・assessmentはnot_assessableとし、公表されている年度別実績値をactualsに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-vision02-support",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-vision02-support",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は未来の姿「育もう！」かかわりあう子育て 笑顔あふれる未来とし、その配下の施策分野・施策をプロジェクトの目的に全件記録し、実施状況報告書に各施策の目指す方向性として印字された指標3件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「育もう！」かかわりあう子育て 笑顔あふれる未来」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "KPIは3件。実施状況報告書（令和7年度版）の印字と突合し、令和6年度版報告書とも指標の集合が一致することを確認した。県は数値目標と指標ごとの進捗評価区分を公表していないため、全件targetは未公表・assessmentはnot_assessableとし、公表されている年度別実績値をactualsに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-vision03-nurture",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-vision03-nurture",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は未来の姿「交わろう！」動き出す 人とモノをつなぐネットワークとし、その配下の施策分野・施策をプロジェクトの目的に全件記録し、実施状況報告書に各施策の目指す方向性として印字された指標8件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「交わろう！」動き出す 人とモノをつなぐネットワーク」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "KPIは8件。実施状況報告書（令和7年度版）の印字と突合し、令和6年度版報告書とも指標の集合が一致することを確認した。県は数値目標と指標ごとの進捗評価区分を公表していないため、全件targetは未公表・assessmentはnot_assessableとし、公表されている年度別実績値をactualsに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-vision04-connect",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-vision04-connect",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は未来の姿「挑もう！」新たな価値を生み 挑戦を続ける産業とし、その配下の施策分野・施策をプロジェクトの目的に全件記録し、実施状況報告書に各施策の目指す方向性として印字された指標17件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「挑もう！」新たな価値を生み 挑戦を続ける産業」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "KPIは17件。実施状況報告書（令和7年度版）の印字と突合し、令和6年度版報告書とも指標の集合が一致することを確認した。県は数値目標と指標ごとの進捗評価区分を公表していないため、全件targetは未公表・assessmentはnot_assessableとし、公表されている年度別実績値をactualsに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-vision05-challenge",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-vision05-challenge",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は未来の姿「創ろう！」スポーツ新時代の創出 佐賀らしい文化の創造とし、その配下の施策分野・施策をプロジェクトの目的に全件記録し、実施状況報告書に各施策の目指す方向性として印字された指標4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「創ろう！」スポーツ新時代の創出 佐賀らしい文化の創造」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "KPIは4件。実施状況報告書（令和7年度版）の印字と突合し、令和6年度版報告書とも指標の集合が一致することを確認した。県は数値目標と指標ごとの進捗評価区分を公表していないため、全件targetは未公表・assessmentはnot_assessableとし、公表されている年度別実績値をactualsに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-vision06-create",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-vision06-create",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は未来の姿「輝こう！」いきいきと自発の地域づくり 唯一無二の地とし、その配下の施策分野・施策をプロジェクトの目的に全件記録し、実施状況報告書に各施策の目指す方向性として印字された指標10件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「輝こう！」いきいきと自発の地域づくり 唯一無二の地」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "KPIは10件。実施状況報告書（令和7年度版）の印字と突合し、令和6年度版報告書とも指標の集合が一致することを確認した。県は数値目標と指標ごとの進捗評価区分を公表していないため、全件targetは未公表・assessmentはnot_assessableとし、公表されている年度別実績値をactualsに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-vision07-shine",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-vision07-shine",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は未来の姿「志そう！」志を胸に 骨太な人材の育成とし、その配下の施策分野・施策をプロジェクトの目的に全件記録し、実施状況報告書に各施策の目指す方向性として印字された指標10件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「「志そう！」志を胸に 骨太な人材の育成」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「8つの未来の姿に向けた施策」（冊子14〜19頁）および実施状況報告書（令和7年度版）の未来の姿別・部局別章",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "KPIは10件。実施状況報告書（令和7年度版）の印字と突合し、令和6年度版報告書とも指標の集合が一致することを確認した。県は数値目標と指標ごとの進捗評価区分を公表していないため、全件targetは未公表・assessmentはnot_assessableとし、公表されている年度別実績値をactualsに登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-vision08-aspiration",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-vision08-aspiration",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「救える命を救う取組」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「救える命を救う取組」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority01-rescue-life",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority01-rescue-life",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「子育てし大県“さが”プロジェクト」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「子育てし大県“さが”プロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority02-childcare-saga",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority02-childcare-saga",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「森川海人っプロジェクト」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「森川海人っプロジェクト」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority03-mori-kawa-umi",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority03-mori-kawa-umi",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「個性あふれる山の輝きの創造」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「個性あふれる山の輝きの創造」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority04-mountain",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority04-mountain",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「歩くライフスタイル」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「歩くライフスタイル」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority05-walking",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority05-walking",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「佐賀で輝く人材×産業の創出」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「佐賀で輝く人材×産業の創出」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority06-people-industry",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority06-people-industry",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「さが園芸888運動」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「さが園芸888運動」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority07-horticulture888",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority07-horticulture888",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「SAGAスポーツピラミッド構想」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「SAGAスポーツピラミッド構想」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority08-sports-pyramid",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority08-sports-pyramid",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「交流拠点“さが”」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「交流拠点“さが”」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority09-exchange-hub",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority09-exchange-hub",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "登録単位は計画書自体の構造（8つの未来の姿と10の重点プロジェクト）から確定した。段階1の plan_review の方針とも一致する。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "登録単位は重点プロジェクト「デジタル実証フィールド“さが”」とし、計画書の方針・主な取組をプロジェクトの目的に全件記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "計画書の印字どおり。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "正式名称は計画書の見出しどおり「デジタル実証フィールド“さが”」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "佐賀県施策方針2023 計画書の構成（冊子3〜19頁）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "saga-pref-plan-book"
+    ],
+    "statement": "母集団（8つの未来の姿と10の重点プロジェクト、全18件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "佐賀県施策方針2023 計画書の「未来に向けた重点プロジェクト」（冊子9〜13頁）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "目的には計画書・実施状況報告書の印字（未来の姿の説明、施策分野・施策の全件、または重点プロジェクトの方針・主な取組）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "実施状況報告書（令和7年度版）の目次・部局別章構成",
+    "review_note": "部局の対応は報告書の目次で確認できるが、登録単位への単一の対応づけは文書にないため推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の所管部局は計画書に印字されず、実施状況報告書は部局別に複数の未来の姿・施策を所管する構成のため、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "佐賀県施策方針2023 計画書および実施状況報告書の全体",
+    "review_note": "県の予算は事業単位で編成・公表される。金額は推測で補わない。",
+    "source_ids": [
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "未来の姿・重点プロジェクト単位の予算額・決算額は公表されていないため、金額nullの記録で未公表であることを明示した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表の形式",
+    "review_note": "実績値の公表はあるが評価区分の公表はない。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "saga-pref-plan-report-r7"
+    ],
+    "statement": "県は未来の姿・重点プロジェクト単位の総合評価と、指標ごとの進捗評価区分を公表していないため、official_evaluationのrating・directionはnullとし、KPIのassessmentは全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "実施状況報告書（令和7年度版）の「施策の進捗状況」表および令和6年度版報告書との突合",
+    "review_note": "指標の集合は令和6年度版・令和7年度版の両報告書で一致した。値の改定・文書内の不一致は各KPIの定義に記録した。",
+    "source_ids": [
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "重点プロジェクト単位の指標は計画書・実施状況報告書のいずれにも設定されていないため、KPIは登録していない。関連する施策の指標は未来の姿側のプロジェクトに登録されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "県公式ページ（佐賀県施策方針2023）および両報告書の公表ページ",
+    "review_note": "テキスト抽出に加え、不一致箇所は頁画像で目視確認した。",
+    "source_ids": [
+     "saga-pref-plan-page",
+     "saga-pref-plan-book",
+     "saga-pref-plan-report-r7",
+     "saga-pref-plan-report-r6"
+    ],
+    "statement": "一次資料は計画書（県公式PDF）と実施状況報告書の令和7年度版・令和6年度版（いずれも県公式PDF）であり、構造は計画書の印字、値は報告書の印字でのみ確定した。"
+   }
+  ],
+  "id": "evidence-jp-local-410000-project-2023-priority10-digital-field",
+  "open_questions": [
+   "2027年度以降の後継文書（次期施策方針）は2026年12月7日時点で県公式チャンネルに未公表。知事選挙（2026年12月20日投開票）後の新体制で策定される見込みであり、公表後に計画の同一性を再確認する。",
+   "実施状況報告書の次回版（令和8年度版）で、文書内の値の不一致（生涯学習の2024年実績値、水の安定供給の単位表記）が解消されるかを確認する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-410000-project-2023-priority10-digital-field",
+  "subject_type": "project"
+ }
+]
