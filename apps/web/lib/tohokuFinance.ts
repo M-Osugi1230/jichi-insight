@@ -1,5 +1,19 @@
 import type { FiscalRecord, EvidencePacket } from "./finance";
 import type { SourceRecord } from "./catalog";
+import tottoriPrefectureMunicipality from "../../../data/reviewed/tottori-prefecture/municipality.json";
+import tottoriPrefecturePlan from "../../../data/reviewed/tottori-prefecture/plan_review.json";
+import tottoriPrefectureFiscal from "../../../data/reviewed/tottori-prefecture/fiscal_records.json";
+import tottoriPrefectureSettlement from "../../../data/reviewed/tottori-prefecture/settlement_records.json";
+import tottoriPrefectureBudgetEvidence from "../../../data/reviewed/tottori-prefecture/evidence_packets.json";
+import tottoriPrefectureSettlementEvidence from "../../../data/reviewed/tottori-prefecture/settlement_evidence_packets.json";
+import tottoriPrefectureSources from "../../../data/catalog/tottori_prefecture_finance_sources.json";
+import shimanePrefectureMunicipality from "../../../data/reviewed/shimane-prefecture/municipality.json";
+import shimanePrefecturePlan from "../../../data/reviewed/shimane-prefecture/plan_review.json";
+import shimanePrefectureFiscal from "../../../data/reviewed/shimane-prefecture/fiscal_records.json";
+import shimanePrefectureSettlement from "../../../data/reviewed/shimane-prefecture/settlement_records.json";
+import shimanePrefectureBudgetEvidence from "../../../data/reviewed/shimane-prefecture/evidence_packets.json";
+import shimanePrefectureSettlementEvidence from "../../../data/reviewed/shimane-prefecture/settlement_evidence_packets.json";
+import shimanePrefectureSources from "../../../data/catalog/shimane_prefecture_finance_sources.json";
 import naraPrefectureMunicipality from "../../../data/reviewed/nara-prefecture/municipality.json";
 import naraPrefecturePlan from "../../../data/reviewed/nara-prefecture/plan_review.json";
 import naraPrefectureFiscal from "../../../data/reviewed/nara-prefecture/fiscal_records.json";
@@ -224,9 +238,35 @@ import matsuyamaCitySettlement from "../../../data/reviewed/matsuyama-city/settl
 import matsuyamaCityBudgetEvidence from "../../../data/reviewed/matsuyama-city/evidence_packets.json";
 import matsuyamaCitySettlementEvidence from "../../../data/reviewed/matsuyama-city/settlement_evidence_packets.json";
 import matsuyamaCitySources from "../../../data/catalog/matsuyama_city_finance_sources.json";
-export type TohokuSlug = "nara-prefecture" | "wakayama-prefecture" | "mie-prefecture" | "shiga-prefecture" | "nagano-prefecture" | "gifu-prefecture" | "fukui-prefecture" | "yamanashi-prefecture" | "toyama-prefecture" | "ishikawa-prefecture" | "gunma-prefecture" | "tokyo-prefecture" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
+export type TohokuSlug = "tottori-prefecture" | "shimane-prefecture" | "nara-prefecture" | "wakayama-prefecture" | "mie-prefecture" | "shiga-prefecture" | "nagano-prefecture" | "gifu-prefecture" | "fukui-prefecture" | "yamanashi-prefecture" | "toyama-prefecture" | "ishikawa-prefecture" | "gunma-prefecture" | "tokyo-prefecture" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
 export type TohokuFinance = { municipality: {id:string; official_code:string;name_ja:string;last_verified_at:string;data_status:string}; records: FiscalRecord[]; evidencePackets: EvidencePacket[]; sources: SourceRecord[]; plan: {records: Array<{id:string;title:string;statement:string;decision:string;source_url?:string;evidence_location?:string}>; reviewed_at?:string; quality_boundary?:string} };
 export const tohokuFinance: Record<TohokuSlug, TohokuFinance> = {
+  "tottori-prefecture": {
+    municipality: tottoriPrefectureMunicipality,
+    plan: tottoriPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(tottoriPrefectureFiscal as FiscalRecord[]),
+      ...(tottoriPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(tottoriPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(tottoriPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: tottoriPrefectureSources.records as SourceRecord[],
+  },
+  "shimane-prefecture": {
+    municipality: shimanePrefectureMunicipality,
+    plan: shimanePrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(shimanePrefectureFiscal as FiscalRecord[]),
+      ...(shimanePrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(shimanePrefectureBudgetEvidence as EvidencePacket[]),
+      ...(shimanePrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: shimanePrefectureSources.records as SourceRecord[],
+  },
   "nara-prefecture": {
     municipality: naraPrefectureMunicipality,
     plan: naraPrefecturePlan as TohokuFinance["plan"],

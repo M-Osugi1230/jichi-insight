@@ -1,3 +1,55 @@
+import tottoriPrefectureAssembly from "../../../data/reviewed/tottori-prefecture/assembly/assembly_records.json";
+import tottoriPrefectureDisclosure from "../../../data/reviewed/tottori-prefecture/assembly/disclosure_profiles.json";
+import tottoriPrefectureSessions from "../../../data/reviewed/tottori-prefecture/assembly/sessions.json";
+import tottoriPrefectureProposals from "../../../data/reviewed/tottori-prefecture/assembly/proposals.json";
+import tottoriPrefectureVotes from "../../../data/reviewed/tottori-prefecture/assembly/votes.json";
+import tottoriPrefectureFactionVotes from "../../../data/reviewed/tottori-prefecture/assembly/faction_votes.json";
+import tottoriPrefectureExpenses from "../../../data/reviewed/tottori-prefecture/assembly/political_activity_expenses.json";
+import tottoriPrefectureTrips from "../../../data/reviewed/tottori-prefecture/assembly/inspection_trips.json";
+import tottoriPrefectureAssemblyEvidence from "../../../data/reviewed/tottori-prefecture/assembly/assembly_evidence_packets.json";
+import tottoriPrefectureVoteEvidence from "../../../data/reviewed/tottori-prefecture/assembly/proposal_vote_evidence_packets.json";
+import tottoriPrefectureExpenseEvidence from "../../../data/reviewed/tottori-prefecture/assembly/expense_evidence_packets.json";
+import tottoriPrefectureTripEvidence from "../../../data/reviewed/tottori-prefecture/assembly/inspection_evidence_packets.json";
+import tottoriPrefectureSources from "../../../data/catalog/tottori_prefecture_assembly_sources.json";
+import tottoriCityAssembly from "../../../data/reviewed/tottori-city/assembly/assembly_records.json";
+import tottoriCityDisclosure from "../../../data/reviewed/tottori-city/assembly/disclosure_profiles.json";
+import tottoriCitySessions from "../../../data/reviewed/tottori-city/assembly/sessions.json";
+import tottoriCityProposals from "../../../data/reviewed/tottori-city/assembly/proposals.json";
+import tottoriCityVotes from "../../../data/reviewed/tottori-city/assembly/votes.json";
+import tottoriCityFactionVotes from "../../../data/reviewed/tottori-city/assembly/faction_votes.json";
+import tottoriCityExpenses from "../../../data/reviewed/tottori-city/assembly/political_activity_expenses.json";
+import tottoriCityTrips from "../../../data/reviewed/tottori-city/assembly/inspection_trips.json";
+import tottoriCityAssemblyEvidence from "../../../data/reviewed/tottori-city/assembly/assembly_evidence_packets.json";
+import tottoriCityVoteEvidence from "../../../data/reviewed/tottori-city/assembly/proposal_vote_evidence_packets.json";
+import tottoriCityExpenseEvidence from "../../../data/reviewed/tottori-city/assembly/expense_evidence_packets.json";
+import tottoriCityTripEvidence from "../../../data/reviewed/tottori-city/assembly/inspection_evidence_packets.json";
+import tottoriCitySources from "../../../data/catalog/tottori_city_assembly_sources.json";
+import shimanePrefectureAssembly from "../../../data/reviewed/shimane-prefecture/assembly/assembly_records.json";
+import shimanePrefectureDisclosure from "../../../data/reviewed/shimane-prefecture/assembly/disclosure_profiles.json";
+import shimanePrefectureSessions from "../../../data/reviewed/shimane-prefecture/assembly/sessions.json";
+import shimanePrefectureProposals from "../../../data/reviewed/shimane-prefecture/assembly/proposals.json";
+import shimanePrefectureVotes from "../../../data/reviewed/shimane-prefecture/assembly/votes.json";
+import shimanePrefectureFactionVotes from "../../../data/reviewed/shimane-prefecture/assembly/faction_votes.json";
+import shimanePrefectureExpenses from "../../../data/reviewed/shimane-prefecture/assembly/political_activity_expenses.json";
+import shimanePrefectureTrips from "../../../data/reviewed/shimane-prefecture/assembly/inspection_trips.json";
+import shimanePrefectureAssemblyEvidence from "../../../data/reviewed/shimane-prefecture/assembly/assembly_evidence_packets.json";
+import shimanePrefectureVoteEvidence from "../../../data/reviewed/shimane-prefecture/assembly/proposal_vote_evidence_packets.json";
+import shimanePrefectureExpenseEvidence from "../../../data/reviewed/shimane-prefecture/assembly/expense_evidence_packets.json";
+import shimanePrefectureTripEvidence from "../../../data/reviewed/shimane-prefecture/assembly/inspection_evidence_packets.json";
+import shimanePrefectureSources from "../../../data/catalog/shimane_prefecture_assembly_sources.json";
+import matsueCityAssembly from "../../../data/reviewed/matsue-city/assembly/assembly_records.json";
+import matsueCityDisclosure from "../../../data/reviewed/matsue-city/assembly/disclosure_profiles.json";
+import matsueCitySessions from "../../../data/reviewed/matsue-city/assembly/sessions.json";
+import matsueCityProposals from "../../../data/reviewed/matsue-city/assembly/proposals.json";
+import matsueCityVotes from "../../../data/reviewed/matsue-city/assembly/votes.json";
+import matsueCityFactionVotes from "../../../data/reviewed/matsue-city/assembly/faction_votes.json";
+import matsueCityExpenses from "../../../data/reviewed/matsue-city/assembly/political_activity_expenses.json";
+import matsueCityTrips from "../../../data/reviewed/matsue-city/assembly/inspection_trips.json";
+import matsueCityAssemblyEvidence from "../../../data/reviewed/matsue-city/assembly/assembly_evidence_packets.json";
+import matsueCityVoteEvidence from "../../../data/reviewed/matsue-city/assembly/proposal_vote_evidence_packets.json";
+import matsueCityExpenseEvidence from "../../../data/reviewed/matsue-city/assembly/expense_evidence_packets.json";
+import matsueCityTripEvidence from "../../../data/reviewed/matsue-city/assembly/inspection_evidence_packets.json";
+import matsueCitySources from "../../../data/catalog/matsue_city_assembly_sources.json";
 import naraPrefectureAssembly from "../../../data/reviewed/nara-prefecture/assembly/assembly_records.json";
 import naraPrefectureDisclosure from "../../../data/reviewed/nara-prefecture/assembly/disclosure_profiles.json";
 import naraPrefectureSessions from "../../../data/reviewed/nara-prefecture/assembly/sessions.json";
@@ -1089,7 +1141,7 @@ import chibaCityExpenseEvidence from "../../../data/reviewed/chiba-city/assembly
 import chibaCityTripEvidence from "../../../data/reviewed/chiba-city/assembly/inspection_evidence_packets.json";
 import chibaCitySources from "../../../data/catalog/chiba_city_assembly_sources.json";
 
-export type AssemblySlug = "nara-prefecture" | "nara-city" | "wakayama-prefecture" | "wakayama-city" | "mie-prefecture" | "tsu-city" | "shiga-prefecture" | "otsu-city" | "nagano-prefecture" | "nagano-city" | "gifu-prefecture" | "gifu-city" | "fukui-prefecture" | "fukui-city" | "yamanashi-prefecture" | "kofu-city" | "toyama-prefecture" | "toyama-city" | "ishikawa-prefecture" | "kanazawa-city" | "gunma-prefecture" | "maebashi-city" | "tokyo-prefecture" | "shinjuku-city" | "ibaraki-prefecture" | "mito-city" | "tochigi-prefecture" | "utsunomiya-city" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city" | "kumamoto-prefecture" | "kumamoto-city" | "okayama-prefecture" | "okayama-city" | "niigata-prefecture" | "niigata-city" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "fukuoka-prefecture" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city";
+export type AssemblySlug = "tottori-prefecture" | "tottori-city" | "shimane-prefecture" | "matsue-city" | "nara-prefecture" | "nara-city" | "wakayama-prefecture" | "wakayama-city" | "mie-prefecture" | "tsu-city" | "shiga-prefecture" | "otsu-city" | "nagano-prefecture" | "nagano-city" | "gifu-prefecture" | "gifu-city" | "fukui-prefecture" | "fukui-city" | "yamanashi-prefecture" | "kofu-city" | "toyama-prefecture" | "toyama-city" | "ishikawa-prefecture" | "kanazawa-city" | "gunma-prefecture" | "maebashi-city" | "tokyo-prefecture" | "shinjuku-city" | "ibaraki-prefecture" | "mito-city" | "tochigi-prefecture" | "utsunomiya-city" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city" | "kumamoto-prefecture" | "kumamoto-city" | "okayama-prefecture" | "okayama-city" | "niigata-prefecture" | "niigata-city" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "fukuoka-prefecture" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city";
 export type Assembly = {
   id: string; name: string; seat_count: number;
   term_start: string; term_end: string;
@@ -1238,6 +1290,52 @@ function normalizeWakayamaPrefectureExpenses(records: unknown[]): Expense[] {
     report_status: "published",
   }));
 }
+/** Tottori Prefecture records expense amounts under grant_yen /
+ * expenditure_yen and omits the access/status fields: map the amounts
+ * onto the canonical fields and fill the two fields from the
+ * assembly's own registered disclosure profile (expense reports and
+ * receipts both published) instead of inventing values. */
+function normalizeTottoriPrefectureExpenses(records: unknown[]): Expense[] {
+  type RawExpense = Omit<Expense, "granted_yen" | "spent_yen" | "receipt_access" | "report_status"> & {
+    grant_yen: number | null; expenditure_yen: number | null;
+  };
+  return (records as RawExpense[]).map((record) => ({
+    ...record,
+    granted_yen: record.grant_yen,
+    spent_yen: record.expenditure_yen,
+    receipt_access: "published",
+    report_status: "published",
+  }));
+}
+/** Shimane Prefecture omits report_status on its expense records:
+ * fill it from the assembly's own registered disclosure profile,
+ * which records the FY2025 expense reports as published. */
+function normalizeShimanePrefectureExpenses(records: unknown[]): Expense[] {
+  type RawExpense = Omit<Expense, "report_status">;
+  return (records as RawExpense[]).map((record) => ({
+    ...record,
+    report_status: "published",
+  }));
+}
+/** Matsue City's economics-committee trip record omits the
+ * participants list (the published report PDF has no cover page) and
+ * the trip records omit policy_follow_up: fill both with empty lists
+ * instead of inventing participants or follow-ups. */
+function normalizeMatsueCityTrips(records: unknown[]): Trip[] {
+  type RawTrip = Omit<Trip, "participants" | "policy_follow_up"> & {
+    participants?: Array<string | Trip["participants"][number]>;
+    policy_follow_up?: string[];
+  };
+  return (records as RawTrip[]).map((trip) => ({
+    ...trip,
+    participants: (trip.participants ?? []).map((participant) =>
+      typeof participant === "string"
+        ? { name: participant, role: "未収録", participant_type: "unknown" }
+        : participant,
+    ),
+    policy_follow_up: trip.policy_follow_up ?? [],
+  }));
+}
 /** Fill the schema-optional fiscal linkage with an empty list when absent. */
 function normalizeProposals(records: unknown[]): Proposal[] {
   type RawProposal = Omit<Proposal, "related_fiscal_record_ids"> & {
@@ -1262,6 +1360,46 @@ function normalizeReviewedTrips(records: unknown[]): Trip[] {
   }));
 }
 export const assemblies: Record<AssemblySlug, Registry> = {
+  "tottori-prefecture": registry(
+    tottoriPrefectureAssembly, tottoriPrefectureDisclosure, tottoriPrefectureSessions,
+    tottoriPrefectureProposals, tottoriPrefectureVotes, tottoriPrefectureFactionVotes,
+    normalizeTottoriPrefectureExpenses(tottoriPrefectureExpenses), normalizeReviewedTrips(tottoriPrefectureTrips),
+    shizuokaAssemblyEvidence([
+      ...tottoriPrefectureAssemblyEvidence, ...tottoriPrefectureVoteEvidence,
+      ...tottoriPrefectureExpenseEvidence, ...tottoriPrefectureTripEvidence,
+    ]),
+    tottoriPrefectureSources.records,
+  ),
+  "tottori-city": registry(
+    tottoriCityAssembly, tottoriCityDisclosure, tottoriCitySessions,
+    tottoriCityProposals, tottoriCityVotes, tottoriCityFactionVotes,
+    tottoriCityExpenses, normalizeReviewedTrips(tottoriCityTrips),
+    shizuokaAssemblyEvidence([
+      ...tottoriCityAssemblyEvidence, ...tottoriCityVoteEvidence,
+      ...tottoriCityExpenseEvidence, ...tottoriCityTripEvidence,
+    ]),
+    tottoriCitySources.records,
+  ),
+  "shimane-prefecture": registry(
+    shimanePrefectureAssembly, shimanePrefectureDisclosure, shimanePrefectureSessions,
+    shimanePrefectureProposals, shimanePrefectureVotes, shimanePrefectureFactionVotes,
+    normalizeShimanePrefectureExpenses(shimanePrefectureExpenses), normalizeReviewedTrips(shimanePrefectureTrips),
+    shizuokaAssemblyEvidence([
+      ...shimanePrefectureAssemblyEvidence, ...shimanePrefectureVoteEvidence,
+      ...shimanePrefectureExpenseEvidence, ...shimanePrefectureTripEvidence,
+    ]),
+    shimanePrefectureSources.records,
+  ),
+  "matsue-city": registry(
+    matsueCityAssembly, matsueCityDisclosure, matsueCitySessions,
+    matsueCityProposals, matsueCityVotes, matsueCityFactionVotes,
+    matsueCityExpenses, normalizeMatsueCityTrips(matsueCityTrips),
+    shizuokaAssemblyEvidence([
+      ...matsueCityAssemblyEvidence, ...matsueCityVoteEvidence,
+      ...matsueCityExpenseEvidence, ...matsueCityTripEvidence,
+    ]),
+    matsueCitySources.records,
+  ),
   "nara-prefecture": registry(
     naraPrefectureAssembly, naraPrefectureDisclosure, naraPrefectureSessions,
     naraPrefectureProposals, naraPrefectureVotes, naraPrefectureFactionVotes,
@@ -2070,6 +2208,10 @@ export const assemblies: Record<AssemblySlug, Registry> = {
   ),
 };
 export const assemblySlugs: AssemblySlug[] = [
+  "tottori-prefecture",
+  "tottori-city",
+  "shimane-prefecture",
+  "matsue-city",
   "nara-prefecture",
   "nara-city",
   "wakayama-prefecture",

@@ -18,6 +18,14 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "tottori-prefecture":
+    "議員別の賛否は全議案分を登録し、会派別の賛否は議員別からの集計です。" +
+    " 表決方法は会議録との突合が未了のため未確定（unknown）です。" +
+    " 令和7年度決算3件は継続審査中です。",
+  "shimane-prefecture":
+    "議員別の賛否は118件分を登録し、会派別の賛否は議員別からの集計です。" +
+    " 表決方法は会議録検索システムに接続できず突合が未了のため未確定（unknown）です。" +
+    " 令和7年度決算7件は継続審査中です。",
   "nara-prefecture":
     "議員別の賛否は全議案分を登録し、会派別の賛否は議員別からの集計です。" +
     " 表決方法は会議録と突合済みで起立採決12件・異議なし採決109件です。" +

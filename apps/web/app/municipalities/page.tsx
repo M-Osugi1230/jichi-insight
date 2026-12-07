@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "31", area: "鳥取県・鳥取市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "輝く鳥取創造総合戦略と第12次鳥取市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["鳥取県", "鳥取市", "計画・財政・議会"],
+    href: "/municipalities/tottori-prefecture", action: "鳥取クラスターを見る",
+  },
+  {
+    code: "32", area: "島根県・松江市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "第2期島根創生計画とMATSUE DREAMS 2030。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["島根県", "松江市", "計画・財政・議会"],
+    href: "/municipalities/shimane-prefecture", action: "島根クラスターを見る",
+  },
+  {
     code: "29", area: "奈良県・奈良市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "奈良県政策集＜令和8年度版＞と奈良市第5次総合計画。",
