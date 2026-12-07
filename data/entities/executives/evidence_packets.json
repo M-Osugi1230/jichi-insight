@@ -5278,5 +5278,117 @@
       "任期開始日・満了日を直接印字する公式文書（県公報・市公報の告示等）は未確認であり、構成値として記録した。#706で追跡する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-yamaguchi-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-350001-executive-2026-02-23",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "山口県の現職知事が村岡嗣政（4期目）であることを県公式の知事プロフィールと都道府県選挙管理委員会連合会の知事一覧で確認した。知事プロフィールは「令和8年（2026年）2月 山口県知事再任（4期目）」と印字する（2026年2月23日更新）。",
+        "source_ids": [
+          "yamaguchi-pref-governor-profile",
+          "yamaguchi-pref-governor-term-federation-list"
+        ],
+        "location_note": "県公式「知事プロフィール」および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と4期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2026年2月8日に執行された山口県知事選挙であり、村岡つぐまさ（村岡嗣政）が414,839票で当選した。県選挙管理委員会の確定開票結果（訂正）で、有近まちこ156,398票・大久保雅子28,997票をあわせて照合し、候補者別得票の合計600,234票が有効投票数と一致することを検算した（無効投票6,037票、投票総数606,271票、持ち帰りその他15票、投票者数606,286人、当日有権者数1,077,146人、投票率56.29%）。連合会の知事一覧も得票414,839票・投票率56.29%を掲げ一致する。候補者名は開票資料の投票用紙名の表記である。",
+        "source_ids": [
+          "yamaguchi-pref-governor-election-2026-tally",
+          "yamaguchi-pref-governor-election-2026-voters",
+          "yamaguchi-pref-governor-election-2026",
+          "yamaguchi-pref-governor-term-federation-list"
+        ],
+        "location_note": "県選管「確定開票結果（訂正）」、「確定投票結果」、結果ページ、および連合会「知事一覧」。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値で得票の合計と有効投票数が一致することを検算し、複数系統で一致を確認した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年2月23日である。県選挙管理委員会の「国会議員及び県知事、県議会議員の任期満了日等一覧表」が知事の任期の起算日を「令和8年2月23日」と直接印字する。段階0で記録した二次資料の食い違い（満了期日を2026年2月24日とするもの）は、本一覧の印字により誤り側として解消した。",
+        "source_ids": [
+          "yamaguchi-pref-governor-term-list"
+        ],
+        "location_note": "県選管「任期満了日等一覧表」の知事行。",
+        "decision": "accepted",
+        "review_note": "開始日は県選管一覧の直接印字で確定した。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年2月22日である。県選挙管理委員会の任期満了日等一覧表が「令和12年2月22日」と直接印字し、都道府県選挙管理委員会連合会の知事一覧も同日を印字する。開始日2026年2月23日から4年の起算とも一致する。",
+        "source_ids": [
+          "yamaguchi-pref-governor-term-list",
+          "yamaguchi-pref-governor-term-federation-list"
+        ],
+        "location_note": "県選管「任期満了日等一覧表」の知事行、および連合会「知事一覧」の山口県行。",
+        "decision": "accepted",
+        "review_note": "満了日は2系統の公式一覧の直接印字で確定した。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報の特設サイトは2026年3月8日に閉鎖されたが、公報PDFは現在も同ドメインで配信されている。配信が終了した場合は、選挙当日のWayback Machine保存（登録済みSHA-256と一致）への切り替えを検討する。",
+      "同日に執行された山口県議会議員補欠選挙等の詳細は本termの範囲外であり、議会データは段階4で扱う。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-yamaguchi-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-352039-executive-2025-11-13",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "山口市の現職市長が伊藤和貴（2期目）であることを市公式の市長プロフィールと市選挙管理委員会の開票結果で確認した。",
+        "source_ids": [
+          "yamaguchi-city-mayor-profile",
+          "yamaguchi-city-mayor-election-2025-tally"
+        ],
+        "location_note": "市公式「市長の部屋 プロフィール」および市選管「開票結果」。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と2期目であることを保持する。当選者の氏名は本名「伊藤和貴」とし、選挙資料の投票用紙名は「伊藤かずき」である。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2025年10月26日に執行された山口市長選挙であり、伊藤かずき（伊藤和貴）が40,677票で当選した。市選挙管理委員会の開票結果で、ささきただお3,291票をあわせて照合し、候補者別得票の合計43,968票が有効投票数と一致することを検算した（無効投票647票、投票総数・投票者数44,615人、当日有権者数153,905人、投票率28.99%）。",
+        "source_ids": [
+          "yamaguchi-city-mayor-election-2025-tally",
+          "yamaguchi-city-mayor-election-2025-voters"
+        ],
+        "location_note": "市選管「開票結果」および「確定投票状況」。",
+        "decision": "accepted",
+        "review_note": "市選管の確定値で得票の合計と有効投票数が一致することを検算した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2025年11月13日である。前任期（2021年11月13日開始、前任の渡辺純忠市長の任期が2021年11月12日に満了したことに伴い就任）の満了日2025年11月12日の翌日として構成され、県選挙管理委員会の一覧が印字する現任期の満了日（2029年11月12日）と整合する。開始日を日単位で直接印字した選挙後の公式文書は現時点で特定できていないため、構成をここに記録する。",
+        "source_ids": [
+          "yamaguchi-pref-mayor-term-list",
+          "yamaguchi-city-mayor-profile"
+        ],
+        "location_note": "県選管「市町長・議会議員任期満了年月日」、市公式「市長の部屋 プロフィール」、および任期の連鎖による起算。",
+        "decision": "accepted",
+        "review_note": "開始日は任期の連鎖による構成で確定し、構成をここに記録する。直接印字の裏取りは open_questions に残す。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2029年11月12日である。県選挙管理委員会の「市町長・議会議員任期満了年月日」が山口市長の任期満了日を「令和11年11月12日」と直接印字する。開始日2025年11月13日から4年の起算とも一致する。",
+        "source_ids": [
+          "yamaguchi-pref-mayor-term-list"
+        ],
+        "location_note": "県選管「市町長・議会議員任期満了年月日」の山口市長行。",
+        "decision": "accepted",
+        "review_note": "満了日は県選管一覧の直接印字で確定した。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2025年11月13日）を日単位で直接印字した選挙後の公式文書は未確認であり、任期満了一覧等の今後の公表で裏取りする。",
+      "同日に執行された山口市議会議員補欠選挙等の詳細は本termの範囲外であり、議会データは段階4で扱う。"
+    ],
+    "review_status": "reviewed"
   }
 ]

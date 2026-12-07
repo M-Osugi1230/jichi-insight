@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 447
-    assert len({record["id"] for record in catalog["records"]}) == 447
+    assert len(catalog["records"]) == 459
+    assert len({record["id"] for record in catalog["records"]}) == 459
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 92
+    assert len(terms) == 94
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-350001",
+        "jp-local-352039",
         "jp-local-410000",
         "jp-local-412015",
         "jp-local-310000",
@@ -702,6 +704,14 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # construction is recorded in the evidence packet.
         "jp-local-320005": "2027-04-29",
         "jp-local-322016": "2029-04-23",
+        # Yamaguchi cluster stage 1 (Issue #1332): both term
+        # ends are printed directly in the prefectural election
+        # commission's term-expiry lists — the governor's
+        # (R12.2.22) in the prefectural list of term start and
+        # expiry dates and the mayor's (R11.11.12) in the list
+        # of municipal mayors' term-expiry dates.
+        "jp-local-350001": "2030-02-22",
+        "jp-local-352039": "2029-11-12",
         # Saga cluster stage 1 (Issue #1333): the governor's term
         # end (2027-01-10) is stated directly in the federation of
         # prefectural election commissions' governor list
@@ -938,6 +948,16 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         "jp-local-322016": "2025-04-24",
         "jp-local-410000": "2023-01-11",
         "jp-local-412015": "2025-10-23",
+        # Yamaguchi cluster stage 1 (Issue #1332): the
+        # governor's start (2026-02-23) is printed directly as
+        # the term's first day in the prefectural election
+        # commission's term-expiry list; the Yamaguchi mayor's
+        # start (2025-11-13) is the day after the previous
+        # term's expiry (2025-11-12) in the term chain from
+        # the first term's start (2021-11-13), recorded as a
+        # construction in the evidence packet.
+        "jp-local-350001": "2026-02-23",
+        "jp-local-352039": "2025-11-13",
         "jp-local-290009": "2023-05-03",
         "jp-local-292010": "2025-07-31",
         # Tottori cluster stage 1 (Issue #1317): the governor's

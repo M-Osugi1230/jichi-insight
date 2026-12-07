@@ -33,8 +33,10 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 89
+    assert len(searches) == 91
     assert {search["executive_term_id"] for search in searches} == {
+        "jp-local-350001-executive-2026-02-23",
+        "jp-local-352039-executive-2025-11-13",
         "jp-local-410000-executive-2023-01-11",
         "jp-local-412015-executive-2025-10-23",
         "jp-local-200000-executive-2026-09-01",
@@ -245,7 +247,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 17
+    assert len(missing) == 18
     assert {search["executive_term_id"] for search in missing} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -262,6 +264,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-290009-executive-2023-05-03",
         "jp-local-292010-executive-2025-07-31",
         "jp-local-312010-executive-2026-04-15",
+        "jp-local-352039-executive-2025-11-13",
         "jp-local-410000-executive-2023-01-11",
         "jp-local-412015-executive-2025-10-23",
     }
