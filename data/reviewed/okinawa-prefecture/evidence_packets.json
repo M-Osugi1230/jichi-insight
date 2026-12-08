@@ -1,0 +1,74 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "沖縄県公報「財政事情」（令和8年6月15日号外第21号）第1表・第2表、県公式「令和8年度沖縄県一般会計当初予算概要」、令和8年第1回沖縄県議会定例会会議録（甲第1号の議決）。",
+    "review_note": "3資料で総額が一致した。歳入16款の合計が歳入総額と一致することを検算した。議案番号・議決日・議決文言（「原案のとおり可決」）は会議録で確認した。",
+    "source_ids": [
+     "okinawa-pref-budget-2026-fiscal-report",
+     "okinawa-pref-budget-2026",
+     "okinawa-pref-assembly-2026-minutes"
+    ],
+    "statement": "2026年度の沖縄県一般会計当初予算の歳入総額は946,780,000千円（9,468億円）。甲第1号「令和8年度沖縄県一般会計予算」として2026年3月27日に「原案のとおり可決」され、成立後の額が県公報「財政事情」第1表・第2表に印字される。"
+   }
+  ],
+  "id": "evidence-okinawa-prefecture-2026-initial-budget-total-revenue",
+  "open_questions": [
+   "補正予算による変更は別レコードとして扱い、本レコードは当初予算の成立値のまま保持する。",
+   "歳出の款別内訳は本段階では登録せず、必要になった段階で議案書（甲第1号）の第1表から登録する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-470007-fiscal-2026-total-revenue",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "沖縄県公報「財政事情」（令和8年6月15日号外第21号）第1表・第2表、県公式「令和8年度沖縄県一般会計当初予算概要」、令和8年第1回沖縄県議会定例会会議録（甲第1号の議決）。",
+    "review_note": "財政事情第2表で款額を確認した。歳入16款の合計が歳入総額と一致することを検算した。議案番号・議決日・議決文言は会議録で確認した。",
+    "source_ids": [
+     "okinawa-pref-budget-2026-fiscal-report",
+     "okinawa-pref-budget-2026",
+     "okinawa-pref-assembly-2026-minutes"
+    ],
+    "statement": "2026年度の沖縄県一般会計当初予算の県税は178,192,000千円（構成比18.8%）。県公報「財政事情」第2表の歳入第1款に印字される款レベルの値であり、税目別内訳は議案書（甲第1号）の第1表に印字される。"
+   }
+  ],
+  "id": "evidence-okinawa-prefecture-2026-initial-budget-local-tax",
+  "open_questions": [
+   "補正予算による変更は別レコードとして扱い、本レコードは当初予算の成立値のまま保持する。",
+   "県税の税目別内訳は本段階では登録せず、必要になった段階で議案書（甲第1号）の第1表から登録する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-470007-fiscal-2026-local-tax",
+  "subject_type": "fiscal_record"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "amount_yen",
+    "location_note": "沖縄県公報「財政事情」（令和8年6月15日号外第21号）第1表・第2表、県公式「令和8年度沖縄県一般会計当初予算概要」、令和8年第1回沖縄県議会定例会会議録（甲第1号の議決）。",
+    "review_note": "3資料で総額が一致した。議案番号・議決日・議決文言（「原案のとおり可決」）は会議録で確認した。",
+    "source_ids": [
+     "okinawa-pref-budget-2026-fiscal-report",
+     "okinawa-pref-budget-2026",
+     "okinawa-pref-assembly-2026-minutes"
+    ],
+    "statement": "2026年度の沖縄県一般会計当初予算の歳出総額は946,780,000千円で、歳入総額と同額である（県公報「財政事情」第1表）。"
+   }
+  ],
+  "id": "evidence-okinawa-prefecture-2026-initial-budget-total-expenditure",
+  "open_questions": [
+   "補正予算による変更は別レコードとして扱い、本レコードは当初予算の成立値のまま保持する。",
+   "歳出の款別内訳は本段階では登録せず、必要になった段階で議案書（甲第1号）の第1表から登録する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-470007-fiscal-2026-total-expenditure",
+  "subject_type": "fiscal_record"
+ }
+]

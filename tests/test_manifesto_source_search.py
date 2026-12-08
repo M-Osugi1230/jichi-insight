@@ -33,8 +33,10 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 99
+    assert len(searches) == 101
     assert {search["executive_term_id"] for search in searches} == {
+        "jp-local-470007-executive-2026-09-30",
+        "jp-local-472018-executive-2026-11-16",
         "jp-local-350001-executive-2026-02-23",
         "jp-local-352039-executive-2025-11-13",
         "jp-local-410000-executive-2023-01-11",

@@ -5830,5 +5830,113 @@
       "2026年市長選挙の選挙公報は段階3（2026年12月8日）でも特定できておらず、探索レコードは no_stable_primary_source_found のままである。紙資料等のオフライン経路は残る。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "person_name",
+        "location_note": "県公式「知事のプロフィール」。",
+        "review_note": "公式プロフィールで氏名と初当選を確認した。",
+        "source_ids": [
+          "okinawa-pref-governor-profile"
+        ],
+        "statement": "現職知事は古謝玄太（こじゃ げんた）であり、県公式「知事のプロフィール」（2026年9月30日更新）に「令和8年（2026年）9月 沖縄県知事 初当選」と印字される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "election_date",
+        "location_note": "県選管「令和8年執行沖縄県知事選挙」特設ページおよび開票結果（確定・令和8年9月16日訂正版）。",
+        "review_note": "開票確定で候補者別得票を検算し、連合会一覧の得票・投票率とも一致した。",
+        "source_ids": [
+          "okinawa-pref-governor-election-2026-results",
+          "okinawa-pref-governor-election-2026-tally",
+          "okinawa-pref-governor-term-list"
+        ],
+        "statement": "知事選挙は2026年9月13日に執行され、県選管の開票確定（令和8年9月16日訂正版）では古謝げんた423,124票・玉城デニー276,060票・兼島俊4,657票・比嘉隆3,542票・屋良朝助2,467票・末吉正弘2,270票で、合計712,120票が有効投票数と一致する（検算済み）。投票者数717,713人、投票率61.57%。都道府県選挙管理委員会連合会の知事一覧も423,124票・61.57%を印字し一致する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "term_start",
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」（満了日の印字）および県公式「知事のプロフィール」（更新日）。",
+        "review_note": "開始日そのものを印字した公式文書は特定できなかったため、満了日の翌日として構成し、プロフィールの更新日とも整合することを確認した。",
+        "source_ids": [
+          "okinawa-pref-governor-term-list",
+          "okinawa-pref-governor-profile"
+        ],
+        "statement": "任期開始日は2026年9月30日。開始日を直接印字した県公式文書は本段階では特定できなかったため、前任者・玉城デニーの任期満了日（2026年9月29日）の翌日として構成した。連合会一覧が印字する満了日2030年9月29日から4年の任期を遡っても同日となり、知事プロフィールが2026年9月30日に更新されていることとも整合する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "term_end",
+        "location_note": "都道府県選挙管理委員会連合会「知事一覧」。",
+        "review_note": "連合会一覧の沖縄県の行で満了日を直接確認した。",
+        "source_ids": [
+          "okinawa-pref-governor-term-list"
+        ],
+        "statement": "任期満了日は2030年9月29日であり、都道府県選挙管理委員会連合会の知事一覧に「任期満了日 令和12年9月29日」と直接印字される。"
+      }
+    ],
+    "id": "evidence-okinawa-pref-current-governor-term",
+    "open_questions": [
+      "総務省「都道府県知事選挙結果調」は2026年12月8日時点で沖縄県知事選挙（2026年9月13日執行）分が未公表であり（同省の結果調索引で確認）、公表後に得票の再照合を行う。",
+      "前任者・玉城デニーの旧任期は登録しない（知事交代があった先行クラスターの先例どおり、登録対象は現任期のみとする）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-470007-executive-2026-09-30",
+    "subject_type": "executive_term"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "person_name",
+        "location_note": "市公式「市長プロフィール」および市選管「市長選挙の記録」。",
+        "review_note": "公式プロフィールと選管記録で氏名と再選を確認した。",
+        "source_ids": [
+          "naha-city-mayor-profile",
+          "naha-city-mayor-election-2026-results"
+        ],
+        "statement": "現職市長は知念覚（ちねん さとる）であり、市公式「市長プロフィール」に第34代那覇市長と印字される。2026年10月25日の市長選挙で再選され2期目に入った。"
+      },
+      {
+        "decision": "accepted",
+        "field": "election_date",
+        "location_note": "市選管「市長選挙の記録」および開票速報（最終確定）。",
+        "review_note": "記録ページと開票速報の双方で得票を確認し、候補者別得票の合計が有効投票数と一致することを検算した。",
+        "source_ids": [
+          "naha-city-mayor-election-2026-results",
+          "naha-city-mayor-election-2026-tally"
+        ],
+        "statement": "第24回那覇市長選挙は2026年10月25日に執行され、市選管「市長選挙の記録」では知念さとる63,306票・久手堅さちこ22,280票・矢島ケント1,419票・ヨシミネリョウ1,412票で、合計88,417票が有効投票数と一致する（検算済み）。当日有権者数249,809人、投票者数89,455人、投票率35.81%。開票速報（最終確定）も同じ得票を印字する。"
+      },
+      {
+        "decision": "accepted",
+        "field": "term_start",
+        "location_note": "市選管「市長選挙の記録」。",
+        "review_note": "記録ページが1期目の任期満了日を直接印字するため、開始日はその翌日として構成した。",
+        "source_ids": [
+          "naha-city-mayor-election-2026-results"
+        ],
+        "statement": "2期目の任期開始日は2026年11月16日。市選管「市長選挙の記録」は本選挙を「任期満了による」ものとし、任期満了日を令和8年11月15日と直接印字するため、開始日は公職選挙法第259条但書により満了日の翌日として構成される。"
+      },
+      {
+        "decision": "accepted",
+        "field": "term_end",
+        "location_note": "市選管「市長選挙の記録」（1期目の任期満了日の印字）。",
+        "review_note": "2期目の満了日を直接印字した公式文書は特定できなかったため、開始日から4年の任期として構成した。",
+        "source_ids": [
+          "naha-city-mayor-election-2026-results"
+        ],
+        "statement": "2期目の任期満了日は2030年11月15日。満了日を直接印字した公式文書は本段階では特定できなかったため、開始日（2026年11月16日）から4年の任期（地方自治法第140条）により構成した。"
+      }
+    ],
+    "id": "evidence-naha-city-current-mayor-term",
+    "open_questions": [
+      "2期目の任期満了日（2030年11月15日）の直接印字は、県の市町村長・議長等名簿の次版など公式名簿の更新時に再確認する（令和8年版の名簿は本段階で所在を確認できなかった）。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-472018-executive-2026-11-16",
+    "subject_type": "executive_term"
   }
 ]

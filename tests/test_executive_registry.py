@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 494
-    assert len({record["id"] for record in catalog["records"]}) == 494
+    assert len(catalog["records"]) == 503
+    assert len({record["id"] for record in catalog["records"]}) == 503
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 102
+    assert len(terms) == 104
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-470007",
+        "jp-local-472018",
         "jp-local-450006",
         "jp-local-452017",
         "jp-local-350001",
@@ -786,6 +788,20 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # are recorded in the evidence packets.
         "jp-local-450006": "2027-01-20",
         "jp-local-452017": "2030-02-05",
+        # Okinawa cluster stage 1 (Issue #1376): the
+        # governor's expiry (2030-09-29) is printed directly
+        # in the federation of prefectural election
+        # commissions' governor list (令和12年9月29日). The
+        # Naha mayor's expiry (2030-11-15) is a construction:
+        # no official document prints the second term's
+        # expiry, so it follows the four-year term from the
+        # start (2026-11-16), which itself follows Article
+        # 259's proviso after the first term's expiry
+        # (2026-11-15) printed directly in the city election
+        # commission's election record page. Both
+        # constructions are recorded in the evidence packets.
+        "jp-local-470007": "2030-09-29",
+        "jp-local-472018": "2030-11-15",
         # Nara cluster stage 1 (Issue #1303): the governor's term
         # end (2027-05-02) is stated directly in the federation of
         # prefectural election commissions' governor list
@@ -1045,6 +1061,19 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # term-expiry list.
         "jp-local-450006": "2023-01-21",
         "jp-local-452017": "2026-02-06",
+        # Okinawa cluster stage 1 (Issue #1376): the
+        # governor's start (2026-09-30) is a construction
+        # under Article 259 as the day after the predecessor's
+        # expiry (2026-09-29); no prefectural document
+        # printing the start day itself was located, and the
+        # construction is recorded in the evidence packet
+        # (the governor profile page was updated that day).
+        # The Naha mayor's start (2026-11-16) follows the
+        # same proviso after the first term's expiry
+        # (2026-11-15), printed directly in the city election
+        # commission's election record page.
+        "jp-local-470007": "2026-09-30",
+        "jp-local-472018": "2026-11-16",
         # Yamaguchi cluster stage 1 (Issue #1332): the
         # governor's start (2026-02-23) is printed directly as
         # the term's first day in the prefectural election

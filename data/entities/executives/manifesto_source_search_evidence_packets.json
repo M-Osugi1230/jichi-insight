@@ -4314,5 +4314,88 @@
       "市選挙管理委員会の確定集計は段階3でもオンラインで特定できておらず、得票数は登録していない。公式集計が判明した場合は検算のうえ term の証拠パケットを更新する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "checked_source_ids",
+        "location_note": "県選管特設ページ「令和8年執行沖縄県知事選挙」の選挙公報リンク。",
+        "review_note": "公式ページから公報PDFへ到達できることを確認した。",
+        "source_ids": [
+          "okinawa-pref-governor-election-2026-bulletin"
+        ],
+        "statement": "県選管の特設ページからリンクされる選挙公報（令和8年9月13日執行 沖縄県知事選挙、2ページ）を確認した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "manifesto_source_ids_found",
+        "location_note": "県選管の選挙公報PDF。",
+        "review_note": "公報が公式に現存するため出典として登録した。",
+        "source_ids": [
+          "okinawa-pref-governor-election-2026-bulletin"
+        ],
+        "statement": "選挙公報が県選管公式に現存するため、公報を出典として登録した（okinawa-pref-governor-election-2026-bulletin）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "result_status",
+        "location_note": "探索記録 manifesto-source-search-okinawa-pref-2026。",
+        "review_note": "公報の現存を確認できたため source_registered とした。",
+        "source_ids": [
+          "okinawa-pref-governor-election-2026-bulletin"
+        ],
+        "statement": "探索結果は source_registered（公報が公式に現存し登録済み）。"
+      }
+    ],
+    "id": "evidence-manifesto-source-search-okinawa-pref-2026",
+    "open_questions": [
+      "選挙公報は画像PDFであり、候補者欄の公約文の抽出は段階3で行う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "manifesto-source-search-okinawa-pref-2026",
+    "subject_type": "manifesto_source_search"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "checked_source_ids",
+        "location_note": "市選管特設ページ「第24回那覇市長選挙について」の選挙公報リンク。",
+        "review_note": "公式ページから公報PDFへ到達できることを確認した。",
+        "source_ids": [
+          "naha-city-mayor-election-2026-bulletin"
+        ],
+        "statement": "市選管の特設ページからリンクされる「第24回那覇市選挙_選挙公報」（2ページ）を確認した。"
+      },
+      {
+        "decision": "accepted",
+        "field": "manifesto_source_ids_found",
+        "location_note": "市選管の選挙公報PDF。",
+        "review_note": "公報が公式に現存するため出典として登録した。",
+        "source_ids": [
+          "naha-city-mayor-election-2026-bulletin"
+        ],
+        "statement": "選挙公報が市選管公式に現存するため、公報を出典として登録した（naha-city-mayor-election-2026-bulletin）。"
+      },
+      {
+        "decision": "accepted",
+        "field": "result_status",
+        "location_note": "探索記録 manifesto-source-search-naha-city-2026。",
+        "review_note": "発行が任意の類型だが本選挙では発行されていることを確認できたため source_registered とした。",
+        "source_ids": [
+          "naha-city-mayor-election-2026-bulletin"
+        ],
+        "statement": "探索結果は source_registered（公報が公式に現存し登録済み）。市長選挙の公報は発行が任意の類型だが、本選挙では発行されている。"
+      }
+    ],
+    "id": "evidence-manifesto-source-search-naha-city-2026",
+    "open_questions": [
+      "選挙公報は画像PDFであり、候補者欄の公約文の抽出は段階3で行う。",
+      "市長選挙の選挙公報の発行根拠となる条例の条文は段階3で確認する。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "manifesto-source-search-naha-city-2026",
+    "subject_type": "manifesto_source_search"
   }
 ]

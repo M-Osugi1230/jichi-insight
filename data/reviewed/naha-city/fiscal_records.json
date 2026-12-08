@@ -61,5 +61,27 @@
     "unit": "yen",
     "value": null,
     "value_status": "available"
+  },
+  {
+    "account_type": "general",
+    "amount_yen": 61507943000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-472018-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-472018",
+    "note": "那覇市の令和8年度一般会計当初予算の市税61,507,943千円（構成比33.2%、令和7年度58,869,165千円から2,638,778千円増）。財政課の公式ページ『令和8年度（2026年度）予算』が公表する『令和8年度 一般会計歳入予算 自主・依存財源別構成比』に印字され、同資料の自主財源小計79,781,099千円と依存財源小計105,438,901千円の合計185,220,000千円が登録済みの一般会計当初予算総額と一致する（検算済み）。当初予算の議決は議案第22号「令和8年度那覇市一般会計予算」が2026年3月17日に「原案可決（賛成多数）」である（市議会公式『令和8年（2026年）2月定例会 上程案件処理結果』、登録済みの総額レコードの注記で確認済み）。公表精度は千円単位であり、その精度のまま記録し円単位を合成していない。補正後総額とは混同しない。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "naha-budget-2026",
+      "naha-budget-2026-revenue-breakdown"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value_status": "available",
+    "value": null
   }
 ]
