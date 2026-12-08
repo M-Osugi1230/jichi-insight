@@ -18,6 +18,11 @@ import styles from "@/app/municipalities/fukuoka-prefecture/page.module.css";
 import projectStyles from "@/components/ProjectReview.module.css";
 
 const assemblyBoundaries: Partial<Record<TohokuSlug, string>> = {
+  "okinawa-prefecture":
+    "議員別の賛否は表決147件分を登録し、会派別の賛否は議員別からの集計です。" +
+    " 表決方法は令和8年2月定例会分が会議録と突合済みで簡易採決（異議なし）120件、" +
+    " 11月定例会分27件は会議録未公表のため未確定（unknown）です。" +
+    " 令和7年度決算24件は認定済みです。",
   "miyazaki-prefecture":
     "会派別の賛否のみを公表し、表決113件分を登録しています。議員別の賛否は公表されていません。" +
     " 表決方法は会議録と突合済みで、起立採決8件・簡易採決105件です。" +

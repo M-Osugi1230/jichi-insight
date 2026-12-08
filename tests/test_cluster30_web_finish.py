@@ -46,12 +46,12 @@ def test_all_four_assemblies_registered_with_stage4_catalogs():
 
 
 def test_assembly_counts_and_attention_notes_match_stage4_records():
-    assert "99議会" in ASSEMBLIES
+    assert "101議会" in ASSEMBLIES
     assert (
-        "三重・滋賀・奈良・和歌山・鳥取・島根・山口・佐賀・長崎・大分・宮崎・鹿児島の99議会"
+        "三重・滋賀・奈良・和歌山・鳥取・島根・山口・佐賀・長崎・大分・宮崎・鹿児島・沖縄の101議会"
         in ASSEMBLIES
     )
-    assert "99議会の一覧に戻る" in ASSEMBLY_DETAIL
+    assert "101議会の一覧に戻る" in ASSEMBLY_DETAIL
     for phrase in (
         "議案255件分を登録し、会派別賛否は議員別からの集計です",
         "令和6年度決算16件は全件認定済みです",
@@ -123,7 +123,7 @@ def test_prefecture_pages_discovery_and_sitemap():
 def test_export_validator_covers_cluster30():
     assert "def validate_cluster30_export()" in EXPORT_VALIDATOR
     assert "failures.extend(validate_cluster30_export())" in EXPORT_VALIDATOR
-    assert "99議会" in EXPORT_VALIDATOR
+    assert "101議会" in EXPORT_VALIDATOR
     for slug in SLUGS:
         assert f'"municipalities/{slug}/index.html"' in EXPORT_VALIDATOR
         assert f'"assemblies/{slug}/index.html"' in EXPORT_VALIDATOR
