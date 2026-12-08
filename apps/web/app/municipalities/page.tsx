@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "45", area: "宮崎県・宮崎市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "宮崎県総合計画2023と第六次宮崎市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["宮崎県", "宮崎市", "計画・財政・議会"],
+    href: "/municipalities/miyazaki-prefecture", action: "宮崎クラスターを見る",
+  },
+  {
+    code: "46", area: "鹿児島県・鹿児島市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "かごしま未来創造ビジョン〈改訂版〉と第六次鹿児島市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["鹿児島県", "鹿児島市", "計画・財政・議会"],
+    href: "/municipalities/kagoshima-prefecture", action: "鹿児島クラスターを見る",
+  },
+  {
     code: "42", area: "長崎県・長崎市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "長崎県総合計画 みんなの未来図2030と長崎市第五次総合計画。",

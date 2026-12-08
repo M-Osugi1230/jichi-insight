@@ -1,3 +1,55 @@
+import miyazakiPrefectureAssembly from "../../../data/reviewed/miyazaki-prefecture/assembly/assembly_records.json";
+import miyazakiPrefectureDisclosure from "../../../data/reviewed/miyazaki-prefecture/assembly/disclosure_profiles.json";
+import miyazakiPrefectureSessions from "../../../data/reviewed/miyazaki-prefecture/assembly/sessions.json";
+import miyazakiPrefectureProposals from "../../../data/reviewed/miyazaki-prefecture/assembly/proposals.json";
+import miyazakiPrefectureVotes from "../../../data/reviewed/miyazaki-prefecture/assembly/votes.json";
+import miyazakiPrefectureFactionVotes from "../../../data/reviewed/miyazaki-prefecture/assembly/faction_votes.json";
+import miyazakiPrefectureExpenses from "../../../data/reviewed/miyazaki-prefecture/assembly/political_activity_expenses.json";
+import miyazakiPrefectureTrips from "../../../data/reviewed/miyazaki-prefecture/assembly/inspection_trips.json";
+import miyazakiPrefectureAssemblyEvidence from "../../../data/reviewed/miyazaki-prefecture/assembly/assembly_evidence_packets.json";
+import miyazakiPrefectureVoteEvidence from "../../../data/reviewed/miyazaki-prefecture/assembly/proposal_vote_evidence_packets.json";
+import miyazakiPrefectureExpenseEvidence from "../../../data/reviewed/miyazaki-prefecture/assembly/expense_evidence_packets.json";
+import miyazakiPrefectureTripEvidence from "../../../data/reviewed/miyazaki-prefecture/assembly/inspection_evidence_packets.json";
+import miyazakiPrefectureSources from "../../../data/catalog/miyazaki_prefecture_assembly_sources.json";
+import miyazakiCityAssembly from "../../../data/reviewed/miyazaki-city/assembly/assembly_records.json";
+import miyazakiCityDisclosure from "../../../data/reviewed/miyazaki-city/assembly/disclosure_profiles.json";
+import miyazakiCitySessions from "../../../data/reviewed/miyazaki-city/assembly/sessions.json";
+import miyazakiCityProposals from "../../../data/reviewed/miyazaki-city/assembly/proposals.json";
+import miyazakiCityVotes from "../../../data/reviewed/miyazaki-city/assembly/votes.json";
+import miyazakiCityFactionVotes from "../../../data/reviewed/miyazaki-city/assembly/faction_votes.json";
+import miyazakiCityExpenses from "../../../data/reviewed/miyazaki-city/assembly/political_activity_expenses.json";
+import miyazakiCityTrips from "../../../data/reviewed/miyazaki-city/assembly/inspection_trips.json";
+import miyazakiCityAssemblyEvidence from "../../../data/reviewed/miyazaki-city/assembly/assembly_evidence_packets.json";
+import miyazakiCityVoteEvidence from "../../../data/reviewed/miyazaki-city/assembly/proposal_vote_evidence_packets.json";
+import miyazakiCityExpenseEvidence from "../../../data/reviewed/miyazaki-city/assembly/expense_evidence_packets.json";
+import miyazakiCityTripEvidence from "../../../data/reviewed/miyazaki-city/assembly/inspection_evidence_packets.json";
+import miyazakiCitySources from "../../../data/catalog/miyazaki_city_assembly_sources.json";
+import kagoshimaPrefectureAssembly from "../../../data/reviewed/kagoshima-prefecture/assembly/assembly_records.json";
+import kagoshimaPrefectureDisclosure from "../../../data/reviewed/kagoshima-prefecture/assembly/disclosure_profiles.json";
+import kagoshimaPrefectureSessions from "../../../data/reviewed/kagoshima-prefecture/assembly/sessions.json";
+import kagoshimaPrefectureProposals from "../../../data/reviewed/kagoshima-prefecture/assembly/proposals.json";
+import kagoshimaPrefectureVotes from "../../../data/reviewed/kagoshima-prefecture/assembly/votes.json";
+import kagoshimaPrefectureFactionVotes from "../../../data/reviewed/kagoshima-prefecture/assembly/faction_votes.json";
+import kagoshimaPrefectureExpenses from "../../../data/reviewed/kagoshima-prefecture/assembly/political_activity_expenses.json";
+import kagoshimaPrefectureTrips from "../../../data/reviewed/kagoshima-prefecture/assembly/inspection_trips.json";
+import kagoshimaPrefectureAssemblyEvidence from "../../../data/reviewed/kagoshima-prefecture/assembly/assembly_evidence_packets.json";
+import kagoshimaPrefectureVoteEvidence from "../../../data/reviewed/kagoshima-prefecture/assembly/proposal_vote_evidence_packets.json";
+import kagoshimaPrefectureExpenseEvidence from "../../../data/reviewed/kagoshima-prefecture/assembly/expense_evidence_packets.json";
+import kagoshimaPrefectureTripEvidence from "../../../data/reviewed/kagoshima-prefecture/assembly/inspection_evidence_packets.json";
+import kagoshimaPrefectureSources from "../../../data/catalog/kagoshima_prefecture_assembly_sources.json";
+import kagoshimaCityAssembly from "../../../data/reviewed/kagoshima-city/assembly/assembly_records.json";
+import kagoshimaCityDisclosure from "../../../data/reviewed/kagoshima-city/assembly/disclosure_profiles.json";
+import kagoshimaCitySessions from "../../../data/reviewed/kagoshima-city/assembly/sessions.json";
+import kagoshimaCityProposals from "../../../data/reviewed/kagoshima-city/assembly/proposals.json";
+import kagoshimaCityVotes from "../../../data/reviewed/kagoshima-city/assembly/votes.json";
+import kagoshimaCityFactionVotes from "../../../data/reviewed/kagoshima-city/assembly/faction_votes.json";
+import kagoshimaCityExpenses from "../../../data/reviewed/kagoshima-city/assembly/political_activity_expenses.json";
+import kagoshimaCityTrips from "../../../data/reviewed/kagoshima-city/assembly/inspection_trips.json";
+import kagoshimaCityAssemblyEvidence from "../../../data/reviewed/kagoshima-city/assembly/assembly_evidence_packets.json";
+import kagoshimaCityVoteEvidence from "../../../data/reviewed/kagoshima-city/assembly/proposal_vote_evidence_packets.json";
+import kagoshimaCityExpenseEvidence from "../../../data/reviewed/kagoshima-city/assembly/expense_evidence_packets.json";
+import kagoshimaCityTripEvidence from "../../../data/reviewed/kagoshima-city/assembly/inspection_evidence_packets.json";
+import kagoshimaCitySources from "../../../data/catalog/kagoshima_city_assembly_sources.json";
 import nagasakiPrefectureAssembly from "../../../data/reviewed/nagasaki-prefecture/assembly/assembly_records.json";
 import nagasakiPrefectureDisclosure from "../../../data/reviewed/nagasaki-prefecture/assembly/disclosure_profiles.json";
 import nagasakiPrefectureSessions from "../../../data/reviewed/nagasaki-prefecture/assembly/sessions.json";
@@ -1245,7 +1297,7 @@ import chibaCityExpenseEvidence from "../../../data/reviewed/chiba-city/assembly
 import chibaCityTripEvidence from "../../../data/reviewed/chiba-city/assembly/inspection_evidence_packets.json";
 import chibaCitySources from "../../../data/catalog/chiba_city_assembly_sources.json";
 
-export type AssemblySlug = "nagasaki-prefecture" | "nagasaki-city" | "oita-prefecture" | "oita-city" | "yamaguchi-prefecture" | "yamaguchi-city" | "saga-prefecture" | "saga-city" | "tottori-prefecture" | "tottori-city" | "shimane-prefecture" | "matsue-city" | "nara-prefecture" | "nara-city" | "wakayama-prefecture" | "wakayama-city" | "mie-prefecture" | "tsu-city" | "shiga-prefecture" | "otsu-city" | "nagano-prefecture" | "nagano-city" | "gifu-prefecture" | "gifu-city" | "fukui-prefecture" | "fukui-city" | "yamanashi-prefecture" | "kofu-city" | "toyama-prefecture" | "toyama-city" | "ishikawa-prefecture" | "kanazawa-city" | "gunma-prefecture" | "maebashi-city" | "tokyo-prefecture" | "shinjuku-city" | "ibaraki-prefecture" | "mito-city" | "tochigi-prefecture" | "utsunomiya-city" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city" | "kumamoto-prefecture" | "kumamoto-city" | "okayama-prefecture" | "okayama-city" | "niigata-prefecture" | "niigata-city" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "fukuoka-prefecture" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city";
+export type AssemblySlug = "miyazaki-prefecture" | "miyazaki-city" | "kagoshima-prefecture" | "kagoshima-city" | "nagasaki-prefecture" | "nagasaki-city" | "oita-prefecture" | "oita-city" | "yamaguchi-prefecture" | "yamaguchi-city" | "saga-prefecture" | "saga-city" | "tottori-prefecture" | "tottori-city" | "shimane-prefecture" | "matsue-city" | "nara-prefecture" | "nara-city" | "wakayama-prefecture" | "wakayama-city" | "mie-prefecture" | "tsu-city" | "shiga-prefecture" | "otsu-city" | "nagano-prefecture" | "nagano-city" | "gifu-prefecture" | "gifu-city" | "fukui-prefecture" | "fukui-city" | "yamanashi-prefecture" | "kofu-city" | "toyama-prefecture" | "toyama-city" | "ishikawa-prefecture" | "kanazawa-city" | "gunma-prefecture" | "maebashi-city" | "tokyo-prefecture" | "shinjuku-city" | "ibaraki-prefecture" | "mito-city" | "tochigi-prefecture" | "utsunomiya-city" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city" | "kumamoto-prefecture" | "kumamoto-city" | "okayama-prefecture" | "okayama-city" | "niigata-prefecture" | "niigata-city" | "osaka-prefecture" | "osaka-city" | "sakai-city" | "hokkaido-prefecture" | "sapporo-city" | "asahikawa-city" | "fukuoka-prefecture" | "fukuoka-city" | "kitakyushu-city" | "aichi-prefecture" | "nagoya-city" | "toyota-city" | "kanagawa-prefecture" | "yokohama-city" | "kawasaki-city" | "saitama-prefecture" | "saitama-city" | "kawaguchi-city" | "chiba-prefecture" | "chiba-city" | "hyogo-prefecture" | "kobe-city" | "miyagi-prefecture" | "sendai-city" | "shizuoka-prefecture" | "shizuoka-city" | "hamamatsu-city" | "hiroshima-prefecture" | "hiroshima-city" | "kyoto-prefecture" | "kyoto-city";
 export type Assembly = {
   id: string; name: string; seat_count: number;
   term_start: string; term_end: string;
@@ -1489,6 +1541,23 @@ function normalizeYamaguchiPrefectureDisclosure(records: unknown[]): Disclosure[
     })),
   }));
 }
+/** Kagoshima Prefecture's disclosure items omit the per-item note
+ * and source URL: keep the absence explicit (empty note, null URL)
+ * instead of dropping the items or inventing notes. */
+function normalizeKagoshimaPrefectureDisclosure(records: unknown[]): Disclosure[] {
+  type RawItem = Omit<DisclosureItem, "note" | "source_url"> & {
+    note?: string; source_url?: string | null;
+  };
+  type RawProfile = Omit<Disclosure, "items"> & { items: RawItem[] };
+  return (records as RawProfile[]).map((profile) => ({
+    ...profile,
+    items: profile.items.map((item) => ({
+      ...item,
+      note: item.note ?? "",
+      source_url: item.source_url ?? null,
+    })),
+  }));
+}
 /** Yamaguchi Prefecture's expense records omit the breakdown: the
  * published summary table prints no category breakdown (the detail
  * exists only in each member's scanned report), so fill an empty
@@ -1557,6 +1626,46 @@ function normalizeReviewedTrips(records: unknown[]): Trip[] {
   }));
 }
 export const assemblies: Record<AssemblySlug, Registry> = {
+  "miyazaki-prefecture": registry(
+    miyazakiPrefectureAssembly, miyazakiPrefectureDisclosure, miyazakiPrefectureSessions,
+    miyazakiPrefectureProposals, miyazakiPrefectureVotes, miyazakiPrefectureFactionVotes,
+    miyazakiPrefectureExpenses, normalizeReviewedTrips(miyazakiPrefectureTrips),
+    shizuokaAssemblyEvidence([
+      ...miyazakiPrefectureAssemblyEvidence, ...miyazakiPrefectureVoteEvidence,
+      ...miyazakiPrefectureExpenseEvidence, ...miyazakiPrefectureTripEvidence,
+    ]),
+    miyazakiPrefectureSources.records,
+  ),
+  "miyazaki-city": registry(
+    miyazakiCityAssembly, miyazakiCityDisclosure, miyazakiCitySessions,
+    miyazakiCityProposals, miyazakiCityVotes, miyazakiCityFactionVotes,
+    miyazakiCityExpenses, normalizeReviewedTrips(miyazakiCityTrips),
+    shizuokaAssemblyEvidence([
+      ...miyazakiCityAssemblyEvidence, ...miyazakiCityVoteEvidence,
+      ...miyazakiCityExpenseEvidence, ...miyazakiCityTripEvidence,
+    ]),
+    miyazakiCitySources.records,
+  ),
+  "kagoshima-prefecture": registry(
+    kagoshimaPrefectureAssembly, normalizeKagoshimaPrefectureDisclosure(kagoshimaPrefectureDisclosure), kagoshimaPrefectureSessions,
+    kagoshimaPrefectureProposals, kagoshimaPrefectureVotes, kagoshimaPrefectureFactionVotes,
+    kagoshimaPrefectureExpenses, normalizeReviewedTrips(kagoshimaPrefectureTrips),
+    shizuokaAssemblyEvidence([
+      ...kagoshimaPrefectureAssemblyEvidence, ...kagoshimaPrefectureVoteEvidence,
+      ...kagoshimaPrefectureExpenseEvidence, ...kagoshimaPrefectureTripEvidence,
+    ]),
+    kagoshimaPrefectureSources.records,
+  ),
+  "kagoshima-city": registry(
+    kagoshimaCityAssembly, kagoshimaCityDisclosure, kagoshimaCitySessions,
+    kagoshimaCityProposals, kagoshimaCityVotes, kagoshimaCityFactionVotes,
+    kagoshimaCityExpenses, normalizeReviewedTrips(kagoshimaCityTrips),
+    shizuokaAssemblyEvidence([
+      ...kagoshimaCityAssemblyEvidence, ...kagoshimaCityVoteEvidence,
+      ...kagoshimaCityExpenseEvidence, ...kagoshimaCityTripEvidence,
+    ]),
+    kagoshimaCitySources.records,
+  ),
   "nagasaki-prefecture": registry(
     nagasakiPrefectureAssembly, nagasakiPrefectureDisclosure, nagasakiPrefectureSessions,
     nagasakiPrefectureProposals, nagasakiPrefectureVotes, nagasakiPrefectureFactionVotes,
@@ -2485,6 +2594,10 @@ export const assemblies: Record<AssemblySlug, Registry> = {
   ),
 };
 export const assemblySlugs: AssemblySlug[] = [
+  "miyazaki-prefecture",
+  "miyazaki-city",
+  "kagoshima-prefecture",
+  "kagoshima-city",
   "nagasaki-prefecture",
   "nagasaki-city",
   "oita-prefecture",

@@ -108,6 +108,7 @@ export function municipalityDiscoveryAvailability(officialCode: string) {
     "nara-prefecture", "wakayama-prefecture",
     "tottori-prefecture", "shimane-prefecture",
     "nagasaki-prefecture", "oita-prefecture",
+    "miyazaki-prefecture", "kagoshima-prefecture",
     "yamaguchi-prefecture", "saga-prefecture",
   ];
   for (const slug of tohokuSlugs) {

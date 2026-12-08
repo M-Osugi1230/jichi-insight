@@ -825,7 +825,7 @@ def validate_hokkaido_assembly_scope() -> list[str]:
     if path.is_file():
         content = normalized_html(path)
         for phrase in [
-            "95議会", "埼玉県議会", "さいたま市議会", "川口市議会",
+            "99議会", "埼玉県議会", "さいたま市議会", "川口市議会",
             "大阪府議会", "大阪市会", "堺市議会",
             "北海道議会", "札幌市議会", "旭川市議会",
             "神奈川県議会", "横浜市会", "川崎市議会",
@@ -1322,7 +1322,7 @@ def validate_chiba_cluster_export() -> list[str]:
     assemblies_page = EXPORT_ROOT / "assemblies/index.html"
     if assemblies_page.is_file():
         html = normalized_html(assemblies_page)
-        for phrase in ("95議会", "千葉県議会", "千葉市議会"):
+        for phrase in ("99議会", "千葉県議会", "千葉市議会"):
             if phrase not in html:
                 failures.append(f"Assemblies index missing Chiba fact: {phrase}")
     for slug, phrases in {
@@ -1656,7 +1656,7 @@ def validate_hyogo_web_finish_export() -> list[str]:
     index = EXPORT_ROOT / "assemblies/index.html"
     if index.is_file():
         html = normalized_html(index)
-        for phrase in ("95議会", "兵庫県議会", "神戸市会"):
+        for phrase in ("99議会", "兵庫県議会", "神戸市会"):
             if phrase not in html:
                 failures.append(f"Assemblies index missing Hyogo fact: {phrase}")
 
@@ -1910,7 +1910,7 @@ def validate_miyagi_cluster_export() -> list[str]:
     index = EXPORT_ROOT / "assemblies/index.html"
     if index.is_file():
         html = normalized_html(index)
-        for phrase in ("95議会", "宮城県議会", "仙台市議会"):
+        for phrase in ("99議会", "宮城県議会", "仙台市議会"):
             if phrase not in html:
                 failures.append(f"Assemblies index missing Miyagi registered fact: {phrase}")
     for slug, phrases in (
@@ -2171,7 +2171,7 @@ def validate_kyoto_cluster_export() -> list[str]:
     assembly_index = EXPORT_ROOT / "assemblies/index.html"
     if assembly_index.is_file():
         html = normalized_html(assembly_index)
-        for phrase in ("95議会", "京都府議会", "京都市会", "unknown", "令和7年度決算は認定済み"):
+        for phrase in ("99議会", "京都府議会", "京都市会", "unknown", "令和7年度決算は認定済み"):
             if phrase not in html:
                 failures.append(f"Kyoto assembly index missing: {phrase}")
     return failures
@@ -2265,7 +2265,7 @@ def validate_tohoku_cluster_export() -> list[str]:
     if assembly_index.is_file():
         html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "福島県議会", "山形県議会", "秋田県議会",
+            "99議会", "福島県議会", "山形県議会", "秋田県議会",
             "岩手県議会", "盛岡市議会", "青森県議会", "青森市議会",
         ):
             if marker not in html:
@@ -2391,7 +2391,7 @@ def validate_shikoku_clusters_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "香川県議会", "高松市議会", "愛媛県議会",
+            "99議会", "香川県議会", "高松市議会", "愛媛県議会",
             "松山市議会",
         ):
             if marker not in index_html:
@@ -2504,7 +2504,7 @@ def validate_shikoku2_clusters_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "徳島県議会", "徳島市議会", "高知県議会",
+            "99議会", "徳島県議会", "徳島市議会", "高知県議会",
             "高知市議会",
         ):
             if marker not in index_html:
@@ -2609,7 +2609,7 @@ def validate_cluster25_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "茨城県議会", "水戸市議会", "栃木県議会",
+            "99議会", "茨城県議会", "水戸市議会", "栃木県議会",
             "宇都宮市議会",
         ):
             if marker not in index_html:
@@ -2721,7 +2721,7 @@ def validate_cluster26_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "群馬県議会", "前橋市議会", "東京都議会",
+            "99議会", "群馬県議会", "前橋市議会", "東京都議会",
             "新宿区議会",
         ):
             if marker not in index_html:
@@ -2845,7 +2845,7 @@ def validate_cluster27_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "富山県議会", "富山市議会", "石川県議会",
+            "99議会", "富山県議会", "富山市議会", "石川県議会",
             "金沢市議会",
         ):
             if marker not in index_html:
@@ -2959,7 +2959,7 @@ def validate_cluster28_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "福井県議会", "福井市議会", "山梨県議会",
+            "99議会", "福井県議会", "福井市議会", "山梨県議会",
             "甲府市議会",
         ):
             if marker not in index_html:
@@ -3074,7 +3074,7 @@ def validate_cluster29_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "長野県議会", "長野市議会", "岐阜県議会",
+            "99議会", "長野県議会", "長野市議会", "岐阜県議会",
             "岐阜市議会",
         ):
             if marker not in index_html:
@@ -3189,7 +3189,7 @@ def validate_cluster30_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "三重県議会", "津市議会", "滋賀県議会",
+            "99議会", "三重県議会", "津市議会", "滋賀県議会",
             "大津市議会",
         ):
             if marker not in index_html:
@@ -3304,7 +3304,7 @@ def validate_cluster31_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "奈良県議会", "奈良市議会", "和歌山県議会",
+            "99議会", "奈良県議会", "奈良市議会", "和歌山県議会",
             "和歌山市議会",
         ):
             if marker not in index_html:
@@ -3420,7 +3420,7 @@ def validate_cluster32_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "鳥取県議会", "鳥取市議会", "島根県議会",
+            "99議会", "鳥取県議会", "鳥取市議会", "島根県議会",
             "松江市議会",
         ):
             if marker not in index_html:
@@ -3538,7 +3538,7 @@ def validate_cluster33_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "山口県議会", "山口市議会", "佐賀県議会",
+            "99議会", "山口県議会", "山口市議会", "佐賀県議会",
             "佐賀市議会",
         ):
             if marker not in index_html:
@@ -3654,8 +3654,128 @@ def validate_cluster34_export() -> list[str]:
     if assembly_index.is_file():
         index_html = normalized_html(assembly_index)
         for marker in (
-            "95議会", "長崎県議会", "長崎市議会", "大分県議会",
+            "99議会", "長崎県議会", "長崎市議会", "大分県議会",
             "大分市議会",
+        ):
+            if marker not in index_html:
+                failures.append(f"Assembly directory missing {marker}")
+    return failures
+
+
+def validate_cluster35_export() -> list[str]:
+    """Validate the Miyazaki/Kagoshima Reviewed governments and 99 councils."""
+    failures: list[str] = []
+    expected = {
+        "miyazaki-prefecture": ("河野", "258,646票", 113, 46, 0),
+        "miyazaki-city": ("清山", "得票未登録", 202, 12, 0),
+        "kagoshima-prefecture": ("塩田", "337,357票", 101, 10, 3),
+        "kagoshima-city": ("下鶴", "109,408票", 95, 10, 0),
+    }
+    # Vote methods follow each assembly's stage-4 cross-check against
+    # the plenary minutes: Miyazaki Prefecture's standing and
+    # no-objection (voice) votes were cross-checked against the
+    # minutes, while the other three assemblies' methods could not
+    # be cross-checked (the Miyazaki City and Kagoshima Prefecture
+    # minutes search systems did not respond, and Kagoshima City's
+    # cross-check is unfinished), so their methods stay unknown.
+    # None of the four assemblies publishes member-level votes, so
+    # member-vote coverage is zero everywhere and the published
+    # faction unit is what is registered. Methods are recorded,
+    # never inferred.
+    expected_methods = {
+        "miyazaki-prefecture": {"voice": 105, "standing": 8},
+        "miyazaki-city": {"unknown": 170},
+        "kagoshima-prefecture": {"unknown": 98},
+        "kagoshima-city": {"unknown": 95},
+    }
+    expected_coverage = {
+        # slug: (votes, faction votes, member-vote published votes)
+        "miyazaki-prefecture": (113, 791, 0),
+        "miyazaki-city": (170, 540, 0),
+        "kagoshima-prefecture": (98, 923, 0),
+        "kagoshima-city": (95, 1172, 0),
+    }
+    for slug, (person, vote_count, proposals_count, expense_count, pending) in (
+        expected.items()
+    ):
+        data_root = ROOT / "data" / "reviewed" / slug
+        municipality = load_json(data_root / "municipality.json")
+        if municipality["data_status"] != "reviewed":
+            failures.append(f"{slug}: municipality is not Reviewed")
+        proposals = load_json(data_root / "assembly/proposals.json")
+        expenses = load_json(data_root / "assembly/political_activity_expenses.json")
+        votes = load_json(data_root / "assembly/votes.json")
+        faction_votes = load_json(data_root / "assembly/faction_votes.json")
+        settlements_pending = [
+            item for item in proposals
+            if item["outcome"] == "pending"
+            and (
+                "令和7年度" in item["title"]
+                or "令和７年度" in item["title"]
+            )
+        ]
+        if len(proposals) != proposals_count:
+            failures.append(f"{slug}: wrong registered proposal count")
+        if len(expenses) != expense_count:
+            failures.append(f"{slug}: wrong registered expense count")
+        if len(settlements_pending) != pending:
+            failures.append(f"{slug}: FY2025 settlements pending count mismatch")
+        methods: dict[str, int] = {}
+        for vote in votes:
+            methods[vote["method"]] = methods.get(vote["method"], 0) + 1
+        if methods != expected_methods[slug]:
+            failures.append(f"{slug}: vote method coverage mismatch")
+        votes_count, faction_count, published_count = expected_coverage[slug]
+        if (
+            len(votes) != votes_count
+            or len(faction_votes) != faction_count
+            or sum(
+                1 for vote in votes
+                if vote["member_vote_availability"] == "published"
+            ) != published_count
+        ):
+            failures.append(f"{slug}: unexpected member vote coverage")
+
+        municipality_html = EXPORT_ROOT / "municipalities" / slug / "index.html"
+        assembly_html = EXPORT_ROOT / "assemblies" / slug / "index.html"
+        if not municipality_html.is_file() or not assembly_html.is_file():
+            failures.append(f"{slug}: one or both reviewed export routes missing")
+            continue
+        if slug.endswith("-prefecture"):
+            # The prefectures render through the Tohoku review layout;
+            # the two cities keep their Phase 15 city pages, whose
+            # assembly and promise gates are data-driven instead.
+            html = normalized_html(municipality_html)
+            for section in (
+                "plan-title", "finance-headline-title", "projects-title",
+                "executive-title", "assembly-title",
+            ):
+                if _shizuoka_scoped_text(html, "aria-labelledby", section) is None:
+                    failures.append(f"{slug}: missing reviewed section {section}")
+            executive = _shizuoka_scoped_text(
+                html, "aria-labelledby", "executive-title"
+            )
+            if executive is None or person not in executive or vote_count not in executive:
+                failures.append(f"{slug}: election result does not match source evidence")
+            project_text = _shizuoka_scoped_text(html, "id", "priority-projects")
+            if project_text is None:
+                failures.append(f"{slug}: project list not rendered")
+            else:
+                project_records = load_json(data_root / "projects.json")
+                for item in project_records:
+                    if item["review_status"] != "reviewed":
+                        continue
+                    if item["official_title"] not in project_text:
+                        failures.append(
+                            f"{slug}: missing Reviewed project {item['official_title']}"
+                        )
+
+    assembly_index = EXPORT_ROOT / "assemblies" / "index.html"
+    if assembly_index.is_file():
+        index_html = normalized_html(assembly_index)
+        for marker in (
+            "99議会", "宮崎県議会", "宮崎市議会", "鹿児島県議会",
+            "鹿児島市議会",
         ):
             if marker not in index_html:
                 failures.append(f"Assembly directory missing {marker}")
@@ -3709,7 +3829,7 @@ def validate_hiroshima_cluster_export() -> list[str]:
     index = EXPORT_ROOT / "assemblies/index.html"
     if index.is_file():
         html = normalized_html(index)
-        for phrase in ("95議会", "広島県議会", "広島市議会"):
+        for phrase in ("99議会", "広島県議会", "広島市議会"):
             if phrase not in html:
                 failures.append(f"Assembly directory missing Hiroshima fact: {phrase}")
     return failures
@@ -3818,7 +3938,7 @@ def validate_shizuoka_cluster_export() -> list[str]:
     index = EXPORT_ROOT / "assemblies/index.html"
     if index.is_file():
         html = normalized_html(index)
-        for phrase in ("95議会", "静岡県議会", "静岡市議会", "浜松市議会"):
+        for phrase in ("99議会", "静岡県議会", "静岡市議会", "浜松市議会"):
             if phrase not in html:
                 failures.append(f"Assembly index missing Shizuoka fact: {phrase}")
     for slug, phrases in (
@@ -3862,6 +3982,7 @@ def main() -> int:
     failures.extend(validate_cluster32_export())
     failures.extend(validate_cluster33_export())
     failures.extend(validate_cluster34_export())
+    failures.extend(validate_cluster35_export())
     required_files = (
         set(REQUIRED_FILES)
         | published_required_files()
@@ -3982,6 +4103,14 @@ def main() -> int:
             "assemblies/oita-prefecture/index.html",
             "municipalities/oita-city/index.html",
             "assemblies/oita-city/index.html",
+            "municipalities/miyazaki-prefecture/index.html",
+            "assemblies/miyazaki-prefecture/index.html",
+            "municipalities/miyazaki-city/index.html",
+            "assemblies/miyazaki-city/index.html",
+            "municipalities/kagoshima-prefecture/index.html",
+            "assemblies/kagoshima-prefecture/index.html",
+            "municipalities/kagoshima-city/index.html",
+            "assemblies/kagoshima-city/index.html",
             "municipalities/iwate-prefecture/index.html",
             "assemblies/iwate-prefecture/index.html",
             "municipalities/morioka-city/index.html",
