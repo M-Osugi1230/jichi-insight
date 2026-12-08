@@ -1,0 +1,53 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "expense_system",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagoshima-city-assembly-expenses"
+    ],
+    "statement": "政務活動費は会派（所属議員が1人の場合を含む）に対し、各月1日現在の所属議員数に月額150,000円を乗じた額と、事務補助員の雇用経費（市長が定める基準による算定額）の合算額を、4〜9月分と10月〜翌年3月分の半期ごとに交付する制度（鹿児島市議会政務活動費の交付に関する条例および市公式の政務活動費ページ）。交付額は議員数だけでは算定できない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expense_amounts_fy2025",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagoshima-city-assembly-expenses-2025-jimin",
+     "kagoshima-city-assembly-expenses-2025-rikken",
+     "kagoshima-city-assembly-expenses-2025-komei",
+     "kagoshima-city-assembly-expenses-2025-shimin-rengo",
+     "kagoshima-city-assembly-expenses-2025-kyosan",
+     "kagoshima-city-assembly-expenses-2025-niji",
+     "kagoshima-city-assembly-expenses-2025-sanseito",
+     "kagoshima-city-assembly-expenses-2025-ishin",
+     "kagoshima-city-assembly-expenses-2025-isshikai",
+     "kagoshima-city-assembly-expenses-2025-yuseikai"
+    ],
+    "statement": "令和7年度の支出額は会派別ページの公表値どおり10会派分を登録した（自民党市議団30,423,605円・立憲社民11,709,860円・公明党13,734,630円・市民連合8,879,050円・日本共産党7,159,937円・にじとみどり3,598,888円・参政党かごしま1,802,375円・日本維新の会1,800,554円・一志会1,800,887円・薩摩祐誠会457,022円、合計81,366,808円）。全会派で科目別内訳（11区分）の合計が支出計と一致することを検算した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expense_publication",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagoshima-city-assembly-expenses"
+    ],
+    "statement": "収支報告書・収支内訳書・領収書等の写しは会派別ページからインターネットで全面公開される（過去5か年分）。"
+   }
+  ],
+  "id": "evidence-jp-local-462012-assembly-2024-expenses",
+  "open_questions": [
+   "交付額・返還額は、各会派の収支報告書（スキャン画像PDF）の印字値で確認する必要があるため本段階では null とした（#706 で追跡）。",
+   "令和7年度の会派名「立憲社民」は令和8年6月に「立憲社民無所属」へ名称変更された。支出レコードの受領者名は令和7年度の公表名を用いた。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-462012-assembly-2024",
+  "subject_type": "assembly"
+ }
+]
