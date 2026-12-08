@@ -1,7 +1,7 @@
 {
  "id": "phase35-kagoshima-plan-review",
  "name_ja": "鹿児島県",
- "next_action": "Stage 2 (Issue #1362) registers the plan itself: the fifteen pillars of the Kagoshima Future Creation Vision (revised edition) as projects with their indicators from the prefecture's official plan documents. Stage 3 covers the executives' promises: the 2024 gubernatorial election bulletin could not be located as an official online publication at stage 1 (recorded as no_stable_primary_source_found), so the manifesto text carried in the prefecture's official plan-overview document and the governor's office manifesto page are the stage-3 candidates for Governor Shiota Koichi, while Mayor Shimozuru Takao's promises come from the 2024 Kagoshima City mayoral election bulletin (registered as source_registered at stage 1). Stage 4 covers the prefectural and Kagoshima City assemblies. The Phase 9 programme's 304 reviewed target statements are a separate layer and are untouched.",
+ "next_action": "Stage 2 registered the plan itself (Issue #1362): the fifteen pillars of the Kagoshima Future Creation Vision (revised edition) are registered as projects, with each pillar's policy framework (intermediate and sub-items from Chapter 4 of the vision book) recorded in its purpose, and all 321 numerical targets of the individual plans as listed under the pillars in the prefecture's official compilation \"Kagoshima Future Creation Vision (revised edition) and the individual plans: their relation and numerical targets\" (July 2026 edition) registered as KPIs exactly as printed. The compilation carries no actuals or progress evaluations and the prefecture publishes no pillar-level overall evaluation, so every KPI is not_assessable. Stage 3 covers the executives' promises: the 2024 gubernatorial election bulletin could not be located as an official online publication at stage 1 (recorded as no_stable_primary_source_found), so the manifesto text carried in the prefecture's official plan-overview document and the governor's office manifesto page are the stage-3 candidates for Governor Shiota Koichi, while Mayor Shimozuru Takao's promises come from the 2024 Kagoshima City mayoral election bulletin (registered as source_registered at stage 1). Stage 4 covers the prefectural and Kagoshima City assemblies. The Phase 9 programme's 304 reviewed target statements (based on the October 2025 edition of the compilation) are a separate layer and are untouched.",
  "official_code": "460001",
  "quality_boundary": "The prefecture's top-level plan is the Kagoshima Future Creation Vision (revised edition), formulated in March 2018 and revised in March 2022 for a period of roughly ten years. Under its vision of a Kagoshima where everyone can live with peace of mind and play an active role, it sets three approaches (nurturing people who open the future, building a society comfortable to live in, and building vigorous industries) and fifteen pillars as the basic directions of policy development. This review fixes that identity and structure; it does not evaluate the plan's content or progress. The Phase 9 programme already registered 304 target statements from the plan at target-statement level; those records are a separate layer and are untouched.",
  "records": [
@@ -32,9 +32,9 @@
    "evidence_location": "県公式「県計画等の概要」の同ビジョンの項（第5章の印字）および Phase 9 出典レジストリの記録",
    "evidence_role": "implementation_layer",
    "id": "kagoshima-plan-implementation-layer",
-   "review_note": "Phase 9の目標文登録（304件）は別レイヤーとして変更しない。指標等の実施層の登録は段階2で行う。",
+   "review_note": "Phase 9の目標文登録（304件）は令和7年10月版の関係資料に基づく別レイヤーとして変更しない。段階2のKPI登録は現行の令和8年7月版に基づく（令和7年10月版は県サイトから削除され現行版に差し替わっていた）。",
    "source_url": "https://www.pref.kagoshima.jp/ac11/tokei/oshirase/kankobutu/documents/15940_20260331164421-1.pdf",
-   "statement": "ビジョン第5章「ビジョン実現のために」は、県民が主役、多様な主体との連携・協働、市町村との連携、県域を越えた広域連携、具体的な施策・事業の推進、SDGsの推進、バックキャスティングを掲げる。Phase 9では本計画の目標文304件がreviewedとして登録済みであり、別レイヤーとして変更しない。",
+   "statement": "ビジョン第5章「ビジョン実現のために」は、県民が主役、多様な主体との連携・協働、市町村との連携、県域を越えた広域連携、具体的な施策・事業の推進、SDGsの推進、バックキャスティングを掲げる。Phase 9では本計画の目標文304件がreviewedとして登録済みであり、別レイヤーとして変更しない。段階2では、県の関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）に基づき、15の柱のもとに一覧化された個別計画等の数値目標321件をKPIとして登録した。同資料には実績値・進捗評価の欄はない。",
    "title": "実施層（第5章「ビジョン実現のために」と Phase 9 目標文）",
    "value": "第5章「ビジョン実現のために」が推進の枠組み（県民が主役、多様な主体との連携・協働、市町村との連携、広域連携、具体的な施策・事業の推進、SDGsの推進、バックキャスティング）を示す。Phase 9目標文304件は別系統で無変更"
   },
@@ -43,9 +43,9 @@
    "evidence_location": "県公式「県計画等の概要」の同ビジョンの項",
    "evidence_role": "progress_governance",
    "id": "kagoshima-plan-progress-governance",
-   "review_note": "本段階（段階1）では同一性レビューのみを行い、計画内容の評価は行わない。",
+   "review_note": "段階2で柱・指標を登録した。県自身の評価が公表された場合は帰属を明記して登録する。",
    "source_url": "https://www.pref.kagoshima.jp/ac11/tokei/oshirase/kankobutu/documents/15940_20260331164421-1.pdf",
-   "statement": "計画の推進は第5章「ビジョン実現のために」の枠組みによる。本段階は計画の同一性と構造の確認にとどめ、柱・指標の登録と進行管理資料に基づく実績値・評価の登録は段階2で行う。",
+   "statement": "計画の推進は第5章「ビジョン実現のために」の枠組みによる。本段階は計画の同一性と構造の確認にとどめ、柱・指標の登録と進行管理資料に基づく実績値・評価の登録は段階2で行う。段階2の登録時点でも、県は柱単位の総合評価および柱単位の実績値を公表していないため、KPIの評価は全件not_assessableとした。",
    "title": "推進方針（進行管理）",
    "value": "進行管理はビジョン第5章の枠組みに従う。実績値・評価の登録は段階2以降とし、本段階では同一性のみを固定する"
   }
