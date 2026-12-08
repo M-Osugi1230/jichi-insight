@@ -39,8 +39,8 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[1]
 
-MUNICIPALITY_ID = "jp-local-422010"
-TERM_ID = "jp-local-422010-executive-2023-04-26"
+MUNICIPALITY_ID = "jp-local-422011"
+TERM_ID = "jp-local-422011-executive-2023-04-26"
 SEARCH_ID = "manifesto-source-search-nagasaki-city-2023"
 PACKET_ID = "evidence-manifesto-source-search-nagasaki-city-2023"
 

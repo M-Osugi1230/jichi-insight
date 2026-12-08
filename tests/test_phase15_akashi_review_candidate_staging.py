@@ -26,7 +26,7 @@ def _package() -> dict:
 def test_akashi_candidate_is_prepared_with_delegated_review_approved() -> None:
     candidate = _candidate()
     assert candidate["candidate_id"] == "akashi-phase15-review-candidate"
-    assert candidate["official_code"] == "282030"
+    assert candidate["official_code"] == "282031"
     assert candidate["name_ja"] == "明石市"
     assert candidate["status"] == "review_candidate"
     assert candidate["package_state"] == "prepared"
@@ -98,7 +98,7 @@ def test_akashi_policy_structure_keeps_three_aspects() -> None:
 
 def test_akashi_fiscal_records_hold_verified_values_and_vote_facts() -> None:
     records = {record["id"]: record for record in _package()["fiscal_records"]}
-    budget = records["jp-local-282030-fiscal-2026-total-expenditure"]
+    budget = records["jp-local-282031-fiscal-2026-total-expenditure"]
     assert budget["stage"] == "initial_budget"
     assert budget["amount_yen"] == 151_508_494_000
     assert budget["sources"] == ["akashi-budget-2026"]
@@ -106,13 +106,13 @@ def test_akashi_fiscal_records_hold_verified_values_and_vote_facts() -> None:
     assert "修正議決" in budget["note"]
     assert "千円単位" in budget["note"]
     assert "会議録による最終確認は未実施" in budget["note"]
-    revenue = records["jp-local-282030-fiscal-2024-total-revenue"]
+    revenue = records["jp-local-282031-fiscal-2024-total-revenue"]
     assert revenue["stage"] == "settlement"
     assert revenue["amount_yen"] == 131_291_999_787
     assert revenue["sources"] == ["akashi-settlement-2024"]
     assert "議案第58号" in revenue["note"]
     assert "原案どおり認定" in revenue["note"]
-    expenditure = records["jp-local-282030-fiscal-2024-total-expenditure"]
+    expenditure = records["jp-local-282031-fiscal-2024-total-expenditure"]
     assert expenditure["amount_yen"] == 130_356_924_686
     assert expenditure["sources"] == ["akashi-settlement-2024"]
     assert "886,767,101円" in expenditure["note"]
@@ -159,7 +159,7 @@ def test_akashi_promotion_is_reflected_in_review_queue() -> None:
     assert summary["pending_record_review_count"] == 0
     assert summary["next_official_code"] is None
     entry = next(
-        item for item in queue["execution_queue"] if item["official_code"] == "282030"
+        item for item in queue["execution_queue"] if item["official_code"] == "282031"
     )
     assert entry["status"] == "reviewed_complete"
     assert entry["completion_path"] == (

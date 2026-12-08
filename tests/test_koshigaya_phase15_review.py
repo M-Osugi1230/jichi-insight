@@ -273,7 +273,7 @@ def test_koshigaya_and_previous_sixteen_are_reviewed_complete_and_funabashi_is_n
     for code in (
         "012025", "012041", "022012", "022039", "032018",
         "052019", "062014", "072010", "072036", "072044",
-        "082015", "092010", "102016", "102024", "112011", "112038",
+        "082015", "092011", "102016", "102024", "112011", "112038",
     ):
         assert by_code[code]["status"] == "reviewed_complete"
 

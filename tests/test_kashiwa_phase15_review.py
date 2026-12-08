@@ -298,7 +298,7 @@ def test_kashiwa_and_previous_eighteen_are_reviewed_complete_and_shinjuku_is_nex
     for code in (
         "012025", "012041", "022012", "022039", "032018",
         "052019", "062014", "072010", "072036", "072044",
-        "082015", "092010", "102016", "102024", "112011", "112038",
+        "082015", "092011", "102016", "102024", "112011", "112038",
         "112224", "122041",
     ):
         assert by_code[code]["status"] == "reviewed_complete"
@@ -307,4 +307,4 @@ def test_kashiwa_and_previous_eighteen_are_reviewed_complete_and_shinjuku_is_nex
     assert queue["summary"]["review_in_progress_count"] == 0
     assert queue["summary"]["pending_record_review_count"] == 0
     assert queue["summary"]["next_official_code"] is None
-    assert by_code["131040"]["status"] == "reviewed_complete"
+    assert by_code["131041"]["status"] == "reviewed_complete"

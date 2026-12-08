@@ -42,8 +42,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data/reviewed/shinjuku-city"
-MID = "jp-local-131040"
-TERM_ID = "jp-local-131040-executive-2026-11-24"
+MID = "jp-local-131041"
+TERM_ID = "jp-local-131041-executive-2026-11-24"
 SEARCH_ID = "manifesto-source-search-shinjuku-mayor-2026"
 BULLETIN = "shinjuku-mayor-election-2026-bulletin"
 
@@ -57,7 +57,7 @@ def test_shinjuku_city_identity() -> None:
     municipality = load_json(BASE / "municipality.json")
 
     assert municipality["id"] == MID
-    assert municipality["official_code"] == "131040"
+    assert municipality["official_code"] == "131041"
     assert municipality["name_ja"] == "新宿区"
     assert municipality["municipality_type"] == "special_ward"
     assert municipality["data_status"] == "reviewed"
@@ -81,7 +81,7 @@ def test_shinjuku_fy2026_local_tax_added() -> None:
 
     # The FY2026 initial-budget total was already registered
     # under Phase 15 as total expenditure and is unchanged.
-    total = records["jp-local-131040-fiscal-2026-total-expenditure"]
+    total = records["jp-local-131041-fiscal-2026-total-expenditure"]
     assert total["amount_yen"] == 187_835_560_000
 
     # The FY2026 special-ward tax was missing and is added from
@@ -90,7 +90,7 @@ def test_shinjuku_fy2026_local_tax_added() -> None:
     # thousand yen, and Bill No. 1 was passed in the first
     # regular session of Reiwa 8, so the printed value is the
     # enacted value.
-    local_tax = records["jp-local-131040-fiscal-2026-local-tax"]
+    local_tax = records["jp-local-131041-fiscal-2026-local-tax"]
     assert local_tax["stage"] == "initial_budget"
     assert local_tax["metric"] == "local_tax"
     assert local_tax["amount_yen"] == 60_908_334_000

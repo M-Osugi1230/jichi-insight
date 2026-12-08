@@ -108,13 +108,14 @@ status is checked at stage 4.
   mayor's official inauguration greeting ("from 15 April
   2026"), and the expiry 2030-04-14 is printed directly in
   the prefectural election commission's municipal term-expiry
-  list. The city's official code is registered in this
-  repository as 312010, but the correct code is 312011
-  (verified at stage 0 against the corporate number
-  9000020312011); the correction is handled separately
-  under Issue #706, and this stage registers the term under
-  the existing municipality key without widening the error
-  into any new file or key.
+  list. The city's official code is 312011 (verified at
+  stage 0 against the corporate number 9000020312011). It
+  was originally registered in this repository as 312010,
+  and this stage registered the term under the then-existing
+  municipality key without widening the error into any new
+  file or key; the dedicated correction under Issue #706
+  has since re-keyed the registration to 312011 throughout
+  the repository (2026-12-09).
 - The 2023 governor election bulletin is still published on
   the prefectural election commission's official election
   record page and its content was verified on the document

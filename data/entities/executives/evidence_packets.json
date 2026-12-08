@@ -3249,7 +3249,7 @@
   {
     "id": "evidence-utsunomiya-city-current-mayor-term",
     "subject_type": "executive_term",
-    "subject_id": "jp-local-092010-executive-2024-11-28",
+    "subject_id": "jp-local-092011-executive-2024-11-28",
     "claims": [
       {
         "field": "person_name",
@@ -3522,7 +3522,7 @@
   {
     "id": "evidence-shinjuku-city-current-mayor-term",
     "subject_type": "executive_term",
-    "subject_id": "jp-local-131040-executive-2026-11-24",
+    "subject_id": "jp-local-131041-executive-2026-11-24",
     "claims": [
       {
         "field": "person_name",
@@ -5007,7 +5007,7 @@
   {
     "id": "evidence-tottori-city-current-mayor-term",
     "subject_type": "executive_term",
-    "subject_id": "jp-local-312010-executive-2026-04-15",
+    "subject_id": "jp-local-312011-executive-2026-04-15",
     "claims": [
       {
         "field": "person_name",
@@ -5054,7 +5054,7 @@
       }
     ],
     "open_questions": [
-      "本市の団体コードはrepoに312010で登録されているが、正しくは312011である（段階0で国税庁法人番号9000020312011により裏取り済み）。是正はIssue #706の専用是正で行い、本termは既存登録の自治体キーjp-local-312010に合わせて登録した。",
+      "本市の団体コードは登録当初repoに312010で誤登録されていたが、正しくは312011である（段階0で国税庁法人番号9000020312011により裏取り済み）。本termは登録当時、既存登録の自治体キーjp-local-312010に合わせて登録したが、Issue #706の専用是正（2026-12-09）で自治体キーを含め全登録を312011へ是正済み。",
       "2026年市長選挙の選挙公報は発行され市公式ウェブサイトに掲載されたが、現在の公式現存は確認できなかった（探索レコード参照）。公約の登録は原典が特定できた場合に段階3で行う。"
     ],
     "review_status": "reviewed"
@@ -5566,7 +5566,7 @@
   {
     "id": "evidence-nagasaki-city-current-mayor-term",
     "subject_type": "executive_term",
-    "subject_id": "jp-local-422010-executive-2023-04-26",
+    "subject_id": "jp-local-422011-executive-2023-04-26",
     "claims": [
       {
         "field": "person_name",

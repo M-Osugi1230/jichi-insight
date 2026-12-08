@@ -20,7 +20,7 @@ WAVE5 = {
     "272272": "data/indexed/higashiosaka-city/source_inventory.json",
     "282014": "data/indexed/himeji-city/source_inventory.json",
     "282022": "data/indexed/amagasaki-city/source_inventory.json",
-    "282030": "data/indexed/akashi-city/source_inventory.json",
+    "282031": "data/indexed/akashi-city/source_inventory.json",
     "282049": "data/indexed/nishinomiya-city/source_inventory.json",
     "292010": "data/indexed/nara-city/source_inventory.json",
     "302015": "data/indexed/wakayama-city/source_inventory.json",
@@ -142,7 +142,7 @@ def test_phase14_wave5_preserves_nonstandard_period_boundaries():
 def test_phase14_wave5_preserves_old_current_and_accountability_boundaries():
     yao = load(ROOT / WAVE5["272124"])
     amagasaki = load(ROOT / WAVE5["282022"])
-    akashi = load(ROOT / WAVE5["282030"])
+    akashi = load(ROOT / WAVE5["282031"])
 
     assert "FY2024" in yao["availability_boundary"]
     assert "前期" in yao["availability_boundary"]

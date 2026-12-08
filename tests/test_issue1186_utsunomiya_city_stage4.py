@@ -34,7 +34,7 @@ import jsonschema
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "reviewed" / "utsunomiya-city" / "assembly"
 CATALOG = ROOT / "data" / "catalog" / "utsunomiya_city_assembly_sources.json"
-ASM = "jp-local-092010-assembly-2023"
+ASM = "jp-local-092011-assembly-2023"
 SESSION = f"{ASM}-session-2026-08"
 CATEGORIES = ["研究研修費", "調査活動費", "資料作成費", "資料購入費",
               "広報広聴費", "人件費", "事務費", "その他の経費"]
@@ -114,7 +114,7 @@ def test_assembly_record():
     validate("assembly.schema.json", records)
     record = records[0]
     assert record["id"] == ASM
-    assert record["municipality_id"] == "jp-local-092010"
+    assert record["municipality_id"] == "jp-local-092011"
     assert record["name"] == "宇都宮市議会"
     assert record["seat_count"] == 45
     assert record["term_start"] == "2023-05-01"

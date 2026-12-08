@@ -25,7 +25,7 @@ def test_utsunomiya_candidate_validates_and_is_not_published():
     assert errors == []
     assert candidate["candidate_id"] == "utsunomiya-phase15-review-candidate"
     assert candidate["phase"] == 15
-    assert candidate["official_code"] == "092010"
+    assert candidate["official_code"] == "092011"
     assert candidate["name_ja"] == "宇都宮市"
     assert (
         candidate["source_inventory_path"]
@@ -74,7 +74,7 @@ def test_utsunomiya_prepared_candidate_records_only_verified_fiscal_values():
     fiscal_records = package["fiscal_records"]
     assert len(fiscal_records) == 1
     record = fiscal_records[0]
-    assert record["municipality_id"] == "jp-local-092010"
+    assert record["municipality_id"] == "jp-local-092011"
     assert record["fiscal_year"] == 2026
     assert record["account_type"] == "general"
     assert record["stage"] == "initial_budget"
@@ -87,7 +87,7 @@ def test_utsunomiya_prepared_candidate_records_only_verified_fiscal_values():
 
     packets = package["evidence_packets"]
     assert {pkt["subject_id"] for pkt in packets} == {
-        "jp-local-092010-fiscal-2026-total-expenditure",
+        "jp-local-092011-fiscal-2026-total-expenditure",
         "utsunomiya-settlement-audit-2024",
     }
     assert all(pkt["review_status"] == "needs_review" for pkt in packets)
@@ -106,7 +106,7 @@ def test_utsunomiya_prepared_candidate_records_only_verified_fiscal_values():
 def test_utsunomiya_promotion_is_reflected_in_queue_state():
     queue = read(QUEUE)
     item = next(
-        row for row in queue["execution_queue"] if row["official_code"] == "092010"
+        row for row in queue["execution_queue"] if row["official_code"] == "092011"
     )
     assert item["status"] == "reviewed_complete"
     assert item["completion_path"] == "data/catalog/utsunomiya_phase15_completion.json"

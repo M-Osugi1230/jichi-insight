@@ -47,12 +47,12 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[1]
 
-MUNICIPALITY_ID = "jp-local-131040"
-TERM_ID = "jp-local-131040-executive-2026-11-24"
+MUNICIPALITY_ID = "jp-local-131041"
+TERM_ID = "jp-local-131041-executive-2026-11-24"
 BULLETIN_ID = "shinjuku-mayor-election-2026-bulletin"
 INDEX_ID = "shinjuku-mayor-election-2026-index"
 RESULTS_ID = "shinjuku-mayor-election-2026-results"
-REVIEW_ID = "manifesto-review-jp-local-131040-2026"
+REVIEW_ID = "manifesto-review-jp-local-131041-2026"
 SEARCH_ID = "manifesto-source-search-shinjuku-mayor-2026"
 SHA256 = "14f45e58db29ea0b43c527eab845522d963a7a49210204b9279f4385417053a7"
 BULLETIN_URL = "https://www.city.shinjuku.lg.jp/content/000470521.pdf"

@@ -40,8 +40,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data/reviewed/utsunomiya-city"
-MID = "jp-local-092010"
-TERM_ID = "jp-local-092010-executive-2024-11-28"
+MID = "jp-local-092011"
+TERM_ID = "jp-local-092011-executive-2024-11-28"
 SEARCH_ID = "manifesto-source-search-utsunomiya-city-2024"
 BULLETIN = "utsunomiya-city-mayor-election-2024-bulletin"
 
@@ -55,7 +55,7 @@ def test_utsunomiya_city_identity() -> None:
     municipality = load_json(BASE / "municipality.json")
 
     assert municipality["id"] == MID
-    assert municipality["official_code"] == "092010"
+    assert municipality["official_code"] == "092011"
     assert municipality["name_ja"] == "宇都宮市"
     assert municipality["municipality_type"] == "core_city"
     assert municipality["data_status"] == "reviewed"
@@ -79,7 +79,7 @@ def test_utsunomiya_fy2026_revenue_and_local_tax_added() -> None:
 
     # The FY2026 initial-budget total was already registered
     # under Phase 15 as total expenditure and is unchanged.
-    total = records["jp-local-092010-fiscal-2026-total-expenditure"]
+    total = records["jp-local-092011-fiscal-2026-total-expenditure"]
     assert total["amount_yen"] == 246_550_000_000
 
     # The FY2026 total revenue and local tax were missing and
@@ -88,11 +88,11 @@ def test_utsunomiya_fy2026_revenue_and_local_tax_added() -> None:
     # thousand yen, and Bill No. 18 passed as proposed
     # (原案可決, 2026-03-24), so the printed proposal values
     # are the enacted values.
-    revenue = records["jp-local-092010-fiscal-2026-total-revenue"]
+    revenue = records["jp-local-092011-fiscal-2026-total-revenue"]
     assert revenue["stage"] == "initial_budget"
     assert revenue["metric"] == "total_revenue"
     assert revenue["amount_yen"] == 246_550_000_000
-    local_tax = records["jp-local-092010-fiscal-2026-local-tax"]
+    local_tax = records["jp-local-092011-fiscal-2026-local-tax"]
     assert local_tax["stage"] == "initial_budget"
     assert local_tax["metric"] == "local_tax"
     assert local_tax["amount_yen"] == 103_793_000_000

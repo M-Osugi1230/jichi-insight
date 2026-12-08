@@ -67,13 +67,13 @@
     "statement": "賛否表は全議案に議員別賛否を印字するが、個々の表決が起立採決・記名投票・異議なし確認のいずれで行われたかは会議録との突合で判定すべきところ、本会議会議録はdbsrの検索システムでのみ公開されており、本作業ではテキストを取得できなかった。そのため全表決の method は unknown とし、議員別賛否は印字どおり登録した。会議録との突合は Issue #706 の追跡対象とする。"
    }
   ],
-  "id": "evidence-jp-local-312010-assembly-2022",
+  "id": "evidence-jp-local-312011-assembly-2022",
   "open_questions": [
    "賛否表の表決方法（method）は会議録（dbsr）との突合ができていないため全件 unknown。#706 で追跡する。",
-   "団体コード jp-local-312010 は既存キーをそのまま使用した（正値は312011とされるが、是正は #706 の専用対応で行う）。"
+   "団体コードは登録当初、既存キー jp-local-312010 をそのまま使用した（正値は312011。是正は #706 の専用対応で行うとしていたが、2026-12-09の専用是正で jp-local-312011 へ付け替え済み）。"
   ],
   "review_status": "reviewed",
-  "subject_id": "jp-local-312010-assembly-2022",
+  "subject_id": "jp-local-312011-assembly-2022",
   "subject_type": "assembly"
  }
 ]

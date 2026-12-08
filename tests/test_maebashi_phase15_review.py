@@ -259,7 +259,7 @@ def test_maebashi_and_previous_ten_are_reviewed_complete_and_iwaki_is_next():
 
     for code in (
         "012025", "012041", "022012", "022039", "032018",
-        "052019", "062014", "072010", "072036", "092010",
+        "052019", "062014", "072010", "072036", "092011",
     ):
         assert by_code[code]["status"] == "reviewed_complete"
 
