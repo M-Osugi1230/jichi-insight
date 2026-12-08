@@ -1,0 +1,372 @@
+[
+  {
+    "claims": [
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "登録単位はプログラム（全5件）とした。県の政策評価で外部評価（A～D）が公表される単位がプログラムであり、政策単位の評点は公表されていないため、検証基準（登録単位は公式資料の構造と公式評価の公表単位に一致させる）に基づきプログラムを登録単位とした。配下の政策（16件）と重点項目・実施内容は各プロジェクトの目的に全件列挙し、各KPIの定義に所属政策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "計画書の表記は「プログラムⅠ コロナ禍・物価高騰等からの宮崎再生」。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "アクションプランの5プログラムを全件登録した。本プログラムの指標は11件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "目的には配下の政策と重点項目（重点項目の設定がない政策については実施内容）を計画書の表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-miyazaki-prefecture-comprehensive-plan-top"
+        ],
+        "statement": "計画の所管は総合政策部（計画ページの掲載部局）。政策ごとの実施所属は政策評価シートに記載されるが、プログラム単位の責任所属は公表されていないため計画所管を登録した。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "アクションプランではプログラム単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "指標11件を全件登録した。基準値・目標値・目安値・実績値は、計画書の指標一覧、目安値資料（当初設定）、令和7年度政策評価報告（評価の枠組み）の3資料で全件突合した。計画書の現況は策定時点の値であり、評価の枠組みの基準値（主として令和4年度値）と異なる指標が多いため、登録する基準値は評価の枠組みの値とし、計画書の現況が異なる場合は各KPIの定義に併記した。統計の改定等で当初設定から基準値・目安値が改められた指標は、その経緯を各KPIの定義に記録した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-evaluation-2026",
+          "src-miyazaki-prefecture-evaluation-result-2026"
+        ],
+        "statement": "外部評価は宮崎県総合計画審議会の評価（プログラム単位、A～Dの4段階）であり、県・審議会の評価として帰属を明記した。指標ごとの評価は県の内部評価（5区分）で、分布は達成2件・順調3件・概ね順調3件・やや不十分0件・不十分3件（合計は県の公表集計と一致）。"
+      }
+    ],
+    "id": "evidence-jp-local-450006-project-2023-programme-1",
+    "open_questions": [
+      "長期ビジョンは令和8年（2026年）6月に改定済みだが、次期アクションプランは令和8年度第3回総合計画審議会（令和8年8月4日）の議題となるなど策定中で未公表。公表後に次期アクションプランの登録へ切り替える。",
+      "分野別施策（人づくり・くらしづくり・産業づくり）は、計画書自体が「施策の具体的な展開及び数値目標等については、それぞれの部門別計画等で明らかにしています」と明記し、本計画としての数値目標を設定していないため、登録対象外とした（境界は本パケットとREADMEに明記）。",
+      "令和8年度はアクションプランの最終年度であり、令和8年度実績と最終評価は未公表。公表後に実績値を追加する。"
+    ],
+    "subject_id": "jp-local-450006-project-2023-programme-1",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "登録単位はプログラム（全5件）とした。県の政策評価で外部評価（A～D）が公表される単位がプログラムであり、政策単位の評点は公表されていないため、検証基準（登録単位は公式資料の構造と公式評価の公表単位に一致させる）に基づきプログラムを登録単位とした。配下の政策（16件）と重点項目・実施内容は各プロジェクトの目的に全件列挙し、各KPIの定義に所属政策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "計画書の表記は「プログラムⅡ 希望ある未来への飛躍に向けた基盤づくり」。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "アクションプランの5プログラムを全件登録した。本プログラムの指標は13件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "目的には配下の政策と重点項目（重点項目の設定がない政策については実施内容）を計画書の表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-miyazaki-prefecture-comprehensive-plan-top"
+        ],
+        "statement": "計画の所管は総合政策部（計画ページの掲載部局）。政策ごとの実施所属は政策評価シートに記載されるが、プログラム単位の責任所属は公表されていないため計画所管を登録した。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "アクションプランではプログラム単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "指標13件を全件登録した。基準値・目標値・目安値・実績値は、計画書の指標一覧、目安値資料（当初設定）、令和7年度政策評価報告（評価の枠組み）の3資料で全件突合した。計画書の現況は策定時点の値であり、評価の枠組みの基準値（主として令和4年度値）と異なる指標が多いため、登録する基準値は評価の枠組みの値とし、計画書の現況が異なる場合は各KPIの定義に併記した。統計の改定等で当初設定から基準値・目安値が改められた指標は、その経緯を各KPIの定義に記録した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-evaluation-2026",
+          "src-miyazaki-prefecture-evaluation-result-2026"
+        ],
+        "statement": "外部評価は宮崎県総合計画審議会の評価（プログラム単位、A～Dの4段階）であり、県・審議会の評価として帰属を明記した。指標ごとの評価は県の内部評価（5区分）で、分布は達成7件・順調1件・概ね順調1件・やや不十分2件・不十分2件（合計は県の公表集計と一致）。"
+      }
+    ],
+    "id": "evidence-jp-local-450006-project-2023-programme-2",
+    "open_questions": [
+      "長期ビジョンは令和8年（2026年）6月に改定済みだが、次期アクションプランは令和8年度第3回総合計画審議会（令和8年8月4日）の議題となるなど策定中で未公表。公表後に次期アクションプランの登録へ切り替える。",
+      "分野別施策（人づくり・くらしづくり・産業づくり）は、計画書自体が「施策の具体的な展開及び数値目標等については、それぞれの部門別計画等で明らかにしています」と明記し、本計画としての数値目標を設定していないため、登録対象外とした（境界は本パケットとREADMEに明記）。",
+      "令和8年度はアクションプランの最終年度であり、令和8年度実績と最終評価は未公表。公表後に実績値を追加する。"
+    ],
+    "subject_id": "jp-local-450006-project-2023-programme-2",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "登録単位はプログラム（全5件）とした。県の政策評価で外部評価（A～D）が公表される単位がプログラムであり、政策単位の評点は公表されていないため、検証基準（登録単位は公式資料の構造と公式評価の公表単位に一致させる）に基づきプログラムを登録単位とした。配下の政策（16件）と重点項目・実施内容は各プロジェクトの目的に全件列挙し、各KPIの定義に所属政策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "計画書の表記は「プログラムⅢ 「みやざき」の未来を創る人材の育成・活躍」。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "アクションプランの5プログラムを全件登録した。本プログラムの指標は18件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "目的には配下の政策と重点項目（重点項目の設定がない政策については実施内容）を計画書の表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-miyazaki-prefecture-comprehensive-plan-top"
+        ],
+        "statement": "計画の所管は総合政策部（計画ページの掲載部局）。政策ごとの実施所属は政策評価シートに記載されるが、プログラム単位の責任所属は公表されていないため計画所管を登録した。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "アクションプランではプログラム単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "指標18件を全件登録した。基準値・目標値・目安値・実績値は、計画書の指標一覧、目安値資料（当初設定）、令和7年度政策評価報告（評価の枠組み）の3資料で全件突合した。計画書の現況は策定時点の値であり、評価の枠組みの基準値（主として令和4年度値）と異なる指標が多いため、登録する基準値は評価の枠組みの値とし、計画書の現況が異なる場合は各KPIの定義に併記した。統計の改定等で当初設定から基準値・目安値が改められた指標は、その経緯を各KPIの定義に記録した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-evaluation-2026",
+          "src-miyazaki-prefecture-evaluation-result-2026"
+        ],
+        "statement": "外部評価は宮崎県総合計画審議会の評価（プログラム単位、A～Dの4段階）であり、県・審議会の評価として帰属を明記した。指標ごとの評価は県の内部評価（5区分）で、分布は達成2件・順調4件・概ね順調4件・やや不十分3件・不十分5件（合計は県の公表集計と一致）。"
+      }
+    ],
+    "id": "evidence-jp-local-450006-project-2023-programme-3",
+    "open_questions": [
+      "長期ビジョンは令和8年（2026年）6月に改定済みだが、次期アクションプランは令和8年度第3回総合計画審議会（令和8年8月4日）の議題となるなど策定中で未公表。公表後に次期アクションプランの登録へ切り替える。",
+      "分野別施策（人づくり・くらしづくり・産業づくり）は、計画書自体が「施策の具体的な展開及び数値目標等については、それぞれの部門別計画等で明らかにしています」と明記し、本計画としての数値目標を設定していないため、登録対象外とした（境界は本パケットとREADMEに明記）。",
+      "令和8年度はアクションプランの最終年度であり、令和8年度実績と最終評価は未公表。公表後に実績値を追加する。"
+    ],
+    "subject_id": "jp-local-450006-project-2023-programme-3",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "登録単位はプログラム（全5件）とした。県の政策評価で外部評価（A～D）が公表される単位がプログラムであり、政策単位の評点は公表されていないため、検証基準（登録単位は公式資料の構造と公式評価の公表単位に一致させる）に基づきプログラムを登録単位とした。配下の政策（16件）と重点項目・実施内容は各プロジェクトの目的に全件列挙し、各KPIの定義に所属政策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "計画書の表記は「プログラムⅣ 社会減ゼロへの挑戦」。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "アクションプランの5プログラムを全件登録した。本プログラムの指標は16件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "目的には配下の政策と重点項目（重点項目の設定がない政策については実施内容）を計画書の表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-miyazaki-prefecture-comprehensive-plan-top"
+        ],
+        "statement": "計画の所管は総合政策部（計画ページの掲載部局）。政策ごとの実施所属は政策評価シートに記載されるが、プログラム単位の責任所属は公表されていないため計画所管を登録した。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "アクションプランではプログラム単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "指標16件を全件登録した。基準値・目標値・目安値・実績値は、計画書の指標一覧、目安値資料（当初設定）、令和7年度政策評価報告（評価の枠組み）の3資料で全件突合した。計画書の現況は策定時点の値であり、評価の枠組みの基準値（主として令和4年度値）と異なる指標が多いため、登録する基準値は評価の枠組みの値とし、計画書の現況が異なる場合は各KPIの定義に併記した。統計の改定等で当初設定から基準値・目安値が改められた指標は、その経緯を各KPIの定義に記録した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-evaluation-2026",
+          "src-miyazaki-prefecture-evaluation-result-2026"
+        ],
+        "statement": "外部評価は宮崎県総合計画審議会の評価（プログラム単位、A～Dの4段階）であり、県・審議会の評価として帰属を明記した。指標ごとの評価は県の内部評価（5区分）で、分布は達成4件・順調4件・概ね順調1件・やや不十分2件・不十分5件（合計は県の公表集計と一致）。"
+      }
+    ],
+    "id": "evidence-jp-local-450006-project-2023-programme-4",
+    "open_questions": [
+      "長期ビジョンは令和8年（2026年）6月に改定済みだが、次期アクションプランは令和8年度第3回総合計画審議会（令和8年8月4日）の議題となるなど策定中で未公表。公表後に次期アクションプランの登録へ切り替える。",
+      "分野別施策（人づくり・くらしづくり・産業づくり）は、計画書自体が「施策の具体的な展開及び数値目標等については、それぞれの部門別計画等で明らかにしています」と明記し、本計画としての数値目標を設定していないため、登録対象外とした（境界は本パケットとREADMEに明記）。",
+      "令和8年度はアクションプランの最終年度であり、令和8年度実績と最終評価は未公表。公表後に実績値を追加する。"
+    ],
+    "subject_id": "jp-local-450006-project-2023-programme-4",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "登録単位はプログラム（全5件）とした。県の政策評価で外部評価（A～D）が公表される単位がプログラムであり、政策単位の評点は公表されていないため、検証基準（登録単位は公式資料の構造と公式評価の公表単位に一致させる）に基づきプログラムを登録単位とした。配下の政策（16件）と重点項目・実施内容は各プロジェクトの目的に全件列挙し、各KPIの定義に所属政策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "計画書の表記は「プログラムⅤ 力強い産業の創出・地域経済の活性化」。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "アクションプランの5プログラムを全件登録した。本プログラムの指標は15件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "目的には配下の政策と重点項目（重点項目の設定がない政策については実施内容）を計画書の表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-miyazaki-prefecture-comprehensive-plan-top"
+        ],
+        "statement": "計画の所管は総合政策部（計画ページの掲載部局）。政策ごとの実施所属は政策評価シートに記載されるが、プログラム単位の責任所属は公表されていないため計画所管を登録した。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023"
+        ],
+        "statement": "アクションプランではプログラム単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-2023",
+          "src-miyazaki-prefecture-action-plan-guide-2023",
+          "src-miyazaki-prefecture-action-plan-evaluation-2026"
+        ],
+        "statement": "指標15件を全件登録した。基準値・目標値・目安値・実績値は、計画書の指標一覧、目安値資料（当初設定）、令和7年度政策評価報告（評価の枠組み）の3資料で全件突合した。計画書の現況は策定時点の値であり、評価の枠組みの基準値（主として令和4年度値）と異なる指標が多いため、登録する基準値は評価の枠組みの値とし、計画書の現況が異なる場合は各KPIの定義に併記した。統計の改定等で当初設定から基準値・目安値が改められた指標は、その経緯を各KPIの定義に記録した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-miyazaki-prefecture-action-plan-evaluation-2026",
+          "src-miyazaki-prefecture-evaluation-result-2026"
+        ],
+        "statement": "外部評価は宮崎県総合計画審議会の評価（プログラム単位、A～Dの4段階）であり、県・審議会の評価として帰属を明記した。指標ごとの評価は県の内部評価（5区分）で、分布は達成9件・順調2件・概ね順調2件・やや不十分0件・不十分2件（合計は県の公表集計と一致）。"
+      }
+    ],
+    "id": "evidence-jp-local-450006-project-2023-programme-5",
+    "open_questions": [
+      "長期ビジョンは令和8年（2026年）6月に改定済みだが、次期アクションプランは令和8年度第3回総合計画審議会（令和8年8月4日）の議題となるなど策定中で未公表。公表後に次期アクションプランの登録へ切り替える。",
+      "分野別施策（人づくり・くらしづくり・産業づくり）は、計画書自体が「施策の具体的な展開及び数値目標等については、それぞれの部門別計画等で明らかにしています」と明記し、本計画としての数値目標を設定していないため、登録対象外とした（境界は本パケットとREADMEに明記）。",
+      "令和8年度はアクションプランの最終年度であり、令和8年度実績と最終評価は未公表。公表後に実績値を追加する。"
+    ],
+    "subject_id": "jp-local-450006-project-2023-programme-5",
+    "subject_type": "project"
+  }
+]
