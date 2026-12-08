@@ -161,3 +161,59 @@ catalogue.
   level: the 5th Comprehensive Plan stays at the Phase 15
   identity-level review and the 6th plan is still being drafted
   (recorded as an open question in every packet).
+
+## Stage 3: governor and mayor promises (2026-12-09)
+
+Stage 3 (Issue #1376) extracts the executive promises from the two
+bulletins registered at stage 1.
+
+- Governor Koja Genta: the panel (page 2, upper) presents "three
+  pillars" for the next stage of Okinawa -- mamoru (protect),
+  hiraku (open), tsunagu (connect) -- each made of a pillar name, a
+  catchphrase and a description. Following the Yamagata City /
+  Shizuoka City precedent (heading plus body as one record), the
+  three pillars are registered as 3 promise records. The three
+  right-side appeals ("take-home pay x2", "child-rearing support
+  x2", "tourism consumption x2") carry numbers but sit outside the
+  pillar structure as catch copy summarising pillars 1-2, so they
+  are not registered (Sendai City precedent; the boundary judgement
+  is kept in the review packet's open questions). No pillar states
+  a numeric target, deadline or funding method, so all three are
+  directional commitments with progress `not_assessable`.
+- Seven inferred links connect the governor's promises to the
+  stage-2 basic measures, each grounded in the plan's own wording:
+  pillar 1 to measures 1-4 (culture), 2-3 (health and longevity),
+  2-4 (all-risk safety) and 3-1 (prefectural income); pillar 2 to
+  measures 2-8 (remote islands), 3-5 (science and technology
+  innovation) and 3-12 (networks). Pillar 3 (dialogue itself) has
+  no corresponding basic measure and is left unlinked. The links
+  are registered bidirectionally in `projects.json`; they are
+  inferences, and no official mapping has been published.
+- Naha City Mayor Chinen Satoru: the panel (page 1, upper) carries
+  two item structures -- the "8 promises" (eight items with field
+  tags, arranged in two columns) and the "5 seeds for the future"
+  (five items) -- registered as 13 promise records. The field tags
+  are labels and are not part of the promise texts; the first-term
+  achievements block, the headline, the closing message, the
+  career profile and the QR/party apparatus are not promises. No
+  project links are made: the city's 5th Comprehensive Plan is
+  registered at Phase 15 identity level only, with no stage-2
+  projects (the Matsue / Yamaguchi / Kagoshima City precedents),
+  and the prefectural plan belongs to a different municipality.
+  The mayoral bulletin is an optional-issuance bulletin under
+  Article 172-2 of the Public Offices Election Act; its issuance
+  by the city election commission is confirmed from the bulletin
+  itself, but the title and text of the authorising city ordinance
+  could not be identified from official online sources in the
+  stage-3 check (kept as an open question in the packets).
+- Both bulletins are image-only PDFs, re-retrieved at stage 3 and
+  byte-identical to the stage-1 records (governor: 4,366,712
+  bytes, SHA-256
+  765e47691b9246a5107c4ad87126a8c63de9e2abdf074452517ca16847bebadf;
+  mayor: 5,946,175 bytes, SHA-256
+  3f608ab475a685b57b8b91b9ee47cdcaf200b5c4f9e724f939ea381f2ab51777);
+  the texts were transcribed visually and re-checked against
+  enlarged crops. The two manifesto reviews rest on the owner's
+  2026-11-15 delegation to Muse and are not recorded as the
+  owner's own reviews. Registry totals after stage 3: 1,018
+  promises and 81 manifesto reviews.
