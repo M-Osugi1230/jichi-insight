@@ -1,3 +1,4 @@
+import okinawaPrefectureMunicipality from "../../../data/reviewed/okinawa-prefecture/municipality.json";
 import miyazakiPrefectureMunicipality from "../../../data/reviewed/miyazaki-prefecture/municipality.json";
 import kagoshimaPrefectureMunicipality from "../../../data/reviewed/kagoshima-prefecture/municipality.json";
 import nagasakiPrefectureMunicipality from "../../../data/reviewed/nagasaki-prefecture/municipality.json";
@@ -146,6 +147,7 @@ const staticRoutes = [
   "/municipalities/wakayama-prefecture",
   "/municipalities/miyazaki-prefecture",
   "/municipalities/kagoshima-prefecture",
+  "/municipalities/okinawa-prefecture",
   "/municipalities/nagasaki-prefecture",
   "/municipalities/oita-prefecture",
   "/municipalities/yamaguchi-prefecture",
@@ -231,6 +233,7 @@ lastModifiedByRoute.set("/municipalities/aomori-prefecture", aomoriPrefectureMun
 lastModifiedByRoute.set("/municipalities/aomori-city", aomoriCityMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/miyazaki-prefecture", miyazakiPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/kagoshima-prefecture", kagoshimaPrefectureMunicipality.last_verified_at);
+lastModifiedByRoute.set("/municipalities/okinawa-prefecture", okinawaPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/nagasaki-prefecture", nagasakiPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/oita-prefecture", oitaPrefectureMunicipality.last_verified_at);
 lastModifiedByRoute.set("/municipalities/yamaguchi-prefecture", yamaguchiPrefectureMunicipality.last_verified_at);

@@ -51,9 +51,9 @@ def test_all_four_assemblies_registered_with_stage4_catalogs():
 
 
 def test_assembly_counts_and_attention_notes_match_stage4_records():
-    assert "99議会" in ASSEMBLIES
-    assert "長崎・大分・宮崎・鹿児島の99議会" in ASSEMBLIES
-    assert "99議会の一覧に戻る" in ASSEMBLY_DETAIL
+    assert "101議会" in ASSEMBLIES
+    assert "宮崎・鹿児島・沖縄の101議会" in ASSEMBLIES
+    assert "101議会の一覧に戻る" in ASSEMBLY_DETAIL
     for phrase in (
         "議案113件・表決113件分を登録し、議員別の賛否は公表されていないため復元しません",
         "表決方法は会議録と突合済みで、起立採決8件・簡易採決105件です",
@@ -158,7 +158,7 @@ def test_promise_display_counts_match_stage3_records():
 def test_export_validator_covers_cluster35():
     assert "def validate_cluster35_export()" in EXPORT_VALIDATOR
     assert "failures.extend(validate_cluster35_export())" in EXPORT_VALIDATOR
-    assert "99議会" in EXPORT_VALIDATOR
+    assert "101議会" in EXPORT_VALIDATOR
     for slug in SLUGS:
         assert f'"municipalities/{slug}/index.html"' in EXPORT_VALIDATOR
         assert f'"assemblies/{slug}/index.html"' in EXPORT_VALIDATOR

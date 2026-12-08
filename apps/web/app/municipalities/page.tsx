@@ -52,6 +52,14 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "47", area: "沖縄県・那覇市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "新・沖縄21世紀ビジョン基本計画（沖縄振興計画）と第5次那覇市総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["沖縄県", "那覇市", "計画・財政・議会"],
+    href: "/municipalities/okinawa-prefecture", action: "沖縄クラスターを見る",
+  },
+  {
     code: "45", area: "宮崎県・宮崎市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "宮崎県総合計画2023と第六次宮崎市総合計画。",
