@@ -147,7 +147,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         for search in searches
         if search["result_status"] == "no_stable_primary_source_found"
     ]
-    # Forty-eight searches have registered a primary source (Fukuoka
+    # Forty-nine searches have registered a primary source (Fukuoka
     # Prefecture, Fukuoka City, Kitakyushu City, Aichi Prefecture,
     # Nagoya City, Sapporo City, Hokkaido, Osaka Prefecture, Osaka
     # City, Kanagawa Prefecture, Yokohama City, Kawasaki City,
@@ -185,7 +185,11 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # Yamagata Prefecture bulletin in the prefectural election
     # commission's official election record, as is the Fukui City
     # bulletin in the city election commission's official
-    # election record).
+    # election record). Kagoshima Prefecture, the forty-ninth,
+    # was registered at stage 3 on the governor's manifesto text
+    # carried in the prefecture's official plan-overview
+    # document, adopted after a provenance evaluation; its
+    # election bulletin itself remains unlocated.
     # Twelve searches remain exceptions:
     # Toyota City (the 2024 bulletin is not extant as an official web
     # publication), Asahikawa City (the 2025 bulletin has no official
@@ -262,23 +266,12 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # is a core city, so a mayoral bulletin would require a city
     # ordinance, and neither such an ordinance nor an issuance
     # record could be confirmed, so the issuance itself is
-    # unconfirmed; the full search is re-run at stage 3) and
-    # Kagoshima Prefecture
-    # (the 2024 bulletin could not be located as an official
-    # online publication in the prefectural election
-    # commission's 2024 election pages, the prefectural site,
-    # general web search, election-information sites or the
-    # Wayback Machine capture index of the commission's
-    # results pages, and only the 2020 gubernatorial bulletin
-    # was found on an election site, so whether a paper
-    # bulletin was issued is unconfirmed; the governor's
-    # manifesto text carried in the prefecture's official
-    # plan-overview document is the stage-3 candidate); in all
-    # twenty-two cases no verifiable
+    # unconfirmed; the full search is re-run at stage 3); in all
+    # twenty-one cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 22
+    assert len(missing) == 21
     # Miyazaki Prefecture
     # (the 2022 bulletin is issued by law, but no stable primary
     # source — the election commission's official copy, a Wayback
@@ -309,7 +302,6 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-412015-executive-2025-10-23",
         "jp-local-442011-executive-2023-04-23",
         "jp-local-422010-executive-2023-04-26",
-        "jp-local-460001-executive-2024-07-28",
         "jp-local-450006-executive-2023-01-21",
         "jp-local-452017-executive-2026-02-06",
     }

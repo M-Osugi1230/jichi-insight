@@ -103,12 +103,13 @@ def test_terms_register_no_manifesto_sources_promises_or_reviews() -> None:
     assert mayor["manifesto_source_ids"] == []
 
     # No verifiable primary source was secured even in stage 3,
-    # so neither term gains promise or manifesto-review records
-    # and the shared ledgers keep their stage-2 totals.
+    # so neither term gains promise or manifesto-review records.
+    # The shared-ledger totals below include the Kagoshima stage-3
+    # registrations merged after this test was written (Issue #1362).
     promises = load_json("data/entities/executives/promises.json")
-    assert len(promises) == 977
+    assert len(promises) == 1002
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 77
+    assert len(reviews) == 79
     for term_id in (PREFECTURE_TERM_ID, CITY_TERM_ID):
         assert [
             record for record in promises if record["executive_term_id"] == term_id

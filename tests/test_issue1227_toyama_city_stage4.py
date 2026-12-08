@@ -137,15 +137,15 @@ def test_shared_executive_ledgers_unchanged():
     catalog = json.loads(
         (ROOT / "data/catalog/executive_sources.json").read_text(
             encoding="utf-8"))
-    assert len(catalog["records"]) == 492
-    assert catalog["version"] == "0.110.0"
+    assert len(catalog["records"]) == 494
+    assert catalog["version"] == "0.111.0"
     base = ROOT / "data/entities/executives"
     assert len(json.loads(
         (base / "executive_terms.json").read_text(encoding="utf-8"))) == 102
     assert len(json.loads(
-        (base / "promises.json").read_text(encoding="utf-8"))) == 977
+        (base / "promises.json").read_text(encoding="utf-8"))) == 1002
     assert len(json.loads(
-        (base / "manifesto_reviews.json").read_text(encoding="utf-8"))) == 77
+        (base / "manifesto_reviews.json").read_text(encoding="utf-8"))) == 79
 
 
 def test_assembly_record():

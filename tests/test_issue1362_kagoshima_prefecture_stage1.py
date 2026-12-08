@@ -188,7 +188,12 @@ def test_kagoshima_governor_term_and_manifesto_search():
     assert term["term_end"] == "2028-07-27"
     assert term["election_date"] == "2024-07-07"
     assert term["status"] == "current"
-    assert term["manifesto_source_ids"] == []
+    # Stage 3 (Issue #1362) adopted the manifesto text carried in
+    # the prefecture's official plan-overview document and
+    # connected it to the term.
+    assert term["manifesto_source_ids"] == [
+        "kagoshima-pref-governor-manifesto-2024-digest"
+    ]
 
     packet = next(
         packet
@@ -228,6 +233,12 @@ def test_kagoshima_governor_term_and_manifesto_search():
         if search["id"] == "manifesto-source-search-kagoshima-pref-2024"
     )
     assert search["executive_term_id"] == term["id"]
-    assert search["result_status"] == "no_stable_primary_source_found"
-    assert search["manifesto_source_ids_found"] == []
+    # Stage 3 adopted the plan-overview document's carried
+    # manifesto text as the promise source, so the search is
+    # now source_registered; the bulletin itself remains
+    # unlocated and no nonexistence claim is made.
+    assert search["result_status"] == "source_registered"
+    assert search["manifesto_source_ids_found"] == [
+        "kagoshima-pref-governor-manifesto-2024-digest"
+    ]
     assert search["nonexistence_claim"] is False

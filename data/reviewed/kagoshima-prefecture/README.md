@@ -130,8 +130,10 @@ and their certification is checked at stage 4.
   claim. The governor's manifesto text ("Minna de tsukuru
   'Kagoshima no ima to mirai'") is carried in the
   prefecture's official plan-overview document and on the
-  governor's office manifesto page; both are the stage-3
-  candidates for the governor's promise sources.
+  governor's office manifesto page; both were the stage-3
+  candidates for the governor's promise sources (resolved
+  at stage 3 below in favour of the plan-overview
+  document's carried text).
 
 ## Stage 2: the plan's fifteen pillars and their KPIs
 
@@ -207,3 +209,106 @@ Boundaries of this registration:
   were cross-checked at name level against the Phase 9
   extraction of the previous edition (the differences are
   explained by the plan revisions above).
+
+## Stage 3 (governor and mayor promises)
+
+Stage 3 (Issue #1362) registers the two executives'
+promises, following the stage-3 packages of the earlier
+clusters (most recently Nagasaki and Oita, PRs #1355 and
+#1354):
+
+- Governor Shiota Koichi (second term). The 2024
+  gubernatorial election bulletin could not be located
+  online at stage 1 or on the stage-3 re-check (the
+  prefectural election commission's 2024 results page,
+  re-read on 8 December 2026, carries only the early-voting
+  status and the tally bulletins), and no nonexistence
+  claim is made. The governor's second-term manifesto
+  "Minna de tsukuru 'Kagoshima no ima to mirai'" (published
+  June 2024, 14 fields and 131 items) is carried, with the
+  governor's signed introduction, in Chapter 4 of the
+  prefecture's official plan-overview document
+  ("Ken keikaku-to no gaiyo", March 2026 edition, pp.
+  76-79 of the publication). That chapter reproduces the
+  headline items of seven of the fourteen fields: 11
+  bullet items in total. The file retrieved on 8 December
+  2026 (4 pages, 587,326 bytes, SHA-256
+  2c259f6ae815c6d601b2bd63775709b4e568c1925ac13c5126d5669da23ff851)
+  was adopted as the promise source after a provenance
+  evaluation recorded in manifesto-review-jp-local-460001-2024:
+  the publisher is the prefecture itself and the text
+  carries the governor's signature; the correspondence to
+  the 2024 election is corroborated by the prefecture's own
+  progress publications ("Manifesto no shinchoku / torikumi
+  jokyo", 1 August 2025 and 31 July 2026), which track this
+  same manifesto as the June-2024 second-term manifesto of
+  14 fields and 131 items, and whose field headings match
+  the chapter's first seven fields (the first-term 2020
+  manifesto had a different, eight-policy structure); the
+  retrieved current edition was fixed by hash. The chapter
+  is an abridgement, not the full 131 items; the full text
+  appears in the candidate's own policy collection, which
+  is not a prefectural archive and was not adopted as the
+  source. Each of the 11 bullet items is one record, in
+  document order; the introduction, the field headings and
+  the closing sentence are not records. No item states a
+  numeric goal, a deadline or a funding method, so every
+  record is a directional commitment. The prefecture does
+  publish progress evaluations, but their units are the
+  full manifesto's 131 items and 14 fields, not these 11
+  summary items, so every record is not_assessable. Ten of
+  the 11 promises are linked bidirectionally to the
+  vision's fifteen pillars (11 pairs; the world-natural-
+  heritage item links to pillars 9 and 5); the crude-oil
+  and price-rise support item is not linked, because no
+  pillar covers price-rise measures as such. The links are
+  inferences from the item and pillar wording, marked as
+  such; no official mapping is published.
+- Mayor Shimozuru Takao (second term). The source is the
+  official 2024 mayoral election bulletin PDF as published
+  by the city election commission (the candidates'
+  submitted manuscripts printed as submitted, 4 pages),
+  located and registered at stage 1 and retrieved again at
+  stage 3; its SHA-256
+  (afb186e45cbf0126eaff58cd5561174dd38a1d40e92669e28a8057b9c779da3d,
+  1,212,632 bytes) matches the stage-1 source record byte
+  for byte. The PDF carries no text layer, so the texts
+  were transcribed visually from the printed image and
+  re-checked against enlarged crops. Page 1's upper panel
+  carries the other candidate's (Katsurada Michiko) panel;
+  the lower panel carries Shimozuru's: the headline
+  "Susume!! Kagoshima-shi.", the banner "Manifesto 111
+  items: Erabareru machi Kagoshima-shi", the four city
+  images -- 1 "A city chosen by the young and
+  child-rearing generations" (5 square-bullet items),
+  2 "A city chosen by all generations, starting with the
+  elderly" (4 items), 3 "An exciting city chosen from all
+  over the world" (3 items), 4 "A chosen, sustainable
+  city" (2 items) -- a closing sentence on price-rise
+  measures, a first-term achievements block, a career
+  profile, and office / QR / SNS information. Page 2
+  carries only empty panel frames; pages 3-4 are voting
+  guidance. The registration unit follows the bulletin's
+  own structure (the Yamaguchi City and Matsue City mayor
+  precedents): each square-bullet item is one record --
+  14 records in total, in panel order. The headlines, the
+  city-image names, the closing sentence (a general
+  statement outside the item structure), the achievements
+  block, the career profile and the SNS information are
+  not itemised promises. No item states a numeric goal, a
+  deadline or a funding method, so every record is a
+  directional commitment, and no official progress
+  evaluation of the individual bulletin items has been
+  published, so every record is not_assessable. No project
+  links are made: the Sixth Kagoshima City Comprehensive
+  Plan is registered at plan-review level only, with no
+  stage-2 projects (the Matsue City precedent), and the
+  prefectural vision's fifteen pillars belong to a
+  different municipality (the prefecture), so they are not
+  linked to the mayor's promises (no cross-municipality
+  related_project_ids link exists anywhere in the
+  registry).
+
+The review and promotion judgement rests on the owner's
+2026-11-15 delegation to Muse and is not recorded as the
+owner's own review.

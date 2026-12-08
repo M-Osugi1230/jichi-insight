@@ -1,5 +1,5 @@
 {
-  "version": "0.110.0",
+  "version": "0.111.0",
   "updated_at": "2026-12-08",
   "scope": "pilot",
   "records": [
@@ -6890,6 +6890,34 @@
       "review_status": "reviewed",
       "notes": "県選挙管理委員会公式の一覧（令和8年1月1日現在）。宮崎市長の1期目の任期満了日が令和8年2月5日（2026-02-05）と直接印字され、市長選挙の執行日（2026-01-25）も印字される。市長キー（miyazaki-city）で登録する。ファイルは95,412バイト、SHA-256: eda022ee6bf1b1de2e6de506ac7824b0160c7db606f9361531ba7dc938716722（Issue #1361）。",
       "confidence": "high"
+    },
+    {
+      "id": "kagoshima-pref-governor-manifesto-2024-digest",
+      "municipality_key": "kagoshima-prefecture",
+      "organization": "鹿児島県",
+      "category": "election",
+      "title": "県計画等の概要（2026年3月公表版）第4章「マニフェスト ～みんなでつくる「鹿児島の今と未来」～」",
+      "url": "https://www.pref.kagoshima.jp/ac11/tokei/oshirase/kankobutu/documents/15940_20260331164421-1.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-08",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "鹿児島県の公式出版物「県計画等の概要」（全4ページ、原典の76〜79頁）の第4章に、知事マニフェスト「みんなでつくる『鹿児島の今と未来』」の本文（塩田康一知事の序文と、7分野の見出しに配された●印11項目）が収録されている。2026年12月8日に取得したファイルは587,326バイト、SHA-256: 2c259f6ae815c6d601b2bd63775709b4e568c1925ac13c5126d5669da23ff851。本マニフェストは2024年7月7日執行の知事選挙に際して同年6月に公表された2期目のマニフェスト（14分野131項目）であり、本章は14分野のうち7分野の代表項目を収録した要約である。選挙公報そのものの公式所在は段階1・段階3の探索でも特定できなかったため、段階3では本資料収録の本文を公約の原典として採用した（原典性の評価は manifesto-review-jp-local-460001-2024 に記録）。全文131項目は候補者の政策集に掲載されているが、県の公式アーカイブではないため本登録の原典とはしていない。"
+    },
+    {
+      "id": "kagoshima-pref-governor-manifesto-progress-2026",
+      "municipality_key": "kagoshima-prefecture",
+      "organization": "鹿児島県",
+      "category": "executive",
+      "title": "マニフェストの進捗・取組状況（概要版）（令和8年7月31日）",
+      "url": "https://www.pref.kagoshima.jp/ac11/documents/129081_20260730154822-1.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-08",
+      "review_status": "reviewed",
+      "confidence": "high",
+      "notes": "2期目就任2年を迎えるにあたり県が公表した、知事マニフェスト（令和6年6月公表、14分野131項目）の進捗・取組状況の概要版（全32ページ）。分野ごとの評価と項目ごとの取組状況を掲載する。令和7年8月1日には2期目就任1年の進捗・取組状況も公表されている。2026年12月8日に取得したファイルは4,264,032バイト、SHA-256: 2afd3a6318f3e4b46b52d642ffd27f84d384cf7705214386969535ce49c0b0d2。評価の単位はマニフェスト全文の131項目と14分野であり、「県計画等の概要」に収録された要約11項目そのものを評価単位とするものではないため、公約レコードの progress_state は not_assessable とした。"
     }
   ]
 }
