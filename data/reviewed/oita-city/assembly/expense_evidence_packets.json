@@ -1,0 +1,45 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "expense_system",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "oita-city-assembly-expenses",
+     "oita-city-assembly-expenses-ordinance"
+    ],
+    "statement": "政務活動費は会派（所属議員が1人の場合を含む）に対し、所属議員1人当たり月額10万円を交付する制度（大分市議会政務活動費の交付に関する条例第2条・第3条。額は各月1日現在の所属議員数で算定）。交付は4月と10月に各6カ月分。定数44人分に換算すると年額5,280万円となる（制度額の検算であり、実際の交付額ではない）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expense_amounts_fy2025",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "oita-city-assembly-expenses-status"
+    ],
+    "statement": "市は執行状況ページで令和7年度の議会全体の集計を公表している。交付済額51,800,000円（月額10万円×518人月分に相当する）、支出合計38,378,848円、返還金13,421,152円。科目別内訳（研究研修費1,816,576円・調査旅費7,378,293円・資料作成費2,022,444円・資料購入費3,151,721円・広報費16,868,823円・広聴費125,116円・人件費4,209,173円・事務所費0円・その他の経費2,806,702円）の合計は支出合計と一致し、交付済額から支出合計を引くと返還金と一致することを検算した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expense_publication",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "oita-city-assembly-expenses-viewing",
+     "oita-city-assembly-expenses-status"
+    ],
+    "statement": "会派別の収支報告書・会計帳簿・領収書等の写しは大分市議会事務局で閲覧できる（政務活動費の収支報告書等の閲覧に関する規程）が、会派別金額はオンラインで公表されていない。公式の公開単位が議会全体の集計であるため、それに一致しない会派別の金額レコードは作成しない。"
+   }
+  ],
+  "id": "evidence-jp-local-442011-assembly-2025-expenses",
+  "open_questions": [
+   "会派別金額が必要な場合は、議会事務局での閲覧請求により一次資料を取得し、検算のうえ登録する（Issue #706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-442011-assembly-2025",
+  "subject_type": "assembly"
+ }
+]
