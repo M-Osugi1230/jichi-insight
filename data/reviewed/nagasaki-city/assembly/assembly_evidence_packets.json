@@ -1,0 +1,99 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-city-assembly-roster-term"
+    ],
+    "statement": "現議員の任期は2023年5月2日から2027年5月1日まで（50音順議員名簿に明記）。対象2会期は同一任期内のため議会レコードは1件とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-city-assembly-roster",
+     "nagasaki-city-assembly-votes-2026-02",
+     "nagasaki-city-assembly-votes-2026-09"
+    ],
+    "statement": "議員定数40人・現員39人（欠員1人）。賛否表の議員列は両会期とも39列（議長を含む）で名簿と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-city-assembly-roster"
+    ],
+    "statement": "会派構成は会派別議員名簿により、市民クラブ10人・自民創生10人・新政ミライ9人・公明党6人・日本共産党2人・ながさき次世代の党1人・明政クラブ1人。議長は岩永敏博（自民創生）、副議長は山口まさよし（新政ミライ）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-city-assembly-committees"
+    ],
+    "statement": "常任委員会は総務・教育厚生・環境経済・建設水道の4委員会で、ほかに議会運営委員会がある（令和8年2月18日現在の名簿で確認）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "sessions_scope",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-city-assembly-results-2026-02",
+     "nagasaki-city-assembly-results-2026-09"
+    ],
+    "statement": "登録対象は令和8年2月定例会（2026年2月18日〜3月12日）と令和8年9月定例会（2026年9月1日〜18日）の2会期。議案75件（2月50件＝議案49件＋承認を要する第2号報告、9月25件）のうち、議員別賛否が公表された73件に表決レコードを作成した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "settlement_timing",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-city-assembly-agenda-2026-09",
+     "nagasaki-city-assembly-results-2026-12"
+    ],
+    "statement": "令和7年度の水道・下水道事業会計決算（第87号・第88号議案）は9月定例会に提出され継続審査となり、12月定例会初日の2026年12月7日に認定されたため、9月定例会の議案として認定済みで登録し、議員別賛否（12月定例会の賛否表に掲載）は本段階では登録しない。一般会計等の決算は12月定例会の第106号議案以下として同日に認定されており、12月定例会自体の登録は次回更新の対象とする。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_method",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-city-assembly-minutes"
+    ],
+    "statement": "賛否表は全議案分が議員別に公表されているが、表決方法（電子表決・起立等）は会議録との突合で判定する基準のため、会議録検索システムへのアクセスがレート制限（HTTP 429）で確認できなかった本作業では全件 method=unknown とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "petitions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-city-assembly-results-2026-09"
+    ],
+    "statement": "対象2会期に請願の付議はない。9月定例会の陳情2件は委員会送付のみで本会議の議決対象ではないため登録していない。"
+   }
+  ],
+  "id": "evidence-jp-local-422010-assembly-2023",
+  "open_questions": [
+   "会議録検索システムで令和8年3月12日・9月18日の本会議録と突合し、表決方法（method）を確定する（Issue #706 で追跡）。",
+   "令和8年12月定例会（第106号議案の令和7年度一般会計決算の認定を含む）を次回更新で登録する。",
+   "団体コードは正しくは422011だが、本リポジトリの既存キーは422010であり、是正は #706 の専用作業で行う。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-422010-assembly-2023",
+  "subject_type": "assembly"
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "as_of": "2026-12-08",
+  "assembly_id": "jp-local-422010-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-422010-disclosure-assembly",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別賛否は全議案分が「賛否の状況」表（〇賛成・×反対・欠 欠席・除 除斥・－ 退席、議長は表決に加わらない）で定例会ごとに公表される。本段階の対象2会期では73件全てに議員別賛否がある。表決方法は会議録検索システムのレート制限により本作業では突合できなかったため、全件 method=unknown とした（#706で追跡）。",
+    "source_url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/56672.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否が公表された73件について、議員別賛否から集計して登録した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（50音順・会派別・委員会別）を公式公表。議員定数40人・現員39人（欠員1）。議長は岩永敏博（自民創生）、副議長は山口まさよし（新政ミライ）。",
+    "source_url": "https://www.city.nagasaki.lg.jp/site/gikai/40597.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別議員名簿により、市民クラブ10人・自民創生10人・新政ミライ9人・公明党6人・日本共産党2人・ながさき次世代の党1人・明政クラブ1人の計39人。",
+    "source_url": "https://www.city.nagasaki.lg.jp/site/gikai/5681.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会名簿（総務・教育厚生・環境経済・建設水道）及び議会運営委員会名簿を公式公表。",
+    "source_url": "https://www.city.nagasaki.lg.jp/site/gikai/6774.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに「議決結果一覧」（議案番号・件名・付託委員会・議決日・結果）と付議件名・議案書が公表される。",
+    "source_url": "https://www.city.nagasaki.lg.jp/site/gikai/36095.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は議員1人当たり月額15万円を議員本人に交付。令和7年度分の収支報告書は議員別PDF（領収書等の写しを含む）で公表されており、本段階では39人分全員を登録し金額を検算した。",
+    "source_url": "https://www.city.nagasaki.lg.jp/site/gikai/83222.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_receipts",
+    "note": "領収書等の証拠書類の写しは収支報告書と同一の議員別PDFに含まれてオンライン公表される。あわせて議会事務局でも閲覧できる。",
+    "source_url": "https://www.city.nagasaki.lg.jp/site/gikai/83222.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会の行政視察について、参加者・費用を含む独立した視察報告書のオンライン公表は確認できなかった。本段階では個別の視察レコードは登録しない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "本会議・委員会の会議録はオンライン会議録検索システムで検索・閲覧できる（冊子は議会事務局・市政資料コーナー・市立図書館・県立長崎図書館でも閲覧可）。",
+    "source_url": "https://www.city.nagasaki.nagasaki.dbsr.jp/index.php/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "petition_results",
+    "note": "対象2会期に請願の付議はなかった。令和8年9月定例会では陳情2件（陳情第7号・第8号）が提出され教育厚生委員会に送付されたが、陳情は本会議の議決対象ではないため登録対象外とした。",
+    "source_url": "https://www.city.nagasaki.lg.jp/site/gikai/90018.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-city-assembly-top",
+   "nagasaki-city-assembly-roster",
+   "nagasaki-city-assembly-results-2026-02",
+   "nagasaki-city-assembly-results-2026-09",
+   "nagasaki-city-assembly-votes-2026-02",
+   "nagasaki-city-assembly-votes-2026-09",
+   "nagasaki-city-assembly-expenses",
+   "nagasaki-city-assembly-expenses-fy2025",
+   "nagasaki-city-assembly-minutes"
+  ]
+ }
+]
