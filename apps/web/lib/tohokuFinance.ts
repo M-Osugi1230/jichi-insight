@@ -1,5 +1,19 @@
 import type { FiscalRecord, EvidencePacket } from "./finance";
 import type { SourceRecord } from "./catalog";
+import nagasakiPrefectureMunicipality from "../../../data/reviewed/nagasaki-prefecture/municipality.json";
+import nagasakiPrefecturePlan from "../../../data/reviewed/nagasaki-prefecture/plan_review.json";
+import nagasakiPrefectureFiscal from "../../../data/reviewed/nagasaki-prefecture/fiscal_records.json";
+import nagasakiPrefectureSettlement from "../../../data/reviewed/nagasaki-prefecture/settlement_records.json";
+import nagasakiPrefectureBudgetEvidence from "../../../data/reviewed/nagasaki-prefecture/evidence_packets.json";
+import nagasakiPrefectureSettlementEvidence from "../../../data/reviewed/nagasaki-prefecture/settlement_evidence_packets.json";
+import nagasakiPrefectureSources from "../../../data/catalog/nagasaki_prefecture_finance_sources.json";
+import oitaPrefectureMunicipality from "../../../data/reviewed/oita-prefecture/municipality.json";
+import oitaPrefecturePlan from "../../../data/reviewed/oita-prefecture/plan_review.json";
+import oitaPrefectureFiscal from "../../../data/reviewed/oita-prefecture/fiscal_records.json";
+import oitaPrefectureSettlement from "../../../data/reviewed/oita-prefecture/settlement_records.json";
+import oitaPrefectureBudgetEvidence from "../../../data/reviewed/oita-prefecture/evidence_packets.json";
+import oitaPrefectureSettlementEvidence from "../../../data/reviewed/oita-prefecture/settlement_evidence_packets.json";
+import oitaPrefectureSources from "../../../data/catalog/oita_prefecture_finance_sources.json";
 import yamaguchiPrefectureMunicipality from "../../../data/reviewed/yamaguchi-prefecture/municipality.json";
 import yamaguchiPrefecturePlan from "../../../data/reviewed/yamaguchi-prefecture/plan_review.json";
 import yamaguchiPrefectureFiscal from "../../../data/reviewed/yamaguchi-prefecture/fiscal_records.json";
@@ -252,9 +266,35 @@ import matsuyamaCitySettlement from "../../../data/reviewed/matsuyama-city/settl
 import matsuyamaCityBudgetEvidence from "../../../data/reviewed/matsuyama-city/evidence_packets.json";
 import matsuyamaCitySettlementEvidence from "../../../data/reviewed/matsuyama-city/settlement_evidence_packets.json";
 import matsuyamaCitySources from "../../../data/catalog/matsuyama_city_finance_sources.json";
-export type TohokuSlug = "yamaguchi-prefecture" | "saga-prefecture" | "tottori-prefecture" | "shimane-prefecture" | "nara-prefecture" | "wakayama-prefecture" | "mie-prefecture" | "shiga-prefecture" | "nagano-prefecture" | "gifu-prefecture" | "fukui-prefecture" | "yamanashi-prefecture" | "toyama-prefecture" | "ishikawa-prefecture" | "gunma-prefecture" | "tokyo-prefecture" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
+export type TohokuSlug = "nagasaki-prefecture" | "oita-prefecture" | "yamaguchi-prefecture" | "saga-prefecture" | "tottori-prefecture" | "shimane-prefecture" | "nara-prefecture" | "wakayama-prefecture" | "mie-prefecture" | "shiga-prefecture" | "nagano-prefecture" | "gifu-prefecture" | "fukui-prefecture" | "yamanashi-prefecture" | "toyama-prefecture" | "ishikawa-prefecture" | "gunma-prefecture" | "tokyo-prefecture" | "ibaraki-prefecture" | "tochigi-prefecture" | "tokushima-prefecture" | "tokushima-city" | "kochi-prefecture" | "kochi-city" | "kagawa-prefecture" | "takamatsu-city" | "ehime-prefecture" | "matsuyama-city" | "iwate-prefecture" | "morioka-city" | "aomori-prefecture" | "aomori-city" | "fukushima-prefecture" | "fukushima-city" | "yamagata-prefecture" | "yamagata-city" | "akita-prefecture" | "akita-city";
 export type TohokuFinance = { municipality: {id:string; official_code:string;name_ja:string;last_verified_at:string;data_status:string}; records: FiscalRecord[]; evidencePackets: EvidencePacket[]; sources: SourceRecord[]; plan: {records: Array<{id:string;title:string;statement:string;decision:string;source_url?:string;evidence_location?:string}>; reviewed_at?:string; quality_boundary?:string} };
 export const tohokuFinance: Record<TohokuSlug, TohokuFinance> = {
+  "nagasaki-prefecture": {
+    municipality: nagasakiPrefectureMunicipality,
+    plan: nagasakiPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(nagasakiPrefectureFiscal as FiscalRecord[]),
+      ...(nagasakiPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(nagasakiPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(nagasakiPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: nagasakiPrefectureSources.records as SourceRecord[],
+  },
+  "oita-prefecture": {
+    municipality: oitaPrefectureMunicipality,
+    plan: oitaPrefecturePlan as TohokuFinance["plan"],
+    records: [
+      ...(oitaPrefectureFiscal as FiscalRecord[]),
+      ...(oitaPrefectureSettlement as FiscalRecord[]),
+    ],
+    evidencePackets: [
+      ...(oitaPrefectureBudgetEvidence as EvidencePacket[]),
+      ...(oitaPrefectureSettlementEvidence as EvidencePacket[]),
+    ],
+    sources: oitaPrefectureSources.records as SourceRecord[],
+  },
   "yamaguchi-prefecture": {
     municipality: yamaguchiPrefectureMunicipality,
     plan: yamaguchiPrefecturePlan as TohokuFinance["plan"],
