@@ -33,7 +33,7 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 95
+    assert len(searches) == 97
     assert {search["executive_term_id"] for search in searches} == {
         "jp-local-350001-executive-2026-02-23",
         "jp-local-352039-executive-2025-11-13",
@@ -43,6 +43,8 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-442011-executive-2023-04-23",
         "jp-local-420000-executive-2026-03-02",
         "jp-local-422010-executive-2023-04-26",
+        "jp-local-450006-executive-2023-01-21",
+        "jp-local-452017-executive-2026-02-06",
         "jp-local-200000-executive-2026-09-01",
         "jp-local-202011-executive-2025-11-11",
         "jp-local-170003-executive-2026-03-27",
@@ -257,12 +259,22 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # is a core city, so a mayoral bulletin would require a city
     # ordinance, and neither such an ordinance nor an issuance
     # record could be confirmed, so the issuance itself is
+    # unconfirmed; the full search is re-run at stage 3) and
+    # Miyazaki Prefecture
+    # (the 2022 bulletin is issued by law, but no stable primary
+    # source — the election commission's official copy, a Wayback
+    # capture of the official URL, or a digest-verified copy —
+    # could be located at stage 1; the full search is re-run at
+    # stage 3) and Miyazaki City
+    # (the city's official site carries the 2018 mayoral
+    # bulletin, so the city does issue mayoral bulletins, but the
+    # 2026 bulletin could not be located and its issuance is
     # unconfirmed; the full search is re-run at stage 3); in all
-    # nineteen cases no verifiable
+    # twenty-one cases no verifiable
     # candidate publication was found, so their terms register no
     # manifesto source. The safety invariant still applies to any
     # record that reports no source: it must not claim found sources.
-    assert len(missing) == 19
+    assert len(missing) == 21
     assert {search["executive_term_id"] for search in missing} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -283,6 +295,8 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-412015-executive-2025-10-23",
         "jp-local-442011-executive-2023-04-23",
         "jp-local-422010-executive-2023-04-26",
+        "jp-local-450006-executive-2023-01-21",
+        "jp-local-452017-executive-2026-02-06",
     }
     assert all(search["manifesto_source_ids_found"] == [] for search in missing)
 
