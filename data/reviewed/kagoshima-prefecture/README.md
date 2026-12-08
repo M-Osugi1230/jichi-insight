@@ -132,3 +132,78 @@ and their certification is checked at stage 4.
   prefecture's official plan-overview document and on the
   governor's office manifesto page; both are the stage-3
   candidates for the governor's promise sources.
+
+## Stage 2: the plan's fifteen pillars and their KPIs
+
+Stage 2 (Issue #1362) registers the Kagoshima Future Creation
+Vision (revised edition) itself, in the document's own
+structure. The vision book's Chapter 4 ("basic directions of
+policy development", p.30) sets fifteen pillars; each pillar is
+registered as one project (fiscal year 2022, the revision year),
+with the pillar's printed policy framework (its intermediate
+items and sub-items, from the framework table on the pillar's
+opening page of Chapter 4) recorded in full in the project's
+purpose.
+
+The vision itself carries no pillar-level numerical target
+tables: the targets are delegated to the individual plans. The
+prefecture's official compilation "Kagoshima Future Creation
+Vision (revised edition) and the individual plans: their
+relation and numerical targets" (July 2026 edition, 25 pages)
+lists, under each pillar, the individual plans' numerical
+targets (plan name, formulation/revision date, target content,
+baseline period and value, target period and value). All 321
+printed rows are registered as KPIs exactly as printed
+(pillar counts: 9, 7, 17, 63, 39, 16, 5, 12, 11, 26, 6, 45,
+20, 41, 4). Where the same target of the same plan is re-listed
+under several pillars or measures, it is registered at each
+listing, exactly as printed, with the re-listing noted in the
+KPI's definition (for example the forestry plan's timber-output
+target appears ten times; tourism consumption five times). Two
+re-listing inconsistencies in the source are registered as
+printed and noted: the fisheries production value carries
+different targets in the pillar-10 listing (123,303 million
+yen) and the pillar-14 listing (107,257 million yen), and the
+community-activity participation rate carries a different
+baseline period in the pillar-1 listing (FY2019) and the
+pillar-3 listing (FY2022), with the same value. One cell of
+the compilation (the culture and arts plan's third row under
+pillar 4) prints two indicator names fused together; it is
+transcribed as printed. Pillar 15's title follows the vision
+book and the prefecture's plan overview ("持続可能な行財政運営");
+the compilation's own pillar heading prints the variant
+「持続的な行財政運営」.
+
+Boundaries of this registration:
+
+- The compilation has no actuals or progress-evaluation
+  columns, and the prefecture publishes no pillar-level
+  overall evaluation, so every KPI's actuals are empty and
+  its assessment is not_assessable, and the projects'
+  official_evaluation rating is null. No evaluation of the
+  site's own is recorded.
+- Baselines printed as a dash are registered as unpublished
+  (value null, status not_published); no value is composed.
+- The targets compilation's measure 4 of pillar 1
+  (multicultural coexistence), measure 3 of pillar 8
+  (「共生・協働かごしま」) and measure 4 of pillar 14 (digital
+  infrastructure) carry no listed targets in the compilation;
+  the pillars' full frameworks, including those items, are
+  recorded in the projects' purposes from the vision book.
+- Edition difference: the Phase 9 programme registered 304
+  target statements from the October 2025 edition of the
+  compilation. That edition's URL no longer exists on the
+  prefecture's site (404 at stage 2); the July 2026 edition
+  is the current one and reflects plan revisions made since
+  (among them the Children Future Plan 2025's targets, the
+  second-period Culture and Arts Promotion Plan, the twelfth
+  Traffic Safety Plan, the revised Manufacturing Promotion
+  Policy and the revised Basic Policy under the Food and
+  Agriculture Ordinance, whose indicator sets changed). The
+  Phase 9 records are a separate layer and are untouched.
+- The individual plans themselves were not re-opened for
+  every indicator; the compilation is the prefecture's own
+  cross-reference of those plans, and its indicator names
+  were cross-checked at name level against the Phase 9
+  extraction of the previous edition (the differences are
+  explained by the plan revisions above).

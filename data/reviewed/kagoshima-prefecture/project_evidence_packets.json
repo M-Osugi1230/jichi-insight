@@ -1,0 +1,1577 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "登録単位は柱1「誰もが個性と能力を発揮し活躍できる社会の実現」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標9件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および31頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「誰もが個性と能力を発揮し活躍できる社会の実現」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章31頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは9件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar01-individuality",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar01-individuality",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "登録単位は柱2「結婚，妊娠・出産，子育ての希望がかなう社会の実現」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標7件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および44頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「結婚，妊娠・出産，子育ての希望がかなう社会の実現」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章44頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは7件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar02-childrearing",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar02-childrearing",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "登録単位は柱3「健康で長生きできる社会の実現と良質な医療・介護の確保」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標17件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および54頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「健康で長生きできる社会の実現と良質な医療・介護の確保」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章54頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4a"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは17件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar03-health-longevity",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar03-health-longevity",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "登録単位は柱4「地域を愛し世界に通用する人材の育成，文化・スポーツの振興」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標63件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および64頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「地域を愛し世界に通用する人材の育成，文化・スポーツの振興」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章64頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは63件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar04-education-culture-sports",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar04-education-culture-sports",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "登録単位は柱5「脱炭素社会の実現と豊かな自然との共生」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標39件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および82頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「脱炭素社会の実現と豊かな自然との共生」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章82頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4b"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは39件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar05-decarbonization-nature",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar05-decarbonization-nature",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "登録単位は柱6「安心・安全な県民生活の実現」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標16件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および97頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「安心・安全な県民生活の実現」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章97頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは16件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar06-safety-security",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar06-safety-security",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "登録単位は柱7「快適な生活環境の向上と世界につながる県土の創造」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標5件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および109頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「快適な生活環境の向上と世界につながる県土の創造」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章109頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは5件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar07-living-environment-land",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar07-living-environment-land",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "登録単位は柱8「個性を生かした地域づくりと移住・交流の促進」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標12件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および119頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「個性を生かした地域づくりと移住・交流の促進」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章119頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4c"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは12件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar08-regional-migration",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar08-regional-migration",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "登録単位は柱9「多様で魅力ある奄美・離島の振興」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標11件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および129頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「多様で魅力ある奄美・離島の振興」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章129頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは11件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar09-amami-islands",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar09-amami-islands",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "登録単位は柱10「農林水産業の「稼ぐ力」の向上」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標26件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および140頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「農林水産業の「稼ぐ力」の向上」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章140頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは26件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar10-agri-forestry-fisheries",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar10-agri-forestry-fisheries",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "登録単位は柱11「観光の「稼ぐ力」の向上」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標6件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および155頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「観光の「稼ぐ力」の向上」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章155頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4d"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは6件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar11-tourism",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar11-tourism",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "登録単位は柱12「企業の「稼ぐ力」の向上」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標45件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および165頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「企業の「稼ぐ力」の向上」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章165頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは45件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar12-industry",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar12-industry",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "登録単位は柱13「多彩なキャリアをデザインできる働き方の創出」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標20件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および177頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「多彩なキャリアをデザインできる働き方の創出」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章177頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは20件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar13-careers",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar13-careers",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "登録単位は柱14「デジタルテクノロジーを活用した県民の暮らしの質の向上」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標41件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および187頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「デジタルテクノロジーを活用した県民の暮らしの質の向上」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章187頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4e"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは41件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar14-digital",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar14-digital",
+  "subject_type": "project"
+ },
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "registration_unit",
+    "location_note": "ビジョン〈改訂版〉第4章「施策展開の基本方向」（30頁の柱一覧と各柱の施策体系表）および段階1の plan_review の方針",
+    "review_note": "登録単位はビジョン自体の構造（15の柱）から確定した。段階1の plan_review（15の柱を登録単位として登録）とも一致する。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-book-ch4f"
+    ],
+    "statement": "登録単位は柱15「持続可能な行財政運営」とし、配下の施策体系（中項目・小項目）をプロジェクトの目的に全件記録し、県の関係資料に本柱のもとで一覧化された個別計画等の数値目標4件をKPIとして登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_title",
+    "location_note": "ビジョン〈改訂版〉第4章（30頁の柱一覧および202頁の柱見出し）",
+    "review_note": "ビジョン本編の印字どおり。なお、関係資料（令和8年7月版）の柱見出しは「持続的な行財政運営」と印字するが、本編および県公式「県計画等の概要」の「持続可能な行財政運営」を正とした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4f"
+    ],
+    "statement": "正式名称はビジョン本編第4章の見出しどおり「持続可能な行財政運営」である。"
+   },
+   {
+    "decision": "accepted",
+    "field": "selection",
+    "location_note": "ビジョン〈改訂版〉第4章の構成（15の柱の全件）",
+    "review_note": "母集団の全件登録であり、金額順・規模順では選んでいない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4f"
+    ],
+    "statement": "母集団（15の柱、全15件）の全件を登録対象とし、選定による抽出は行っていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "purpose",
+    "location_note": "ビジョン〈改訂版〉第4章202頁の施策体系表（中項目・小項目）",
+    "review_note": "印字の転記であり、評価や要約による改変は加えていない。施策体系の中項目は、関係資料の施策見出しと対応する（関係資料は中項目単位で個別計画の目標を整理している）。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4f"
+    ],
+    "statement": "目的にはビジョン第4章の印字（柱の位置付けと施策体系の中項目・小項目の全件）を記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "responsible_department",
+    "location_note": "ビジョン〈改訂版〉第4章および関係資料（令和8年7月版）",
+    "review_note": "柱単位の単一の所管部局は印字されないため、推測で補わずnullとした。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4f",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "柱単位の主な担当部局はビジョン・関係資料に印字されず（部局は個別計画・事業単位で定められる）、responsible_departmentはnullとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "budget_records",
+    "location_note": "ビジョン〈改訂版〉および県の予算公表（事業単位）",
+    "review_note": "柱単位の金額は公表がなく、推測で補わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-book-ch4f"
+    ],
+    "statement": "ビジョン〈改訂版〉は柱単位の予算額・決算額を公表していないため、金額はnullとし、その旨を注記に記録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "official_evaluation",
+    "location_note": "関係資料「かごしま未来創造ビジョン（改訂版）と個別計画等との関連及び数値目標の状況」（令和8年7月版）の表構成（計画等の名称／策定（改定）年月／主な目標内容／基準時期・数値／目標時期・数値の欄のみ）",
+    "review_note": "県自身の評価が存在しないため、評価なしを明記した。本サイト独自の評価は行わない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "県は柱単位の総合評価を公表しておらず、関係資料にも実績値・進捗評価の欄はないため、official_evaluationのratingはnullとし、KPIの評価は全件not_assessableとした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "kpis",
+    "location_note": "関係資料（令和8年7月版）の本柱の表（各行が個別計画等の数値目標）",
+    "review_note": "全行を印字どおり転記した。同じ個別計画の同じ目標が複数の柱・施策に再掲されている場合は各掲載箇所に登録し、再掲である旨をKPIの定義に注記した。基準が「－」と印字された行は未公表（not_published）として登録し、値を合成していない。",
+    "source_ids": [
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "本柱のKPIは4件で、関係資料（令和8年7月版）に本柱のもとで一覧化された個別計画等の数値目標の全行である。実績値の欄は同資料にないため、実績は登録していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "review_basis",
+    "location_note": "ビジョン公式ページ（計画書・関係資料の公表ページ）と関係資料（令和8年7月版）",
+    "review_note": "Phase 9の目標文304件は令和7年10月版の関係資料に基づく別レイヤーであり、本段階では変更しない。版の違い（計画改定に伴う指標の入替え・値の変更）はREADMEに記録した。",
+    "source_ids": [
+     "kagoshima-pref-vision-page",
+     "kagoshima-pref-vision-targets-r8"
+    ],
+    "statement": "登録は県公式のビジョン本編（2022年3月改訂版）と関係資料の現行版（令和8年7月版）に基づく。関係資料の令和7年10月版（Phase 9の出典）は県サイトから削除され現行版に差し替わっていたため、段階2は現行版から登録した。"
+   }
+  ],
+  "id": "evidence-jp-local-460001-project-2022-pillar15-public-finance",
+  "open_questions": [
+   "県が柱単位の実績値・進捗評価を公表した場合は、帰属を明記して実績・評価を登録する（現時点では関係資料に実績欄なし）。",
+   "関係資料は版を重ねて差し替えられるため、次回更新時に版差異（指標の入替え・値の変更）を突合する。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-460001-project-2022-pillar15-public-finance",
+  "subject_type": "project"
+ }
+]
