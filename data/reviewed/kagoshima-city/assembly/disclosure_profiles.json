@@ -1,0 +1,102 @@
+[
+ {
+  "as_of": "2026-12-08",
+  "assembly_id": "jp-local-462012-assembly-2024",
+  "confidence": "high",
+  "id": "jp-local-462012-disclosure-assembly",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（議席順・会派/委員会所属付き）を公式公表。2026年7月6日現在の名簿では現員45人。議長は古江尚子、副議長は長浜昌三。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "表決態度表に会派名等・議員数・所属議員名を明記。2026年12月1日時点では自民党市議団10人・立憲社民無所属6人・公明党6人・自民党真政会6人・市民連合4人・日本共産党3人・にじとみどり2人・無所属7人の現員44人（欠員1人）。",
+    "source_url": "https://www.city.kagoshima.lg.jp/gikai/giji/shigikai/kaigi/documents/r8-4hyoketsu-1201_.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "committee_composition",
+    "note": "市政概要（議会編）および議員名簿に常任委員会等の構成と所属議員を公表。常任委員会は総務環境・防災福祉こども・市民文教・産業観光企業・建設消防の5委員会（各9人）。",
+    "source_url": "https://www.city.kagoshima.lg.jp/gikai/seimuchousa/shigikai/koho/shisegaiyo/documents/r802gikai_2.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "提出議案は会期ごとに件名・概要付きで公表され、議決結果は「会議の結果」ページと市議会だよりで公表される。",
+    "source_url": "https://www.city.kagoshima.lg.jp/gikai/giji/shigikai/kaigi/kekka.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "賛否は「議案等に対する各会派等の表決態度」として会派等の単位でのみ公表される（○賛成・×反対）。無所属議員は個人が単位として示される。本段階では公表表のとおり会派別賛否を登録し、人数集計（for_count/against_count）は公表値ではないため登録しない。",
+    "source_url": "https://www.city.kagoshima.lg.jp/gikai/giji/shigikai/kaigi/kekka.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "会派所属議員については議員別の賛否は公表されない（無所属議員のみ表決態度表で個人単位に示される）。未公表の賛否は復元しない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派交付。交付額は各月1日現在の所属議員数×月額150,000円に事務補助員の雇用経費（市長が定める基準による算定額）を加えた額で、議員数だけでは算定できないため、本段階では交付額・返還額を登録しない。令和7年度の支出額と科目別内訳は会派別ページで公表され、全10会派で内訳合計と支出計の一致を検算した。",
+    "source_url": "https://www.city.kagoshima.lg.jp/gikai/gksoumu/shigikai/koho/seimukatsudouhi.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書・収支内訳書・領収書等の写しは会派別ページからインターネットで全面公開される（過去5か年分）。",
+    "source_url": "https://www.city.kagoshima.lg.jp/gikai/gksoumu/shigikai/koho/seimukatsudouhi.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会視察について、参加者・費用を含む独立した視察報告書の公式公表は確認できなかった（市議会サイトにあるのは行政視察の受け入れ案内と事務局作成の政務調査リポートで、視察報告書ではない）。よって個別の視察レコードは登録しない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録は市議会会議録検索システム（SSP）で公開される。令和8年第1回・第3回定例会分は掲載済みだが、第4回定例会分は作成に約2か月を要し未掲載（2027年2月頃の見込み）。本段階では表決態度表と会議録の突合ができなかったため、表決方法は全件 method=unknown とし、#706 で追跡する。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の録画映像は市議会サイトで配信される（市議会だよりに各質疑の録画放映リンクを掲載）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "petition_results",
+    "note": "請願・陳情の結果は「会議の結果」ページで会期ごとにPDF公表される。本段階の対象会期では、第1回定例会分は結果PDFの掲載がなく、第4回定例会分も2026年12月1日議決分には請願・陳情の掲載がないため、請願・陳情のレコードは作成しない（第4回定例会は会期中で、12月18日の本会議分は対象外）。",
+    "source_url": "https://www.city.kagoshima.lg.jp/gikai/giji/shigikai/kaigi/kekka.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "kagoshima-city-assembly-overview-2028",
+   "kagoshima-city-assembly-results",
+   "kagoshima-city-assembly-expenses",
+   "kagoshima-city-assembly-vote-attitude-2026-02",
+   "kagoshima-city-assembly-vote-attitude-2026-12"
+  ]
+ }
+]

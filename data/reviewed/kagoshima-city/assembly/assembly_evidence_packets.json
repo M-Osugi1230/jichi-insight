@@ -1,0 +1,56 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagoshima-city-assembly-overview-2028"
+    ],
+    "statement": "現議員の任期は2024年4月29日から2028年4月28日まで（市政概要令和8年度版・議会編）。2024年4月14日執行の鹿児島市議会議員選挙による。"
+   },
+   {
+    "decision": "accepted",
+    "field": "seat_count",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagoshima-city-assembly-overview-2028",
+     "kagoshima-city-assembly-vote-attitude-2026-12"
+    ],
+    "statement": "議員定数は45人。2026年12月1日の表決態度表では現員44人（欠員1人）で、会派等の議員数の合計44人と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagoshima-city-assembly-vote-attitude-2026-12",
+     "kagoshima-city-assembly-vote-attitude-2026-02"
+    ],
+    "statement": "会派構成は2026年12月1日の表決態度表により、自民党市議団10人・立憲社民無所属6人・公明党6人・自民党真政会6人・市民連合4人・日本共産党3人・にじとみどり2人・無所属7人（計44人）。議長は古江尚子、副議長は長浜昌三。令和8年第1回定例会時点では自民党市議団17人・立憲社民7人等（計45人）で、その後に自民党真政会の分派、立憲社民の「立憲社民無所属」への名称変更、入船攻一議員の2026年10月9日の辞職があった。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "kagoshima-city-assembly-overview-2028"
+    ],
+    "statement": "常任委員会は総務環境・防災福祉こども・市民文教・産業観光企業・建設消防の5委員会（各9人）、ほかに議会運営委員会（11人）と特別委員会（桜島爆発対策・都市整備対策）がある（市政概要令和8年度版・議会編、令和8年5月21日選任）。"
+   }
+  ],
+  "id": "evidence-jp-local-462012-assembly-2024",
+  "open_questions": [
+   "表決方法（起立/挙手等）は会議録との突合で判定する。第4回定例会の会議録は未公表（2027年2月頃の見込み）のため、本段階では全件method=unknown とした（#706 で追跡）。",
+   "第4回定例会の残りの議案（定第80〜116号、2026年12月18日議決予定）は会期中のため本段階の対象外。会期終了後に追補する（#706 で追跡）。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-462012-assembly-2024",
+  "subject_type": "assembly"
+ }
+]
