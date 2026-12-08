@@ -11,7 +11,7 @@ REGISTRY = ROOT / "data/catalog/phase14_core_capital_target_registry.json"
 
 WAVE2 = {
     "082015": "data/indexed/mito-city/source_inventory.json",
-    "092010": "data/indexed/utsunomiya-city/source_inventory.json",
+    "092011": "data/indexed/utsunomiya-city/source_inventory.json",
     "102016": "data/indexed/maebashi-city/source_inventory.json",
     "102024": "data/indexed/takasaki-city/source_inventory.json",
     "112011": "data/indexed/kawagoe-city/source_inventory.json",
@@ -19,7 +19,7 @@ WAVE2 = {
     "112224": "data/indexed/koshigaya-city/source_inventory.json",
     "122041": "data/indexed/funabashi-city/source_inventory.json",
     "122173": "data/indexed/kashiwa-city/source_inventory.json",
-    "131040": "data/indexed/shinjuku-city/source_inventory.json",
+    "131041": "data/indexed/shinjuku-city/source_inventory.json",
     "132012": "data/indexed/hachioji-city/source_inventory.json",
     "142018": "data/indexed/yokosuka-city/source_inventory.json",
 }
@@ -113,7 +113,7 @@ def test_phase14_wave2_uses_only_official_municipal_sources():
 
 def test_phase14_wave2_preserves_special_and_transition_boundaries():
     takasaki = load(ROOT / WAVE2["102024"])
-    shinjuku = load(ROOT / WAVE2["131040"])
+    shinjuku = load(ROOT / WAVE2["131041"])
     kawagoe = load(ROOT / WAVE2["112011"])
     kawaguchi = load(ROOT / WAVE2["112038"])
     koshigaya = load(ROOT / WAVE2["112224"])

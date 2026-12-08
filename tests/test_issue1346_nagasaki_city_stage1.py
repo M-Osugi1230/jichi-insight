@@ -11,10 +11,11 @@ mayoral manifesto source search.
 Determinations and their primary-source basis:
 
 * Official code: the city's correct code is 422011
-  (corporate number 6000020422011), but the repository's
-  existing registration key jp-local-422010 is kept as-is,
-  following the Tottori City precedent; the correction is
-  handled by the dedicated Issue #706 work, not here.
+  (corporate number 6000020422011). The repository originally
+  registered it under the key jp-local-422010, following the
+  Tottori City precedent of keeping the existing key; the
+  dedicated correction under Issue #706 has since re-keyed
+  the registration to jp-local-422011 (2026-12-09).
 * Mayor's current term 2023-04-26 to 2027-04-25 (first
   term). The election of 2023-04-23 was a term-expiry
   election; Suzuki won with 65,520 votes against Akagi
@@ -66,9 +67,9 @@ def test_nagasaki_city_fy2026_city_tax_record():
     tax = next(
         record
         for record in records
-        if record["id"] == "jp-local-422010-fiscal-2026-local-tax"
+        if record["id"] == "jp-local-422011-fiscal-2026-local-tax"
     )
-    assert tax["municipality_id"] == "jp-local-422010"
+    assert tax["municipality_id"] == "jp-local-422011"
     assert tax["fiscal_year"] == 2026
     assert tax["stage"] == "initial_budget"
     assert tax["account_type"] == "general"
@@ -82,7 +83,7 @@ def test_nagasaki_city_fy2026_city_tax_record():
     packet = next(
         packet
         for packet in packets
-        if packet["subject_id"] == "jp-local-422010-fiscal-2026-local-tax"
+        if packet["subject_id"] == "jp-local-422011-fiscal-2026-local-tax"
     )
     assert packet["subject_type"] == "fiscal_record"
     assert packet["review_status"] == "reviewed"
@@ -104,7 +105,7 @@ def test_nagasaki_mayor_term_and_manifesto_search():
     term = next(
         term
         for term in terms
-        if term["id"] == "jp-local-422010-executive-2023-04-26"
+        if term["id"] == "jp-local-422011-executive-2023-04-26"
     )
     assert term["person_name"] == "鈴木 史朗"
     assert term["office"] == "mayor"

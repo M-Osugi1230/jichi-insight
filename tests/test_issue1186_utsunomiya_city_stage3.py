@@ -44,10 +44,10 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[1]
 
-MUNICIPALITY_ID = "jp-local-092010"
-TERM_ID = "jp-local-092010-executive-2024-11-28"
+MUNICIPALITY_ID = "jp-local-092011"
+TERM_ID = "jp-local-092011-executive-2024-11-28"
 BULLETIN_ID = "utsunomiya-city-mayor-election-2024-bulletin"
-REVIEW_ID = "manifesto-review-jp-local-092010-2024"
+REVIEW_ID = "manifesto-review-jp-local-092011-2024"
 SEARCH_ID = "manifesto-source-search-utsunomiya-city-2024"
 SHA256 = "40fc4fda8e13cdaeed0356c565779279f4d86ac723c313ebafc196fd42438716"
 CORRECTED_URL = (

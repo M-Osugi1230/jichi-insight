@@ -25,12 +25,13 @@ Determinations and their primary-source basis:
   Yanagi Daichi 19,626, Ota Masayuki 5,769) sum to the
   valid-vote total 52,862 (658 invalid votes, 53,520 voters,
   turnout 36.27 percent, 147,577 eligible voters).
-* The city's official code is registered in this repository
-  as 312010, but the correct code is 312011 (verified at
-  stage 0 against the corporate number 9000020312011). The
-  correction is handled separately under Issue #706; this
-  stage registers under the existing municipality key
-  jp-local-312010 and creates no new key on the wrong code.
+* The city's official code is 312011 (verified at stage 0
+  against the corporate number 9000020312011). It was
+  originally registered in this repository as 312010, and
+  this stage registered under the then-existing municipality
+  key jp-local-312010, creating no new key on the wrong code;
+  the dedicated correction under Issue #706 has since
+  re-keyed the registration to jp-local-312011 (2026-12-09).
 * The 2026 mayoral election bulletin was issued and posted
   on the city's official site during the election (per the
   city newsletter), but no stable primary-source copy
@@ -54,9 +55,9 @@ def test_tottori_city_fy2026_local_tax_record():
     record = next(
         record
         for record in records
-        if record["id"] == "jp-local-312010-fiscal-2026-local-tax"
+        if record["id"] == "jp-local-312011-fiscal-2026-local-tax"
     )
-    assert record["municipality_id"] == "jp-local-312010"
+    assert record["municipality_id"] == "jp-local-312011"
     assert record["fiscal_year"] == 2026
     assert record["stage"] == "initial_budget"
     assert record["account_type"] == "general"
@@ -96,7 +97,7 @@ def test_tottori_mayor_term_and_manifesto_search():
     term = next(
         term
         for term in terms
-        if term["id"] == "jp-local-312010-executive-2026-04-15"
+        if term["id"] == "jp-local-312011-executive-2026-04-15"
     )
     assert term["person_name"] == "深澤 義彦"
     assert term["office"] == "mayor"

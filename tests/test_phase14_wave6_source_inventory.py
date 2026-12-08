@@ -10,7 +10,7 @@ INVENTORY_SCHEMA = ROOT / "schemas/phase14_municipality_source_inventory.schema.
 REGISTRY = ROOT / "data/catalog/phase14_core_capital_target_registry.json"
 
 WAVE6 = {
-    "312010": "data/indexed/tottori-city/source_inventory.json",
+    "312011": "data/indexed/tottori-city/source_inventory.json",
     "322016": "data/indexed/matsue-city/source_inventory.json",
     "332020": "data/indexed/kurashiki-city/source_inventory.json",
     "342025": "data/indexed/kure-city/source_inventory.json",
@@ -102,7 +102,7 @@ def test_phase14_wave6_uses_only_official_municipal_sources():
 
 
 def test_phase14_wave6_preserves_plan_transition_and_budget_boundaries():
-    tottori = load(ROOT / WAVE6["312010"])
+    tottori = load(ROOT / WAVE6["312011"])
     kure = load(ROOT / WAVE6["342025"])
     fukuyama = load(ROOT / WAVE6["342076"])
     shimonoseki = load(ROOT / WAVE6["352012"])

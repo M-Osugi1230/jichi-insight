@@ -32,7 +32,7 @@ def _package() -> dict:
 def test_tottori_candidate_is_prepared_with_delegated_review_approved() -> None:
     candidate = _candidate()
     assert candidate["candidate_id"] == "tottori-phase15-review-candidate"
-    assert candidate["official_code"] == "312010"
+    assert candidate["official_code"] == "312011"
     assert candidate["name_ja"] == "鳥取市"
     assert candidate["status"] == "review_candidate"
     assert candidate["package_state"] == "prepared"
@@ -126,7 +126,7 @@ def test_tottori_policy_structure_keeps_four_goals_and_11_policies() -> None:
 
 def test_tottori_fiscal_records_hold_verified_values() -> None:
     records = {record["id"]: record for record in _package()["fiscal_records"]}
-    budget = records["jp-local-312010-fiscal-2026-total-expenditure"]
+    budget = records["jp-local-312011-fiscal-2026-total-expenditure"]
     assert budget["stage"] == "initial_budget"
     assert budget["amount_yen"] == 108_700_000_000
     assert budget["sources"] == ["tottori-budget-2026"]
@@ -136,7 +136,7 @@ def test_tottori_fiscal_records_hold_verified_values() -> None:
     assert "議案第6号" in budget["note"]
     assert "原案可決" in budget["note"]
     assert "2026年3月19日" in budget["note"]
-    revenue = records["jp-local-312010-fiscal-2024-total-revenue"]
+    revenue = records["jp-local-312011-fiscal-2024-total-revenue"]
     assert revenue["stage"] == "settlement"
     assert revenue["amount_yen"] == 113_544_636_161
     assert revenue["sources"] == ["tottori-settlement-2024"]
@@ -144,7 +144,7 @@ def test_tottori_fiscal_records_hold_verified_values() -> None:
     assert "113,544,636,161円" in revenue["note"]
     assert "2025年10月6日" in revenue["note"]
     assert "会議録" in revenue["note"]
-    expenditure = records["jp-local-312010-fiscal-2024-total-expenditure"]
+    expenditure = records["jp-local-312011-fiscal-2024-total-expenditure"]
     assert expenditure["amount_yen"] == 111_377_983_188
     assert expenditure["sources"] == ["tottori-settlement-2024"]
     assert revenue["amount_yen"] - expenditure["amount_yen"] == 2_166_652_973
@@ -152,7 +152,7 @@ def test_tottori_fiscal_records_hold_verified_values() -> None:
 
 def test_tottori_fy2026_budget_lineage_arithmetic() -> None:
     records = {record["id"]: record for record in _package()["fiscal_records"]}
-    budget = records["jp-local-312010-fiscal-2026-total-expenditure"]
+    budget = records["jp-local-312011-fiscal-2026-total-expenditure"]
     # The enacted initial budget total is pinned at thousand-yen
     # precision through the supplementary budget lineage:
     # initial 108,700,000 -> No.1 108,780,802 (+80,802)
@@ -169,8 +169,8 @@ def test_tottori_fy2026_budget_lineage_arithmetic() -> None:
 
 def test_tottori_fy2024_settlement_values_and_real_balance() -> None:
     records = {record["id"]: record for record in _package()["fiscal_records"]}
-    revenue = records["jp-local-312010-fiscal-2024-total-revenue"]
-    expenditure = records["jp-local-312010-fiscal-2024-total-expenditure"]
+    revenue = records["jp-local-312011-fiscal-2024-total-revenue"]
+    expenditure = records["jp-local-312011-fiscal-2024-total-expenditure"]
     # Values pinned from the official settlement book (単位: 円).
     assert revenue["amount_yen"] == 113_544_636_161
     assert expenditure["amount_yen"] == 111_377_983_188
@@ -252,7 +252,7 @@ def test_tottori_promotion_is_reflected_in_review_queue() -> None:
     assert summary["pending_record_review_count"] == 0
     assert summary["next_official_code"] is None
     entry = next(
-        item for item in queue["execution_queue"] if item["official_code"] == "312010"
+        item for item in queue["execution_queue"] if item["official_code"] == "312011"
     )
     assert entry["status"] == "reviewed_complete"
     assert entry["completion_path"] == "data/catalog/tottori_phase15_completion.json"

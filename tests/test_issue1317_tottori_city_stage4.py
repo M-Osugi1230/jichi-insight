@@ -43,7 +43,7 @@ import jsonschema
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "reviewed" / "tottori-city" / "assembly"
 CATALOG = ROOT / "data" / "catalog" / "tottori_city_assembly_sources.json"
-ASM = "jp-local-312010-assembly-2022"
+ASM = "jp-local-312011-assembly-2022"
 CHAIR = "星見健蔵"
 FEB_FACTION_MEMBERS = {
     "新生": {"西尾彰仁", "中山明保", "加藤茂樹", "吉野恭介", "星見健蔵",

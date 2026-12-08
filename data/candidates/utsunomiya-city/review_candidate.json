@@ -3,7 +3,7 @@
   "candidate_id": "utsunomiya-phase15-review-candidate",
   "phase": 15,
   "status": "review_candidate",
-  "official_code": "092010",
+  "official_code": "092011",
   "name_ja": "宇都宮市",
   "source_inventory_path": "data/indexed/utsunomiya-city/source_inventory.json",
   "package_state": "prepared",
@@ -11,7 +11,7 @@
     "source_catalog": {
       "id": "utsunomiya-phase15-sources",
       "phase": 15,
-      "official_code": "092010",
+      "official_code": "092011",
       "name_ja": "宇都宮市",
       "sources": [
         {
@@ -58,7 +58,7 @@
     },
     "plan_review": {
       "id": "phase15-utsunomiya-plan-review",
-      "official_code": "092010",
+      "official_code": "092011",
       "name_ja": "宇都宮市",
       "review_status": "pending_record_review",
       "records": [
@@ -109,7 +109,7 @@
     "policy_structure": {
       "id": "utsunomiya-current-policy-structure",
       "phase": 15,
-      "official_code": "092010",
+      "official_code": "092011",
       "name_ja": "宇都宮市",
       "current_plan": {
         "title": "第6次宇都宮市総合計画改定基本計画（後期基本計画）",
@@ -178,7 +178,7 @@
     "progress_review": {
       "id": "utsunomiya-current-progress-review-summary",
       "phase": 15,
-      "official_code": "092010",
+      "official_code": "092011",
       "name_ja": "宇都宮市",
       "implementation_plan_framework": {
         "title": "宇都宮市行政評価制度",
@@ -189,8 +189,8 @@
     },
     "fiscal_records": [
       {
-        "id": "jp-local-092010-fiscal-2026-total-expenditure",
-        "municipality_id": "jp-local-092010",
+        "id": "jp-local-092011-fiscal-2026-total-expenditure",
+        "municipality_id": "jp-local-092011",
         "fiscal_year": 2026,
         "account_type": "general",
         "stage": "initial_budget",
@@ -214,7 +214,7 @@
       {
         "id": "evidence-utsunomiya-city-2026-total-expenditure",
         "subject_type": "fiscal_record",
-        "subject_id": "jp-local-092010-fiscal-2026-total-expenditure",
+        "subject_id": "jp-local-092011-fiscal-2026-total-expenditure",
         "claims": [
           {
             "field": "amount_yen",

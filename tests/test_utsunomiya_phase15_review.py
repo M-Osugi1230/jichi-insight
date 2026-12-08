@@ -41,7 +41,7 @@ def test_utsunomiya_completion_contract_validates():
     assert validate(COMPLETION_SCHEMA, completion) == []
     assert completion["phase"] == 15
     assert completion["status"] == "reviewed_complete"
-    assert completion["official_code"] == "092010"
+    assert completion["official_code"] == "092011"
     assert completion["name_ja"] == "宇都宮市"
     assert completion["completed_at"] == "2026-11-15"
 
@@ -58,7 +58,7 @@ def test_utsunomiya_reviewed_municipality_validates():
     municipality = load(MUNICIPALITY)
 
     assert validate(MUNICIPALITY_SCHEMA, municipality) == []
-    assert municipality["id"] == "jp-local-092010"
+    assert municipality["id"] == "jp-local-092011"
     assert municipality["municipality_type"] == "core_city"
     assert municipality["data_status"] == "reviewed"
     assert municipality["fiscal_years"] == [2024, 2026]
@@ -71,7 +71,7 @@ def test_utsunomiya_common_source_and_plan_review_schemas_validate():
 
     assert validate(SOURCE_CATALOG_SCHEMA, source_catalog) == []
     assert validate(PLAN_REVIEW_SCHEMA, plan_review) == []
-    assert source_catalog["official_code"] == plan_review["official_code"] == "092010"
+    assert source_catalog["official_code"] == plan_review["official_code"] == "092011"
     assert source_catalog["name_ja"] == plan_review["name_ja"] == "宇都宮市"
     assert len(source_catalog["sources"]) == 6
     assert len(plan_review["records"]) == 5
@@ -157,7 +157,7 @@ def test_utsunomiya_fiscal_records_validate_and_keep_exact_states():
 
     by_id = {record["id"]: record for record in records}
 
-    budget = by_id["jp-local-092010-fiscal-2026-total-expenditure"]
+    budget = by_id["jp-local-092011-fiscal-2026-total-expenditure"]
     assert budget["stage"] == "initial_budget"
     assert budget["amount_yen"] == 246_550_000_000
     assert "可決" in budget["metric_label"]
@@ -170,10 +170,10 @@ def test_utsunomiya_fiscal_records_validate_and_keep_exact_states():
     # FY2026 total revenue and local tax from the official
     # budget outline; the eight tax items sum to the printed
     # city-tax figure.
-    fy2026_revenue = by_id["jp-local-092010-fiscal-2026-total-revenue"]
+    fy2026_revenue = by_id["jp-local-092011-fiscal-2026-total-revenue"]
     assert fy2026_revenue["stage"] == "initial_budget"
     assert fy2026_revenue["amount_yen"] == 246_550_000_000
-    fy2026_tax = by_id["jp-local-092010-fiscal-2026-local-tax"]
+    fy2026_tax = by_id["jp-local-092011-fiscal-2026-local-tax"]
     assert fy2026_tax["stage"] == "initial_budget"
     assert fy2026_tax["amount_yen"] == 103_793_000_000
     assert fy2026_tax["sources"] == [
@@ -181,8 +181,8 @@ def test_utsunomiya_fiscal_records_validate_and_keep_exact_states():
         "utsunomiya-budget-2026-enactment",
     ]
 
-    revenue = by_id["jp-local-092010-fiscal-2024-total-revenue"]
-    expenditure = by_id["jp-local-092010-fiscal-2024-total-expenditure"]
+    revenue = by_id["jp-local-092011-fiscal-2024-total-revenue"]
+    expenditure = by_id["jp-local-092011-fiscal-2024-total-expenditure"]
     assert revenue["stage"] == expenditure["stage"] == "settlement"
     # FY2024 values keep thousand-yen source precision.
     assert revenue["amount_yen"] == 242_716_210_000
@@ -204,7 +204,7 @@ def test_utsunomiya_evidence_packets_validate_and_match_fiscal_records():
     budget_packet = next(
         packet
         for packet in packets
-        if packet["subject_id"] == "jp-local-092010-fiscal-2026-total-expenditure"
+        if packet["subject_id"] == "jp-local-092011-fiscal-2026-total-expenditure"
     )
     # The vote was confirmed directly on the official council
     # meeting-result page, so no residual open question remains here.
@@ -260,7 +260,7 @@ def test_utsunomiya_and_previous_nine_are_reviewed_complete_and_iwaki_is_next():
     queue = load(QUEUE)
     by_code = {row["official_code"]: row for row in queue["execution_queue"]}
 
-    utsunomiya = by_code["092010"]
+    utsunomiya = by_code["092011"]
     assert utsunomiya["status"] == "reviewed_complete"
     assert utsunomiya["completion_path"] == "data/catalog/utsunomiya_phase15_completion.json"
     assert (ROOT / utsunomiya["completion_path"]).is_file()

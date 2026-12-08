@@ -20,7 +20,7 @@ def test_tottori_review_package_is_the_forty_ninth_completion():
         "id": "tottori-phase15-completion",
         "phase": 15,
         "status": "reviewed_complete",
-        "official_code": "312010",
+        "official_code": "312011",
         "name_ja": "鳥取市",
         "completed_at": "2026-11-16",
         "completion_depth": "declared_review_package_v1",
@@ -54,7 +54,7 @@ def test_tottori_review_package_is_the_forty_ninth_completion():
     assert queue["summary"]["pending_record_review_count"] == 0
     assert queue["summary"]["next_official_code"] is None
     entry = next(
-        row for row in queue["execution_queue"] if row["official_code"] == "312010"
+        row for row in queue["execution_queue"] if row["official_code"] == "312011"
     )
     assert entry["status"] == "reviewed_complete"
     assert entry["completion_path"] == "data/catalog/tottori_phase15_completion.json"
@@ -62,8 +62,8 @@ def test_tottori_review_package_is_the_forty_ninth_completion():
 
 def test_tottori_municipality_and_sources_use_only_official_city_pages():
     municipality = load(REVIEWED / "municipality.json")
-    assert municipality["id"] == "jp-local-312010"
-    assert municipality["official_code"] == "312010"
+    assert municipality["id"] == "jp-local-312011"
+    assert municipality["official_code"] == "312011"
     assert municipality["name_ja"] == "鳥取市"
     assert municipality["prefecture_name_ja"] == "鳥取県"
     assert municipality["municipality_type"] == "core_city"
@@ -88,7 +88,7 @@ def test_tottori_sources_match_the_reviewed_package():
     catalog = load(ROOT / "data/catalog/tottori_phase15_sources.json")
     assert catalog["id"] == "tottori-phase15-sources"
     assert catalog["name_ja"] == "鳥取市"
-    assert catalog["official_code"] == "312010"
+    assert catalog["official_code"] == "312011"
     assert catalog["phase"] == 15
     assert catalog["reviewed_at"] == "2026-11-16"
 
@@ -118,7 +118,7 @@ def test_tottori_fiscal_records_match_budget_and_settlement_sources():
         assert record["value"] is None
 
     budget = next(record for record in records if record["fiscal_year"] == 2026)
-    assert budget["id"] == "jp-local-312010-fiscal-2026-total-expenditure"
+    assert budget["id"] == "jp-local-312011-fiscal-2026-total-expenditure"
     assert budget["amount_yen"] == 108_700_000_000
     assert budget["metric"] == "total_expenditure"
     assert budget["metric_label"] == "一般会計当初予算総額"
@@ -174,11 +174,11 @@ def test_tottori_evidence_packets_confirm_fiscal_claims():
             assert claim["decision"] == "accepted"
             amounts.add(packet["subject_id"])
     assert amounts == {
-        "jp-local-312010-fiscal-2026-total-expenditure",
+        "jp-local-312011-fiscal-2026-total-expenditure",
         # Issue #1317 stage 1 gap fill: FY2026 city tax.
-        "jp-local-312010-fiscal-2026-local-tax",
-        "jp-local-312010-fiscal-2024-total-revenue",
-        "jp-local-312010-fiscal-2024-total-expenditure",
+        "jp-local-312011-fiscal-2026-local-tax",
+        "jp-local-312011-fiscal-2024-total-revenue",
+        "jp-local-312011-fiscal-2024-total-expenditure",
     }
 
     text = json.dumps(packets, ensure_ascii=False)

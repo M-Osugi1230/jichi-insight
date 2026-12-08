@@ -15,7 +15,7 @@ def test_nagasaki_candidate_is_prepared_with_delegated_review_approved() -> None
     candidate = load_candidate()
 
     assert candidate["candidate_id"] == "nagasaki-phase15-review-candidate"
-    assert candidate["official_code"] == "422010"
+    assert candidate["official_code"] == "422011"
     assert candidate["name_ja"] == "長崎市"
     assert candidate["phase"] == 15
     assert candidate["schema_version"] == 1
@@ -127,7 +127,7 @@ def test_nagasaki_candidate_fiscal_records_match_primary_sources() -> None:
         for record in candidate["candidate_package"]["fiscal_records"]
     }
 
-    budget = records["jp-local-422010-fiscal-2026-total-expenditure"]
+    budget = records["jp-local-422011-fiscal-2026-total-expenditure"]
     assert budget["stage"] == "initial_budget"
     assert budget["amount_yen"] == 227_560_000_000
     assert budget["review_status"] == "needs_review"
@@ -137,7 +137,7 @@ def test_nagasaki_candidate_fiscal_records_match_primary_sources() -> None:
     assert "2026年3月12日" in budget["note"]
     assert "千円単位" in budget["note"]
 
-    revenue = records["jp-local-422010-fiscal-2024-total-revenue"]
+    revenue = records["jp-local-422011-fiscal-2024-total-revenue"]
     assert revenue["stage"] == "settlement"
     assert revenue["amount_yen"] == 237_840_810_000
     assert "第180号議案" in revenue["note"]
@@ -146,7 +146,7 @@ def test_nagasaki_candidate_fiscal_records_match_primary_sources() -> None:
     assert "普通会計ベース" in revenue["note"]
     assert "前期基本計画" in revenue["note"]
 
-    expenditure = records["jp-local-422010-fiscal-2024-total-expenditure"]
+    expenditure = records["jp-local-422011-fiscal-2024-total-expenditure"]
     assert expenditure["stage"] == "settlement"
     assert expenditure["amount_yen"] == 234_412_110_000
     assert revenue["amount_yen"] - expenditure["amount_yen"] == 3_428_700_000
@@ -158,7 +158,7 @@ def test_nagasaki_candidate_keeps_real_balance_from_audit_opinion() -> None:
         record["id"]: record
         for record in candidate["candidate_package"]["fiscal_records"]
     }
-    note = records["jp-local-422010-fiscal-2024-total-expenditure"]["note"]
+    note = records["jp-local-422011-fiscal-2024-total-expenditure"]["note"]
 
     assert "実質収支は11億3,830万円" in note
     assert "約22億9,040万円" in note
@@ -238,7 +238,7 @@ def test_nagasaki_promotion_is_reflected_in_review_queue() -> None:
     assert queue["summary"]["pending_record_review_count"] == 0
     assert queue["summary"]["next_official_code"] is None
     entry = next(
-        item for item in queue["execution_queue"] if item["official_code"] == "422010"
+        item for item in queue["execution_queue"] if item["official_code"] == "422011"
     )
     assert entry["status"] == "reviewed_complete"
     assert entry["completion_path"] == "data/catalog/nagasaki_phase15_completion.json"

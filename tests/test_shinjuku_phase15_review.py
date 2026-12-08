@@ -43,7 +43,7 @@ def test_shinjuku_completion_contract_validates():
     assert validate(COMPLETION_SCHEMA, completion) == []
     assert completion["phase"] == 15
     assert completion["status"] == "reviewed_complete"
-    assert completion["official_code"] == "131040"
+    assert completion["official_code"] == "131041"
     assert completion["name_ja"] == "新宿区"
     assert completion["completed_at"] == "2026-11-16"
 
@@ -60,7 +60,7 @@ def test_shinjuku_reviewed_municipality_validates():
     municipality = load(MUNICIPALITY)
 
     assert validate(MUNICIPALITY_SCHEMA, municipality) == []
-    assert municipality["id"] == "jp-local-131040"
+    assert municipality["id"] == "jp-local-131041"
     assert municipality["municipality_type"] == "special_ward"
     assert municipality["data_status"] == "reviewed"
     assert municipality["fiscal_years"] == [2024, 2026]
@@ -73,7 +73,7 @@ def test_shinjuku_common_source_and_plan_review_schemas_validate():
 
     assert validate(SOURCE_CATALOG_SCHEMA, source_catalog) == []
     assert validate(PLAN_REVIEW_SCHEMA, plan_review) == []
-    assert source_catalog["official_code"] == plan_review["official_code"] == "131040"
+    assert source_catalog["official_code"] == plan_review["official_code"] == "131041"
     assert source_catalog["name_ja"] == plan_review["name_ja"] == "新宿区"
     assert len(source_catalog["sources"]) == 4
     assert len(plan_review["records"]) == 4
@@ -176,7 +176,7 @@ def test_shinjuku_fiscal_records_validate_and_keep_exact_states():
 
     by_id = {record["id"]: record for record in records}
 
-    budget = by_id["jp-local-131040-fiscal-2026-total-expenditure"]
+    budget = by_id["jp-local-131041-fiscal-2026-total-expenditure"]
     assert budget["stage"] == "initial_budget"
     assert budget["amount_yen"] == 187_835_560_000
     assert "可決" in budget["metric_label"]
@@ -186,8 +186,8 @@ def test_shinjuku_fiscal_records_validate_and_keep_exact_states():
     assert "第1号議案" in budget["note"]
     assert "令和8年3月24日" in budget["note"]
 
-    revenue = by_id["jp-local-131040-fiscal-2024-total-revenue"]
-    expenditure = by_id["jp-local-131040-fiscal-2024-total-expenditure"]
+    revenue = by_id["jp-local-131041-fiscal-2024-total-revenue"]
+    expenditure = by_id["jp-local-131041-fiscal-2024-total-expenditure"]
     assert revenue["stage"] == expenditure["stage"] == "settlement"
     # The settlement is published at exact yen precision in the
     # official settlement summary; the difference must equal the
@@ -215,7 +215,7 @@ def test_shinjuku_evidence_packets_validate_and_match_fiscal_records():
     budget_packet = next(
         packet
         for packet in packets
-        if packet["subject_id"] == "jp-local-131040-fiscal-2026-total-expenditure"
+        if packet["subject_id"] == "jp-local-131041-fiscal-2026-total-expenditure"
     )
     # The vote date was identified from the session schedule; final
     # confirmation against the plenary session minutes remains the
@@ -228,7 +228,7 @@ def test_shinjuku_evidence_packets_validate_and_match_fiscal_records():
     revenue_packet = next(
         packet
         for packet in packets
-        if packet["subject_id"] == "jp-local-131040-fiscal-2024-total-revenue"
+        if packet["subject_id"] == "jp-local-131041-fiscal-2024-total-revenue"
     )
     # The uninspected audit commission opinion remains an explicit
     # open residual, carried over from the candidate.
@@ -240,7 +240,7 @@ def test_shinjuku_evidence_packets_validate_and_match_fiscal_records():
     expenditure_packet = next(
         packet
         for packet in packets
-        if packet["subject_id"] == "jp-local-131040-fiscal-2024-total-expenditure"
+        if packet["subject_id"] == "jp-local-131041-fiscal-2024-total-expenditure"
     )
     assert expenditure_packet["open_questions"] == []
 
@@ -306,7 +306,7 @@ def test_shinjuku_and_previous_nineteen_are_reviewed_complete_and_hachioji_is_ne
     queue = load(QUEUE)
     by_code = {row["official_code"]: row for row in queue["execution_queue"]}
 
-    shinjuku = by_code["131040"]
+    shinjuku = by_code["131041"]
     assert shinjuku["status"] == "reviewed_complete"
     assert (
         shinjuku["completion_path"]
@@ -317,7 +317,7 @@ def test_shinjuku_and_previous_nineteen_are_reviewed_complete_and_hachioji_is_ne
     for code in (
         "012025", "012041", "022012", "022039", "032018",
         "052019", "062014", "072010", "072036", "072044",
-        "082015", "092010", "102016", "102024", "112011", "112038",
+        "082015", "092011", "102016", "102024", "112011", "112038",
         "112224", "122041", "122173",
     ):
         assert by_code[code]["status"] == "reviewed_complete"

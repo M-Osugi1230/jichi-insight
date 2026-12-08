@@ -62,11 +62,11 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-440001",
         "jp-local-442011",
         "jp-local-420000",
-        "jp-local-422010",
+        "jp-local-422011",
         "jp-local-460001",
         "jp-local-462012",
         "jp-local-310000",
-        "jp-local-312010",
+        "jp-local-312011",
         "jp-local-320005",
         "jp-local-322016",
         "jp-local-300004",
@@ -80,7 +80,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-170003",
         "jp-local-172014",
         "jp-local-130001",
-        "jp-local-131040",
+        "jp-local-131041",
         "jp-local-100005",
         "jp-local-102016",
         "jp-local-160008",
@@ -93,7 +93,7 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-212016",
         "jp-local-250007",
         "jp-local-252018",
-        "jp-local-092010",
+        "jp-local-092011",
         "jp-local-090000",
         "jp-local-082015",
         "jp-local-080004",
@@ -266,7 +266,7 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # first inauguration date (2004-11-28) printed in the
         # city's official list of past mayors, and the two
         # values agree.
-        "jp-local-092010": "2028-11-27",
+        "jp-local-092011": "2028-11-27",
         # Tochigi Prefecture's end (2028-12-08) is stated
         # directly in the federation of prefectural election
         # commissions' governor list (令和10年12月8日) and is
@@ -288,7 +288,7 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # first inauguration date (2014-11-24) printed in the
         # ward's official mayoral profile, and the two values
         # agree.
-        "jp-local-131040": "2030-11-23",
+        "jp-local-131041": "2030-11-23",
         # Matsuyama City's end (2030-11-27) is the statutory
         # four-year calculation from its start (2026-11-28); the
         # start follows the day after the previous mayor's expiry
@@ -702,7 +702,7 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # (R9.4.12) in the prefectural list and the mayor's
         # (R12.4.14) in the municipal list.
         "jp-local-310000": "2027-04-12",
-        "jp-local-312010": "2030-04-14",
+        "jp-local-312011": "2030-04-14",
         # Shimane cluster stage 1 (Issue #1318): the governor's
         # term end (2027-04-29) is stated directly in the
         # federation of prefectural election commissions'
@@ -765,7 +765,7 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # cross-checked against the prefecture's term-expiry
         # list.
         "jp-local-420000": "2030-03-01",
-        "jp-local-422010": "2027-04-25",
+        "jp-local-422011": "2027-04-25",
         # Kagoshima cluster stage 1 (Issue #1362): the
         # governor's term end (2028-07-27) is printed directly
         # in the prefectural election commission's official
@@ -885,10 +885,10 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
     # date plus four years and was corrected under Issue #676. The
     # record ID keeps the original date as an opaque identifier.
     expected_term_starts = {
-        "jp-local-092010": "2024-11-28",
+        "jp-local-092011": "2024-11-28",
         "jp-local-090000": "2024-12-09",
         "jp-local-130001": "2024-07-31",
-        "jp-local-131040": "2026-11-24",
+        "jp-local-131041": "2026-11-24",
         "jp-local-062014": "2023-09-28",
         "jp-local-400009": "2025-04-11",
         "jp-local-401307": "2022-12-07",
@@ -1037,7 +1037,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # page and the mayor's (2023-04-26) in the
         # prefecture's official roster of municipal mayors.
         "jp-local-420000": "2026-03-02",
-        "jp-local-422010": "2023-04-26",
+        "jp-local-422011": "2023-04-26",
         # Kagoshima cluster stage 1 (Issue #1362): the
         # governor's start (2024-07-28) is a construction
         # under the Article 259 proviso from the first term's
@@ -1093,7 +1093,7 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # stated directly in the mayor's official inauguration
         # greeting ("from 15 April 2026").
         "jp-local-310000": "2023-04-13",
-        "jp-local-312010": "2026-04-15",
+        "jp-local-312011": "2026-04-15",
         # Kofu City's start (2023-02-02) is the day after the
         # previous term's expiry (2023-02-01) under the
         # Article 259 proviso; the expiry is stated on the

@@ -12,7 +12,7 @@ REGISTRY = ROOT / "data/catalog/phase14_core_capital_target_registry.json"
 WAVE8 = {
     "402036": "data/indexed/kurume-city/source_inventory.json",
     "412015": "data/indexed/saga-city/source_inventory.json",
-    "422010": "data/indexed/nagasaki-city/source_inventory.json",
+    "422011": "data/indexed/nagasaki-city/source_inventory.json",
     "422029": "data/indexed/sasebo-city/source_inventory.json",
     "442011": "data/indexed/oita-city/source_inventory.json",
     "452017": "data/indexed/miyazaki-city/source_inventory.json",
@@ -106,7 +106,7 @@ def test_phase14_wave8_uses_only_official_municipal_sources():
 def test_phase14_wave8_preserves_transition_and_prior_plan_boundaries():
     kurume = load(ROOT / WAVE8["402036"])
     saga = load(ROOT / WAVE8["412015"])
-    nagasaki = load(ROOT / WAVE8["422010"])
+    nagasaki = load(ROOT / WAVE8["422011"])
     miyazaki = load(ROOT / WAVE8["452017"])
     kagoshima = load(ROOT / WAVE8["462012"])
     naha = load(ROOT / WAVE8["472018"])

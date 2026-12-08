@@ -25,7 +25,7 @@ def test_shinjuku_candidate_validates_and_is_not_published():
     assert errors == []
     assert candidate["candidate_id"] == "shinjuku-phase15-review-candidate"
     assert candidate["phase"] == 15
-    assert candidate["official_code"] == "131040"
+    assert candidate["official_code"] == "131041"
     assert candidate["name_ja"] == "新宿区"
     assert (
         candidate["source_inventory_path"]
@@ -80,12 +80,12 @@ def test_shinjuku_prepared_candidate_records_only_verified_fiscal_values():
     assert len(fiscal_records) == 3
     by_id = {rec["id"]: rec for rec in fiscal_records}
     assert set(by_id) == {
-        "jp-local-131040-fiscal-2026-total-expenditure",
-        "jp-local-131040-fiscal-2024-total-revenue",
-        "jp-local-131040-fiscal-2024-total-expenditure",
+        "jp-local-131041-fiscal-2026-total-expenditure",
+        "jp-local-131041-fiscal-2024-total-revenue",
+        "jp-local-131041-fiscal-2024-total-expenditure",
     }
     assert all(
-        rec["municipality_id"] == "jp-local-131040" for rec in fiscal_records
+        rec["municipality_id"] == "jp-local-131041" for rec in fiscal_records
     )
     assert all(rec["account_type"] == "general" for rec in fiscal_records)
     assert all(rec["value_status"] == "available" for rec in fiscal_records)
@@ -97,7 +97,7 @@ def test_shinjuku_prepared_candidate_records_only_verified_fiscal_values():
     # so it must not be labelled as a draft proposal (予算案). The
     # amount is the exact sen-yen total in Article 1 of the bill as
     # printed in the official budget book (187,835,560千円).
-    budget = by_id["jp-local-131040-fiscal-2026-total-expenditure"]
+    budget = by_id["jp-local-131041-fiscal-2026-total-expenditure"]
     assert budget["fiscal_year"] == 2026
     assert budget["stage"] == "initial_budget"
     assert budget["metric"] == "total_expenditure"
@@ -107,12 +107,12 @@ def test_shinjuku_prepared_candidate_records_only_verified_fiscal_values():
     # The FY2024 settlement totals are published at yen precision in
     # the official settlement summary (決算総括). Their difference
     # must equal the published balance (差引額) of 5,941,823,769 yen.
-    revenue = by_id["jp-local-131040-fiscal-2024-total-revenue"]
+    revenue = by_id["jp-local-131041-fiscal-2024-total-revenue"]
     assert revenue["fiscal_year"] == 2024
     assert revenue["stage"] == "settlement"
     assert revenue["metric"] == "total_revenue"
     assert revenue["amount_yen"] == 190137549271
-    expenditure = by_id["jp-local-131040-fiscal-2024-total-expenditure"]
+    expenditure = by_id["jp-local-131041-fiscal-2024-total-expenditure"]
     assert expenditure["fiscal_year"] == 2024
     assert expenditure["stage"] == "settlement"
     assert expenditure["metric"] == "total_expenditure"
@@ -135,7 +135,7 @@ def test_shinjuku_prepared_candidate_records_only_verified_fiscal_values():
     budget_packet = next(
         pkt
         for pkt in packets
-        if pkt["subject_id"] == "jp-local-131040-fiscal-2026-total-expenditure"
+        if pkt["subject_id"] == "jp-local-131041-fiscal-2026-total-expenditure"
     )
     assert "第1号議案" in budget_packet["claims"][0]["statement"]
     assert "可決" in budget_packet["claims"][0]["statement"]
@@ -149,7 +149,7 @@ def test_shinjuku_prepared_candidate_records_only_verified_fiscal_values():
     revenue_packet = next(
         pkt
         for pkt in packets
-        if pkt["subject_id"] == "jp-local-131040-fiscal-2024-total-revenue"
+        if pkt["subject_id"] == "jp-local-131041-fiscal-2024-total-revenue"
     )
     assert "認定第1号" in revenue_packet["claims"][0]["statement"]
     assert "令和7年10月20日" in revenue_packet["claims"][0]["statement"]
@@ -201,7 +201,7 @@ def test_shinjuku_prepared_candidate_records_only_verified_fiscal_values():
 def test_shinjuku_promotion_is_reflected_in_canonical_queue():
     queue = read(QUEUE)
     item = next(
-        row for row in queue["execution_queue"] if row["official_code"] == "131040"
+        row for row in queue["execution_queue"] if row["official_code"] == "131041"
     )
     assert item["status"] == "reviewed_complete"
     assert item["completion_path"] == "data/catalog/shinjuku_phase15_completion.json"

@@ -269,7 +269,7 @@ def test_mito_and_previous_fifteen_are_reviewed_complete_and_koshigaya_is_next()
     for code in (
         "012025", "012041", "022012", "022039", "032018",
         "052019", "062014", "072010", "072036", "072044",
-        "092010", "102016", "102024", "112011", "112038",
+        "092011", "102016", "102024", "112011", "112038",
     ):
         assert by_code[code]["status"] == "reviewed_complete"
 

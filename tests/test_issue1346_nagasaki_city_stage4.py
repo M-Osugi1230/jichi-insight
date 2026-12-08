@@ -35,7 +35,7 @@ import jsonschema
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "reviewed" / "nagasaki-city" / "assembly"
 CATALOG = ROOT / "data" / "catalog" / "nagasaki_city_assembly_sources.json"
-ASM = "jp-local-422010-assembly-2023"
+ASM = "jp-local-422011-assembly-2023"
 CHAIR = "岩永敏博"
 FACTION_MEMBERS = {
     "市民クラブ": {"池田章子", "五輪清隆", "井上重久", "梅原和喜", "木森俊也",

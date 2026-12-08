@@ -70,38 +70,25 @@ def test_phase14_target_universe_has_exact_declared_counts():
 def test_phase14_six_digit_codes_match_standard_area_codes():
     registry = load(REGISTRY)
 
-    # Five registrations predate the check-digit correction
-    # and are known to disagree with the MIC's official list,
+    # Every registered six-digit code must equal the standard
+    # area code plus the official MIC check digit. Five
+    # registrations originally carried the wrong check digit,
     # all in the same class (the weighted sum is a multiple
     # of eleven, so the official check digit is 1, not 0):
-    # Utsunomiya City (registered 092010, MIC list 092011),
-    # Shinjuku City (registered 131040, MIC list 131041),
-    # Akashi City (registered 282030, MIC list 282031),
-    # Tottori City (registered 312010, MIC list 312011) and
-    # Nagasaki City (registered 422010, MIC list 422011).
-    # They are the same class of error as Nagano City's
-    # 202010, corrected at Issue #1265; correcting these
-    # five is a dedicated follow-up, because their reviewed
-    # packages, assembly registrations and web routes are
-    # keyed by the registered IDs. Until then the registry
-    # keeps the registered values, and this test pins both
-    # the registered value and the MIC value so the
-    # discrepancy stays explicit.
-    legacy_exceptions = {
-        "09201": ("092010", "092011"),
-        "13104": ("131040", "131041"),
-        "28203": ("282030", "282031"),
-        "31201": ("312010", "312011"),
-        "42201": ("422010", "422011"),
-    }
+    # Utsunomiya City (092010, corrected to 092011),
+    # Shinjuku City (131040, corrected to 131041), Akashi
+    # City (282030, corrected to 282031), Tottori City
+    # (312010, corrected to 312011) and Nagasaki City
+    # (422010, corrected to 422011). They were the same class
+    # of error as Nagano City's 202010, corrected at Issue
+    # #1265; the five were corrected by the dedicated Issue
+    # #706 follow-up, which re-keyed their reviewed packages,
+    # assembly registrations and web routes, so no legacy
+    # exceptions remain and this test now pins the official
+    # rule for every target without exception.
     for row in registry["targets"]:
         area_code = row["standard_area_code"]
-        if area_code in legacy_exceptions:
-            registered, official = legacy_exceptions[area_code]
-            assert row["official_code"] == registered
-            assert area_code + check_digit(area_code) == official
-        else:
-            assert row["official_code"] == area_code + check_digit(area_code)
+        assert row["official_code"] == area_code + check_digit(area_code)
 
 
 def test_phase14_excludes_all_phase13_designated_cities():
