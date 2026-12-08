@@ -1,0 +1,103 @@
+[
+ {
+  "as_of": "2026-12-08",
+  "assembly_id": "jp-local-420000-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-420000-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（50音順）および会派別議員名簿（令和8年2月12日現在）が公式サイトで公開されている（定数46人・現員46人、任期2023-04-30〜2027-04-29）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別議員名簿に各会派の所属議員が印字されている。自由民主党30人、改革21 9人、公明党3人、日本共産党1人、もったいないよ長崎1人、まっすぐ長崎1人、もっと身近な県政の会1人。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "委員会名簿（令和8年7月9日現在）が公開されている（常任委員会4、予算決算委員会、議会運営委員会、特別委員会3）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに「議案及び採決結果」（件名・議決年月日・議決の結果を印字）と「意見書・決議」が公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否そのものの公表はないが、議員別賛否表と会派別議員名簿から会派別に集計できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "「採決にかかる各議員の賛否の状況（本会議）」が定例会ごとにPDFで公開されている（凡例：○賛成、×反対、欠欠席、除除斥、ー議場に不在、議議長）。表決方法（電子・簡易・起立）も案件ごとに印字されている。同表は本会議の実際の表決の事後記録であり、令和8年3月・9月両定例会の会議録（本会議）で、電子表決の案件について議長が表決ボタンを押すよう諮っている記録、不信任決議について起立採決の記録と突合して確認した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は議員に月額26万円、会派に月額4万円×所属議員数が交付され、令和7年度の収支報告書の状況（議員分48単位・会派分8単位の交付額・返還額・執行額）が公式サイトで公開されている。個別報告書はスキャン画像PDFで公開されており、項目別内訳は本登録では集計表の単位で登録した。",
+    "source_url": null
+   },
+   {
+    "availability": "restricted",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書は領収書を含め閲覧請求により県議会事務局（政務調査課）で閲覧できるが、領収書はオンラインでは公開されていない。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "議員派遣は本会議で議決され（令和8年9月定例会で議員派遣第111号〜第113号を登録）、議案として公表されている。委員会視察等の報告書の一覧公表は公式サイト上で確認できなかったため、視察の個別登録は対象外とした。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "本会議の会議録が定例会ごとにPDFで公式サイトに公開されている（令和8年3月定例会・9月定例会とも確認）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の録画配信が公式サイトで提供されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は議案及び採決結果と議員別賛否表に含まれて公表される。令和8年9月定例会では請願2件が付託・議決され、いずれも不採択となった。令和8年3月定例会では請願の議決はなかった。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "nagasaki-pref-assembly-roster-factions",
+   "nagasaki-pref-assembly-committees",
+   "nagasaki-pref-assembly-mar-overview",
+   "nagasaki-pref-assembly-sep-overview",
+   "nagasaki-pref-assembly-seimu-index",
+   "nagasaki-pref-assembly-seimu-guide"
+  ]
+ }
+]

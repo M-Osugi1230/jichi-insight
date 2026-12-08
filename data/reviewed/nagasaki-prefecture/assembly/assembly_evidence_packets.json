@@ -1,0 +1,89 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-pref-assembly-roster-factions",
+     "nagasaki-pref-assembly-roster"
+    ],
+    "statement": "長崎県議会は定数46人、現員46人（欠員なし）。議員の任期は2023-04-30から2027-04-29まで（2023年統一地方選挙で選出された議員の任期で、満了日は段階0で公式の任期満了一覧と突合済み）。会派別議員名簿（令和8年2月12日現在）に全議員の氏名と所属会派が印字されている。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-pref-assembly-roster-factions"
+    ],
+    "statement": "会派別議員名簿による構成は、自由民主党30人、改革21 9人、公明党3人、日本共産党1人、もったいないよ長崎1人、まっすぐ長崎1人、もっと身近な県政の会1人の計46人。令和8年3月・9月両定例会の議員別賛否表の議員列の並び・会派見出しとも一致する。会派別賛否はこの7単位で議員別賛否から集計した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-pref-assembly-committees"
+    ],
+    "statement": "委員会名簿（令和8年7月9日現在）に、総務委員会、文教厚生委員会、観光生活建設委員会、農水経済委員会、予算決算委員会（議長・正副委員長を除く全議員）、議会運営委員会、離島・半島地域振興特別委員会、観光・新幹線対策特別委員会、成長産業戦略特別委員会の9委員会が印字されている。特別委員会3件は令和8年3月定例会の初日に設置が決定された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "chairs",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-pref-assembly-chair",
+     "nagasaki-pref-assembly-vice-chair",
+     "nagasaki-pref-assembly-minutes-mar"
+    ],
+    "statement": "令和8年3月定例会時点の議長は外間雅広。副議長は大場博文が2026-03-11に辞職し、同日ごうまなみが第96代副議長に選出された（会議録（本会議）および副議長あいさつで確認）。2026-03-30の本会議で長崎県議会議長不信任決議が可決された後、徳永達也が令和8年6月に第71代議長に選出され、9月定例会では徳永が議長を務めた（賛否表の「議」の印字位置とも一致）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_method",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-pref-assembly-member-votes-mar",
+     "nagasaki-pref-assembly-member-votes-sep",
+     "nagasaki-pref-assembly-minutes-mar",
+     "nagasaki-pref-assembly-minutes-sep"
+    ],
+    "statement": "「採決にかかる各議員の賛否の状況（本会議）」は本会議の実際の表決の事後記録である。判定根拠: 令和8年3月定例会の会議録（本会議）では、第1号議案等について議長が表決ボタンを押すよう諮り賛成多数を認定した記録、不信任決議について起立採決で起立多数を認定した記録があり、賛否表の表決方法の印字（電子・起立）と一致する。9月定例会の会議録でも、請願2件について表決ボタンによる表決で賛成少数（不採択）を認定した記録があり、賛否表の印字（電子、賛成11・反対34および賛成10・反対35）と整合する。よって表決方法は印字どおり、電子=recorded、簡易=voice、起立=standing として登録した。簡易表決の案件は出席議員全員が賛成として印字される形式であり、個人の表決行動の記録とは性質が異なる点は各表決の証拠パケットに注記した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "settlements",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-pref-assembly-sep-overview",
+     "nagasaki-pref-assembly-minutes-sep"
+    ],
+    "statement": "令和7年度決算の認定第1号（一般会計決算及び各特別会計決算）・認定第2号（交通事業会計決算）・認定第3号（流域下水道事業会計決算）は、令和8年9月定例会の最終日（2026-10-05）に追加議案として提出され、予算決算委員会に付託され閉会中の継続審査となった。認定の結論は公表されていないため、いずれも pending で登録し、表決レコードは作成していない。結論公表後の状態更新は Issue #706 で追跡する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "expenses",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "nagasaki-pref-assembly-seimu-2025-reports",
+     "nagasaki-pref-assembly-seimu-guide"
+    ],
+    "statement": "政務活動費は、議員に月額26万円、会派に月額4万円×所属議員数が交付される。令和7年度の収支報告書の状況（公式集計表）により、議員分48単位（交付額合計137,800,000円、返還額合計28,909,133円、執行額合計108,890,867円）と会派分8単位（交付額合計21,200,000円、返還額合計6,361,527円、執行額合計14,838,473円）を登録した。全単位で交付額−返還額＝執行額が一致する。項目別内訳は個別報告書（スキャン画像PDFのみで公開）に掲載されているため、本登録は公式集計表の単位に一致させ、内訳は登録していない。"
+   }
+  ],
+  "id": "evidence-jp-local-420000-assembly-2023",
+  "open_questions": [],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-420000-assembly-2023",
+  "subject_type": "assembly"
+ }
+]

@@ -283,3 +283,70 @@ manifesto source and no promise records are created.
 Checking a paper copy held by the election commission or a
 library remains an offline route outside this search's
 scope.
+
+Stage 4 (Issue #1346) registers the Nagasaki Prefectural Assembly
+(`assembly/`, sources in
+`../catalog/nagasaki_prefecture_assembly_sources.json`):
+
+- The assembly of the 2023-04-30 to 2027-04-29 term: 46 seats, all
+  filled. Factions per the official faction roster of 2026-02-12:
+  Liberal Democratic Party 30, Kaikaku 21 9, Komeito 3, Japanese
+  Communist Party 1, Mottainaiyo Nagasaki 1, Massugu Nagasaki 1,
+  Motto Mijikana Kensei no Kai 1. Nine committees are registered
+  per the committee roster of 2026-07-09. The chair at the March
+  2026 session was Hokama Masahiro; after the no-confidence
+  resolution below, Tokunaga Tatsuya became the 71st chair in June
+  2026 and presided over the September session. Vice-chair Go
+  Manami (96th) took office on 2026-03-11 after Oba Hirofumi's resignation
+  the same day and presided over the no-confidence vote.
+- Two regular sessions of 2026 (March: 2026-03-11 to 2026-03-30;
+  September: 2026-09-07 to 2026-10-05) with 102 proposals in
+  total (76 + 26) and 99 plenary votes. Two petitions of the
+  September session were rejected (11-34 and 10-35); all other
+  decided items were approved, including the resolution of
+  no-confidence in Chair Hokama Masahiro (2026-03-30, standing
+  vote 27-11; the chair was recused and the vice-chair presided).
+- The FY2025 settlements (Certification Bills No. 1 to No. 3)
+  were submitted as additional bills on the closing day
+  2026-10-05 and referred to the Budget and Settlement Committee
+  for continued review during the recess. No certification has
+  been published, so all three are registered as `pending` with
+  no vote records; the follow-up is tracked in Issue #706.
+- Member-level votes are published per session as the table
+  "Sanketsu ni kakawaru kaku giin no sanpi no jokyo (honkaigi)"
+  (○ for, × against, 欠 absent, 除 recused, ー out of the
+  chamber, 議 chair), with the voting method printed per item
+  (電子 electronic, 簡易 voice, 起立 standing). All 99 printed
+  tallies were recomputed from the marks of all 46 members and
+  matched exactly. The table is a post-hoc record of the actual
+  plenary votes: the official plenary minutes of both sessions
+  record the chair putting the electronic (button) votes and, for
+  the no-confidence resolution, the standing vote, so `method`
+  follows the printed method (recorded 16, voice 82, standing 1).
+  For voice-vote items the table prints every attending member as
+  in favour by form, which is noted in each vote's evidence
+  packet. The chair (and any recused member) is registered as
+  `excused` and excluded from the totals; members printed ー
+  (out of the chamber) are aggregated as absent. Faction tallies
+  are aggregated from the member votes (693 records), with the
+  chair counted in his faction's membership.
+- Political activity expenses are granted per member (JPY
+  260,000 per month) and per faction (JPY 40,000 per month per
+  member). The FY2025 reports are registered at the unit of the
+  official summary tables (48 member units and 8 faction units,
+  including the Kenmin Kaigi faction dissolved on 2025-08-31):
+  member grants total JPY 137,800,000, returned JPY 28,909,133,
+  executed JPY 108,890,867; faction grants total JPY 21,200,000,
+  returned JPY 6,361,527, executed JPY 14,838,473; for every unit
+  granted minus returned equals executed. The category breakdowns
+  appear only in the individual reports, which are published as
+  scanned image PDFs, so no breakdown is registered; this is
+  recorded in the expense evidence packets. For eight members the
+  report-stated amount exceeds the grant; per the official note
+  the executed amount is capped at the grant, and the executed
+  amount is registered as spending. Reports including receipts
+  may be inspected at the assembly secretariat on request, but
+  receipts are not published online (`in_person_only`).
+- Committee inspection trips are not registered
+  (`inspection_trips.json` is empty); the three member-dispatch
+  decisions of the September session are registered as proposals.
