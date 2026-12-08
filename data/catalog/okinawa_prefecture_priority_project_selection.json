@@ -1,0 +1,455 @@
+{
+  "issue": 1376,
+  "municipality_id": "jp-local-470007",
+  "municipality_key": "okinawa-prefecture",
+  "population": {
+    "description": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画）（令和4年度～令和13年度）の36基本施策と、新・沖縄21世紀ビジョン実施計画（中期：令和7年度～令和9年度）附属資料の主要指標36件・成果指標339件（計375件）の母集団。施策体系は基本計画資料編の体系表で、指標は附属資料の一覧で全件突合した。",
+    "fiscal_year": 2022,
+    "project_count": 36,
+    "source_ids": [
+      "src-okinawa-prefecture-basic-plan-page",
+      "src-okinawa-prefecture-basic-plan-2022",
+      "src-okinawa-prefecture-basic-plan-reference-2022",
+      "src-okinawa-prefecture-midterm-appendix-2025"
+    ]
+  },
+  "review_status": "reviewed",
+  "scope": "pilot",
+  "selection_rule": {
+    "description": "登録単位は公式資料の構造に対応させる（検証基準 docs/VERIFICATION_CRITERIA.md）。基本計画が印字する36の基本施策を全件プロジェクトとして登録し、配下の施策展開（107件）と施策（339件）は各プロジェクトの目的に全件列挙した。KPIは附属資料の主要指標36件・成果指標339件を全件登録した。登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。Phase 9/11の指標系列（375件）は別レイヤーとして無変更であり、本登録はその段階2水準の個別レコード化である。那覇市の計画は登録対象にしない（第5次はPhase 15の同一性水準レビューのまま、第6次は策定中）。"
+  },
+  "selections": [
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策１－（１）「世界に誇れる島しょ型環境モデル地域の形成」",
+      "policy_number": "基本施策１－（１）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-1-1",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-1-1",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策１－（２）「自然環境の保全・再生・継承及び持続可能な利用」",
+      "policy_number": "基本施策１－（２）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-1-2",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-1-2",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策１－（３）「持続可能な海洋共生社会の構築」",
+      "policy_number": "基本施策１－（３）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-1-3",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-1-3",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策１－（４）「沖縄文化の保存・継承・創造と更なる発展」",
+      "policy_number": "基本施策１－（４）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-1-4",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-1-4",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策１－（５）「悠久の歴史や伝統文化に育まれた魅力ある空間と風土の形成」",
+      "policy_number": "基本施策１－（５）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-1-5",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-1-5",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（１）「子どもの貧困の解消に向けた総合的な支援の推進」",
+      "policy_number": "基本施策２－（１）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-1",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-1",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（２）「誰もが安心して子育てができる環境づくり」",
+      "policy_number": "基本施策２－（２）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-2",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-2",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（３）「健やかな暮らしと安心を支える充実した医療提供体制の確保」",
+      "policy_number": "基本施策２－（３）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-3",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-3",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（４）「あらゆるリスクに対応する安全・安心な島づくり」",
+      "policy_number": "基本施策２－（４）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-4",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-4",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（５）「高齢者・障害者等を支える福祉サービスとセーフティネットの充実」",
+      "policy_number": "基本施策２－（５）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-5",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-5",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（６）「多様性を尊重する共助・共創社会の実現」",
+      "policy_number": "基本施策２－（６）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-6",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-6",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（７）「安全・安心・快適に暮らせる生活基盤の充実・強化」",
+      "policy_number": "基本施策２－（７）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-7",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-7",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（８）「離島・過疎地域における安全・安心の確保と魅力ある生活環境の創出」",
+      "policy_number": "基本施策２－（８）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-8",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-8",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策２－（９）「米軍基地から派生する諸問題及び戦後処理問題の解決」",
+      "policy_number": "基本施策２－（９）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-2-9",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-2-9",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（１）「県民所得の着実な向上につながる企業の「稼ぐ力」の強化」",
+      "policy_number": "基本施策３－（１）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-1",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-1",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（２）「世界から選ばれる持続可能な観光地の形成と沖縄観光の変革」",
+      "policy_number": "基本施策３－（２）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-2",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-2",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（３）「デジタル社会を支える情報通信関連産業の高度化・高付加価値化」",
+      "policy_number": "基本施策３－（３）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-3",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-3",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（４）「アジアのダイナミズムを取り込む国際物流拠点の形成と臨空・臨港型産業の集積」",
+      "policy_number": "基本施策３－（４）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-4",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-4",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（５）「科学技術イノベーションの創出と次世代を担う持続可能な産業の振興」",
+      "policy_number": "基本施策３－（５）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-5",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-5",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（６）「沖縄の優位性や潜在力を生かした新たな産業の創出」",
+      "policy_number": "基本施策３－（６）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-6",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-6",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（７）「亜熱帯海洋性気候を生かした持続可能な農林水産業の振興」",
+      "policy_number": "基本施策３－（７）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-7",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-7",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（８）「地域を支える第2次産業と県産品の振興」",
+      "policy_number": "基本施策３－（８）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-8",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-8",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（９）「世界にはばたき躍動する「スポーツアイランド沖縄」の形成」",
+      "policy_number": "基本施策３－（９）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-9",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-9",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（１０）「島々の資源・魅力を生かし、潜在力を引き出す産業振興」",
+      "policy_number": "基本施策３－（１０）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-10",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-10",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（１１）「誰もが安心して働ける環境づくりと多様な人材の活躍促進」",
+      "policy_number": "基本施策３－（１１）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-11",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-11",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（１２）「持続可能な発展と県民生活を支える社会基盤の高度化及びネットワークの形成」",
+      "policy_number": "基本施策３－（１２）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-12",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-12",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策３－（１３）「駐留軍用地跡地の有効利用の推進」",
+      "policy_number": "基本施策３－（１３）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-3-13",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-3-13",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策４－（１）「アジア・太平洋地域の平和構築に貢献する地域協力外交の展開」",
+      "policy_number": "基本施策４－（１）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-4-1",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-4-1",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策４－（２）「沖縄を結び目とするグローバルな交流ネットワークの形成」",
+      "policy_number": "基本施策４－（２）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-4-2",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-4-2",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策４－（３）「世界の島しょ地域等との国際協力活動と国際的課題への貢献」",
+      "policy_number": "基本施策４－（３）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-4-3",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-4-3",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策４－（４）「離島を核とする交流の活性化と関係人口の創出」",
+      "policy_number": "基本施策４－（４）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-4-4",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-4-4",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策５－（１）「多様な学びの享受に向けた環境づくり」",
+      "policy_number": "基本施策５－（１）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-5-1",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-5-1",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策５－（２）「「生きる力」を育む学校教育の充実」",
+      "policy_number": "基本施策５－（２）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-5-2",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-5-2",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策５－（３）「多様な能力を育て、力強く未来を拓く人づくり」",
+      "policy_number": "基本施策５－（３）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-5-3",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-5-3",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策５－（４）「人口減少に対応し、地域社会を支える人づくりと人材の確保」",
+      "policy_number": "基本施策５－（４）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-5-4",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-5-4",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    },
+    {
+      "official_title": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画） 基本施策５－（５）「新たな価値を創造し、産業を牽引する人づくりと人材の確保」",
+      "policy_number": "基本施策５－（５）",
+      "project_id": "jp-local-470007-project-2022-basic-measure-5-5",
+      "selection_basis": "基本計画が印字する36の基本施策を全件登録した。主要指標が基本施策ごとに1件設定され、成果指標が配下の施策ごとに設定される公式の構造に対応する単位である。",
+      "series_id": "jp-local-470007-project-series-basic-measure-5-5",
+      "source_ids": [
+        "src-okinawa-prefecture-basic-plan-2022",
+        "src-okinawa-prefecture-basic-plan-reference-2022",
+        "src-okinawa-prefecture-midterm-appendix-2025"
+      ]
+    }
+  ]
+}
