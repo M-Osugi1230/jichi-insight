@@ -1,0 +1,106 @@
+[
+ {
+  "as_of": "2026-12-08",
+  "assembly_id": "jp-local-450006-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-450006-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（五十音順・会派別・委員会別・選挙区別）が公式サイトで公開されている。議員定数は14選挙区39人（県議会公式「選挙区と議員の数」）。対象会期（令和8年2月・9月定例会）時点の現員は35人（欠員4人）で、両定例会の賛否一覧表に会派別議員名簿が併記されている。任期は2023-04-30〜2027-04-29。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "賛否一覧表の会派別議員名簿による構成は、宮崎県議会自由民主党24人（議長・外山衛を含む。賛否一覧表の印字は表決に加わらない議長を除く23人）、公明党宮崎県議団4人、県民連合立憲3人、日本共産党宮崎県議会議員団1人、無所属の会1人、チームひむか未来への風1人、自民党同志会1人の計35人。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会（総務政策・厚生・商工建設・環境農林水産・文教警察企業の5委員会）、議会運営委員会、特別委員会（令和8年度は地域交通対策・AI活用推進対策の2委員会と決算特別委員会）の構成が公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに「議案・請願の採決結果」（件名と議決結果の概要）と会議録巻末の「議案議決件名一覧表」が公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "「議案・請願の賛否一覧表」が定例会ごとにPDFで公開され、会派単位の賛否（○賛成・×反対・欠欠席・退退席・去除斥）が印字されている。請願欄の賛否は委員会審査結果に対する賛否である。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別の賛否は公表されていない（議長は表決に加わらないため賛否一覧表に掲載がない）。個別議員の退席・欠席・反対は賛否一覧表の注記に限って印字される場合があり、本登録では会派の賛否に付随する注記として証拠パケットに記録した。議員別賛否の復元はしていない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派に月額10万円×所属議員数、議員に月額20万円が交付され（宮崎県政務活動費の交付に関する条例）、令和7年度の収支報告書が会派分8単位・議員分38単位の全公開単位で公式サイトに公開されている。本登録では全単位について内訳合計＝支出額、交付額−支出額＝残余の検算を行った。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書には政務活動報告書及び領収書等の写しが添付され、令和7年度分は各単位のPDF（その1〜）として公式サイトで公開されている。あわせて議長に提出された収支報告書等は議会事務局総務課で誰でも閲覧できる。",
+    "source_url": null
+   },
+   {
+    "availability": "not_published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "常任委員会・特別委員会は県内外の調査を行うが、視察単位の報告書の一覧公表は公式サイト上で確認できなかった。特別委員会の調査結果は本会議で報告され会議録に収録される（令和8年2月定例会で南海トラフ対策・外国人材確保・雇用対策の両特別委員長が報告）。議員派遣は本会議で議決される（令和8年9月定例会では都道府県議会議員研究交流大会への派遣）。視察の個別登録は対象外とした。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "本会議の会議録が定例会ごとにフルバージョンPDFで公式サイトに公開されており、採決の方法（起立・簡易）も含めて記録されている。委員会会議録も公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議の録画配信・インターネット中継が公式サイトで提供されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願は「議案・請願の採決結果」と賛否一覧表に含まれて公表される。令和8年2月定例会では請願1件が不採択、令和8年9月定例会では請願2件がいずれも採択となった。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "miyazaki-pref-assembly-roster",
+   "miyazaki-pref-assembly-districts",
+   "miyazaki-pref-assembly-feb-results",
+   "miyazaki-pref-assembly-sep-results",
+   "miyazaki-pref-assembly-feb-faction-votes",
+   "miyazaki-pref-assembly-sep-faction-votes",
+   "miyazaki-pref-assembly-seimu-index",
+   "miyazaki-pref-assembly-committees-standing",
+   "miyazaki-pref-assembly-committees-special"
+  ]
+ }
+]
