@@ -1,0 +1,83 @@
+{
+  "issue": 1361,
+  "municipality_id": "jp-local-450006",
+  "municipality_key": "miyazaki-prefecture",
+  "population": {
+    "description": "宮崎県総合計画2023アクションプラン（令和5年度～令和8年度）の5プログラムと、その配下16政策に設定された指標73件の母集団。指標は計画書の指標一覧・目安値資料・令和7年度政策評価報告の3資料で全件突合した。プログラムⅡ政策1「希望ある未来への挑戦」には指標の設定がない。",
+    "fiscal_year": 2023,
+    "project_count": 5,
+    "source_ids": [
+      "src-miyazaki-prefecture-comprehensive-plan-top",
+      "src-miyazaki-prefecture-action-plan-2023",
+      "src-miyazaki-prefecture-action-plan-guide-2023",
+      "src-miyazaki-prefecture-action-plan-evaluation-2026"
+    ]
+  },
+  "review_status": "reviewed",
+  "scope": "pilot",
+  "selection_rule": {
+    "description": "登録単位は公式評価の公表単位に一致させる（検証基準 docs/VERIFICATION_CRITERIA.md）。外部評価がプログラム単位で公表されるため5プログラムを全件プロジェクトとして登録し、指標73件を全件KPIとして登録した。フェリー利用者数・貨物輸送量は計画書の指標一覧では2行に分かれるが、目安値・評価の枠組みでは1項目（通し番号15）のため1件のKPIとした。分野別施策は計画書が数値目標を部門別計画等に委ねているため登録対象外とした。"
+  },
+  "selections": [
+    {
+      "official_title": "宮崎県総合計画2023 アクションプラン プログラムⅠ コロナ禍・物価高騰等からの宮崎再生",
+      "policy_number": "プログラムⅠ",
+      "project_id": "jp-local-450006-project-2023-programme-1",
+      "selection_basis": "宮崎県総合計画審議会の外部評価が公表される単位（プログラム）を全件登録した。",
+      "series_id": "jp-local-450006-project-series-programme-1",
+      "source_ids": [
+        "src-miyazaki-prefecture-action-plan-2023",
+        "src-miyazaki-prefecture-action-plan-guide-2023",
+        "src-miyazaki-prefecture-action-plan-evaluation-2026"
+      ]
+    },
+    {
+      "official_title": "宮崎県総合計画2023 アクションプラン プログラムⅡ 希望ある未来への飛躍に向けた基盤づくり",
+      "policy_number": "プログラムⅡ",
+      "project_id": "jp-local-450006-project-2023-programme-2",
+      "selection_basis": "宮崎県総合計画審議会の外部評価が公表される単位（プログラム）を全件登録した。",
+      "series_id": "jp-local-450006-project-series-programme-2",
+      "source_ids": [
+        "src-miyazaki-prefecture-action-plan-2023",
+        "src-miyazaki-prefecture-action-plan-guide-2023",
+        "src-miyazaki-prefecture-action-plan-evaluation-2026"
+      ]
+    },
+    {
+      "official_title": "宮崎県総合計画2023 アクションプラン プログラムⅢ 「みやざき」の未来を創る人材の育成・活躍",
+      "policy_number": "プログラムⅢ",
+      "project_id": "jp-local-450006-project-2023-programme-3",
+      "selection_basis": "宮崎県総合計画審議会の外部評価が公表される単位（プログラム）を全件登録した。",
+      "series_id": "jp-local-450006-project-series-programme-3",
+      "source_ids": [
+        "src-miyazaki-prefecture-action-plan-2023",
+        "src-miyazaki-prefecture-action-plan-guide-2023",
+        "src-miyazaki-prefecture-action-plan-evaluation-2026"
+      ]
+    },
+    {
+      "official_title": "宮崎県総合計画2023 アクションプラン プログラムⅣ 社会減ゼロへの挑戦",
+      "policy_number": "プログラムⅣ",
+      "project_id": "jp-local-450006-project-2023-programme-4",
+      "selection_basis": "宮崎県総合計画審議会の外部評価が公表される単位（プログラム）を全件登録した。",
+      "series_id": "jp-local-450006-project-series-programme-4",
+      "source_ids": [
+        "src-miyazaki-prefecture-action-plan-2023",
+        "src-miyazaki-prefecture-action-plan-guide-2023",
+        "src-miyazaki-prefecture-action-plan-evaluation-2026"
+      ]
+    },
+    {
+      "official_title": "宮崎県総合計画2023 アクションプラン プログラムⅤ 力強い産業の創出・地域経済の活性化",
+      "policy_number": "プログラムⅤ",
+      "project_id": "jp-local-450006-project-2023-programme-5",
+      "selection_basis": "宮崎県総合計画審議会の外部評価が公表される単位（プログラム）を全件登録した。",
+      "series_id": "jp-local-450006-project-series-programme-5",
+      "source_ids": [
+        "src-miyazaki-prefecture-action-plan-2023",
+        "src-miyazaki-prefecture-action-plan-guide-2023",
+        "src-miyazaki-prefecture-action-plan-evaluation-2026"
+      ]
+    }
+  ]
+}
