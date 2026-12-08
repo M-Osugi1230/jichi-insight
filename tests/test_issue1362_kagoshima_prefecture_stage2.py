@@ -105,6 +105,29 @@ EXPECTED = [
      "持続可能な行財政運営", "finance", 4),
 ]
 
+# Governor promise ids linked to each pillar at stage 3
+# (Issue #1362), in the same plan order as EXPECTED. The
+# price-rise support promise (promise-001) has no
+# corresponding pillar and stays unlinked.
+_GOV = "jp-local-460001-executive-2024-07-28-promise-"
+EXPECTED_PROMISE_LINKS = [
+    [],
+    [_GOV + "007"],
+    [],
+    [],
+    [_GOV + "009", _GOV + "011"],
+    [],
+    [],
+    [_GOV + "006"],
+    [_GOV + "010", _GOV + "011"],
+    [_GOV + "002"],
+    [_GOV + "003"],
+    [_GOV + "004"],
+    [_GOV + "005"],
+    [_GOV + "008"],
+    [],
+]
+
 
 def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -233,8 +256,8 @@ def test_projects_register_all_15_pillars() -> None:
         # Departments are set per individual plan/project, not per
         # pillar.
         assert p["responsible_department"] is None
-        # Promise links are registered at stage 3 (Issue #1362).
-        assert p["related_promise_ids"] == []
+        # Promise links were registered at stage 3 (Issue #1362).
+        assert p["related_promise_ids"] == EXPECTED_PROMISE_LINKS[i]
         assert "施策体系" in p["purpose"]
         assert "中項目" in p["purpose"]
 

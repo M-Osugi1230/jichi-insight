@@ -402,8 +402,8 @@ def test_review_and_term_connection() -> None:
 
 def test_bulletin_source_record_points_at_official_wayback_capture() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.110.0"
-    assert len(catalog["records"]) == 492
+    assert catalog["version"] == "0.111.0"
+    assert len(catalog["records"]) == 494
     by_id = {record["id"]: record for record in catalog["records"]}
     bulletin = by_id[BULLETIN_ID]
     assert bulletin["url"] == BULLETIN_URL
@@ -417,8 +417,8 @@ def test_bulletin_source_record_points_at_official_wayback_capture() -> None:
 
 def test_shared_ledger_totals() -> None:
     promises = load_json("data/entities/executives/promises.json")
-    assert len(promises) == 977
+    assert len(promises) == 1002
     packets = load_json("data/entities/executives/promise_evidence_packets.json")
-    assert len(packets) == 977
+    assert len(packets) == 1002
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 77
+    assert len(reviews) == 79
