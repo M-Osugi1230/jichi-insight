@@ -1,0 +1,105 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-roster-term",
+     "naha-city-assembly-roster"
+    ],
+    "statement": "那覇市議会議員の任期は2025年8月4日から2029年8月3日までで、条例定数40人・現員40人である。議長は坂井浩二、副議長は大城わかこ（いずれも2025年8月12日選出）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-roster-factions"
+    ],
+    "statement": "会派構成は会派別名簿（令和8年10月29日更新）により8会派36人と無所属4人の合計40人である。なは自民・無所属の会9人、公明党7人、立憲民主・社大・ニライ6人、日本共産党5人、那覇ぬちぐくる3人、無所属クラブ2人、みんなの協働！2人、うない・にぬふぁ2人。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-committees",
+     "naha-city-assembly-overview",
+     "naha-city-assembly-results-2026-02"
+    ],
+    "statement": "常任委員会は予算決算・総務・都市建設環境・教育福祉・厚生経済の5委員会で、ほかに議会運営委員会がある。琉球泡盛文化の継承発展に関する条例制定に関する特別委員会は令和8年2月定例会の決議案第3号により設置された。"
+   },
+   {
+    "decision": "accepted",
+    "field": "sessions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-schedule-2026-02",
+     "naha-city-assembly-schedule-2026-09",
+     "naha-city-assembly-results-2026-02",
+     "naha-city-assembly-results-2026-09"
+    ],
+    "statement": "対象会期は令和8年2月那覇市議会定例会（2026年2月9日から3月17日）と令和8年9月那覇市議会定例会（2026年9月1日から10月6日）の2定例会で、議案等は合計156件（2月79件・9月77件）を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "settlement_fy2025",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-results-2026-09",
+     "naha-city-assembly-results-pdf-2026-09"
+    ],
+    "statement": "令和7年度（FY2025）決算は、9月定例会の認定第1号から第8号（一般会計・病院事業債管理・介護保険・国民健康保険・後期高齢者医療・母子父子寡婦福祉資金貸付事業・土地区画整理事業・市街地再開発事業の各特別会計）が全件2026年10月6日に認定され、議案第83号（水道事業会計）・第84号（下水道事業会計）も同日に原案可決及び認定とされた。不認定・継続審査の決算はない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "member_votes",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-member-votes-2026-02",
+     "naha-city-assembly-member-votes-2026-09"
+    ],
+    "statement": "議員別賛否は「議案（全会一致を除く）に対する議員の賛否一覧」が会期ごとに公表され、本段階の対象会期では合計10件（2月4件・9月6件）が掲載された。掲載案件は印字の賛成者数・反対者数と抽出集計が全件一致した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_method",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-rules",
+     "naha-city-assembly-minutes"
+    ],
+    "statement": "表決方法は那覇市議会会議規則第70条が起立又は挙手（第1項）、記名又は無記名の投票（第2項）、電子表決システム（第3項）を定めるが、個別案件の方法は会議録検索システムの本文テキストを取得できず突合できなかったため、賛否公表案件10件は method=unknown とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "election_bulletin_ordinance",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-election-bulletin-ordinance"
+    ],
+    "statement": "段階3の open question への回答: 那覇市長選挙の選挙公報の発行根拠は「那覇市選挙公報の発行に関する条例」（平成23年12月27日条例第40号）であり、第1条は公職選挙法第172条の2の規定に基づくことを明示し、第2条は市選挙管理委員会が選挙ごとに1回選挙公報を発行しなければならないとする。市の議会関係例規集（3-3）で条文全文を確認した。"
+   }
+  ],
+  "id": "evidence-jp-local-472018-assembly-2025",
+  "open_questions": [
+   "会議録との突合による表決方法の確定（賛否公表案件10件の method は unknown のまま。Issue #706 で追跡）。",
+   "陳情第67号・第69号は令和8年9月定例会の議決結果・請願陳情一覧のいずれにも現れなかった。付託の有無と所在は未確認。",
+   "議員別賛否一覧の対象範囲に陳情の議決が含まれるかは会議録で未確認（本段階では決定した陳情17件を全会一致として登録）。",
+   "議員名簿・賛否一覧では議席28番の氏名が「山田マドカ」、委員会名簿・会派別名簿では「上原マドカ」と表記される。同一人物とみられるが、表記の使い分けの理由は未確認。本段階の議員別賛否には賛否一覧の印字どおり「山田マドカ」を用いた。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-472018-assembly-2025",
+  "subject_type": "assembly"
+ }
+]

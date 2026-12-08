@@ -1,0 +1,92 @@
+[
+ {
+  "as_of": "2026-12-09",
+  "assembly_id": "jp-local-472018-assembly-2025",
+  "confidence": "high",
+  "id": "jp-local-472018-disclosure-assembly",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "市は「議案（全会一致を除く）に対する議員の賛否一覧」を会期ごとに公表し、議員40人全員の賛成・反対・退場・欠席・議長（採決に加わらない）の別と、出席・表決総数・賛成者数・反対者数を印字する。本段階の対象2会期では合計10件が掲載され、印字集計と抽出の一致を全件確認した。表決方法は会議録との突合ができなかったため method=unknown とし、#706 で追跡する。全会一致の案件は議員別賛否が公表されず、復元しない。",
+    "source_url": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/010/952/r0802sanpiitiran.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否は市が直接公表していないため、公表された議員別賛否を会派構成（2月会期は令和8年3月1日現在の政務活動費一覧表の注記、9月会期は令和8年10月29日更新の会派別名簿）で集計した。対象10件×9会派（無所属を含む）で90件を登録した。",
+    "source_url": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/010/952/r0802sanpiitiran.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議席番号順の議員名簿が公表され、議員の氏名・住所・電話番号・生年月日・当選回数が掲載される。任期は2025年8月4日から2029年8月3日。",
+    "source_url": "https://www.city.naha.okinawa.jp/sigikai/giin/1005312/1005313.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派別名簿が公表され、会派ごとの所属議員と役員（代表者・幹事長・会計責任者・政務調査会長等）が掲載される。令和8年10月29日更新時点で8会派36人と無所属4人。",
+    "source_url": "https://www.city.naha.okinawa.jp/sigikai/giin/1005324/1005325.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "所属委員会委員名簿が公表され、常任委員会（予算決算・総務・都市建設環境・教育福祉・厚生経済）と議会運営委員会の委員長・副委員長・委員が掲載される。",
+    "source_url": "https://www.city.naha.okinawa.jp/sigikai/giin/1005324/1005326.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "会議録検索システム（http://naha.gijiroku.com/kaigiroku/）で平成7年5月以降の本会議録・委員会記録が検索・閲覧できる。本段階では賛否表との突合を試みたが本文テキストを取得できず、表決方法の判定には使えなかった。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "議案等の議決結果ページと上程案件処理結果PDFで、全上程案件の事件番号・件名・議決年月日・議決結果が公表される。本段階では令和8年2月定例会79件・9月定例会77件を登録した。請願・陳情は別途、請願・陳情一覧で付託月日・委員会・議決結果が公表される。",
+    "source_url": "https://www.city.naha.okinawa.jp/sigikai/teireikai/1005547/1010930/1010952.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は那覇市議会政務活動費の交付に関する条例（平成13年条例第3号）に基づき、交付会派または交付議員に対し議員1人月額90,000円を半期ごとに交付する。令和7年度は交付会派1・交付議員44人の合計45単位の収支報告書一覧表（交付額・10区分の使途別金額・支出合計・充当額・残額）が公表され、全単位で内訳合計と支出合計の一致を確認した。",
+    "source_url": "https://www.city.naha.okinawa.jp/sigikai/kokai/1005906/1012226.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "各交付単位の収支報告書PDFが政務活動費ページからオンラインで公表されている（スキャン画像形式）。領収書等の証拠書類の添付範囲はテキスト抽出では確認できていない。",
+    "source_url": "https://www.city.naha.okinawa.jp/sigikai/kokai/1005906/1012226.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "行政視察報告書ページで年度別に委員会視察・会派視察の報告書PDFが公表され、視察期間・視察先・参加議員・調査事項が記載される。費用は報告書に記載がなく未公表。本段階では令和7年度4件・令和8年度3件を登録した。",
+    "source_url": "https://www.city.naha.okinawa.jp/sigikai/kokai/1005912.html"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "naha-city-assembly-member-votes-2026-02",
+   "naha-city-assembly-member-votes-2026-09",
+   "naha-city-assembly-roster-term",
+   "naha-city-assembly-roster-factions",
+   "naha-city-assembly-committees",
+   "naha-city-assembly-minutes",
+   "naha-city-assembly-results-2026-02",
+   "naha-city-assembly-expenses-2025",
+   "naha-city-assembly-inspections"
+  ]
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "inspections_fy2025",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-inspections",
+     "naha-city-assembly-inspection-fy2025-soumu",
+     "naha-city-assembly-inspection-fy2025-toshiken",
+     "naha-city-assembly-inspection-fy2025-kyouiku",
+     "naha-city-assembly-inspection-fy2025-kousei"
+    ],
+    "statement": "行政視察報告書ページに公表された令和7年度の常任委員会視察4件（総務・都市建設環境・教育福祉・厚生経済）を登録した。各報告書は視察期間・視察先・参加議員・調査事項を記載するが、費用は公表されていないため cost_status=not_published とした。"
+   },
+   {
+    "decision": "accepted",
+    "field": "inspections_fy2026",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-inspections",
+     "naha-city-assembly-inspection-fy2026-giun",
+     "naha-city-assembly-inspection-fy2026-jimin",
+     "naha-city-assembly-inspection-fy2026-musyozoku"
+    ],
+    "statement": "令和8年度の視察3件（議会運営委員会、会派なは自民・無所属の会、会派無所属クラブ）を登録した。なは自民・無所属の会の視察は台湾（花蓮市・台北市）への海外視察である。いずれも費用は公表されていない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "participants",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-inspection-fy2025-kousei"
+    ],
+    "statement": "参加者は報告書に記載された議員のみを登録し、随行した議会事務局職員は含めていない。厚生経済常任委員会視察では報告書に体調不良による不参加と明記された2人（外間有里・湧川朝渉）を参加者から除いた。"
+   }
+  ],
+  "id": "evidence-jp-local-472018-assembly-2025-inspections",
+  "open_questions": [
+   "視察費用（旅費総額・1人あたり）は報告書に記載がなく未公表。決算資料等での裏付けは未実施。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-472018-assembly-2025",
+  "subject_type": "inspection_trip"
+ }
+]
