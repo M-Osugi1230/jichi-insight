@@ -136,3 +136,81 @@ assembly's official results.
   not be located; the search is likewise
   no_stable_primary_source_found with no nonexistence
   claim, re-checked at stage 3.
+
+## Stage 2: the prefectural action plan (Issue #1361)
+
+Stage 2 registers the Miyazaki Prefecture Comprehensive Plan
+2023 action plan (FY2023-FY2026) itself, in
+`projects.json`, `project_kpis.json` and
+`project_evidence_packets.json`, with the source catalogues
+`data/catalog/miyazaki_prefecture_project_sources.json` and
+`data/catalog/miyazaki_prefecture_priority_project_selection.json`.
+
+- Registration unit: the programme. The plan's action plan is
+  organised into five programmes and 16 policies, and the
+  external evaluation of the prefecture's policy evaluation
+  (the Comprehensive Plan Council's A-D grades) is published
+  per programme, with no published grade per policy. Following
+  the verification criteria (the registration unit matches the
+  unit at which official evaluations are published), the five
+  programmes are registered as projects; the 16 policies and
+  their priority items / implementation contents are
+  enumerated in full in each project's purpose, and every KPI
+  names its policy. Programme II policy 1 ("a challenge
+  towards a hopeful future") has no indicators, as the
+  evaluation report itself notes.
+- KPIs: all 73 indicators are registered. Names, baselines,
+  guide values, targets, actuals (FY2023-FY2025) and the
+  prefecture's internal evaluation categories were
+  cross-checked across three primary sources: the plan book's
+  indicator list, the original guide-value document (the KPI
+  basis document, FY2023 edition) and the FY2025 policy
+  evaluation report (the council's answer of 20 August 2026).
+  The registered baselines and guides follow the evaluation
+  framework (mostly FY2022 values); the plan book's
+  current-value column shows drafting-time values (mostly
+  FY2021) and differs for many indicators, which is recorded
+  in each KPI's definition. Where statistical revisions
+  changed a baseline or guide after the original setting
+  (prefectural GDP, economic growth rate, labour productivity,
+  food-industry value added, ferry and other guide revisions
+  printed with arrows in the evaluation report), the history
+  is recorded in the KPI definitions. One baseline is printed
+  as "-" by the prefecture (the IT-engineer examination
+  passers, a scheme started in FY2023) and is registered as
+  null / not_published. The ferry passenger and ferry freight
+  indicators are listed on two lines in the plan book's
+  indicator list but form a single numbered item (No. 15) in
+  the guide-value and evaluation framework, so they are
+  registered as one KPI. The internal evaluation distribution
+  of the registered KPIs (achieved 24, mostly achieved 14,
+  partially achieved 11, not achieved 24 across the two lowest
+  prefectural categories 7 + 17) matches the prefecture's
+  published aggregate exactly. The site's assessment values
+  are a mapping of the prefecture's own five categories
+  (achieved / on track / mostly on track / somewhat
+  insufficient / insufficient), attributed to the prefecture
+  and the council in each record.
+- Official evaluation: each programme carries the council's
+  external evaluation (FY2025 round: I = B, II = B, III = C,
+  IV = C, V = A) with its summary text, attributed to the
+  Miyazaki Prefecture Comprehensive Plan Council.
+- Budgets: the action plan publishes no programme-level budget
+  totals, so each project's budget record is null with a note;
+  no amounts were synthesised.
+- Out of scope (boundary): the sectoral measures (organised
+  as people-building, livelihood-building and
+  industry-building) carry no numerical targets in this plan —
+  the plan book itself states that their concrete development
+  and numerical targets are set out in the respective sectoral
+  plans — so they are not registered, as recorded in the
+  evidence packets. The long-term vision layer and the Phase 9
+  target-statement records (543 statements) are untouched.
+- Successor plan: the long-term vision was revised in June
+  2026, but the next action plan is still being drafted (it
+  was an agenda item at the 3rd council meeting of 4 August
+  2026) and is unpublished as of this registration, so the
+  current action plan is registered and the successor's
+  status is recorded in the evidence packets and the source
+  catalogue. FY2026 is the action plan's final year; its
+  actuals and final evaluation are not yet published.
