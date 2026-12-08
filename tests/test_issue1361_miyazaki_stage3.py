@@ -107,9 +107,9 @@ def test_terms_register_no_manifesto_sources_promises_or_reviews() -> None:
     # The shared-ledger totals below include the Kagoshima stage-3
     # registrations merged after this test was written (Issue #1362).
     promises = load_json("data/entities/executives/promises.json")
-    assert len(promises) == 1002
+    assert len(promises) == 1018
     reviews = load_json("data/entities/executives/manifesto_reviews.json")
-    assert len(reviews) == 79
+    assert len(reviews) == 81
     for term_id in (PREFECTURE_TERM_ID, CITY_TERM_ID):
         assert [
             record for record in promises if record["executive_term_id"] == term_id
