@@ -52,6 +52,22 @@ const readingLevels = [
 
 const featuredPaths = [
   {
+    code: "42", area: "長崎県・長崎市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "長崎県総合計画 みんなの未来図2030と長崎市第五次総合計画。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["長崎県", "長崎市", "計画・財政・議会"],
+    href: "/municipalities/nagasaki-prefecture", action: "長崎クラスターを見る",
+  },
+  {
+    code: "44", area: "大分県・大分市", status: "段階1〜4 Reviewed",
+    tone: "verified" as const,
+    title: "安心・元気・未来創造ビジョン2024と未来へつなぐ おおいたビジョン2034。",
+    text: "登録済みの政策体系、当初予算・決算、重点事業と議会の公開範囲を確認します。",
+    facts: ["大分県", "大分市", "計画・財政・議会"],
+    href: "/municipalities/oita-prefecture", action: "大分クラスターを見る",
+  },
+  {
     code: "35", area: "山口県・山口市", status: "段階1〜4 Reviewed",
     tone: "verified" as const,
     title: "やまぐち未来維新プランと第二次山口市総合計画。",
