@@ -1,0 +1,91 @@
+[
+ {
+  "as_of": "2026-12-08",
+  "assembly_id": "jp-local-452017-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-452017-disclosure-assembly",
+  "items": [
+   {
+    "availability": "not_published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別の賛否は公表されていない。市議会だよりは賛否が分かれた議案について会派別の賛否のみを公表する。本段階の対象会期では議員別賛否のある議案は0件であり、議員別賛否は復元しない。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/8/6/7/7/_/______2026-3__.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市議会だよりの「賛否が分かれた議案（会派別）」で、賛否が分かれた議案についてのみ会派別の賛成（○）・反対（×）が公表される（議長・鈴木一成（前新会）は表決に加わらない旨の注記あり）。本段階では令和8年第1回定例会10件・第4回定例会23件・第5回臨時会7件の計40件について、印字どおり会派別表決を登録した。会派別の賛成・反対の人数は公表されていないため人数欄は null とした。表決方法は会議録と突合できなかったため全件 method=unknown とした（#706で追跡）。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/fs/9/0/2/8/7/6/_/______2026-9_____.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（五十音順・会派別・座席表）を公式公表。定数40人・現員40人。議長は鈴木一成（前新会）、副議長は図師勝幸（新政みやざき）。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/parliament/list/"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派一覧表（令和8年7月1日現在）により14会派：前新会6人・令政会6人・公明党6人・立憲・社民の会4人・同志会4人・政友会3人・市政同志会2人・新政みやざき2人・国民民主党2人・日本共産党1人・日本維新の会1人・みやざき創成会1人・未来新政会1人・NEXT宮崎1人。令和8年3月時点は12会派（立憲・国民・社民の会6人等）であり、補欠選挙（2026年1月25日）と会派異動により年度途中で構成が変わっている。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/8/7/1/8/7/_/______R8.7.1___.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会は総務財政・文教民生・建設企業・市民経済の4委員会、ほかに議会運営委員会と特別委員会（まちなか活性化、子どもの権利に関する、災害対策、公共施設あり方検討、決算審査）がある（市政概要 令和8年版・議会編）。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/parliament/information/outline.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録は宮崎市議会会議録検索システム（DBSR）で公表される。本段階の確認時点では同システムが HTTP 429 を返し、テキスト取得経路でも取得できなかったため、賛否表（会派別）と会議録の突合による表決方法の判定はできず、全件 method=unknown とした（#706で追跡）。",
+    "source_url": "https://www.city.miyazaki.miyazaki.dbsr.jp/index.php/"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "市議会公式「議決結果」ページで会期ごとに議案番号・件名・議決年月日・結果を公表。令和8年第1回定例会109件（委員会提出4件・議員提出4件・市長提出90件・諮問3件・報告8件）、第4回定例会77件（委員会提出1件・議員提出5件・市長提出42件・諮問4件・報告24件・請願1件）、第5回臨時会16件（令和7年度決算）を登録した。第4回定例会に提出された令和7年度決算16件は継続審査となり第5回臨時会で全件認定されたため、臨時会側に登録した。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/parliament/result/460.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派に対し所属議員1人月額80,000円を交付（4月・10月の2半期交付）。市は令和7年度の会派別一覧表（交付額・返納額・6科目の内訳・支出合計、令和8年6月1日付）と会派ごとの収支報告書等をオンライン公表しており、公開単位に一致させて会派別12件を登録した。令和7年度は交付総額37,600,000円・支出総額29,823,223円・返納総額7,776,777円で、全会派で検算が一致した。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/parliament/information/activitycosts/411858.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "会派ごとの収支報告書等（領収書等の写しを含む）が政務活動費ページでオンライン公表されている（掲載期間は提出締切日から5年間）。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/parliament/information/activitycosts/411858.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会行政視察について、参加者・費用を含む独立報告書の公表は確認できない。市政概要には行政視察旅費の予算額と視察来訪都市の実績が記載されるにとどまる。",
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/parliament/"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "miyazaki-city-assembly-top",
+   "miyazaki-city-assembly-roster-factions",
+   "miyazaki-city-assembly-overview",
+   "miyazaki-city-assembly-dayori-2026-03",
+   "miyazaki-city-assembly-dayori-2026-09",
+   "miyazaki-city-assembly-minutes",
+   "miyazaki-city-assembly-expenses-2025",
+   "miyazaki-city-assembly-expenses-summary-2025"
+  ]
+ }
+]
