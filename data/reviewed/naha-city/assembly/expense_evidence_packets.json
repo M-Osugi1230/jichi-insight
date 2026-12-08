@@ -1,0 +1,56 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "units",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-expenses-2025",
+     "naha-city-assembly-expenses-summary-2025"
+    ],
+    "statement": "令和7年度政務活動費の交付単位は、収支報告書一覧表（令和8年6月30日現在）のとおり交付会派1（日本共産党）と交付議員44人（現職35人・令和7年8月退職9人）の合計45単位で、公式公開単位と一致させて登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "reconciliation",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-expenses-summary-2025"
+    ],
+    "statement": "全45単位で科目別内訳（10区分）の合計が支出合計と一致し、交付額・支出合計・充当額の列合計が一覧表の印字合計（交付額42,840,000円、支出合計36,059,035円、充当額34,601,038円）と一致した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "spent_definition",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-expenses-summary-2025",
+     "naha-city-assembly-expenses-ordinance"
+    ],
+    "statement": "那覇市の制度では、支出合計が交付額を上回る単位（20単位）では超過分は議員の自己負担となり、公式の残額は「交付額−充当額（充当額は支出合計と交付額の小さい方）」で計算される。本段階では spent_yen に一覧表の支出合計をそのまま登録し、returned_yen は印字の残額を用いたため、汎用の「交付額−支出額＝残額」の恒等式は自己負担のある単位では成立しない（各単位で returned_yen == granted_yen − min(spent_yen, granted_yen) は全件成立）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "grant_amounts",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "naha-city-assembly-expenses-ordinance",
+     "naha-city-assembly-expenses-summary-2025"
+    ],
+    "statement": "交付額は条例第3条の月額90,000円×所属議員数で、日本共産党の5,760,000円は令和7年4月から7月の6人分（月額90,000円×6人×4月）と8月から翌年3月の5人分（同×5人×8月）の合計と一致する。令和7年8月就任の議員は720,000円、令和7年8月退職の議員は360,000円が交付された。"
+   }
+  ],
+  "id": "evidence-jp-local-472018-assembly-2025-political-activity-expenses-fy2025",
+  "open_questions": [
+   "個別の収支報告書PDFはスキャン画像のため、領収書等の証拠書類の添付範囲はテキストでは確認できていない。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-472018-assembly-2025",
+  "subject_type": "political_activity_expense"
+ }
+]
