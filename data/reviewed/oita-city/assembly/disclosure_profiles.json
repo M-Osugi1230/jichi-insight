@@ -1,0 +1,92 @@
+[
+ {
+  "as_of": "2026-12-08",
+  "assembly_id": "jp-local-442011-assembly-2025",
+  "confidence": "high",
+  "id": "jp-local-442011-disclosure-assembly",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議員別賛否は「賛否が分かれたもの」についてのみ、市議会だよりの賛否一覧表で公表される（○賛成・×反対。議長は採決に加わらないため斜線、退席者はー、欠席者は欠と表示）。全員一致等の議案は議員別表が公表されない。本段階の対象2会期では、令和8年第1回定例会13件と第3回定例会7件（議案6件・請願1件）に議員別賛否がある。会議録と突合し、分かれた議案はいずれも起立採決であったため method=standing とした。",
+    "source_url": "https://www.city.oita.oita.jp/o187/shigikai/shigikaidayori/documents/209.pdf"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "市は会派別の賛否集計値を公表していない。本データセットでは議員別賛否が公表された20件について、議員別賛否から集計して登録した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿（議席順・会派付き、令和7年11月21日現在）を公式公表。定数44人・現員43人（議席3番は欠員）。議長は田島寛信（自由民主党）、副議長は国宗浩（公明党）。",
+    "source_url": "https://www.city.oita.oita.jp/o185/shigikai/shokai/documents/gikaimeibo.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議員名簿および賛否一覧表に各議員の所属会派を明記。自由民主党13人・ネットワークみらい10人・新市民クラブ7人・公明党6人・地域政党おおいた2人・日本共産党2人・Oita市民クラブ2人・無所属1人。",
+    "source_url": "https://www.city.oita.oita.jp/o185/shigikai/shokai/documents/gikaimeibo.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会は総務・厚生・文教・建設・経済環境の5委員会、ほかに議会運営委員会と特別委員会3つ（子ども育成・若者活躍推進、まちづくり推進、観光振興対策）がある。",
+    "source_url": "https://www.city.oita.oita.jp/o186/shigikai/gikainoshikumi/1341816655038.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "meeting_minutes",
+    "note": "会議録は大分市議会会議録検索システムで公表。本段階では令和8年第1回定例会第8号（2026年3月26日）、第3回定例会第5号（同年9月15日）・第6号（同年9月28日）の本会議録と賛否表・議決結果を突合し、賛否が分かれた議案は一括の起立採決、その他は異議なしによる議決であることを確認した。第3回定例会の議案は9月15日（議第79〜100号・議第104号）と9月28日（議第101〜103号）に分かれて議決された。",
+    "source_url": "https://www.kensakusystem.jp/oita/index.html"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "proposals_and_results",
+    "note": "市議会だよりの議決結果と会議録の議決結果で各会期の議案番号・件名・議決結果を公表。令和8年第1回定例会63件（議案56件・報告1件・請願/陳情6件）と第3回定例会31件（議案26件・請願/陳情5件）を登録した。令和7年度決算（議第101〜103号）は全て認定された。",
+    "source_url": "https://www.city.oita.oita.jp/o187/shigikai/shigikaidayori/documents/211.pdf"
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "political_activity_expense_reports",
+    "note": "制度は会派（所属議員1人の場合を含む）へ議員1人当たり月額10万円を交付（大分市議会政務活動費の交付に関する条例）。市は執行状況ページで令和7年度の議会全体の集計（交付済額51,800,000円・支出合計38,378,848円・返還金13,421,152円、科目別内訳あり）を公表しているが、会派別の金額はオンラインで公表されていないため、会派別の金額レコードは作成しない（集計値と検算は証拠パケットに記録）。",
+    "source_url": "https://www.city.oita.oita.jp/o185/shigikai/semukatsudohi/02sikkou.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "faction",
+    "item": "political_activity_expense_receipts",
+    "note": "会派別の収支報告書・会計帳簿・領収書その他の証拠書類の写しは大分市議会事務局で閲覧できる（5年間分、閲覧に関する規程）が、オンラインでは公表されていない。",
+    "source_url": "https://www.city.oita.oita.jp/o185/shigikai/semukatsudohi/29zimin.html"
+   },
+   {
+    "availability": "not_published",
+    "granularity": "assembly",
+    "item": "inspection_trip_reports",
+    "note": "委員会行政視察について、参加者・費用を含む独立報告書の公表は確認できない。市議会だよりでは委員会の審査・活動が叙述されるにとどまる。",
+    "source_url": "https://www.city.oita.oita.jp/o187/shigikai/shigikaidayori/documents/211.pdf"
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "oita-city-assembly-top",
+   "oita-city-assembly-roster",
+   "oita-city-assembly-term",
+   "oita-city-assembly-dayori-209",
+   "oita-city-assembly-dayori-211",
+   "oita-city-assembly-minutes",
+   "oita-city-assembly-expenses",
+   "oita-city-assembly-expenses-status",
+   "oita-city-assembly-expenses-viewing"
+  ]
+ }
+]
