@@ -2907,6 +2907,7 @@
       "official_election_result_page",
       "official_site_search",
       "official_document_archive",
+      "candidate_publication_search",
       "general_web_search"
     ],
     "result_status": "no_stable_primary_source_found",
@@ -2916,10 +2917,10 @@
       "miyazaki-pref-governor-election-2022-tally"
     ],
     "nonexistence_claim": false,
-    "review_note": "2022年12月25日執行の宮崎県知事選挙について、段階1（2026年12月8日）に県選挙管理委員会の公式ページ群、県公式サイト、Wayback Machine、一般Web検索および選挙情報サイトを探索したが、選挙公報の安定した原典（選管公式現存／公式URLのWayback保存／保存記録のダイジェストと一致する複写）は特定できなかった。知事選挙の選挙公報は公職選挙法第167条により発行が義務付けられており、発行自体は確実であるため、公報が存在しないとは主張しない（nonexistence_claim は false）。よって result_status は no_stable_primary_source_found とし、term の manifesto_source_ids は空のままとする。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "review_note": "2022年12月25日執行の宮崎県知事選挙について、段階1（2026年12月8日）に続き、段階3（Issue #1361）で同日に再確認した。県選挙管理委員会の公式ページ群、県公式サイト、公式文書アーカイブ、Wayback Machine、WARP／NDLサーチ、一般Web検索および選挙ドットコム等の選挙情報サイトを探索したが、選挙公報の安定した原典（選管公式現存／公式URLのWayback保存／保存記録のダイジェストと一致する複写）は特定できなかった。知事選挙の選挙公報は公職選挙法第167条により発行が義務付けられており、発行自体は確実であるため、公報が存在しないとは主張しない（nonexistence_claim は false）。よって result_status は no_stable_primary_source_found のままとし、term の manifesto_source_ids は空のままとする。紙資料等のオフライン経路は本探索の範囲外として残る。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
     "next_actions": [
-      "段階3（Issue #1361）で県選管公式現存・Wayback保存・複写の所在を再確認する",
-      "公報の所在が判明した場合は、原典性を確認のうえ出典を登録し term へ接続する"
+      "選管・図書館等の紙資料または公式アーカイブで公報の所在が判明した場合は、原典性を確認のうえ出典を登録し term へ接続する",
+      "公式URLまたは検証可能な複写が新たに公開された場合は、段階3の結論を更新する"
     ],
     "review_status": "reviewed",
     "confidence": "high"
@@ -2932,6 +2933,7 @@
       "official_election_result_page",
       "official_site_search",
       "official_document_archive",
+      "candidate_publication_search",
       "general_web_search"
     ],
     "result_status": "no_stable_primary_source_found",
@@ -2940,10 +2942,11 @@
       "miyazaki-city-mayor-term-expiry-list"
     ],
     "nonexistence_claim": false,
-    "review_note": "2026年1月25日執行の宮崎市長選挙について、段階1（2026年12月8日）に市選挙管理委員会の公式ページ群、市公式サイト、一般Web検索および選挙情報サイトを探索したが、2026年市長選挙の選挙公報は特定できなかった。市公式サイトには平成30年（2018年）執行の市長選挙の選挙公報が現存し、市が市長選挙の公報を発行する制度自体は確認できるが、2026年分は特定できなかった。発行の有無自体は未確定であり、公報が存在しないとは主張しない（nonexistence_claim は false）。よって result_status は no_stable_primary_source_found とし、term の manifesto_source_ids は空のままとする。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "review_note": "2026年1月25日執行の宮崎市長選挙について、段階1（2026年12月8日）に続き、段階3（Issue #1361）で同日に再確認した。市選挙管理委員会の公式ページ群、市公式サイト、公式文書アーカイブ、Wayback Machine、WARP／NDLサーチ、一般Web検索および選挙ドットコム等の選挙情報サイトを探索したが、2026年市長選挙の選挙公報は特定できなかった。市公式サイトには平成30年（2018年）執行の市長選挙の選挙公報が現存し、市が市長選挙の公報を発行する制度自体は確認できるが、2026年分は特定できなかった。あわせて市選挙管理委員会の確定集計も再探索したがオンラインでは特定できなかったため、得票は引き続き登録しない。発行の有無自体は未確定であり、公報が存在しないとは主張しない（nonexistence_claim は false）。よって result_status は no_stable_primary_source_found のままとし、term の manifesto_source_ids は空のままとする。紙資料等のオフライン経路は本探索の範囲外として残る。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
     "next_actions": [
-      "段階3（Issue #1361）で市選管公式現存・Wayback保存・複写の所在を再確認する",
-      "公報の所在が判明した場合は、原典性を確認のうえ出典を登録し term へ接続する"
+      "選管・図書館等の紙資料または公式アーカイブで公報の所在が判明した場合は、原典性を確認のうえ出典を登録し term へ接続する",
+      "市選挙管理委員会の確定集計が新たに公開された場合は、得票を検算のうえ登録し term の証拠パケットを更新する",
+      "公式URLまたは検証可能な複写が新たに公開された場合は、段階3の結論を更新する"
     ],
     "review_status": "reviewed",
     "confidence": "high"
