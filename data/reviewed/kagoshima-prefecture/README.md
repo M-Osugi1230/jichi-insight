@@ -312,3 +312,90 @@ clusters (most recently Nagasaki and Oita, PRs #1355 and
 The review and promotion judgement rests on the owner's
 2026-11-15 delegation to Muse and is not recorded as the
 owner's own review.
+
+## Stage 4 (assembly registration)
+
+Stage 4 (Issue #1362) registers the Kagoshima Prefectural
+Assembly (`assembly/`, sources in
+`../catalog/kagoshima_prefecture_assembly_sources.json`):
+
+- The assembly of the 2023-04-30 to 2027-04-29 term: 51
+  seats. The faction composition changed between the two
+  registered sessions. At the 1st regular session the
+  published roster in the official position tables lists the
+  Liberal Democratic Party with 32 members plus the chair
+  (Hidaka Shigeru, LDP, who does not vote), the Kenmin
+  Rengo 7, Komeito 3, the Communist Party 1 and six
+  independent members — 50 members in office, one seat
+  vacant. Before the 3rd regular session the independent
+  Inubushi Hiroyuki joined the LDP (his one-person faction
+  was dissolved in July 2026), giving the LDP 33 plus the
+  chair, the Kenmin Rengo 7, Komeito 3, the Communist
+  Party 1 and five independents. The assembly record
+  carries the later composition (LDP 34 including the
+  chair); both compositions are documented in the assembly
+  evidence packet and in each session's faction votes.
+  Eight committees are registered (five standing
+  committees, the steering committee, and the budget and
+  settlement special committees).
+- Two sessions of Reiwa 8: the 1st regular session
+  (2026-02-20 to 2026-03-27) and the 3rd regular session
+  (2026-09-11 to 2026-10-09). 101 proposals in total: in
+  session 1, governor's Bills 1–63, special dispositions
+  Sen 1–2 and member Bills Gi 1–3, plus three petitions
+  decided in plenary; in session 3, governor's Bills
+  86–99, Consultation 1, eleven petitions decided in
+  plenary and four committee-submitted opinion statements
+  (the official opinion documents carry no proposal
+  numbers, so they are registered with proposal_number
+  「意見書」, following the Shizuoka Prefecture precedent).
+- 98 votes with 923 faction votes. The assembly publishes
+  only faction-level positions, in its "positions on bills
+  etc." （表決態度） tables; member-level votes are not
+  published and are not reconstructed, so vote totals are
+  null and the faction records carry positions only. The
+  tables do not state the voting method, and the plenary
+  minutes are held in an external minutes-search system
+  (pref.kagoshima.dbsr.jp) that rate-limited this
+  registration (HTTP 429), so the method is registered as
+  unknown for every vote and the minutes collation is
+  tracked under Issue #706 — the same treatment as the
+  Yamaguchi Prefectural Assembly. Member Bills Gi 1–3 do
+  not appear in the published position tables, so their
+  votes carry no faction positions. For petitions, the
+  printed positions are the factions' positions on the
+  committee's reported result, as printed. Bill 22 (the
+  FY2026 general-account initial budget, passed in its
+  original form on 2026-03-25) is linked to the stage-1
+  fiscal records.
+- The FY2025 settlements (Bills 88, 92 and 97) were
+  referred to the settlement special committee, which
+  reviewed them in the intersession period (2026-10-15 to
+  2026-10-26); as of 2026-12-08 no plenary decision has
+  been published, so they are registered as pending with
+  no vote records and are not recorded as certified.
+  Their outcome is tracked under Issue #706. Petitions
+  under continuing committee review (105 items in
+  session 3) are not individually registered; only
+  petitions decided in plenary are.
+- Political activity expenses for FY2025: the grant is
+  paid to factions (including one-member factions) at
+  JPY 300,000 per member per month; all ten recipient
+  units' reports are registered from the official
+  compiled report PDF (grants total JPY 181,500,000;
+  spending JPY 177,463,867; remainders JPY 19,229,317).
+  Every report's arithmetic was verified (the category
+  amounts sum to the spending total, and grant plus
+  interest plus supplements minus spending equals the
+  printed remainder; the LDP report's spending exceeds
+  its grant because it includes JPY 15,126,106 of
+  supplements and JPY 29,935 of interest, as printed).
+  The report copies are published online as scanned
+  PDFs; the supporting documents and receipts are
+  available for in-person inspection only.
+- No official publication of member inspection-trip
+  reports or costs was found, so inspection trips are
+  registered as an empty list with the limitation
+  recorded (the Yamaguchi precedent). Four member
+  dispatches were approved in session 3 but carry no
+  published reports or costs.
