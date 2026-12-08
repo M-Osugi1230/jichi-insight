@@ -62,5 +62,27 @@
     "review_status": "reviewed",
     "subject_id": "jp-local-452017-fiscal-2024-total-expenditure",
     "subject_type": "fiscal_record"
+  },
+  {
+    "claims": [
+      {
+        "decision": "accepted",
+        "field": "amount_yen",
+        "location_note": "市公式『令和8年度当初予算案の概要』の市税内訳表。",
+        "review_note": "市税の内訳8区分の合計が印字額と一致することを検算した。議決（2026年3月13日「原案可決」）は登録済みの総額レコードで確認済みである。",
+        "source_ids": [
+          "miyazaki-budget-2026",
+          "miyazaki-budget-2026-book"
+        ],
+        "statement": "2026年度当初予算の一般会計市税は59,916,000千円。"
+      }
+    ],
+    "id": "evidence-miyazaki-city-2026-local-tax",
+    "open_questions": [
+      "補正予算による変更は当初予算の記録とは別に扱う。"
+    ],
+    "review_status": "reviewed",
+    "subject_id": "jp-local-452017-fiscal-2026-local-tax",
+    "subject_type": "fiscal_record"
   }
 ]

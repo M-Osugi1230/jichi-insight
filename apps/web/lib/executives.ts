@@ -164,6 +164,8 @@ const municipalityIdToKey = {
   "jp-local-422010": "nagasaki-city",
   "jp-local-460001": "kagoshima-prefecture",
   "jp-local-462012": "kagoshima-city",
+  "jp-local-450006": "miyazaki-prefecture",
+  "jp-local-452017": "miyazaki-city",
   "jp-local-322016": "matsue-city",
   "jp-local-240001": "mie-prefecture",
   "jp-local-242012": "tsu-city",

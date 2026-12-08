@@ -41,16 +41,18 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 489
-    assert len({record["id"] for record in catalog["records"]}) == 489
+    assert len(catalog["records"]) == 492
+    assert len({record["id"] for record in catalog["records"]}) == 492
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 100
+    assert len(terms) == 102
     assert {term["municipality_id"] for term in terms} == {
+        "jp-local-450006",
+        "jp-local-452017",
         "jp-local-350001",
         "jp-local-352039",
         "jp-local-410000",
@@ -771,6 +773,19 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # terms (長の任期等).
         "jp-local-460001": "2028-07-27",
         "jp-local-462012": "2028-12-22",
+        # Miyazaki cluster stage 1 (Issue #1361): the
+        # governor's expiry (2027-01-20) is printed directly
+        # in the prefectural election commission's official
+        # term-expiry list (as of 2026-01-01). The mayor's
+        # expiry (2030-02-05) is a construction: no official
+        # document prints the second term's expiry, so it
+        # follows the four-year term from the start
+        # (2026-02-06), which itself follows Article 259's
+        # proviso after the first term's printed expiry
+        # (2026-02-05) in the same list. Both constructions
+        # are recorded in the evidence packets.
+        "jp-local-450006": "2027-01-20",
+        "jp-local-452017": "2030-02-05",
         # Nara cluster stage 1 (Issue #1303): the governor's term
         # end (2027-05-02) is stated directly in the federation of
         # prefectural election commissions' governor list
@@ -1017,6 +1032,19 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # terms (長の任期等).
         "jp-local-460001": "2024-07-28",
         "jp-local-462012": "2024-12-23",
+        # Miyazaki cluster stage 1 (Issue #1361): the
+        # governor's start (2023-01-21) is a construction
+        # under Article 259 as the day after the previous
+        # term's expiry (2023-01-20) in the term chain; no
+        # official document printing the start day itself
+        # was located, and the construction is recorded in
+        # the evidence packet. The mayor's start
+        # (2026-02-06) follows the same proviso after the
+        # first term's expiry (2026-02-05), printed directly
+        # in the prefectural election commission's
+        # term-expiry list.
+        "jp-local-450006": "2023-01-21",
+        "jp-local-452017": "2026-02-06",
         # Yamaguchi cluster stage 1 (Issue #1332): the
         # governor's start (2026-02-23) is printed directly as
         # the term's first day in the prefectural election

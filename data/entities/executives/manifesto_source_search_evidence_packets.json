@@ -4226,5 +4226,90 @@
       "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-miyazaki-pref-2022",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-miyazaki-pref-2022",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県選管の任期満了一覧、知事選挙の確定開票結果を確認し、あわせて県選管の公式ページ群、県公式サイト、Wayback Machine、一般Web検索および選挙情報サイトを探索した。",
+        "source_ids": [
+          "miyazaki-pref-governor-term-expiry-list",
+          "miyazaki-pref-governor-election-2022-tally"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報の安定した原典（選管公式現存／公式URLのWayback保存／保存記録のダイジェストと一致する複写）は特定できなかった。知事選挙の選挙公報は公職選挙法第167条により発行が義務付けられており、発行自体は確実であるため、存在しないとは判定しない。",
+        "source_ids": [
+          "miyazaki-pref-governor-term-expiry-list",
+          "miyazaki-pref-governor-election-2022-tally"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "公報の原典を特定できなかったことを記録する。"
+      },
+      {
+        "field": "result_status",
+        "statement": "公報の原典を特定できなかったため、result_status を no_stable_primary_source_found とした。公約の抽出は公報の所在が判明した後に行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "miyazaki-pref-governor-term-expiry-list",
+          "miyazaki-pref-governor-election-2022-tally"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報の原典（選管公式現存・Wayback保存・検証可能な複写）の所在が未確定である。段階3で再確認する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-miyazaki-city-2026",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-miyazaki-city-2026",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県選管の任期満了一覧を確認し、あわせて市選管の公式ページ群、市公式サイト、一般Web検索および選挙情報サイトを探索した。市公式サイトには2018年執行の市長選挙の選挙公報が現存することを確認した。",
+        "source_ids": [
+          "miyazaki-city-mayor-term-expiry-list"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "2026年市長選挙の選挙公報は特定できなかった。市が市長選挙の公報を発行する制度自体は2018年分の現存で確認できるが、2026年分の発行の有無は未確定であり、存在しないとは判定しない。",
+        "source_ids": [
+          "miyazaki-city-mayor-term-expiry-list"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "公報を特定できなかったことを記録する。"
+      },
+      {
+        "field": "result_status",
+        "statement": "公報を特定できなかったため、result_status を no_stable_primary_source_found とした。公約の抽出は公報の所在が判明した後に行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "miyazaki-city-mayor-term-expiry-list"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "2026年市長選挙の選挙公報の発行の有無と原典の所在が未確定である。段階3で再確認する。"
+    ],
+    "review_status": "reviewed"
   }
 ]

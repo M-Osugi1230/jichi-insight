@@ -116,7 +116,7 @@ def test_miyazaki_sources_match_the_reviewed_package():
 
 def test_miyazaki_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -182,7 +182,7 @@ def test_miyazaki_fiscal_records_match_budget_and_settlement_sources():
 
 def test_miyazaki_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -192,6 +192,7 @@ def test_miyazaki_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-452017-fiscal-2026-total-expenditure",
+        "jp-local-452017-fiscal-2026-local-tax",
         "jp-local-452017-fiscal-2024-total-revenue",
         "jp-local-452017-fiscal-2024-total-expenditure",
     }
@@ -332,6 +333,8 @@ def test_miyazaki_finance_sources_are_reviewed():
         "miyazaki-city-fiscal-situation-collection-fy2022",
         "miyazaki-city-fiscal-situation-collection-fy2023",
         "miyazaki-city-fiscal-situation-collection-fy2024",
+        # Issue #1361 stage-1 city tax source.
+        "miyazaki-budget-2026-book",
     }
     for record in finance["records"]:
         assert record["municipality_key"] == "miyazaki-city"
