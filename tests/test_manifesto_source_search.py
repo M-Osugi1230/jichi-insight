@@ -33,7 +33,7 @@ def test_manifesto_source_search_fixture_is_registered_and_linked():
 def test_manifesto_source_searches_match_contract_and_safety_boundary():
     searches = load("data/entities/executives/manifesto_source_searches.json")
 
-    assert len(searches) == 97
+    assert len(searches) == 99
     assert {search["executive_term_id"] for search in searches} == {
         "jp-local-350001-executive-2026-02-23",
         "jp-local-352039-executive-2025-11-13",
@@ -43,6 +43,8 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-442011-executive-2023-04-23",
         "jp-local-420000-executive-2026-03-02",
         "jp-local-422010-executive-2023-04-26",
+        "jp-local-460001-executive-2024-07-28",
+        "jp-local-462012-executive-2024-12-23",
         "jp-local-450006-executive-2023-01-21",
         "jp-local-452017-executive-2026-02-06",
         "jp-local-200000-executive-2026-09-01",
@@ -145,7 +147,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         for search in searches
         if search["result_status"] == "no_stable_primary_source_found"
     ]
-    # Forty-seven searches have registered a primary source (Fukuoka
+    # Forty-eight searches have registered a primary source (Fukuoka
     # Prefecture, Fukuoka City, Kitakyushu City, Aichi Prefecture,
     # Nagoya City, Sapporo City, Hokkaido, Osaka Prefecture, Osaka
     # City, Kanagawa Prefecture, Yokohama City, Kawasaki City,
@@ -159,7 +161,8 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # Yamagata Prefecture, Aomori Prefecture, Iwate Prefecture,
     # Takamatsu City, Kochi Prefecture, Tokushima
     # Prefecture, Tokushima City, Matsuyama City, Ehime
-    # Prefecture, Ibaraki Prefecture and Nagano City,
+    # Prefecture, Ibaraki Prefecture, Nagano City and Kagoshima
+    # City,
     # each closed by its
     # official election bulletin (the Sendai, Shizuoka City,
     # Hiroshima City, Kumamoto City, Takamatsu City and Nagano
@@ -260,6 +263,22 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # ordinance, and neither such an ordinance nor an issuance
     # record could be confirmed, so the issuance itself is
     # unconfirmed; the full search is re-run at stage 3) and
+    # Kagoshima Prefecture
+    # (the 2024 bulletin could not be located as an official
+    # online publication in the prefectural election
+    # commission's 2024 election pages, the prefectural site,
+    # general web search, election-information sites or the
+    # Wayback Machine capture index of the commission's
+    # results pages, and only the 2020 gubernatorial bulletin
+    # was found on an election site, so whether a paper
+    # bulletin was issued is unconfirmed; the governor's
+    # manifesto text carried in the prefecture's official
+    # plan-overview document is the stage-3 candidate); in all
+    # twenty-two cases no verifiable
+    # candidate publication was found, so their terms register no
+    # manifesto source. The safety invariant still applies to any
+    # record that reports no source: it must not claim found sources.
+    assert len(missing) == 22
     # Miyazaki Prefecture
     # (the 2022 bulletin is issued by law, but no stable primary
     # source — the election commission's official copy, a Wayback
@@ -270,11 +289,6 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
     # bulletin, so the city does issue mayoral bulletins, but the
     # 2026 bulletin could not be located and its issuance is
     # unconfirmed; the full search is re-run at stage 3); in all
-    # twenty-one cases no verifiable
-    # candidate publication was found, so their terms register no
-    # manifesto source. The safety invariant still applies to any
-    # record that reports no source: it must not claim found sources.
-    assert len(missing) == 21
     assert {search["executive_term_id"] for search in missing} == {
         "jp-local-032018-executive-2023-09-02",
         "jp-local-022012-executive-2023-06-04",
@@ -295,6 +309,7 @@ def test_manifesto_source_searches_match_contract_and_safety_boundary():
         "jp-local-412015-executive-2025-10-23",
         "jp-local-442011-executive-2023-04-23",
         "jp-local-422010-executive-2023-04-26",
+        "jp-local-460001-executive-2024-07-28",
         "jp-local-450006-executive-2023-01-21",
         "jp-local-452017-executive-2026-02-06",
     }

@@ -2837,6 +2837,64 @@
     "confidence": "high"
   },
   {
+    "id": "manifesto-source-search-kagoshima-pref-2024",
+    "executive_term_id": "jp-local-460001-executive-2024-07-28",
+    "searched_at": "2026-12-08",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "no_stable_primary_source_found",
+    "manifesto_source_ids_found": [],
+    "checked_source_ids": [
+      "kagoshima-pref-governor-profile",
+      "kagoshima-pref-governor-election-2024-results",
+      "kagoshima-pref-governor-election-2024-tally",
+      "kagoshima-pref-governor-term-expiry",
+      "kagoshima-pref-governor-election-2024-notice"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2024年7月7日執行の鹿児島県知事選挙の選挙公報について、段階1（2026年12月8日）に県選挙管理委員会の2024年選挙ページ群、県公式サイト、一般Web検索、選挙情報サイト（選挙ドットコム）および Wayback Machine の保存索引（県選管の選挙結果ページ配下）を探索したが、選挙公報の公式オンライン公表は特定できなかった。県選管の2024年選挙ページ群は開票・投票の速報資料のみを掲載し、選挙ドットコムで確認できたのは2020年知事選挙の公報のみである。選挙公報が発行されなかったとは判定しない（nonexistence_claim は false）。なお、知事のマニフェスト「みんなでつくる『鹿児島の今と未来』」の本文は県公式「県計画等の概要」に収録されており、知事室のマニフェストページも公表されているため、段階3ではこれらを公約資料の候補として扱う。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "段階3で県公式「県計画等の概要」収録のマニフェスト本文と知事室マニフェストページを公約資料として確認する",
+      "選挙公報の公式所在が判明した場合は、原典性を確認のうえ出典を登録し term へ接続する"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
+    "id": "manifesto-source-search-kagoshima-city-2024",
+    "executive_term_id": "jp-local-462012-executive-2024-12-23",
+    "searched_at": "2026-12-08",
+    "search_scopes": [
+      "official_election_result_page",
+      "official_site_search",
+      "official_document_archive",
+      "general_web_search"
+    ],
+    "result_status": "source_registered",
+    "manifesto_source_ids_found": [
+      "kagoshima-city-mayor-election-2024-bulletin"
+    ],
+    "checked_source_ids": [
+      "kagoshima-city-mayor-profile",
+      "kagoshima-city-mayor-election-2024-results",
+      "kagoshima-city-mayor-election-2024-tally",
+      "kagoshima-pref-mayor-term-list",
+      "kagoshima-city-mayor-election-2024-bulletin"
+    ],
+    "nonexistence_claim": false,
+    "review_note": "2024年11月24日執行の鹿児島市長選挙の選挙公報は、市選挙管理委員会が公式結果ページで「候補者の資料（市長選挙）」の名称でPDFを公表している。取得した公報（全4ページ、1,212,632バイト、SHA-256: afb186e45cbf0126eaff58cd5561174dd38a1d40e92669e28a8057b9c779da3d）は標題「令和6年11月24日執行 鹿児島市長選挙 選挙公報 鹿児島市選挙管理委員会（この選挙公報は、候補者から提出された原稿をそのまま写真にとり印刷したものです。）」を印字し、候補者2名の欄を掲載する。よって result_status を source_registered とし、term の manifesto_source_ids へ接続した。公約の抽出・登録は段階3（Issue #1362）で行う。候補者の詳細な政策資料が存在しないとは判定しない（nonexistence_claim は false）。本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。",
+    "next_actions": [
+      "段階3で下鶴隆央候補の欄から公約を抽出・登録する",
+      "公約の進捗評価が公式に公表されれば progress_state を見直す"
+    ],
+    "review_status": "reviewed",
+    "confidence": "high"
+  },
+  {
     "id": "manifesto-source-search-miyazaki-pref-2022",
     "executive_term_id": "jp-local-450006-executive-2023-01-21",
     "searched_at": "2026-12-08",

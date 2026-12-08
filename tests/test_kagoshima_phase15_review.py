@@ -122,7 +122,7 @@ def test_kagoshima_sources_match_the_reviewed_package():
 
 def test_kagoshima_fiscal_records_match_budget_and_settlement_sources():
     records = load(REVIEWED / "fiscal_records.json")
-    assert len(records) == 3
+    assert len(records) == 4
     for record in records:
         assert record["confidence"] == "high"
         assert record["review_status"] == "reviewed"
@@ -187,7 +187,7 @@ def test_kagoshima_fiscal_records_match_budget_and_settlement_sources():
 
 def test_kagoshima_evidence_packets_confirm_fiscal_claims():
     packets = load(REVIEWED / "evidence_packets.json")
-    assert len(packets) == 3
+    assert len(packets) == 4
     amounts = set()
     for packet in packets:
         assert packet["review_status"] == "reviewed"
@@ -197,6 +197,7 @@ def test_kagoshima_evidence_packets_confirm_fiscal_claims():
             amounts.add(packet["subject_id"])
     assert amounts == {
         "jp-local-462012-fiscal-2026-total-expenditure",
+        "jp-local-462012-fiscal-2026-local-tax",
         "jp-local-462012-fiscal-2024-total-revenue",
         "jp-local-462012-fiscal-2024-total-expenditure",
     }
@@ -331,6 +332,8 @@ def test_kagoshima_finance_sources_are_reviewed():
         "kagoshima-city-fiscal-situation-collection-fy2022",
         "kagoshima-city-fiscal-situation-collection-fy2023",
         "kagoshima-city-fiscal-situation-collection-fy2024",
+        "kagoshima-city-budget-2026-outline",
+        "kagoshima-city-tax-budget-fy2026",
     }
     for record in finance["records"]:
         assert record["municipality_key"] == "kagoshima-city"

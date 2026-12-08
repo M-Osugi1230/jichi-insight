@@ -5618,6 +5618,113 @@
     "review_status": "reviewed"
   },
   {
+    "id": "evidence-kagoshima-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-460001-executive-2024-07-28",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "鹿児島県の現職知事が塩田康一（2期目）であることを県公式の知事プロフィールで確認した。プロフィールは「令和2年7月 鹿児島県知事就任」と印字する。",
+        "source_ids": [
+          "kagoshima-pref-governor-profile"
+        ],
+        "location_note": "県公式「知事プロフィール」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2024年7月7日に執行された鹿児島県知事選挙であり、塩田康一が337,357票で当選した。総務省の選挙結果調で、米丸麻希子180,608票・樋之口里花53,317票をあわせて照合し、候補者別得票の合計571,282票が有効投票数と一致することを検算した（無効投票3,567票、投票総数574,849票、持帰り等16票、投票者数574,865人、当日有権者数1,284,427人、投票率44.76%）。県選挙管理委員会の確定開票速報の県計とも一致する。",
+        "source_ids": [
+          "kagoshima-pref-governor-election-2024-results",
+          "kagoshima-pref-governor-election-2024-tally"
+        ],
+        "location_note": "総務省「選挙結果調」、県選管「確定開票速報」。",
+        "decision": "accepted",
+        "review_note": "総務省の確定資料と県選管の確定速報の2系統で、得票の合計と有効投票数が一致することを検算した。段階0の確定値（337,357票）とも一致した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2024年7月28日である。この日付を直接印字する公式資料は特定できておらず、開始日は構成値である。県公報令和6年6月20日号外の選挙管理委員会告示第15号は、2024年7月7日の知事選挙が「令和6年7月27日に任期満了となることにより執行される」選挙であること（1期目の満了日が2024年7月27日）を印字する。任期満了による選挙が満了前に行われた場合、公職選挙法第259条ただし書により現職は満了日まで在職し、新任期はその翌日から起算されるため、開始日は2024年7月28日となる。満了日の直接印字（2028年7月27日）から4年を遡る起算とも一致する。",
+        "source_ids": [
+          "kagoshima-pref-governor-election-2024-notice",
+          "kagoshima-pref-governor-term-expiry"
+        ],
+        "location_note": "県公報号外の選挙管理委員会告示第15号、および県選管「任期満了日・選挙期日等一覧」。",
+        "decision": "accepted",
+        "review_note": "開始日は直接印字ではなく、1期目満了日の公式印字と公選法第259条ただし書からの構成であることを明記する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2028年7月27日である。県選挙管理委員会の「任期満了日・選挙期日等一覧」が「鹿児島県知事 令和10年7月27日」と直接印字する。開始日2024年7月28日から4年の起算とも一致する。",
+        "source_ids": [
+          "kagoshima-pref-governor-term-expiry"
+        ],
+        "location_note": "県選管「任期満了日・選挙期日等一覧」。",
+        "decision": "accepted",
+        "review_note": "満了日は県選管公式一覧の直接印字で確定した。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2024年7月28日）を直接印字する公式資料（当選告示等）は特定できておらず、開始日は構成値のまま保持する。",
+      "2024年知事選挙の選挙公報の公式オンライン所在は特定できなかった（探索レコード参照）。知事の政策資料は、県公式「県計画等の概要」に収録されたマニフェスト本文と知事室のマニフェストページが段階3の候補である。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-kagoshima-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-462012-executive-2024-12-23",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "鹿児島市の現職市長が下鶴隆央（2期目）であることを市公式の市長プロフィールで確認した。プロフィールは令和6年12月の2期目就任を印字し、県公式「長の任期等」も当選回数2と印字する。",
+        "source_ids": [
+          "kagoshima-city-mayor-profile",
+          "kagoshima-pref-mayor-term-list"
+        ],
+        "location_note": "市公式「市長プロフィール」、および県公式「長の任期等」の鹿児島市行。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と2期目であることを保持する。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2024年11月24日に執行された鹿児島市長選挙であり、しもづる隆央（下鶴隆央）が109,408票で当選した。市選挙管理委員会の開票結果（最終確定）で、桂田みち子21,278票をあわせて照合し、候補者別得票の合計130,686票が有効投票数と一致することを検算した（無効投票2,344票、持帰り7票、按分切捨て0票、不受理0票、投票者総数133,037人、当日有権者数488,917人、投票率27.21%。有効投票・無効投票・持帰りの合計も投票者総数と一致する）。候補者名は開票資料の表記である。",
+        "source_ids": [
+          "kagoshima-city-mayor-election-2024-tally",
+          "kagoshima-city-mayor-election-2024-results"
+        ],
+        "location_note": "市選管「開票結果（最終確定）」、および結果ページ（投票結果資料への導線）。",
+        "decision": "accepted",
+        "review_note": "市選管の確定集計で得票の合計と有効投票数が一致することを検算した。段階0の報道値（109,408票）は市選管の確定集計と一致した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2024年12月23日である。県公式「長の任期等」（令和8年9月1日現在）が鹿児島市の行に任期開始「令和6年12月23日」を直接印字する。",
+        "source_ids": [
+          "kagoshima-pref-mayor-term-list"
+        ],
+        "location_note": "県公式「長の任期等」の鹿児島市行。",
+        "decision": "accepted",
+        "review_note": "開始日は県公式一覧の直接印字で確定した（連鎖構成ではない）。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2028年12月22日である。県公式「長の任期等」が鹿児島市の行に任期終了「令和10年12月22日」を直接印字する。開始日2024年12月23日から4年の起算とも一致する。",
+        "source_ids": [
+          "kagoshima-pref-mayor-term-list"
+        ],
+        "location_note": "県公式「長の任期等」の鹿児島市行。",
+        "decision": "accepted",
+        "review_note": "満了日は県公式一覧の直接印字で確定した。"
+      }
+    ],
+    "open_questions": [
+      "次回市長選挙は任期満了に伴い2028年12月22日までに執行される見込みであり、日程は未定である。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
     "id": "evidence-miyazaki-pref-current-governor-term",
     "subject_type": "executive_term",
     "subject_id": "jp-local-450006-executive-2023-01-21",

@@ -22,6 +22,28 @@
   },
   {
     "account_type": "general",
+    "amount_yen": 94945272000,
+    "confidence": "high",
+    "fiscal_year": 2026,
+    "id": "jp-local-462012-fiscal-2026-local-tax",
+    "metric": "local_tax",
+    "metric_label": "一般会計市税",
+    "municipality_id": "jp-local-462012",
+    "note": "鹿児島市総務局税務部市民税課『令和8年度市税当初予算』に市税の合計94,945,272千円（調定見込額96,703,817千円、計上率98.18%）が印字され、財政課『令和8年度当初予算の概要』の歳入表でも市税94,945,272千円（構成比31.1%）と印字され、同資料の一般会計合計304,837,000千円は登録済みの当初予算総額レコードと一致する。同一議案（定第195号議案『令和8年度鹿児島市一般会計予算』）であり、議決は登録済みレコードで確認済みの2026年3月19日『原案可決（賛成多数）』と同一である。市税の税目別内訳は本段階では登録しない。公表精度は千円単位のため千円精度のまま記録する。",
+    "period_end": "2027-03-31",
+    "period_start": "2026-04-01",
+    "review_status": "reviewed",
+    "sources": [
+      "kagoshima-city-tax-budget-fy2026",
+      "kagoshima-city-budget-2026-outline"
+    ],
+    "stage": "initial_budget",
+    "unit": "yen",
+    "value": null,
+    "value_status": "available"
+  },
+  {
+    "account_type": "general",
     "amount_yen": 306759735000,
     "confidence": "high",
     "fiscal_year": 2024,
