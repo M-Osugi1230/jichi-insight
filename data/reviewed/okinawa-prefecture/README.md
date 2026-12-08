@@ -217,3 +217,99 @@ bulletins registered at stage 1.
   2026-11-15 delegation to Muse and are not recorded as the
   owner's own reviews. Registry totals after stage 3: 1,018
   promises and 81 manifesto reviews.
+
+## Stage 4: prefectural assembly (2026-12-09)
+
+Stage 4 (Issue #1376) registers the Okinawa Prefectural Assembly
+(`assembly/`, sources in
+`../catalog/okinawa_prefecture_assembly_sources.json`):
+
+- The assembly of the 2024-06-25 to 2028-06-24 term: 48 seats
+  under the prefectural seat-apportionment ordinance. The faction
+  composition changed during the target period: at the February
+  2026 session 6 factions and 46 members in office (LDP /
+  Independents 21, Tida Peace Network 7, CDP / Independents 7,
+  Komeito 4, JCP Okinawa Prefectural Assembly Group 4, Okinawa
+  Social Mass Party 3; 2 vacancies), and after the September 2026
+  by-elections and a faction split, at the November 2026 session
+  7 factions and 48 members (LDP / Independents 23, Tida 7,
+  CDP / Independents 5, Komeito 4, JCP 4, Social Mass 3,
+  Independents' Group 2). The assembly record carries the
+  November composition; faction votes are aggregated with the
+  composition of each vote date. Ten committees are registered
+  (four standing committees, the Assembly Steering Committee,
+  three special committees, and the Budget and Settlement
+  Special Committees).
+- Two regular sessions of 2026: the 1st regular session
+  (2026-02-10 to 2026-03-27) with 120 proposals (45 Ko budget
+  bills, 50 Otsu bills, 5 member bills, 19 petitions and 1
+  investigation-expense item) and the 4th regular session
+  (2026-11-25 to 2026-12-21, still in session at registration)
+  with 62 proposals. Ko Bill No. 1 of the February session (the
+  FY2026 general account budget) is linked to the stage-1
+  fiscal records.
+- Unlike the stage-0 inventory's expectation, the assembly
+  publishes the post-hoc voting record at member level
+  ("Gian-to ni taisuru giin no sanpi no jokyo", one PDF per
+  decision day): each member's for (○) / against (×) /
+  excused absence (欠) / not in the chamber (－) / recusal (除)
+  / walk-out (退), plus printed attendance, voting, for and
+  against totals. All 147 published rows were recomputed
+  against the printed totals and match. No item in the target
+  sessions drew a single against vote. The chair is printed as
+  議 and does not vote, so the chair carries no member-vote
+  position; faction counts include the chair in the membership
+  count but not in the for / against counts. Faction votes
+  (909 records) are aggregated from the member marks. The
+  February session's method is `voice` for all 120 items,
+  cross-checked against the official plenary minutes (no
+  standing or recorded vote appears); the November session's
+  minutes are not yet published, so its 27 decided items are
+  `unknown` and tracked for later collation.
+- The FY2025 settlements (Certification Bills No. 1 to No. 24)
+  were all certified on 2026-11-25, the opening day of the 4th
+  regular session, together with the two surplus-disposal bills
+  (Otsu No. 13 and No. 14 of the 3rd session), each by 45 for
+  and 0 against. This contrasts with the FY2024 and FY2023
+  general account settlements, which were NOT certified: the
+  FY2024 settlement was rejected in plenary on 2025-11-26 by a
+  standing vote (standing minority) against the committee
+  report, over the Washington office (Washington resident
+  officer programme) accounting scandal, as recorded in the
+  official minutes of the 7th regular session of 2025; the
+  FY2023 settlement was rejected in the Settlement Special
+  Committee on 2024-11-01 by a show of hands, as recorded in
+  the official committee record (the plenary vote form of
+  2024-11-26 could not be confirmed from an online official
+  minutes edition). Following the earlier clusters' pattern,
+  no proposal records were created for those past settlements;
+  the history is recorded in the assembly evidence packet.
+- The 35 governor bills of the 4th regular session (Ko No. 1-6
+  supplementary budgets, Otsu No. 1-29 ordinances and decision
+  items), submitted on 2026-11-25, are registered as `pending`
+  with no vote records; they are scheduled for decision on the
+  closing day, 2026-12-21, and must be updated once decided
+  (the Kagoshima continued-review pattern).
+- Political activity expenses are granted per faction
+  (JPY 100,000 per month per member) and per member
+  (JPY 150,000 per month) under the prefectural ordinance, and
+  reports with receipt copies have been published online since
+  the FY2018 grants. All 54 published FY2025 units (7 factions,
+  47 members) are registered; for every unit the category
+  breakdown (9 categories for factions, 10 for members) sums
+  exactly to the printed expenditure total (grants total
+  JPY 140,000,000, executed JPY 130,837,900). Units whose
+  spending exceeded the grant print a remainder of zero (the
+  LDP faction's remainder cell is blank in the original). Two
+  reports print member names that differ from the assembly
+  roster (Ozawa Yui for Gibo Yui; Owan Mio for Nakamura Mio);
+  the recipient names follow the reports as printed and the
+  variants are recorded in the evidence packets. One report
+  (Ota Mamoru) is titled "FY2024" in the original although its
+  cover letter, receipts and inspection report all belong to
+  FY2025; it is registered as FY2025 with the misprint noted.
+- Committee inspection trips are published per committee on
+  yearly official pages with dates, destinations and subjects;
+  the 14 trips of 2025 (10) and 2026 (4) are registered from
+  those pages. Participants and costs are not printed on the
+  index pages and are left unregistered.

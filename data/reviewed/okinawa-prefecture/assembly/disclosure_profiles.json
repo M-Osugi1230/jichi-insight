@@ -1,0 +1,102 @@
+[
+ {
+  "as_of": "2026-12-09",
+  "assembly_id": "jp-local-470007-assembly-2024",
+  "confidence": "high",
+  "id": "jp-local-470007-assembly-2024-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議員名簿が公式サイトで公開されている。対象会期の議員構成は、令和8年第1回定例会の「会派別・委員会別委員一覧表」（2026年2月10日現在、現員46人）と、両定例会の「議案等に対する議員の賛否の状況」の議員名一覧（第4回定例会は現員48人）で確認できる。議員定数は48人（沖縄県議会議員の定数並びに選挙区及び各選挙区において選挙すべき議員の数に関する条例）。現任期は2024年6月25日から2028年6月24日まで。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "会派構成は会派別・委員会別委員一覧表と賛否の状況表の会派欄で公表される。2026年2月時点は6会派46人（沖縄自民党・無所属の会21、てぃーだ平和ネット7、立憲・無所属の会7、公明党4、日本共産党沖縄県議団4、沖縄社会大衆党3、欠員2）。2026年9月の補欠選挙と会派異動を経て、同年11月時点は7会派48人（自民党・無所属の会23、立憲・無所属の会5、無所属の会2が増減）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "常任委員会4（総務企画・経済労働・文教厚生・土木環境）、議会運営委員会、特別委員会（米軍基地関係、沖縄振興・公共交通ネットワーク、ワシントン駐在問題調査）の構成が会派別・委員会別委員一覧表で公開されている。予算特別委員会・決算特別委員会は会期ごとに設置される。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに議案処理一覧表（件名と議決の結果）が公式サイトで公開されている。第4回定例会の知事提出議案は議案書（甲号・乙号）自体も公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否は、議員別の賛否の状況表を会派単位に集計して得られる（本登録では議員別マークから集計し、会派ごとの賛成・反対数を記録した）。会派単位で直接公表される表はない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "「議案等に対する議員の賛否の状況」が定例会の議決日ごとにPDFで公表され、議員別の賛成（○）・反対（×）・欠席（欠）・議場に不在（－）・除斥（除）・退場（退）と、出席者数・表決者数・賛成者数・反対者数が印字される。議長は「議」と印字され表決に加わらない。対象会期の全議決案件で反対は0だった。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派に月額10万円×所属議員数、議員に月額15万円が交付され（沖縄県政務活動費の交付に関する条例）、平成30年度交付分から収支報告書が公式サイトで公開されている。令和7年度分は会派7単位・議員47単位の全公開単位を登録し、全単位で内訳合計＝支出合計の検算を行った。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書には領収書等の写しが添付され、各単位のPDFとして公式サイトで公開されている（公開から5年間。議会事務局でも閲覧可能）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "委員会視察調査報告が年度ごとのページで公開され、委員会・日程・視察先・調査事項と報告書PDFが掲載されている。本登録では令和7年（10件）・令和8年（4件）の計14件を一覧ページの印字で登録した。参加議員名・費用は一覧ページに印字がない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "本会議の会議録が定例会ごとにPDFで公式サイトに公開され、採決の方法（異議なしの簡易採決か起立採決か）も記録されている。会議録検索システムも提供されている。令和8年第4回定例会の会議録は登録時点で未公表。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議のインターネット中継・録画配信が公式サイトで提供されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願・陳情は議案処理一覧表の対象外だが、賛否の状況表（請願・陳情分）に件名と議決結果（採択等）が公表される。令和8年第1回定例会では請願2件・陳情17件の計19件が全て採択された。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-assembly-official-top",
+   "okinawa-pref-assembly-feb-committees",
+   "okinawa-pref-assembly-feb-sanpi-0327",
+   "okinawa-pref-assembly-seimu-about",
+   "okinawa-pref-assembly-inspection-index"
+  ]
+ }
+]
