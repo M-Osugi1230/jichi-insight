@@ -53,6 +53,8 @@ import oitaFinanceCatalog from "../../../data/catalog/oita_prefecture_finance_so
 import oitaCityFinanceCatalog from "../../../data/catalog/oita_city_finance_sources.json";
 import nagasakiFinanceCatalog from "../../../data/catalog/nagasaki_prefecture_finance_sources.json";
 import nagasakiCityFinanceCatalog from "../../../data/catalog/nagasaki_city_finance_sources.json";
+import kagoshimaFinanceCatalog from "../../../data/catalog/kagoshima_prefecture_finance_sources.json";
+import kagoshimaCityFinanceCatalog from "../../../data/catalog/kagoshima_city_finance_sources.json";
 import matsueCityFinanceCatalog from "../../../data/catalog/matsue_city_finance_sources.json";
 import miePrefectureFinanceCatalog from "../../../data/catalog/mie_prefecture_finance_sources.json";
 import tsuCityFinanceCatalog from "../../../data/catalog/tsu_city_finance_sources.json";
@@ -159,6 +161,8 @@ export type MunicipalityKey =
   | "oita-city"
   | "nagasaki-prefecture"
   | "nagasaki-city"
+  | "kagoshima-prefecture"
+  | "kagoshima-city"
   | "matsue-city"
   | "tottori-prefecture"
   | "tottori-city"
@@ -748,6 +752,18 @@ export const municipalityMeta: Record<
     status: "財政データ公開", href: null,
     fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
   },
+  "kagoshima-prefecture": {
+    name: "鹿児島県", type: "都道府県",
+    summary: "かごしま未来創造ビジョン〈改訂版〉、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、塩田康一知事の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 54項目（当初予算3件・決算51件）",
+  },
+  "kagoshima-city": {
+    name: "鹿児島市", type: "中核市",
+    summary: "第六次鹿児島市総合計画、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、下鶴隆央市長の現任期を確認します。",
+    status: "財政データ公開", href: null,
+    fiscalSummary: "Reviewed 55項目（財政レコード4件・決算51件）",
+  },
   "matsue-city": {
     name: "松江市", type: "中核市",
     summary: "松江市総合計画『MATSUE DREAMS 2030』、FY2026一般会計当初予算、2022〜2024年度の普通会計決算に加え、上定昭仁市長の現任期を確認します。",
@@ -840,6 +856,8 @@ export const sourceCatalog = [
   ...(oitaCityFinanceCatalog.records as SourceRecord[]),
   ...(nagasakiFinanceCatalog.records as SourceRecord[]),
   ...(nagasakiCityFinanceCatalog.records as SourceRecord[]),
+  ...(kagoshimaFinanceCatalog.records as SourceRecord[]),
+  ...(kagoshimaCityFinanceCatalog.records as SourceRecord[]),
   ...(matsueCityFinanceCatalog.records as SourceRecord[]),
   ...(tottoriFinanceCatalog.records as SourceRecord[]),
   ...(tottoriCityFinanceCatalog.records as SourceRecord[]),

@@ -41,15 +41,15 @@ def source_ids() -> set[str]:
 def test_executive_source_catalog_matches_contract() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
     assert validation_errors("schemas/source_catalog.schema.json", catalog) == []
-    assert len(catalog["records"]) == 479
-    assert len({record["id"] for record in catalog["records"]}) == 479
+    assert len(catalog["records"]) == 489
+    assert len({record["id"] for record in catalog["records"]}) == 489
 
 
 def test_executive_registry_matches_shared_contracts() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
     packets = load_json("data/entities/executives/evidence_packets.json")
 
-    assert len(terms) == 98
+    assert len(terms) == 100
     assert {term["municipality_id"] for term in terms} == {
         "jp-local-350001",
         "jp-local-352039",
@@ -59,6 +59,8 @@ def test_executive_registry_matches_shared_contracts() -> None:
         "jp-local-442011",
         "jp-local-420000",
         "jp-local-422010",
+        "jp-local-460001",
+        "jp-local-462012",
         "jp-local-310000",
         "jp-local-312010",
         "jp-local-320005",
@@ -760,6 +762,15 @@ def test_executive_term_ends_match_official_term_expiry_records() -> None:
         # list.
         "jp-local-420000": "2030-03-01",
         "jp-local-422010": "2027-04-25",
+        # Kagoshima cluster stage 1 (Issue #1362): the
+        # governor's term end (2028-07-27) is printed directly
+        # in the prefectural election commission's official
+        # term-expiry list (令和10年7月27日); the mayor's term
+        # end (2028-12-22) is printed directly in the
+        # prefecture's official roster of municipal mayors'
+        # terms (長の任期等).
+        "jp-local-460001": "2028-07-27",
+        "jp-local-462012": "2028-12-22",
         # Nara cluster stage 1 (Issue #1303): the governor's term
         # end (2027-05-02) is stated directly in the federation of
         # prefectural election commissions' governor list
@@ -996,6 +1007,16 @@ def test_executive_term_starts_follow_statutory_counting() -> None:
         # prefecture's official roster of municipal mayors.
         "jp-local-420000": "2026-03-02",
         "jp-local-422010": "2023-04-26",
+        # Kagoshima cluster stage 1 (Issue #1362): the
+        # governor's start (2024-07-28) is a construction
+        # under the Article 259 proviso from the first term's
+        # expiry (2024-07-27), printed in the prefectural
+        # gazette's election commission notice; the mayor's
+        # start (2024-12-23) is printed directly in the
+        # prefecture's official roster of municipal mayors'
+        # terms (長の任期等).
+        "jp-local-460001": "2024-07-28",
+        "jp-local-462012": "2024-12-23",
         # Yamaguchi cluster stage 1 (Issue #1332): the
         # governor's start (2026-02-23) is printed directly as
         # the term's first day in the prefectural election

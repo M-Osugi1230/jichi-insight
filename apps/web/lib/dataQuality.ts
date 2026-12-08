@@ -202,6 +202,14 @@ import nagasakiCityFiscalRecords from "../../../data/reviewed/nagasaki-city/fisc
 import nagasakiCityFiscalEvidence from "../../../data/reviewed/nagasaki-city/evidence_packets.json";
 import nagasakiCitySettlementRecords from "../../../data/reviewed/nagasaki-city/settlement_records.json";
 import nagasakiCitySettlementEvidence from "../../../data/reviewed/nagasaki-city/settlement_evidence_packets.json";
+import kagoshimaFiscalRecords from "../../../data/reviewed/kagoshima-prefecture/fiscal_records.json";
+import kagoshimaFiscalEvidence from "../../../data/reviewed/kagoshima-prefecture/evidence_packets.json";
+import kagoshimaSettlementRecords from "../../../data/reviewed/kagoshima-prefecture/settlement_records.json";
+import kagoshimaSettlementEvidence from "../../../data/reviewed/kagoshima-prefecture/settlement_evidence_packets.json";
+import kagoshimaCityFiscalRecords from "../../../data/reviewed/kagoshima-city/fiscal_records.json";
+import kagoshimaCityFiscalEvidence from "../../../data/reviewed/kagoshima-city/evidence_packets.json";
+import kagoshimaCitySettlementRecords from "../../../data/reviewed/kagoshima-city/settlement_records.json";
+import kagoshimaCitySettlementEvidence from "../../../data/reviewed/kagoshima-city/settlement_evidence_packets.json";
 import matsueCityFiscalRecords from "../../../data/reviewed/matsue-city/fiscal_records.json";
 import matsueCitySettlementRecords from "../../../data/reviewed/matsue-city/settlement_records.json";
 import matsueCityFiscalEvidence from "../../../data/reviewed/matsue-city/evidence_packets.json";
@@ -429,6 +437,8 @@ const municipalityNames: Record<MunicipalityKey, string> = {
   "oita-city": "大分市",
   "nagasaki-prefecture": "長崎県",
   "nagasaki-city": "長崎市",
+  "kagoshima-prefecture": "鹿児島県",
+  "kagoshima-city": "鹿児島市",
   "matsue-city": "松江市",
   "tottori-prefecture": "鳥取県",
   "tottori-city": "鳥取市",
@@ -527,6 +537,8 @@ const recordsByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFin
   "oita-city": [...oitaCityFiscalRecords, ...oitaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "nagasaki-prefecture": [...nagasakiFiscalRecords, ...nagasakiSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "nagasaki-city": [...nagasakiCityFiscalRecords, ...nagasakiCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "kagoshima-prefecture": [...kagoshimaFiscalRecords, ...kagoshimaSettlementRecords] as typeof fukuokaPrefectureFinance.records,
+  "kagoshima-city": [...kagoshimaCityFiscalRecords, ...kagoshimaCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "matsue-city": [...matsueCityFiscalRecords, ...matsueCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tottori-prefecture": [...tottoriFiscalRecords, ...tottoriSettlementRecords] as typeof fukuokaPrefectureFinance.records,
   "tottori-city": [...tottoriCityFiscalRecords, ...tottoriCitySettlementRecords] as typeof fukuokaPrefectureFinance.records,
@@ -624,6 +636,8 @@ const evidenceByMunicipality: Record<MunicipalityKey, typeof fukuokaPrefectureFi
   "oita-city": [...oitaCityFiscalEvidence, ...oitaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "nagasaki-prefecture": [...nagasakiFiscalEvidence, ...nagasakiSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "nagasaki-city": [...nagasakiCityFiscalEvidence, ...nagasakiCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "kagoshima-prefecture": [...kagoshimaFiscalEvidence, ...kagoshimaSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
+  "kagoshima-city": [...kagoshimaCityFiscalEvidence, ...kagoshimaCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "matsue-city": [...matsueCityFiscalEvidence, ...matsueCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tottori-prefecture": [...tottoriFiscalEvidence, ...tottoriSettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,
   "tottori-city": [...tottoriCityFiscalEvidence, ...tottoriCitySettlementEvidence] as typeof fukuokaPrefectureFinance.evidencePackets,

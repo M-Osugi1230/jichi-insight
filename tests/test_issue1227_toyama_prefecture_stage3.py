@@ -370,8 +370,8 @@ def test_search_review_and_term_connection() -> None:
 
 def test_bulletin_source_registered_from_the_official_pdf() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.108.0"
-    assert len(catalog["records"]) == 479
+    assert catalog["version"] == "0.109.0"
+    assert len(catalog["records"]) == 489
     by_id = {record["id"]: record for record in catalog["records"]}
     source = by_id[BULLETIN_ID]
     assert source["url"] == BULLETIN_URL

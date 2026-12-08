@@ -4135,5 +4135,96 @@
       "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-kagoshima-pref-2024",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-kagoshima-pref-2024",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "県公式の知事プロフィール、総務省の選挙結果調、県選管の確定開票速報、任期満了日一覧、県公報号外（選管告示）を確認し、あわせて県選管の2024年選挙ページ群、一般Web検索、選挙情報サイト、Wayback Machine の保存索引を探索した。",
+        "source_ids": [
+          "kagoshima-pref-governor-profile",
+          "kagoshima-pref-governor-election-2024-results",
+          "kagoshima-pref-governor-election-2024-tally",
+          "kagoshima-pref-governor-term-expiry",
+          "kagoshima-pref-governor-election-2024-notice"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "知事選挙の選挙公報の公式オンライン公表は特定できなかった。県選管の2024年選挙ページ群は開票・投票の速報資料のみを掲載し、選挙ドットコムで確認できたのは2020年知事選挙の公報のみであり、Wayback Machine の保存索引にも県選管の選挙結果ページ配下の公報の捕捉はなかった。",
+        "source_ids": [
+          "kagoshima-pref-governor-election-2024-tally"
+        ],
+        "location_note": "県選管の公式ページ群および選挙情報サイト（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "発行有無自体は未確定であり、所在なしとは判定しない。"
+      },
+      {
+        "field": "result_status",
+        "statement": "安定した一次資料が特定できなかったため、result_status を no_stable_primary_source_found とした。選挙公報が存在しないとは主張しない（nonexistence_claim は false）。知事のマニフェスト本文は県公式「県計画等の概要」に収録されており、段階3の候補である。",
+        "source_ids": [
+          "kagoshima-pref-governor-election-2024-tally"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "選挙公報の紙の発行有無は、選挙管理委員会・図書館が保有する紙資料の確認（オフライン経路）でのみ確定しうる。",
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない（県公式資料収録のマニフェスト本文が段階3の候補）。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-manifesto-source-search-kagoshima-city-2024",
+    "subject_type": "manifesto_source_search",
+    "subject_id": "manifesto-source-search-kagoshima-city-2024",
+    "claims": [
+      {
+        "field": "checked_source_ids",
+        "statement": "市公式の市長プロフィール、市選管の選挙結果ページ、開票結果、県公式「長の任期等」、および選挙公報を確認した。",
+        "source_ids": [
+          "kagoshima-city-mayor-profile",
+          "kagoshima-city-mayor-election-2024-results",
+          "kagoshima-city-mayor-election-2024-tally",
+          "kagoshima-pref-mayor-term-list",
+          "kagoshima-city-mayor-election-2024-bulletin"
+        ],
+        "location_note": "各出典（2026-12-08に確認）。",
+        "decision": "accepted",
+        "review_note": "確認した出典は checked_source_ids に列挙した。"
+      },
+      {
+        "field": "manifesto_source_ids_found",
+        "statement": "選挙公報は市選管の公式結果ページで「候補者の資料（市長選挙）」の名称で公表されている。公報（全4ページ、1,212,632バイト、SHA-256: afb186e45cbf0126eaff58cd5561174dd38a1d40e92669e28a8057b9c779da3d）の標題と候補者2名の欄を確認して、2024年市長選挙の選挙公報であることを特定した。",
+        "source_ids": [
+          "kagoshima-city-mayor-election-2024-bulletin"
+        ],
+        "location_note": "選挙公報PDF（市選管公式結果ページから公表）。",
+        "decision": "accepted",
+        "review_note": "公式ページで公表された一次資料であるため、所在の確度は high とする。"
+      },
+      {
+        "field": "result_status",
+        "statement": "選挙公報を登録し term へ接続したため、result_status を source_registered とした。公約の抽出・登録は段階3（Issue #1362）で行う。候補者の詳細な政策資料が存在しないとは判定しない。",
+        "source_ids": [
+          "kagoshima-city-mayor-election-2024-bulletin"
+        ],
+        "location_note": "本探索レコード全体。",
+        "decision": "accepted",
+        "review_note": "本レビューは、所有者が2026-11-15に Muse へレビュー・昇格判断を委任したことに基づく委任レビューであり、所有者本人のレビューではない。"
+      }
+    ],
+    "open_questions": [
+      "候補者の公式サイト等に掲載された詳細な政策資料の安定した所在は特定できていない。"
+    ],
+    "review_status": "reviewed"
   }
 ]

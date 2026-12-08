@@ -65,6 +65,8 @@ SOURCE_CATALOG_PATHS = [
     ROOT / "data" / "catalog" / "shimane_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "saga_prefecture_finance_sources.json",
     ROOT / "data" / "catalog" / "oita_prefecture_finance_sources.json",
+    ROOT / "data" / "catalog" / "kagoshima_prefecture_finance_sources.json",
+    ROOT / "data" / "catalog" / "kagoshima_city_finance_sources.json",
     ROOT / "data" / "catalog" / "matsue_city_finance_sources.json",
     ROOT / "data" / "catalog" / "tsu_city_finance_sources.json",
     ROOT / "data" / "catalog" / "tokushima_prefecture_finance_sources.json",
@@ -2272,7 +2274,7 @@ def validate_tohoku_cluster_export() -> list[str]:
         promise for promise in promises
         if promise["review_status"] in ("reviewed", "verified")
     ]
-    if len(terms) != 98 or len(reviewed) != 977:
+    if len(terms) != 100 or len(reviewed) != 977:
         failures.append(
             f"Unexpected executive registry counts: {len(terms)} terms, "
             f"{len(reviewed)} reviewed promises"
@@ -2280,7 +2282,7 @@ def validate_tohoku_cluster_export() -> list[str]:
     promises_page = EXPORT_ROOT / "promises/index.html"
     if promises_page.is_file():
         html = normalized_html(promises_page)
-        for marker in ("977件", "98件"):
+        for marker in ("977件", "100件"):
             if marker not in html:
                 failures.append(f"Promises page missing updated count: {marker}")
     return failures
