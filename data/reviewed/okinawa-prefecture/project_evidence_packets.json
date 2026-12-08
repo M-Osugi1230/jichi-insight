@@ -1,0 +1,3242 @@
+[
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「世界に誇れる島しょ型環境モデル地域の形成」（基本施策１－（１））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標12件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-1-1",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-1-1",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「自然環境の保全・再生・継承及び持続可能な利用」（基本施策１－（２））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標10件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-1-2",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-1-2",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「持続可能な海洋共生社会の構築」（基本施策１－（３））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標7件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-1-3",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-1-3",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「沖縄文化の保存・継承・創造と更なる発展」（基本施策１－（４））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標15件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-1-4",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-1-4",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「悠久の歴史や伝統文化に育まれた魅力ある空間と風土の形成」（基本施策１－（５））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標8件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-1-5",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-1-5",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「子どもの貧困の解消に向けた総合的な支援の推進」（基本施策２－（１））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標5件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-1",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-1",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「誰もが安心して子育てができる環境づくり」（基本施策２－（２））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標6件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-2",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-2",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「健やかな暮らしと安心を支える充実した医療提供体制の確保」（基本施策２－（３））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標17件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-3",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-3",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「あらゆるリスクに対応する安全・安心な島づくり」（基本施策２－（４））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標12件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-4",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-4",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「高齢者・障害者等を支える福祉サービスとセーフティネットの充実」（基本施策２－（５））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標11件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-5",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-5",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「多様性を尊重する共助・共創社会の実現」（基本施策２－（６））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標5件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-6",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-6",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「安全・安心・快適に暮らせる生活基盤の充実・強化」（基本施策２－（７））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標6件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-7",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-7",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「離島・過疎地域における安全・安心の確保と魅力ある生活環境の創出」（基本施策２－（８））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標11件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-8",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-8",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「米軍基地から派生する諸問題及び戦後処理問題の解決」（基本施策２－（９））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標7件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-2-9",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-2-9",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「県民所得の着実な向上につながる企業の「稼ぐ力」の強化」（基本施策３－（１））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標10件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-1",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-1",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「世界から選ばれる持続可能な観光地の形成と沖縄観光の変革」（基本施策３－（２））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標16件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-2",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-2",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「デジタル社会を支える情報通信関連産業の高度化・高付加価値化」（基本施策３－（３））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標5件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-3",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-3",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「アジアのダイナミズムを取り込む国際物流拠点の形成と臨空・臨港型産業の集積」（基本施策３－（４））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標9件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-4",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-4",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「科学技術イノベーションの創出と次世代を担う持続可能な産業の振興」（基本施策３－（５））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標7件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-5",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-5",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「沖縄の優位性や潜在力を生かした新たな産業の創出」（基本施策３－（６））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標8件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-6",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-6",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「亜熱帯海洋性気候を生かした持続可能な農林水産業の振興」（基本施策３－（７））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標29件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-7",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-7",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「地域を支える第2次産業と県産品の振興」（基本施策３－（８））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標8件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-8",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-8",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「世界にはばたき躍動する「スポーツアイランド沖縄」の形成」（基本施策３－（９））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標6件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-9",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-9",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「島々の資源・魅力を生かし、潜在力を引き出す産業振興」（基本施策３－（１０））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標9件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-10",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-10",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「誰もが安心して働ける環境づくりと多様な人材の活躍促進」（基本施策３－（１１））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標15件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-11",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-11",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「持続可能な発展と県民生活を支える社会基盤の高度化及びネットワークの形成」（基本施策３－（１２））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標15件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-12",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-12",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「駐留軍用地跡地の有効利用の推進」（基本施策３－（１３））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標4件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-3-13",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-3-13",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「アジア・太平洋地域の平和構築に貢献する地域協力外交の展開」（基本施策４－（１））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標4件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-4-1",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-4-1",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「沖縄を結び目とするグローバルな交流ネットワークの形成」（基本施策４－（２））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標6件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-4-2",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-4-2",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「世界の島しょ地域等との国際協力活動と国際的課題への貢献」（基本施策４－（３））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標5件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-4-3",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-4-3",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「離島を核とする交流の活性化と関係人口の創出」（基本施策４－（４））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標4件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-4-4",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-4-4",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「多様な学びの享受に向けた環境づくり」（基本施策５－（１））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標8件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-5-1",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-5-1",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「「生きる力」を育む学校教育の充実」（基本施策５－（２））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標16件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-5-2",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-5-2",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「多様な能力を育て、力強く未来を拓く人づくり」（基本施策５－（３））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標7件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-5-3",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-5-3",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「人口減少に対応し、地域社会を支える人づくりと人材の確保」（基本施策５－（４））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標10件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-5-4",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-5-4",
+    "subject_type": "project"
+  },
+  {
+    "claims": [
+      {
+        "field": "plan_version",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page",
+          "src-okinawa-prefecture-vision-revision-portal"
+        ],
+        "statement": "登録対象の版は、令和4年5月15日決定の現行の基本計画（計画期間は令和4年度〜令和13年度）と、現行の中期実施計画（令和7年度〜令和9年度）である。基本計画は令和8年度に中間見直しの最中であり、県振興審議会に県の改定案が示され（令和8年11月2日）、総合部会が令和8年11月10日に開催されて年度内に4回開催される予定で、答申は令和9年4月の見込みと報じられている。県公式の基本計画ページは2026年12月8日の確認時点でも現行版のみを公表しており、改定の確定版は未公表である。県の特設サイトに公表されている改定（案）は策定中の案であり登録対象にしない。改定版が公表されたら登録を差し替える。"
+      },
+      {
+        "field": "registration_unit",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "登録単位は基本施策（全36件）とした。基本計画は36の基本施策・107の施策展開・339の施策の体系を印字し、中期実施計画附属資料の主要指標は基本施策ごとに1件、成果指標は施策ごとに1件設定されるため、公式資料の構造に対応する単位として基本施策を登録単位とした。配下の施策展開（全107件）と施策（全339件）は各プロジェクトの目的に全件列挙し、各KPIの定義に所属する施策展開・施策を明記した。"
+      },
+      {
+        "field": "official_title",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022"
+        ],
+        "statement": "基本施策の正式名称は基本計画資料編の体系表の表記「新たな価値を創造し、産業を牽引する人づくりと人材の確保」（基本施策５－（５））による。本文第4章の見出しとも一致する。"
+      },
+      {
+        "field": "selection",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画の36基本施策を全件登録した。本基本施策の指標は主要指標1件・成果指標6件で、全件をKPIとして登録した。"
+      },
+      {
+        "field": "purpose",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-reference-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "目的には配下の施策展開と施策を、資料編の体系表と附属資料の施策コードの表記のとおり全件列挙した。"
+      },
+      {
+        "field": "responsible_department",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-page"
+        ],
+        "statement": "計画の所管は企画部企画調整課（基本計画ページの掲載部局）。基本施策ごとの実施所属は本登録では公表資料から特定しない。"
+      },
+      {
+        "field": "budget_records",
+        "source_ids": [
+          "src-okinawa-prefecture-basic-plan-2022",
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "基本計画・中期実施計画では基本施策単位の事業費総額は公表されていないため、金額は null とし未公表である旨を注記した（値を合成しない）。"
+      },
+      {
+        "field": "kpis",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "KPIは中期実施計画附属資料の主要指標一覧・成果指標一覧から、施策コード・基準値・R9年度目標値・全国の現状値を印字どおり個別レコード化した。基準値が「－」の指標（成果指標1件）は not_published・値 null とした。附属資料の成果指標1件（再生可能エネルギー電源比率）のR9年度目標値欄は「876万t-CO2」と印字されているが、これは主要指標「二酸化炭素排出量」の目標値と同一であり資料自体の誤記とみられるため、訂正せず印字どおり登録し、その旨を当該KPIの定義に明記した。"
+      },
+      {
+        "field": "official_evaluation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "県は基本施策単位の総合評価を公表しておらず、附属資料にも実績値・達成評価の欄はないため、評価は登録せず、KPIの評価は全件not_assessableとした（本サイト独自の評価は行わない）。"
+      },
+      {
+        "field": "phase_layer_relation",
+        "source_ids": [
+          "src-okinawa-prefecture-midterm-appendix-2025"
+        ],
+        "statement": "Phase 9/11で目標文水準のレビュー済みの指標系列（主要指標36件・成果指標339件）は別レイヤーとして無変更であり、本登録は同じ公式指標を段階2水準で個別レコード化したもので、二重登録ではない。各KPIの定義にPhase側のレコードIDを明記した。"
+      }
+    ],
+    "id": "evidence-jp-local-470007-project-2022-basic-measure-5-5",
+    "open_questions": [
+      "基本計画の中間見直しの改定版が公表されたら、登録対象を改定版へ差し替える（現行の登録は令和4年5月15日決定版）。",
+      "後期実施計画（令和10年度〜令和13年度）が公表されたら、中期実施計画の指標との対応を確認して登録を切り替える。",
+      "那覇市の第6次総合計画は策定中であり登録対象にしない（第5次総合計画はPhase 15の同一性水準レビューのまま）。公表後に市の計画の段階2水準の登録を検討する。"
+    ],
+    "subject_id": "jp-local-470007-project-2022-basic-measure-5-5",
+    "subject_type": "project"
+  }
+]

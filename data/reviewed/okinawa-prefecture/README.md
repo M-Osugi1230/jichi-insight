@@ -96,3 +96,68 @@ limitation is recorded in every evidence packet.
   revenue total re-adds to the already-registered general account
   total of 185,220,000 thousand yen. Added to the existing Naha
   package and finance-source catalog.
+
+## Stage 2: prefectural plan registration (2026-12-09)
+
+Stage 2 (Issue #1376) registers the prefectural plan itself:
+`projects.json` (36 projects), `project_kpis.json` (375 KPIs) and
+`project_evidence_packets.json` (36 packets), with the source
+catalogue `data/catalog/okinawa_prefecture_project_sources.json`
+(5 sources) and the selection catalogue
+`data/catalog/okinawa_prefecture_priority_project_selection.json`.
+
+### Edition determination (made first, as the stage-1 review required)
+
+The registered edition is the current Basic Plan decided on
+15 May 2022 (plan period FY2022-FY2031) together with the current
+Mid-Term Implementation Plan (FY2025-FY2027). The Basic Plan is in
+its FY2026 mid-term review: the prefecture's draft revision was
+presented to the Prefectural Promotion Council on 2 November 2026,
+its general subcommittee met on 10 November 2026 (four meetings are
+planned within the fiscal year) and the council's report is
+expected in April 2027, according to press reports. As of the
+8 December 2026 check, the prefecture's official Basic Plan page
+still publishes only the current edition, and the prefectural
+portal site publishes only the draft revision (案) with
+old/new comparisons. A draft under deliberation is not registered;
+when the revised edition is published, this registration is to be
+replaced. The determination and its grounds are recorded in every
+evidence packet (claim `plan_version`) and in the selection
+catalogue.
+
+### Registration unit and KPI records
+
+- The 36 basic measures printed in the Basic Plan are the
+  registration unit: the appendix's 36 major indicators are set one
+  per basic measure and its 339 outcome indicators one per measure
+  (施策), so the unit follows the structure of the official
+  documents. Each project's purpose enumerates all of its policy
+  expansions (107 in total) and measures (339 in total); each KPI
+  definition names the expansion and measure it belongs to.
+- All 375 indicators of the Mid-Term Implementation Plan appendix
+  (36 major + 339 outcome) are registered as individual KPI
+  records, with policy codes, baselines, FY2027 (R9) targets and
+  national current values exactly as printed. The one indicator
+  whose baseline is printed as "-" (the re-employment rate of
+  former US military base employees) is registered as
+  `not_published` with a null value; nothing is synthesised.
+- The appendix prints no actuals and no achievement grades, and
+  the prefecture publishes no overall evaluation per basic
+  measure (the Phase 9/11 indicator review likewise assessed 0 of
+  375), so every KPI is `not_assessable` with empty actuals; no
+  site-specific evaluation is invented.
+- One printed anomaly is kept as printed: the FY2027 target cell
+  of the outcome indicator "renewable energy power ratio" reads
+  "876万t-CO2", identical to the major indicator "CO2 emissions"
+  target and inconsistent with the indicator's own baseline and
+  unit; it is registered exactly as printed, with the anomaly
+  noted in that KPI's definition and in the Phase record's
+  `source_value_note`.
+- The Phase 9/11 indicator series (375 records at
+  target-statement level) are a separate layer and are untouched;
+  this registration is the stage-2 record-level version of the
+  same official indicators, and each KPI definition cites the
+  Phase record id. Naha City's plan is not registered at stage-2
+  level: the 5th Comprehensive Plan stays at the Phase 15
+  identity-level review and the 6th plan is still being drafted
+  (recorded as an open question in every packet).
