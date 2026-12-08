@@ -1,0 +1,55 @@
+{
+ "id": "phase36-okinawa-plan-review",
+ "name_ja": "沖縄県",
+ "next_action": "段階2で基本計画の中間見直しの確定版を確認し、中期実施計画の施策・KPIを個別レコード化する。",
+ "official_code": "470007",
+ "quality_boundary": "本レビューは計画の同一性・構造・実施層・進捗管理の所在を確認する同一性水準であり、施策・KPIの個別レコードの検証は段階2で行う。基本計画は2026年度に中間見直し中であり、段階2の冒頭で登録対象の版を確定する。",
+ "records": [
+  {
+   "decision": "accepted",
+   "evidence_location": "県公式の基本計画ページ（企画部企画調整課）",
+   "evidence_role": "current_plan_identity",
+   "id": "okinawa-plan-current-identity",
+   "review_note": "計画名・計画期間・法定根拠は県公式ページで確認した。Phase 9/11の指標系列登録（375系列）は本計画の中期実施計画に基づく別レイヤーであり、本レビューでは触れない。基本計画は2026年度に中間見直し中であり、版の確定は段階2の冒頭で行う。",
+   "source_url": "https://www.pref.okinawa.jp/kensei/shisaku/1014211/1014223/1014250/index.html",
+   "statement": "沖縄県の最上位計画は、沖縄振興特別措置法に基づく沖縄振興計画である「新・沖縄21世紀ビジョン基本計画（沖縄振興計画）」（計画期間2022年度〜2031年度）であり、県公式ページ（企画部企画調整課所管）で公表されている。2026年度は基本計画の中間見直しの最中であり、登録対象とする版の確定は段階2の冒頭で行う。",
+   "title": "現行計画（新・沖縄21世紀ビジョン基本計画（沖縄振興計画））",
+   "value": "新・沖縄21世紀ビジョン基本計画（沖縄振興計画）（2022年度〜2031年度）"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "県公式の基本計画ページおよび中期実施計画の附属資料",
+   "evidence_role": "policy_structure",
+   "id": "okinawa-plan-policy-structure",
+   "review_note": "中期実施計画の指標系列数（主要指標36・成果指標339、計375系列）は段階0の棚卸しとPhase 9/11の登録で確認した。本レビューは構造の所在を固定するもので、指標の個別検証は段階2で行う。",
+   "source_url": "https://www.pref.okinawa.jp/kensei/shisaku/1014211/1014223/1014250/index.html",
+   "statement": "基本計画の下に実施計画が置かれ、現行の中期実施計画（2025年度〜2027年度）には施策コード付きで主要指標36系列・成果指標339系列（計375系列）が基準値・令和9年度目標値・全国現状値とともに公表されている。これらの指標はPhase 9/11で目標文水準のレビュー済みだが、段階2水準の個別レコード化は未実施である。",
+   "title": "将来像・基本施策と実施計画の指標体系",
+   "value": "基本計画（将来像・基本施策）＋中期実施計画（施策コード付き指標375系列）"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "県公式の基本計画ページ（実施計画の公表）",
+   "evidence_role": "implementation_layer",
+   "id": "okinawa-plan-implementation-layer",
+   "review_note": "実施計画の3期構成と現行が中期であることは県公式ページで確認した。",
+   "source_url": "https://www.pref.okinawa.jp/kensei/shisaku/1014211/1014223/1014250/index.html",
+   "statement": "実施計画は前期（2022〜2024年度）・中期（2025〜2027年度）・後期（2028〜2031年度）の3期に分かれ、現行は中期実施計画（令和7年度〜令和9年度）である。段階2では中期実施計画の施策・指標を対象に、基本計画の中間見直しの確定版とあわせて登録範囲を確定する。",
+   "title": "実施計画（前期・中期・後期）",
+   "value": "前期（2022〜2024年度）・中期（2025〜2027年度）・後期（2028〜2031年度）"
+  },
+  {
+   "decision": "accepted",
+   "evidence_location": "県公式の基本計画ページ（中間見直し・実施計画附属資料の公表）",
+   "evidence_role": "progress_governance",
+   "id": "okinawa-plan-progress-governance",
+   "review_note": "指標による進捗管理の所在と中間見直しの進行は県公式ページで確認した。評価結果の個別登録は段階2以降の対象である。",
+   "source_url": "https://www.pref.okinawa.jp/kensei/shisaku/1014211/1014223/1014250/index.html",
+   "statement": "進捗は実施計画の附属資料に公表される指標（基準値・令和9年度目標値・全国現状値）で管理され、基本計画については2026年度に中間見直しが進められている。評価結果の個別レコード化は段階2以降の対象とする。",
+   "title": "進捗管理（指標の公表と中間見直し）",
+   "value": "実施計画附属資料による指標管理（基準値・目標値・全国現状値）"
+  }
+ ],
+ "review_status": "reviewed",
+ "reviewed_at": "2026-12-08"
+}

@@ -83,7 +83,7 @@ def assert_valid(schema_path: str, instance: Any) -> None:
 
 def test_terms_register_no_manifesto_sources_promises_or_reviews() -> None:
     terms = load_json("data/entities/executives/executive_terms.json")
-    assert len(terms) == 102
+    assert len(terms) == 104
     by_id = {record["id"]: record for record in terms}
 
     governor = by_id[PREFECTURE_TERM_ID]
@@ -121,7 +121,7 @@ def test_terms_register_no_manifesto_sources_promises_or_reviews() -> None:
 
 def test_search_records_close_as_no_stable_primary_source() -> None:
     searches = load_json("data/entities/executives/manifesto_source_searches.json")
-    assert len(searches) == 99
+    assert len(searches) == 101
     by_id = {record["id"]: record for record in searches}
 
     expected_terms = {
@@ -180,7 +180,7 @@ def test_search_evidence_packets_support_the_closure() -> None:
     packets = load_json(
         "data/entities/executives/manifesto_source_search_evidence_packets.json"
     )
-    assert len(packets) == 99
+    assert len(packets) == 101
     by_id = {record["id"]: record for record in packets}
 
     catalog = load_json("data/catalog/executive_sources.json")
@@ -222,7 +222,7 @@ def test_search_evidence_packets_support_the_closure() -> None:
 
 def test_term_evidence_packets_record_stage3_outcome() -> None:
     packets = load_json("data/entities/executives/evidence_packets.json")
-    assert len(packets) == 102
+    assert len(packets) == 104
     by_id = {record["id"]: record for record in packets}
 
     governor_packet = by_id["evidence-miyazaki-pref-current-governor-term"]

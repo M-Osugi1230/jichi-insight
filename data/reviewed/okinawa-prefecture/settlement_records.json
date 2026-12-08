@@ -1,0 +1,2023 @@
+[
+ {
+  "account_type": "ordinary",
+  "amount_yen": 932266646000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 912192057000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 184205358000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和4年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 20074589000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 14457085000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 5617504000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 1.4,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 404706530000,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和4年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 154701838000,
+  "breakdown": [
+   {
+    "amount_yen": 42399243000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 39874830000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 72427765000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 564686266000,
+  "breakdown": [
+   {
+    "amount_yen": 275917032000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 288769234000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 94.8,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 7.3,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 25.9,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和4年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.35962,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）の住民基本台帳人口（2023年1月1日現在）の値を、沖縄県『令和4年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1485526,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 912192057000,
+  "breakdown": [
+   {
+    "amount_yen": 1375548000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 81026087000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 150354959000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 95630024000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2343453000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 51651211000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 133367349000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 77349871000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 35398739000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 176490200000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1391215000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 67858795000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 33807000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 297795000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 286245000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 34023251000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 607839000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 4110000,
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 322661000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2378898000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 912192057000,
+  "breakdown": [
+   {
+    "amount_yen": 306174027000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 203562186000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 153641448000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 34766241000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 67845600000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 488802817000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 93131102000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 2996540000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 274951061000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 13758894000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 41205163000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 62760057000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 117215213000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 115823998000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 99078538000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 13923004000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 1391215000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2022,
+  "id": "jp-local-470007-fiscal-2022-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和4年度都道府県決算カード』（沖縄県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費・投資及び出資金は該当なし（カード上「－」）のため区分に含めない。",
+  "period_end": "2023-03-31",
+  "period_start": "2022-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2022",
+   "okinawa-pref-fiscal-situation-collection-fy2022"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 862154876000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 846256545000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 186467987000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和5年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 15898331000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 11459963000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 4438368000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 1.1,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 407514427000,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和5年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 160575286000,
+  "breakdown": [
+   {
+    "amount_yen": 41961717000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 39814538000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 78799031000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 532505864000,
+  "breakdown": [
+   {
+    "amount_yen": 271676715000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 260829149000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 96.2,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 7.4,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 24.9,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和5年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.35934,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）の住民基本台帳人口（2024年1月1日現在）の値を、沖縄県『令和5年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1485669,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 846256545000,
+  "breakdown": [
+   {
+    "amount_yen": 1376995000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 68186371000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 141578302000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 57548950000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2188651000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 58070407000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 124441986000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 77843724000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 35642873000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 175000044000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 920744000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 65249551000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 30599000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 387307000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 431532000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 33816977000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 613062000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 31754000,
+    "key": "automobile_acquisition_tax_grant",
+    "label": "自動車取得税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 363541000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2533175000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・特別地方消費税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 846256545000,
+  "breakdown": [
+   {
+    "amount_yen": 300531625000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 201573255000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 157277111000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 33725460000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 65232910000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 425791444000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 69837855000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 3629781000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 248365017000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 13783924000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 21404598000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 68770269000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 119933476000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 119012732000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 94172212000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 22464568000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 920744000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2023,
+  "id": "jp-local-470007-fiscal-2023-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和5年度都道府県決算カード』（沖縄県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費・投資及び出資金は該当なし（カード上「－」）のため区分に含めない。",
+  "period_end": "2024-03-31",
+  "period_start": "2023-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2023",
+   "okinawa-pref-fiscal-situation-collection-fy2023"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 854451945000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-total-revenue",
+  "metric": "total_revenue",
+  "metric_label": "普通会計歳入総額",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入から歳出を差し引いた額は形式収支と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 839088656000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-total-expenditure",
+  "metric": "total_expenditure",
+  "metric_label": "普通会計歳出総額",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 199708901000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-local-tax",
+  "metric": "local_tax",
+  "metric_label": "普通会計県税",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和6年度財政状況資料集』「普通会計の状況」（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 15363289000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-formal-balance",
+  "metric": "formal_balance",
+  "metric_label": "普通会計形式収支",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。歳入総額から歳出総額を差し引いた額と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 11267149000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-carryover-resources",
+  "metric": "carryover_resources",
+  "metric_label": "普通会計翌年度繰越財源",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 4096140000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-real-balance",
+  "metric": "real_balance",
+  "metric_label": "普通会計実質収支",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。形式収支から翌年度へ繰り越すべき財源を差し引いた額と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-real-balance-ratio",
+  "metric": "real_balance_ratio",
+  "metric_label": "実質収支比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 1.0,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 418842692000,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-standard-fiscal-scale",
+  "metric": "standard_fiscal_scale",
+  "metric_label": "標準財政規模",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の千円単位の値を円換算し、沖縄県『令和6年度財政状況資料集』総括表（総務省サイト掲載）でも一致を確認。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 168161949000,
+  "breakdown": [
+   {
+    "amount_yen": 41560985000,
+    "key": "fiscal_adjustment_fund",
+    "label": "財政調整基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 38386547000,
+    "key": "debt_redemption_fund",
+    "label": "減債基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 88214417000,
+    "key": "other_specific_purpose_funds",
+    "label": "その他特定目的基金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-fund-balance",
+  "metric": "fund_balance",
+  "metric_label": "普通会計基金残高",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の基金残高は、財政状況資料集総括表の財政調整基金・減債基金・その他特定目的基金の3区分の合計と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 504402473000,
+  "breakdown": [
+   {
+    "amount_yen": 271050888000,
+    "key": "bonds_excluding_temporary_fiscal",
+    "label": "地方債現在高（臨時財政対策債除き）",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 233351585000,
+    "key": "temporary_fiscal_measures_bonds",
+    "label": "臨時財政対策債",
+    "note": "地方債現在高から「地方債現在高（臨時財政対策債除き）」を差し引いた額（検算済み）。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-debt-balance",
+  "metric": "debt_balance",
+  "metric_label": "普通会計地方債残高",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。内訳の臨時財政対策債は、総括表に印字された地方債現在高と「地方債現在高（臨時財政対策債除き）」の差額であり、両内訳の合計は地方債現在高と一致する（検算済み）。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-current-balance-ratio",
+  "metric": "current_balance_ratio",
+  "metric_label": "経常収支比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 96.1,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-real-debt-service-ratio",
+  "metric": "real_debt_service_ratio",
+  "metric_label": "実質公債費比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 7.5,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-future-burden-ratio",
+  "metric": "future_burden_ratio",
+  "metric_label": "将来負担比率",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "percent",
+  "value": 24.2,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-fiscal-strength-index",
+  "metric": "fiscal_strength_index",
+  "metric_label": "財政力指数",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の値を、沖縄県『令和6年度財政状況資料集』（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "index",
+  "value": 0.38002,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": null,
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-population",
+  "metric": "population",
+  "metric_label": "住民基本台帳人口",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）の住民基本台帳人口（2025年1月1日現在）の値を、沖縄県『令和6年度財政状況資料集』総括表（総務省サイト掲載）と照合し、一致を確認した。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "persons",
+  "value": 1484081,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 839088656000,
+  "breakdown": [
+   {
+    "amount_yen": 1340559000,
+    "key": "assembly",
+    "label": "議会費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 87644757000,
+    "key": "general_affairs",
+    "label": "総務費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 149527483000,
+    "key": "welfare",
+    "label": "民生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 47506776000,
+    "key": "public_health",
+    "label": "衛生費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2227505000,
+    "key": "labor",
+    "label": "労働費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 50876668000,
+    "key": "agriculture_forestry_fisheries",
+    "label": "農林水産業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 87663059000,
+    "key": "commerce_industry",
+    "label": "商工費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 82501515000,
+    "key": "civil_engineering",
+    "label": "土木費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 38859803000,
+    "key": "police",
+    "label": "警察費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 184560617000,
+    "key": "education",
+    "label": "教育費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1598208000,
+    "key": "disaster_recovery",
+    "label": "災害復旧費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 62111760000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 44981000,
+    "key": "interest_allocation_grant",
+    "label": "利子割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 454779000,
+    "key": "dividend_allocation_grant",
+    "label": "配当割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 1011953000,
+    "key": "capital_gains_allocation_grant",
+    "label": "株式等譲渡所得割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 37154285000,
+    "key": "local_consumption_tax_grant",
+    "label": "地方消費税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 606675000,
+    "key": "golf_course_tax_grant",
+    "label": "ゴルフ場利用税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 403678000,
+    "key": "automobile_environment_tax_grant",
+    "label": "自動車税環境性能割交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 2993595000,
+    "key": "corporate_enterprise_tax_grant",
+    "label": "法人事業税交付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-expenditure-by-purpose",
+  "metric": "expenditure_by_purpose",
+  "metric_label": "目的別歳出",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）「目的別歳出の状況」の千円単位の値を円換算。各区分の合計は歳出総額と一致する（検算済み）。目的別の「公債費」は性質別の「公債費」と分類が異なる。カード上「－」の区分（消防費・諸支出金・前年度繰上充用金・分離課税所得割交付金・自動車取得税交付金・軽油引取税交付金・特別区財政調整交付金）は該当がないため区分に含めない。特別地方消費税交付金は令和6年度のカードに区分自体が設けられていない。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ },
+ {
+  "account_type": "ordinary",
+  "amount_yen": 839088656000,
+  "breakdown": [
+   {
+    "amount_yen": 309731855000,
+    "key": "mandatory_expenses",
+    "label": "義務的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 214634540000,
+    "key": "personnel",
+    "label": "人件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 163127800000,
+    "key": "staff_salaries",
+    "label": "うち職員給",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "personnel"
+   },
+   {
+    "amount_yen": 33006150000,
+    "key": "assistance",
+    "label": "扶助費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 62091165000,
+    "key": "debt_service",
+    "label": "公債費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "mandatory_expenses"
+   },
+   {
+    "amount_yen": 408895463000,
+    "key": "other_expenses",
+    "label": "その他の経費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 50936341000,
+    "key": "goods_and_services",
+    "label": "物件費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 3376161000,
+    "key": "maintenance",
+    "label": "維持補修費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 231939384000,
+    "key": "subsidies",
+    "label": "補助費等",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 13687847000,
+    "key": "transfers_out",
+    "label": "繰出金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 38142105000,
+    "key": "fund_contributions",
+    "label": "積立金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 70813625000,
+    "key": "loans",
+    "label": "貸付金",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "other_expenses"
+   },
+   {
+    "amount_yen": 120461338000,
+    "key": "capital_expenses",
+    "label": "投資的経費計",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": null
+   },
+   {
+    "amount_yen": 118863130000,
+    "key": "construction",
+    "label": "普通建設事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   },
+   {
+    "amount_yen": 95388780000,
+    "key": "subsidized_construction",
+    "label": "うち補助",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 21438451000,
+    "key": "independent_construction",
+    "label": "うち単独",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "construction"
+   },
+   {
+    "amount_yen": 1598208000,
+    "key": "disaster_recovery_works",
+    "label": "災害復旧事業費",
+    "note": "千円単位の値を円換算した。",
+    "parent_key": "capital_expenses"
+   }
+  ],
+  "confidence": "high",
+  "fiscal_year": 2024,
+  "id": "jp-local-470007-fiscal-2024-ordinary-expenditure-by-nature",
+  "metric": "expenditure_by_nature",
+  "metric_label": "性質別歳出",
+  "municipality_id": "jp-local-470007",
+  "note": "総務省『令和6年度都道府県決算カード』（沖縄県シート）「性質別歳出の状況」の千円単位の値を円換算。義務的経費計・その他の経費・投資的経費計の合計は歳出総額と一致する（検算済み）。性質別の「公債費」は目的別の「公債費」と分類が異なる。前年度繰上充用金・失業対策事業費・投資及び出資金は該当なし（カード上「－」）のため区分に含めない。",
+  "period_end": "2025-03-31",
+  "period_start": "2024-04-01",
+  "review_status": "reviewed",
+  "sources": [
+   "okinawa-pref-mic-settlement-card-fy2024",
+   "okinawa-pref-fiscal-situation-collection-fy2024"
+  ],
+  "stage": "settlement",
+  "unit": "yen",
+  "value": null,
+  "value_status": "available"
+ }
+]

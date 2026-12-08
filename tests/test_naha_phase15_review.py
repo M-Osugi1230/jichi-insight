@@ -108,7 +108,8 @@ def test_naha_reviewed_fiscal_records_keep_published_precision():
 def test_naha_evidence_packets_are_reviewed():
     packets = load(REVIEWED / "evidence_packets.json")
 
-    assert len(packets) == 3
+    # Issue #1376 stage 1 added the FY2026 city-tax packet.
+    assert len(packets) == 4
     assert all(packet["review_status"] == "reviewed" for packet in packets)
     assert all(
         claim["decision"] == "accepted"
@@ -193,6 +194,8 @@ def test_naha_finance_source_records_exist():
     assert {record["id"] for record in finance["records"]} == {
         "naha-city-home",
         "naha-budget-2026",
+        # Added at Issue #1376 stage 1 for the FY2026 city-tax record.
+        "naha-budget-2026-revenue-breakdown",
         "naha-settlement-2024",
         "naha-city-mic-settlement-card-fy2022",
         "naha-city-mic-settlement-card-fy2023",
