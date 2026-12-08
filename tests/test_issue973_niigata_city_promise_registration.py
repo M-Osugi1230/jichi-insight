@@ -289,9 +289,9 @@ def test_packets_cover_provenance_and_boundary() -> None:
 
 def test_bulletin_source_and_term_connection() -> None:
     catalog = load_json("data/catalog/executive_sources.json")
-    assert catalog["version"] == "0.108.0"
-    assert len(catalog["records"]) == 479
-    assert len(catalog["records"]) == 479
+    assert catalog["version"] == "0.109.0"
+    assert len(catalog["records"]) == 482
+    assert len(catalog["records"]) == 482
     source = next(
         record for record in catalog["records"] if record["id"] == BULLETIN_ID
     )

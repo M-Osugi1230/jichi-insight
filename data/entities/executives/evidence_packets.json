@@ -5616,5 +5616,112 @@
       "市長選挙の選挙公報の発行有無は未確定であり、段階3で再確認する。"
     ],
     "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-miyazaki-pref-current-governor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-450006-executive-2023-01-21",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "宮崎県の現職知事が河野俊嗣（4期目）であることを、県選挙管理委員会「公職の任期満了日一覧」の知事の記載と、県選管の知事選挙確定開票結果（候補者名「河野しゅんじ」）で確認した。",
+        "source_ids": [
+          "miyazaki-pref-governor-term-expiry-list",
+          "miyazaki-pref-governor-election-2022-tally"
+        ],
+        "location_note": "県選管「公職の任期満了日一覧」および「第21回宮崎県知事選挙 確定開票結果速報（候補者別）」。",
+        "decision": "accepted",
+        "review_note": "現職知事の氏名と4期目であることを保持する。県公式の知事プロフィールページのURLは本段階では特定できなかったため、出典は選管公式資料で代替した。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する知事選挙は2022年12月25日に執行された第21回宮崎県知事選挙であり、河野しゅんじ（河野俊嗣）が258,646票で当選した。県選挙管理委員会の確定開票結果速報（候補者別）で、東国原英夫235,602票・スーパークレイジー君7,679票をあわせて照合し、候補者別得票の合計501,927票が印字された得票総数と一致することを検算した。候補者名は開票資料の表記である。",
+        "source_ids": [
+          "miyazaki-pref-governor-election-2022-tally"
+        ],
+        "location_note": "県選管「第21回宮崎県知事選挙 確定開票結果速報（候補者別）」。",
+        "decision": "accepted",
+        "review_note": "県選管の確定値で得票の合計と得票総数が一致することを検算した。段階0の報道確定値（258,646票）は県選管の確定集計と一致した。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2023年1月21日である。開始日を直接印字した公式文書（当選告示等）は本段階では特定できなかったため、前任期の満了日2023年1月20日（県選管「公職の任期満了日一覧」に知事の任期満了日として印字される周期の連鎖）の翌日として、公職選挙法第259条の規定により構成した。",
+        "source_ids": [
+          "miyazaki-pref-governor-term-expiry-list"
+        ],
+        "location_note": "県選管「公職の任期満了日一覧」の知事の任期満了日の記載。",
+        "decision": "accepted",
+        "review_note": "開始日は構成値である。当選告示等の公式文書による直接の裏取りは残課題として記録する。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2027年1月20日である。県選挙管理委員会「公職の任期満了日一覧」（令和8年1月1日現在）が県知事の任期満了日を令和9年1月20日と直接印字する。開始日2023年1月21日から4年の起算とも一致する。",
+        "source_ids": [
+          "miyazaki-pref-governor-term-expiry-list"
+        ],
+        "location_note": "県選管「公職の任期満了日一覧」の知事の任期満了日の記載。",
+        "decision": "accepted",
+        "review_note": "満了日は県選管公式一覧の直接印字で確定した。"
+      }
+    ],
+    "open_questions": [
+      "任期開始日（2023-01-21）は構成値であり、当選告示（県公報）等による直接の裏取りが残る。",
+      "2026年12月27日投開票の次期知事選挙の結果を受けた当選者の新任期は、本クラスターでは登録せず、選挙後に Issue #706 の更新サイクルで登録する。",
+      "2022年知事選挙の選挙公報の安定した原典は特定できておらず、探索レコードは no_stable_primary_source_found とした。段階3で再確認する。"
+    ],
+    "review_status": "reviewed"
+  },
+  {
+    "id": "evidence-miyazaki-city-current-mayor-term",
+    "subject_type": "executive_term",
+    "subject_id": "jp-local-452017-executive-2026-02-06",
+    "claims": [
+      {
+        "field": "person_name",
+        "statement": "宮崎市の現職市長が清山知憲（2期目）であることを、県選挙管理委員会「公職の任期満了日一覧」の宮崎市長の記載で確認した。",
+        "source_ids": [
+          "miyazaki-city-mayor-term-expiry-list"
+        ],
+        "location_note": "県選管「公職の任期満了日一覧」の宮崎市長の記載。",
+        "decision": "accepted",
+        "review_note": "現職市長の氏名と2期目であることを保持する。市公式の市長プロフィールページのURLは本段階では特定できなかったため、出典は県選管公式一覧で代替した。"
+      },
+      {
+        "field": "election_date",
+        "statement": "現任期に対応する市長選挙は2026年1月25日に執行された宮崎市長選挙であり、執行日は県選挙管理委員会「公職の任期満了日一覧」に印字される。市選挙管理委員会の確定集計（候補者別得票）はオンラインでは特定できなかったため、得票数（報道で公表された確定値: 清山知憲96,430票・佐藤健次郎8,997票）は本登録では確定値として採用しない。",
+        "source_ids": [
+          "miyazaki-city-mayor-term-expiry-list"
+        ],
+        "location_note": "県選管「公職の任期満了日一覧」の宮崎市長選挙の執行日の記載。",
+        "decision": "accepted",
+        "review_note": "執行日は県選管公式一覧の印字で確定した。得票は市選管の公式集計での検算ができていないため登録しない（報道値は限界として本パケットに記録するのみ）。"
+      },
+      {
+        "field": "term_start",
+        "statement": "任期開始日は2026年2月6日である。1期目の満了日2026年2月5日は県選挙管理委員会「公職の任期満了日一覧」に直接印字され、本選挙は任期満了に伴う選挙であるため、開始日は公職選挙法第259条但書により満了日の翌日として構成される（当選証書授与の報道でも「2期目の任期は来月6日から4年間」と報じられた）。",
+        "source_ids": [
+          "miyazaki-city-mayor-term-expiry-list"
+        ],
+        "location_note": "県選管「公職の任期満了日一覧」の宮崎市長の任期満了日の記載。",
+        "decision": "accepted",
+        "review_note": "開始日は、公式に印字された1期目満了日を起点とする構成値である。"
+      },
+      {
+        "field": "term_end",
+        "statement": "任期満了日は2030年2月5日である。満了日を直接印字した公式文書は本段階では特定できなかったため、開始日2026年2月6日から4年の任期（地方自治法第140条）により構成した。",
+        "source_ids": [
+          "miyazaki-city-mayor-term-expiry-list"
+        ],
+        "location_note": "県選管「公職の任期満了日一覧」の宮崎市長の記載（1期目満了日の印字）。",
+        "decision": "accepted",
+        "review_note": "満了日は構成値である。県選管の任期満了一覧の次版等による直接の裏取りは残課題として記録する。"
+      }
+    ],
+    "open_questions": [
+      "市選挙管理委員会の確定集計（候補者別得票・有効・無効投票数）がオンラインで特定できておらず、得票数は登録していない。公式集計が判明した場合は検算のうえ本パケットを更新する。",
+      "2期目の満了日（2030-02-05）は構成値であり、公式文書による直接の裏取りが残る。",
+      "2026年市長選挙の選挙公報は特定できておらず、探索レコードは no_stable_primary_source_found とした。段階3で再確認する。"
+    ],
+    "review_status": "reviewed"
   }
 ]

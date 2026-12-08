@@ -1,5 +1,5 @@
 {
-  "version": "0.108.0",
+  "version": "0.109.0",
   "updated_at": "2026-12-08",
   "scope": "pilot",
   "records": [
@@ -6707,6 +6707,48 @@
       "indexed_at": "2026-12-08",
       "review_status": "reviewed",
       "notes": "県公式の任期満了一覧。長崎市長の任期満了を「4.25」と印字し、市町長名簿の満了日（令和9年4月25日）と整合する。市長キー（nagasaki-city）で登録する（Issue #1346）。",
+      "confidence": "high"
+    },
+    {
+      "id": "miyazaki-pref-governor-term-expiry-list",
+      "municipality_key": "miyazaki-prefecture",
+      "organization": "宮崎県選挙管理委員会",
+      "category": "election",
+      "title": "公職の任期満了日一覧（令和8年1月1日現在）（宮崎県選挙管理委員会）",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/915/915_20260108105825-1.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-08",
+      "review_status": "reviewed",
+      "notes": "県選挙管理委員会公式の一覧（令和8年1月1日現在）。県知事の任期満了日が令和9年1月20日（2027-01-20）と直接印字される。ファイルは95,412バイト、SHA-256: eda022ee6bf1b1de2e6de506ac7824b0160c7db606f9361531ba7dc938716722（Issue #1361）。",
+      "confidence": "high"
+    },
+    {
+      "id": "miyazaki-pref-governor-election-2022-tally",
+      "municipality_key": "miyazaki-prefecture",
+      "organization": "宮崎県選挙管理委員会",
+      "category": "election",
+      "title": "第21回宮崎県知事選挙 確定開票結果速報（候補者別）",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/73589/73589_20221226000411-1.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-08",
+      "review_status": "reviewed",
+      "notes": "県選挙管理委員会の確定開票結果速報（候補者別）。県計で河野しゅんじ258,646票・東国原英夫235,602票・スーパークレイジー君7,679票、得票総数501,927票を印字し、候補者別得票の合計が得票総数と一致する（検算済み）。ファイルは38,734バイト、SHA-256: e1adcf231ce8afb79163d2cb94a7d811f847e923e8728f1424a8773c8c224882（Issue #1361）。",
+      "confidence": "high"
+    },
+    {
+      "id": "miyazaki-city-mayor-term-expiry-list",
+      "municipality_key": "miyazaki-city",
+      "organization": "宮崎県選挙管理委員会",
+      "category": "election",
+      "title": "公職の任期満了日一覧（令和8年1月1日現在）（宮崎県選挙管理委員会）",
+      "url": "https://www.pref.miyazaki.lg.jp/documents/915/915_20260108105825-1.pdf",
+      "source_kind": "document",
+      "availability": "published",
+      "indexed_at": "2026-12-08",
+      "review_status": "reviewed",
+      "notes": "県選挙管理委員会公式の一覧（令和8年1月1日現在）。宮崎市長の1期目の任期満了日が令和8年2月5日（2026-02-05）と直接印字され、市長選挙の執行日（2026-01-25）も印字される。市長キー（miyazaki-city）で登録する。ファイルは95,412バイト、SHA-256: eda022ee6bf1b1de2e6de506ac7824b0160c7db606f9361531ba7dc938716722（Issue #1361）。",
       "confidence": "high"
     }
   ]
