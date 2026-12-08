@@ -143,3 +143,62 @@ stage-3 package of PR #1340:
 - The review and promotion judgement rests on the owner's
   2026-11-15 delegation to Muse and is not recorded as the
   owner's own review.
+
+## Stage 4 (assembly registration)
+
+Stage 4 (Issue #1347) registers the Oita Prefectural Assembly
+(`assembly/`, sources in
+`../catalog/oita_prefecture_assembly_sources.json`):
+
+- The assembly of the 2023-04-30 to 2027-04-29 term: 43 seats.
+  Factions while all seats were filled (Liberal Democratic Party
+  24, Kenmin Club 11, Komeito 3, Japanese Communist Party 2,
+  Shishi no Kai 1, Mushozoku no Kai 1, Japan Innovation Party 1).
+  Seat 17 (Inoue Akio, LDP) died on 2026-04-07 and the seat stayed
+  vacant (no by-election), so the second registered session sits
+  with 42 members (LDP 23); the assembly record carries the
+  current 42-member composition and the vacancy is documented in
+  the assembly evidence packet. Chair Shima Koichi (76th, in
+  office since 2024-09-04); vice-chair Mori Seiichi (106th, since
+  2026-03-26). Nine committees are registered, including the
+  budget and settlement special committees.
+- Two sessions of Reiwa 8: the 1st regular session
+  (2026-02-24 to 2026-03-26) and the 3rd regular session
+  (2026-09-03 to 2026-09-24). 102 proposals in total (governor's
+  Bills 1-63 and Report 1, member Bill 1, committee Bill 1 and
+  continuing petition 15 in session 1; governor's Bills 80-106,
+  member Bills 11-15, committee Bill 2 and petitions 16-17 in
+  session 3).
+- 90 votes. The assembly publishes a member-level vote table for
+  every vote; all 90 rows were transcribed as printed (including
+  the chair, marked as presiding and registered as excused, and
+  absent and recused members) and every row reconciles with the
+  printed tallies. The vote method was collated bill by bill
+  against the plenary minutes of both sessions: 23 standing
+  votes and 67 unanimous (no-objection) decisions. Bill 63
+  (consent to appoint audit commissioners) carries two votes,
+  one per appointee, with the appointee recused in their own
+  vote. Faction votes (630) are aggregated from the member
+  votes with faction membership as of each session.
+- The FY2025 settlements (Bills 92-104, 13 items) were referred
+  to the settlement special committee on 2026-09-14 and remain
+  under continuing review: they are registered as pending with
+  no vote records and are not recorded as certified. Their
+  outcome is tracked under Issue #706.
+- Three petitions are registered with their member-level votes:
+  continuing petition 15 (rejected), petition 16 (adopted; the
+  corresponding committee Bill 2 opinion statement was passed),
+  and petition 17 (rejected). Petition receipt dates are not
+  printed in the official lists and are left null.
+- Political activity expenses for FY2025: the grant is paid to
+  factions at JPY 300,000 per member per month; all seven
+  faction reports are registered, and every report's arithmetic
+  was verified (the ten category amounts sum to the spending
+  total, and grant plus interest minus spending equals the
+  printed residual; grants total JPY 154,800,000, spending
+  JPY 137,626,005, residuals JPY 17,202,256). The reports,
+  account books and receipt copies are published online.
+- Three FY2026 overseas inspection reports (France, Switzerland,
+  Germany) are registered from the assembly's official report
+  index; the reports are published but their costs are not, so
+  costs are recorded as not published.

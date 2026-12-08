@@ -1,0 +1,103 @@
+[
+ {
+  "as_of": "2026-12-08",
+  "assembly_id": "jp-local-440001-assembly-2023",
+  "confidence": "high",
+  "id": "jp-local-440001-assembly-2023-disclosure-2026",
+  "items": [
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_roster",
+    "note": "議席順名簿（2026年4月23日更新）が公式サイトで公開されている（定数43人・現員42人、議席17番は欠員）。氏名・ふりがな・所属会派・当選回数・選挙区が印字されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_composition",
+    "note": "議席順名簿に各議員の所属会派が印字されている。自由民主党23人、県民クラブ11人、公明党3人、日本共産党2人、志士の会1人、無所属の会1人、日本維新の会1人（2026年4月23日現在）。第1回定例会時点は自由民主党24人・現員43人だった。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "committee_composition",
+    "note": "委員会別名簿ページで議会運営委員会と常任委員会6の名簿（PDF）が公開されている。特別委員会（予算・決算）は会期ごとに設置される。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "proposals_and_results",
+    "note": "定例会ごとに知事提出・議員提出・委員会提出の議案一覧表（提出年月日・議決年月日・議決結果を印字）が公式サイトで公開されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "faction_votes",
+    "note": "会派別の賛否そのものの公表はないが、議員別賛否一覧表と議席順名簿の会派情報から会派別に集計できる。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "member",
+    "item": "member_votes",
+    "note": "議案等賛否一覧表が表決日ごとにPDFで公開されている（凡例：○賛成、×反対、除除斥、欠議場に不在、議議長。議長は表決に加わらない）。本会議の表決は起立採決と異議なし採決が併用され、同表はその結果の議員別記録である（会議録との突合で確認）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "faction",
+    "item": "political_activity_expense_reports",
+    "note": "政務活動費は会派に交付され（月額30万円×所属議員数）、令和7年度の収支報告書が7会派分について公式サイトで公開されている。議員個人単位の報告書はない。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "political_activity_expense_receipts",
+    "note": "収支報告書に加え、会計帳簿・調査研究報告書・領収書の写しも同じ公開ページでオンライン公開されている（令和7年度分は2026年7月1日閲覧開始）。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "inspection_trip_reports",
+    "note": "海外調査報告書のページで、令和8年度の海外調査3件（フランス・スイス・ドイツ）の報告書（訪問先・期間・参加議員・調査内容）が公開されている。本登録ではこの3件を登録した。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "meeting_minutes",
+    "note": "本会議の会議録は定例会ごとにPDFで公開され、会議録検索システムでも検索できる。委員会の会議録のオンライン公開は確認できなかった。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "assembly",
+    "item": "session_broadcast",
+    "note": "本会議のインターネット中継（ライブ配信・録画配信）が公式サイトから提供されている。",
+    "source_url": null
+   },
+   {
+    "availability": "published",
+    "granularity": "document",
+    "item": "petition_results",
+    "note": "請願の採択・不採択は議案等賛否一覧表に議員別賛否とともに印字されている。陳情の結果一覧の公開は確認できなかった。",
+    "source_url": null
+   }
+  ],
+  "review_status": "reviewed",
+  "sources": [
+   "oita-pref-assembly-roster",
+   "oita-pref-assembly-committees",
+   "oita-pref-assembly-votes-2026-03-26",
+   "oita-pref-assembly-expenses-2025",
+   "oita-pref-assembly-overseas-index",
+   "oita-pref-assembly-minutes-2026-02"
+  ]
+ }
+]
