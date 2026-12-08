@@ -214,3 +214,73 @@ Stage 2 registers the Miyazaki Prefecture Comprehensive Plan
   status is recorded in the evidence packets and the source
   catalogue. FY2026 is the action plan's final year; its
   actuals and final evaluation are not yet published.
+
+Stage 4 (Issue #1361) registers the Miyazaki Prefectural Assembly
+(`assembly/`, sources in
+`../catalog/miyazaki_prefecture_assembly_sources.json`):
+
+- The assembly of the 2023-04-30 to 2027-04-29 term: 39 seats in
+  14 electoral districts, 35 members in office (4 vacancies).
+  Factions per the member rosters printed with the official
+  voting tables of both 2026 sessions: Liberal Democratic Party
+  24 (including Chair Toyama Mamoru; the table itself prints 23
+  because the chair does not vote), Komeito 4, Kenmin Rengo
+  Ritsuken 3, Japanese Communist Party 1, Mushozoku no Kai 1,
+  Team Himuka Mirai e no Kaze 1 and the Liberal Democratic Party
+  Comrades Association 1. Nine committees are registered (five
+  standing committees, the Assembly Steering Committee, two
+  special committees and the Settlement Special Committee).
+- Two regular sessions of 2026 (February: 2026-02-20 to
+  2026-03-19; September: 2026-09-04 to 2026-10-08) with 113
+  proposals in total (87 + 26) and 113 plenary votes. The only
+  rejected item is February Petition No. 19, which sought a Diet
+  opinion statement calling for a consumption-tax cut.
+- The FY2025 settlements (September Bills No. 15 to No. 19: the
+  general and special account settlement, the electricity,
+  industrial water, regional promotion and prefectural hospital
+  enterprise accounts) were referred to the Settlement Special
+  Committee on 2026-09-29 and certified on 2026-10-08, so all
+  five are registered as `approved` with vote records — unlike
+  the continued-review settlements of Nagasaki and Oita.
+- The assembly publishes the post-hoc voting record only at
+  faction level ("Gian / seigan no sanpi ichiranhyo", one PDF per
+  session: ○ for, × against, with absence / walk-out / recusal
+  notes for individual members). No member-level votes are
+  published and none were reconstructed. Faction votes are
+  registered for all 113 items (791 records) with counts null;
+  faction membership counts include the chair, following the
+  Nagasaki convention. The tables were cross-checked in full
+  against the official plenary minutes of both sessions: the
+  minutes record standing votes for 8 items (February Bills
+  No. 1, 4, 20, 30 and 33, February Petition No. 19, September
+  Bills No. 1 and 15) and voice votes without objection for the
+  remaining 105, and the minutes' printed absence / walk-out
+  notes match the tables' notes item by item, so `method`
+  follows the minutes (standing 8, voice 105). For the February
+  petition the table's marks record the vote on the committee
+  report (non-adoption); they are registered as votes on the
+  petition itself, so the two factions marked against the report
+  are the petition's supporters, as in Yamaguchi.
+- Political activity expenses are granted per faction (JPY
+  100,000 per month per member) and per member (JPY 200,000 per
+  month) under the prefectural ordinance (Articles 4 and 5,
+  checked against the ordinance text). The FY2025 reports are
+  registered at the unit of official publication (8 faction
+  units, including the Miyazaki Mirai Akari faction dissolved
+  on 2026-02-13, and 38 member units, including three members
+  who resigned during the year): faction grants total JPY
+  42,800,000, executed JPY 37,272,216, returned JPY 5,527,784;
+  member grants total JPY 85,600,000, executed JPY 74,079,873,
+  returned JPY 11,520,127. For every unit the category breakdown
+  (9 categories for factions, 10 for members) was recomputed
+  against the printed total and the grant minus total against
+  the printed remainder; handwritten forms and OCR-missed
+  figures were read directly from the official scans until all
+  46 units matched both checks.
+- Committee inspection trips are not published as a list of
+  per-trip reports on the official site, so no trips are
+  registered and the disclosure profile records the item as
+  not_published (the Nagasaki pattern). Member dispatches
+  decided in plenary (e.g. to the national prefectural assembly
+  members' research conference) are not registered as proposals,
+  following the Yamaguchi precedent.

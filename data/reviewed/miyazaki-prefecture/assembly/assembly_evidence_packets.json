@@ -1,0 +1,96 @@
+[
+ {
+  "claims": [
+   {
+    "decision": "accepted",
+    "field": "term_and_seats",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "miyazaki-pref-assembly-districts",
+     "miyazaki-pref-assembly-feb-minutes",
+     "miyazaki-pref-assembly-sep-minutes"
+    ],
+    "statement": "宮崎県議会は定数39人（14選挙区。県議会公式「選挙区と議員の数」に「39人の議員によって構成」「議員定数は39名」と印字）。議員の任期は2023-04-30から2027-04-29まで。対象会期（令和8年2月・9月定例会）時点の現員は35人（欠員4人）で、令和8年2月定例会会議録の出席議員名簿（3月19日は35名全員出席）とも一致する。令和7年度中に議員3人が辞職した（政務活動費の公開ページに辞職日が注記されている）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "factions",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "miyazaki-pref-assembly-feb-faction-votes",
+     "miyazaki-pref-assembly-sep-faction-votes"
+    ],
+    "statement": "会派構成は両定例会の賛否一覧表の会派別議員名簿による。宮崎県議会自由民主党24人（賛否一覧表の印字は、表決に加わらない議長・外山衛を除く23人）、公明党宮崎県議団4人、県民連合立憲3人、日本共産党宮崎県議会議員団1人、無所属の会1人、チームひむか未来への風1人、自民党同志会1人の7会派・計35人。両定例会で構成は同一だった。会派別賛否はこの7単位で登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "committees",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "miyazaki-pref-assembly-committees-standing",
+     "miyazaki-pref-assembly-committees-special"
+    ],
+    "statement": "委員会は、常任委員会5（総務政策・厚生・商工建設・環境農林水産・文教警察企業）、議会運営委員会、特別委員会3（令和8年度の地域交通対策・AI活用推進対策と、9月定例会で設置される決算特別委員会）の計9委員会を登録した。"
+   },
+   {
+    "decision": "accepted",
+    "field": "vote_table_nature",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "miyazaki-pref-assembly-feb-faction-votes",
+     "miyazaki-pref-assembly-sep-faction-votes",
+     "miyazaki-pref-assembly-feb-minutes",
+     "miyazaki-pref-assembly-sep-minutes"
+    ],
+    "statement": "賛否一覧表（「各会派の議案・請願への賛否」）は定例会終了後に公表される会派単位の表決記録である。本会議会議録と突合したところ、賛否の分かれた案件（2月：第1号・第4号・第20号・第30号・第33号・請願第19号、9月：第1号・第15号）は起立採決、その他は簡易採決（異議なし）と会議録に記録されており、議決結果は会議録巻末の議案議決件名一覧表とも一致する。一覧表の注記（2月第1号での中野一則議員の退席、第33号での同議員の反対、9月第12号・第14号での福田新一議員の欠席、第15号〜第19号での松本哲也議員の欠席）も会議録の記録と整合するため、事後の表決記録と判定し、表決方法は会議録に基づき案件ごとに登録した。議員別賛否は公表されていないため復元していない。"
+   },
+   {
+    "decision": "accepted",
+    "field": "fy2025_settlements",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "miyazaki-pref-assembly-sep-results",
+     "miyazaki-pref-assembly-sep-faction-votes",
+     "miyazaki-pref-assembly-sep-minutes"
+    ],
+    "statement": "令和7年度決算（議案第15号〜第19号）は令和8年9月定例会に提出され（2026-09-15上程）、議員発議案第5号で設置された決算特別委員会の審査を経て、2026-10-08の本会議でいずれも認定された（第17号は利益の処分及び決算で「原案可決及び原案認定」）。継続審査中ではないため、pending ではなく認定済みとして登録した。報道の「可決・認定」は公式の議決結果と一致する。"
+   },
+   {
+    "decision": "accepted",
+    "field": "political_activity_expenses",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "miyazaki-pref-assembly-seimu-index",
+     "miyazaki-pref-assembly-seimu-ordinance",
+     "miyazaki-pref-assembly-seimu-2025-reports"
+    ],
+    "statement": "政務活動費は宮崎県政務活動費の交付に関する条例により、会派へ所属議員1人当たり月額10万円、議員へ月額20万円が交付される。令和7年度の収支報告書は公式サイトで会派分8単位・議員分38単位が公開されており、全単位を公開単位のまま登録し、「内訳合計＝支出額」「交付額−支出額＝残余」の検算を行った（各単位の検算結果は expense_evidence_packets に記録）。"
+   },
+   {
+    "decision": "accepted",
+    "field": "inspection_trips",
+    "location_note": null,
+    "review_note": null,
+    "source_ids": [
+     "miyazaki-pref-assembly-committees-standing",
+     "miyazaki-pref-assembly-committees-special"
+    ],
+    "statement": "委員会は県内外の調査を行うが、視察単位の報告書の一覧公表は公式サイト上で確認できなかったため、視察の個別登録は行わない（開示プロファイルに not_published として明示）。特別委員会の調査結果報告は本会議で行われ会議録に収録されている。"
+   }
+  ],
+  "id": "evidence-jp-local-450006-assembly-2023",
+  "open_questions": [
+   "令和8年11月定例会の会期中に議員1人が辞職した旨の報道があり、対象会期後の会派構成・現員数は変動している可能性がある。本登録は令和8年2月・9月両定例会時点の構成によるもので、次回更新時に公式名簿で追跡する。",
+   "陳情は本会議の議決対象として採決結果に公表されないため登録対象外とした。陳情の委員会での取り扱いの詳細は今後の確認事項とする。"
+  ],
+  "review_status": "reviewed",
+  "subject_id": "jp-local-450006-assembly-2023",
+  "subject_type": "assembly"
+ }
+]
